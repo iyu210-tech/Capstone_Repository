@@ -15,6 +15,11 @@
   // The header button is the one auth.js owns; clicking it here keeps a single
   // implementation rather than a second copy of the sign-in logic.
   btn.addEventListener("click", function () {
+    var slot = document.getElementById("account");
+    if (slot && slot.dataset.signed === "in") {
+      location.hash = "#/profile";
+      return;
+    }
     var b = document.querySelector("#account button");
     if (b) b.click();
   });

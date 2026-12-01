@@ -132,7 +132,13 @@
   /* ------------------------------------------------------------ theme */
   var media = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
 
-  function themePref() { return (Slime.store && Slime.store.setting("theme")) || "system"; }
+  function themePref() {
+    try {
+      var saved = localStorage.getItem("slimeib:theme");
+      if (saved) return saved;
+    } catch (e) { /* private mode */ }
+    return (Slime.store && Slime.store.setting("theme")) || "system";
+  }
 
   function applyTheme() {
     var p = themePref();

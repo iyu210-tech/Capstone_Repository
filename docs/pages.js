@@ -18,10 +18,19 @@
     var wSlimed = total ? (100 * slimed / total) : 0;
     var wWorking = total ? (100 * working / total) : 0;
     var wIdle = total ? (100 * idle / total) : 0;
+    var onAccount = S.ledger() === "account";
+    var whose = onAccount ? "Account dish" : "Browser dish";
+    var shift = null;
+    if (onAccount && !S.hasWork() && S.guestHasWork()) {
+      shift = h("p.slime-shift", "This account dish is still clean. ",
+        h("a", { href: "#/profile" }, "The browser dish still has your slime."));
+    }
     return h("section.panel.slime-progress",
       h("div.slime-progress-head",
         h("h2", "All Subjects"),
         h("p.slime-pct", h("b", pct + "%"), " slimed")),
+      h("p.slime-whose", whose),
+      shift,
       h("div.slime-bar", {
         role: "img",
         "aria-label": pct + "% slimed. " +
@@ -200,10 +209,182 @@
         S.reset(); U.toast("Progress reset."); Slime.route();
       }
     });
+    var onAccount = S.ledger() === "account";
     view.appendChild(h("section.panel",
       h("h2", "Your data"),
-      h("p", "Progress is saved in this browser only. Export it to move it to another device, or to keep a backup."),
-      h("div.actions", exp, imp, reset, file)));
+      h("p", onAccount
+        ? "This page is the account dish. Signing out puts the browser dish back, which is why the bar moves. Export keeps a file either way."
+        : "This page is the browser dish. It stays on this device until you sign in. The account has its own dish."),
+      h("div.actions", exp, imp, reset, file,
+        onAccount ? h("a.btn", { href: "#/profile" }, "Open the dish") : null)));
+    return {};
+  };
+
+  /* --------------------------------------------------------- profile */
+  var SUBJECTS = [
+    { id: "math", label: "Math", tilt: "-7deg" },
+    { id: "physics", label: "Physics", tilt: "4deg" },
+    { id: "chemistry", label: "Chem", tilt: "-2deg" }
+  ];
+
+  views.profile = function (view) {
+    document.title = "The dish · SlimeIB";
+    var user = Slime.account && Slime.account.user && Slime.account.user();
+
+    view.appendChild(h("header.page-head.dish-head",
+      h("p.catalog", "Specimen"),
+      h("h1", { tabindex: "-1" }, "The dish")));
+
+    if (!user) {
+      view.appendChild(h("section.slide.slide-empty",
+        h("p.puddle-name", "Empty"),
+        h("p", "Sign in and this slide gets a label: your name, the subjects stuck to it, and a line in the margin. The slime bar on the home page is the browser dish until then."),
+        h("button.btn.primary", { type: "button", onclick: function () {
+          var b = document.getElementById("open-auth");
+          if (b) b.click();
+        } }, "Sign in")));
+      return {};
+    }
+
+    var picked = {};
+    var nameInput = h("input.dish-name-input", {
+      type: "text", maxlength: "80", autocomplete: "nickname",
+      "aria-label": "Name on the dish",
+      placeholder: "What should the header call you?"
+    });
+    var nameShow = h("p.puddle-name", "…");
+    nameInput.addEventListener("input", function () {
+      nameShow.textContent = nameInput.value.trim() || "Untitled";
+    });
+
+    var stains = h("div.stains", { role: "group", "aria-label": "Subjects on this dish" });
+    SUBJECTS.forEach(function (s) {
+      var b = h("button.stain.subj-" + s.id, {
+        type: "button",
+        style: "--tilt:" + s.tilt,
+        "aria-pressed": "false"
+      }, s.label);
+      b.addEventListener("click", function () {
+        picked[s.id] = !picked[s.id];
+        b.setAttribute("aria-pressed", picked[s.id] ? "true" : "false");
+      });
+      b._subject = s.id;
+      stains.appendChild(b);
+    });
+
+    var sessionInput = h("input.stamp-input", {
+      type: "text", maxlength: "40", placeholder: "May 2027",
+      "aria-label": "Exam session"
+    });
+    var noteInput = h("textarea.margin-note", {
+      maxlength: "280", rows: "5",
+      placeholder: "A line for the margin. What you are sitting, or what keeps going wrong.",
+      "aria-label": "Margin note"
+    });
+    var msg = h("p.dish-msg", { role: "status" });
+    var emailId = (user.identities || []).some(function (i) { return i.provider === "email"; });
+
+    function say(text) { msg.textContent = text || ""; }
+
+    function paint(profile) {
+      profile = profile || {};
+      nameInput.value = profile.display_name || "";
+      nameShow.textContent = nameInput.value.trim() || "Untitled";
+      noteInput.value = profile.note || "";
+      sessionInput.value = profile.exam_session || "";
+      picked = {};
+      (profile.subjects || []).forEach(function (id) { picked[id] = true; });
+      stains.querySelectorAll(".stain").forEach(function (b) {
+        b.setAttribute("aria-pressed", picked[b._subject] ? "true" : "false");
+      });
+    }
+
+    var blobs = U.svg("svg", { viewBox: "0 0 200 240", "aria-hidden": "true", class: "dish-blobs" });
+    blobs.appendChild(U.svg("path", { class: "blob blob-a", d: "M30 150c10-70 50-110 90-90 30 15 50 10 60 40 12 40-10 80-40 100-40 26-100 10-110-50z" }));
+    blobs.appendChild(U.svg("path", { class: "blob blob-b", d: "M20 80c30-40 90-20 100 20 8 30-20 50-50 48-28-2-60-28-50-68z" }));
+
+    var form = h("form.slide", { onsubmit: function (e) {
+      e.preventDefault();
+      say("Pressing the label…");
+      Slime.account.saveProfile({
+        display_name: nameInput.value,
+        note: noteInput.value,
+        exam_session: sessionInput.value,
+        subjects: SUBJECTS.map(function (s) { return s.id; }).filter(function (id) { return picked[id]; })
+      }).then(function () { say("Label set."); }, function (err) { say(err.message); });
+    } },
+      h("div.puddle",
+        blobs,
+        nameShow,
+        stains),
+      h("div.ruled",
+        h("p.catalog", "Catalog no. ", user.email || "no email"),
+        h("label.field", h("span", "Name on the label"), nameInput),
+        h("label.field.stamp-field", h("span", "Exam session"), sessionInput),
+        h("label.field", h("span", "Margin"), noteInput),
+        h("div.actions",
+          h("button.btn.primary", { type: "submit" }, "Set the label"),
+          h("button.btn", { type: "button", onclick: function () {
+            if (!confirm("Scrape the label off this dish? The login and the slime stay.")) return;
+            say("Scraping…");
+            Slime.account.clearProfile().then(function () {
+              paint({});
+              say("Label scraped. The login is still here.");
+            }, function (err) { say(err.message); });
+          } }, "Scrape the label"))));
+
+    view.appendChild(form);
+    view.appendChild(msg);
+
+    if (Slime.store.guestHasWork()) {
+      view.appendChild(h("section.panel.pour",
+        h("h2", "Browser slime"),
+        h("p", "This browser has a dish of its own. Pouring it in replaces the account dish with that one. Signing out still shows the browser dish afterwards."),
+        h("button.btn", { type: "button", onclick: function () {
+          if (!confirm("Replace the account dish with the slime on this browser?")) return;
+          say("Pouring…");
+          Slime.account.pourGuest().then(function () { say("Poured. The account bar matches this browser."); },
+            function (err) { say(err.message || "Could not pour."); });
+        } }, "Pour the browser dish in")));
+    }
+
+    if (emailId) {
+      var pw = h("input", { type: "password", autocomplete: "new-password", minlength: "6", "aria-label": "New password" });
+      view.appendChild(h("section.panel",
+        h("h2", "Password"),
+        h("p", "Email sign-in only. Google accounts change their password with Google."),
+        h("div.actions",
+          pw,
+          h("button.btn", { type: "button", onclick: function () {
+            if (pw.value.length < 6) { say("Passwords need at least 6 characters."); return; }
+            say("Updating the password…");
+            Slime.account.setPassword(pw.value).then(function () {
+              pw.value = "";
+              say("Password updated.");
+            }, function (err) { say(err.message); });
+          } }, "Update password"))));
+    } else {
+      view.appendChild(h("section.panel",
+        h("h2", "Sign-in"),
+        h("p", "This login came from Google. The name on the dish is yours to change; the Google password is not.")));
+    }
+
+    var confirmWord = h("input.dissolve-input", {
+      type: "text", autocomplete: "off", spellcheck: "false",
+      "aria-label": "Type SLIME to confirm",
+      placeholder: "SLIME"
+    });
+    view.appendChild(h("section.dissolve",
+      h("h2", "Dissolve the account"),
+      h("p", "Deletes the login, the label, and the account dish. The browser dish on this device stays. This cannot be undone."),
+      h("label.field", h("span", "Type SLIME"), confirmWord),
+      h("button.btn.dissolve-btn", { type: "button", onclick: function () {
+        if (confirmWord.value.trim() !== "SLIME") { say("Type SLIME, in capitals, to dissolve the account."); return; }
+        say("Dissolving…");
+        Slime.account.deleteAccount().then(function () { say(""); }, function (err) { say(err.message); });
+      } }, "Dissolve")));
+
+    Slime.account.loadProfile().then(paint, function (err) { say(err.message); });
     return {};
   };
 

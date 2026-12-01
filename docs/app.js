@@ -67,6 +67,7 @@
     else if (name === "mistakes") current = V.mistakes(view);
     else if (name === "search") current = V.search(view, r.params);
     else if (name === "progress") current = V.progress(view);
+    else if (name === "profile") current = V.profile(view);
     else current = V.missing(view, location.hash);
 
     document.querySelectorAll("[data-nav]").forEach(function (a) {

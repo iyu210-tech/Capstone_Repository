@@ -32,7 +32,11 @@
 <script>
   (function () {
     var p = "system";
-    try { p = (JSON.parse(localStorage.getItem("slimeib:v1")) || {}).settings.theme || "system"; } catch (e) {}
+    try {
+      p = localStorage.getItem("slimeib:theme") ||
+        ((JSON.parse(localStorage.getItem("slimeib:guest") || localStorage.getItem("slimeib:v1") || "{}")).settings || {}).theme ||
+        "system";
+    } catch (e) {}
     var dark = p === "dark" || (p === "system" && window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches);
     document.documentElement.dataset.theme = dark ? "dark" : "light";
   })();
@@ -194,6 +198,7 @@
 <script src="lesson.js"></script>
 <script src="practice.js"></script>
 <script src="pages.js"></script>
+<script src="account.js"></script>
 <script src="app.js"></script>
 <script src="nav.js"></script>
 <script src="auth-config.js"></script>

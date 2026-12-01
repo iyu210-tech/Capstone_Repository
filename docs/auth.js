@@ -159,8 +159,11 @@ function mirrorToNav(text) {
 }
 
 function label(user) {
-  const name = (user.user_metadata && (user.user_metadata.full_name || user.user_metadata.name)) || "";
-  return name || user.email || "Signed in";
+  const meta = user.user_metadata || {};
+  if (Object.prototype.hasOwnProperty.call(meta, "slime_name")) {
+    return meta.slime_name || user.email || "Signed in";
+  }
+  return meta.full_name || meta.name || user.email || "Signed in";
 }
 
 function renderSigningIn() {
@@ -173,11 +176,13 @@ function renderSigningIn() {
 }
 
 function applySignedOut() {
+  if (slot) delete slot.dataset.signed;
   renderSignedOut();
   publishAuth(null);
 }
 
 function applySignedIn(user) {
+  if (slot) slot.dataset.signed = "in";
   renderSignedIn(user);
   publishAuth(user);
 }
@@ -194,12 +199,13 @@ function renderSignedOut() {
 }
 
 function renderSignedIn(user) {
-  mirrorToNav("Sign out");
+  mirrorToNav("Profile");
   slot.innerHTML = "";
 
-  const who = document.createElement("span");
+  const who = document.createElement("a");
   who.className = "account-who";
-  who.title = user.email || "";
+  who.href = "#/profile";
+  who.title = user.email || "Your dish";
   who.textContent = label(user);
 
   const out = document.createElement("button");
@@ -207,6 +213,9 @@ function renderSignedIn(user) {
   out.textContent = "Sign out";
   out.addEventListener("click", async () => {
     out.disabled = true;
+    if (window.Slime && Slime.account && Slime.account.flush) {
+      try { await Slime.account.flush(); } catch (e) { /* still sign out */ }
+    }
     await (await client()).auth.signOut();
   });
 

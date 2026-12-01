@@ -1228,6 +1228,14 @@ details.python[open] summary { margin-bottom: .6rem; }
 .slime-progress-head h2 { margin: 0; }
 .slime-pct { margin: 0; font-size: 1.05rem; }
 .slime-pct b { font: 700 1.55rem/1 var(--serif); }
+.slime-whose {
+  margin: -.35rem 0 .7rem;
+  font-family: var(--subhead);
+  font-size: .78rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.slime-shift { margin: .7rem 0 0; font-size: .88rem; }
 .slime-bar {
   display: flex; width: 100%; height: 1.35rem; overflow: hidden;
   border: 1.5px solid var(--border); background: var(--surface);
@@ -1299,9 +1307,10 @@ details.python[open] summary { margin-bottom: .6rem; }
 /* sign in --------------------------------------------------------------- */
 .account { display: flex; align-items: center; gap: .6rem; }
 .account-who {
-  font-size: .85rem; color: var(--ink-soft);
+  font-size: .85rem; color: var(--ink-soft); text-decoration: none;
   max-width: 11rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
 }
+a.account-who:hover { color: var(--accent); }
 
 .auth-dialog {
   width: min(24rem, calc(100vw - 2rem));
@@ -1416,3 +1425,138 @@ details.python[open] summary { margin-bottom: .6rem; }
 
 /* Sharp rectangles everywhere, with no rounded boxes. */
 *, *::before, *::after { border-radius: 0 !important; }
+
+/* the dish -------------------------------------------------------------- */
+.catalog {
+  margin: 0 0 .2rem;
+  font-family: var(--subhead);
+  font-size: .72rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.dish-head { margin-bottom: .8rem; }
+.slide {
+  display: grid;
+  grid-template-columns: minmax(13rem, 17rem) minmax(0, 1fr);
+  border: 2px solid var(--ink);
+  background: var(--surface);
+  margin: 0 0 1rem;
+}
+.slide-empty {
+  display: block;
+  padding: 1.3rem 1.3rem 1.4rem;
+  max-width: 36rem;
+}
+.slide-empty .puddle-name { padding: 0; font-size: 2.6rem; }
+.puddle {
+  position: relative;
+  min-height: 18rem;
+  border-right: 2px solid var(--ink);
+  background: var(--accent-soft);
+  overflow: hidden;
+}
+.dish-blobs { position: absolute; inset: 0; width: 100%; height: 100%; }
+.blob-a { fill: var(--accent); opacity: .35; }
+.blob-b { fill: var(--accent-strong); opacity: .55; }
+.puddle-name {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  padding: 1.1rem 1rem 0;
+  font-family: var(--serif);
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  line-height: 1.05;
+  word-break: break-word;
+}
+.stains {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  gap: .55rem;
+  align-items: flex-end;
+  padding: 1.2rem 1rem 1.1rem;
+}
+.stain {
+  width: 4.1rem;
+  height: 4.1rem;
+  border: 2px solid var(--ink);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--subhead);
+  font-size: .72rem;
+  cursor: pointer;
+  transform: rotate(var(--tilt, 0deg));
+}
+.stain[aria-pressed="true"] { color: #fff; }
+.stain.subj-math[aria-pressed="true"] { background: var(--math); }
+.stain.subj-physics[aria-pressed="true"] { background: var(--physics); }
+.stain.subj-chemistry[aria-pressed="true"] { background: var(--chemistry); }
+.ruled {
+  padding: 1rem 1.1rem 1.15rem;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 1.65rem,
+    var(--border) 1.65rem,
+    var(--border) calc(1.65rem + 1px)
+  );
+  background-position: 0 .4rem;
+}
+.ruled .field { display: flex; flex-direction: column; gap: .2rem; margin: 0 0 .85rem; }
+.ruled .field span, .dissolve .field span {
+  font-family: var(--subhead);
+  font-size: .72rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.dish-name-input, .stamp-input, .margin-note, .dissolve-input {
+  width: 100%;
+  border: 0;
+  border-bottom: 1.5px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  padding: .35rem 0;
+}
+.panel .actions input {
+  flex: 1;
+  min-width: 12rem;
+  max-width: 18rem;
+  border: 0;
+  border-bottom: 1.5px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  padding: .35rem 0;
+}
+.stamp-field { max-width: 14rem; transform: rotate(-1.5deg); }
+.margin-note { min-height: 7.5rem; resize: vertical; line-height: 1.65rem; }
+.dish-msg { min-height: 1.4rem; margin: .2rem 0 .8rem; font-size: .9rem; }
+.pour p { margin-bottom: .7rem; }
+.dissolve {
+  background: var(--ink);
+  color: var(--bg);
+  padding: 1.15rem 1.2rem 1.3rem;
+  margin-top: .4rem;
+}
+.dissolve h2 {
+  margin: 0 0 .4rem;
+  font-family: var(--serif);
+  font-size: 1.7rem;
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--bg);
+}
+.dissolve p { margin: 0 0 .8rem; }
+.dissolve-input { color: var(--bg); border-bottom-color: var(--bg); max-width: 12rem; }
+.dissolve-btn {
+  margin-top: .8rem;
+  background: transparent;
+  color: var(--bg);
+  border-color: var(--bg);
+}
+.dissolve-btn:hover { background: var(--bg); color: var(--ink); }
+@media (max-width: 720px) {
+  .slide { grid-template-columns: 1fr; }
+  .puddle { border-right: 0; border-bottom: 2px solid var(--ink); }
+}

@@ -10,7 +10,8 @@
 
   var Slime = window.Slime = window.Slime || {};
   var D = Slime.data;
-  var KEY = "slimeib:v1";
+  var GUEST_KEY = "slimeib:guest";
+  var LEGACY_KEY = "slimeib:v1";
   var DAY = 86400000;
   var MAX_ATTEMPTS = 3000;
 
@@ -42,23 +43,82 @@
     };
   }
 
-  var state = read();
+  // Two dishes. The browser dish is what you see signed out. Each account
+  // has its own dish, so signing out puts the bar back where it was.
+  var activeKey = GUEST_KEY;
+  migrateLegacy();
+  var state = readRaw(activeKey);
 
-  function read() {
+  function migrateLegacy() {
     try {
-      var raw = localStorage.getItem(KEY);
+      if (!localStorage.getItem(GUEST_KEY) && localStorage.getItem(LEGACY_KEY)) {
+        localStorage.setItem(GUEST_KEY, localStorage.getItem(LEGACY_KEY));
+      }
+      if (!localStorage.getItem("slimeib:theme")) {
+        var raw = localStorage.getItem(GUEST_KEY) || localStorage.getItem(LEGACY_KEY);
+        var theme = raw && JSON.parse(raw).settings && JSON.parse(raw).settings.theme;
+        if (theme) localStorage.setItem("slimeib:theme", theme);
+      }
+    } catch (e) { /* private mode */ }
+  }
+
+  function normalize(s) {
+    if (!s || typeof s !== "object") return blank();
+    var b = blank();
+    Object.keys(b).forEach(function (k) { if (s[k] === undefined) s[k] = b[k]; });
+    if (!s.syncedAt) s.syncedAt = 0;
+    return s;
+  }
+
+  function readRaw(key) {
+    try {
+      var raw = localStorage.getItem(key);
       if (!raw) return blank();
-      var s = JSON.parse(raw);
-      var b = blank();
-      Object.keys(b).forEach(function (k) { if (s[k] === undefined) s[k] = b[k]; });
-      return s;
+      return normalize(JSON.parse(raw));
     } catch (e) {
       return blank();
     }
   }
 
+  function persist() {
+    try { localStorage.setItem(activeKey, JSON.stringify(state)); } catch (e) { /* private mode */ }
+  }
+
   function save() {
-    try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { /* private mode: keep in memory */ }
+    state.syncedAt = Date.now();
+    persist();
+    window.dispatchEvent(new CustomEvent("slime:progress"));
+  }
+
+  function busy(s) {
+    if (!s) return false;
+    if (s.attempts && s.attempts.length) return true;
+    if (s.nodes && Object.keys(s.nodes).length) return true;
+    if (s.daily && Object.keys(s.daily).length) return true;
+    return false;
+  }
+
+  // opts.discard: drop the dish we are leaving (used when the account is deleted).
+  function useLedger(key, opts) {
+    opts = opts || {};
+    if (key === activeKey) return false;
+    var theme = state.settings && state.settings.theme;
+    if (!opts.discard) persist();
+    activeKey = key;
+    state = readRaw(key);
+    if (theme) {
+      state.settings = state.settings || {};
+      state.settings.theme = theme;
+    }
+    window.dispatchEvent(new CustomEvent("slime:progress"));
+    if (window.Slime && Slime.ui && Slime.ui.applyTheme) Slime.ui.applyTheme();
+    return true;
+  }
+
+  function replaceState(s, syncedAt) {
+    state = normalize(s);
+    state.syncedAt = syncedAt || Date.now();
+    persist();
     window.dispatchEvent(new CustomEvent("slime:progress"));
   }
 
@@ -321,8 +381,20 @@
     },
     setting: function (k, v) {
       if (arguments.length === 1) return state.settings[k];
-      state.settings[k] = v; save();
+      state.settings[k] = v;
+      if (k === "theme") {
+        try { localStorage.setItem("slimeib:theme", v); } catch (e) { /* private mode */ }
+      }
+      save();
     },
+    ledger: function () { return activeKey === GUEST_KEY ? "browser" : "account"; },
+    hasWork: function () { return busy(state); },
+    guestHasWork: function () { return busy(readRaw(GUEST_KEY)); },
+    syncedAt: function () { return state.syncedAt || 0; },
+    useLedger: useLedger,
+    replace: replaceState,
+    readLedger: function (key) { return readRaw(key); },
+    guestKey: function () { return GUEST_KEY; },
     exportJSON: function () { return JSON.stringify(state, null, 1); },
     importJSON: function (text) {
       var s = JSON.parse(text);
