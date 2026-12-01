@@ -54,11 +54,24 @@ function client() {
       if (session && session.user) renderSignedIn(session.user);
       else renderSignedOut();
       if (session && dlg.open) dlg.close();
+      // After Google / email-link return, strip tokens from the URL so the
+      // hash router sees a real page again.
+      if (session) clearAuthCallbackUrl();
     });
     window.auth = supabase;
     return supabase;
   });
   return loading;
+}
+
+function clearAuthCallbackUrl() {
+  var h = location.hash || "", s = location.search || "";
+  var dirtyHash = /(?:access_token|refresh_token|error|error_description|type)=/.test(h);
+  var dirtySearch = /(?:^|[?&])code=/.test(s);
+  if (!dirtyHash && !dirtySearch) return;
+  var next = location.pathname + "#/";
+  history.replaceState(null, "", next);
+  if (window.Slime && typeof Slime.route === "function") Slime.route();
 }
 
 let mode = "signin";   // "signin" | "signup"
@@ -174,11 +187,13 @@ switchBtn.addEventListener("click", () => setMode(mode === "signin" ? "signup" :
 googleBtn.addEventListener("click", async () => {
   setBusy(true);
   say("");
+  // Prefer a clean app route as redirectTo. Supabase replaces the hash with
+  // tokens on return; auth.js then restores "#/".
+  const redirectTo = location.origin + location.pathname +
+    (/^#\//.test(location.hash) ? location.hash : "#/");
   const { error } = await (await client()).auth.signInWithOAuth({
     provider: "google",
-    // Come back to the exact page they left, hash route included, so signing
-    // in from a topic page does not dump them on the home screen.
-    options: { redirectTo: location.href }
+    options: { redirectTo: redirectTo }
   });
   // On success the browser navigates away, so reaching here means it failed.
   if (error) { setBusy(false); say(friendly(error), "err"); }
@@ -201,8 +216,9 @@ form.addEventListener("submit", async (e) => {
     if (error) { say(friendly(error), "err"); return; }
     dlg.close();                     // onAuthStateChange repaints the header
   } else {
+    const emailRedirectTo = location.origin + location.pathname + "#/";
     const { data, error } = await (await client()).auth.signUp({
-      email, password, options: { emailRedirectTo: location.href }
+      email, password, options: { emailRedirectTo: emailRedirectTo }
     });
     setBusy(false);
     if (error) { say(friendly(error), "err"); return; }
@@ -217,7 +233,9 @@ resetBtn.addEventListener("click", async () => {
   const email = emailEl.value.trim();
   if (!email) { say("Type your email above first, then press this.", "err"); emailEl.focus(); return; }
   setBusy(true);
-  const { error } = await (await client()).auth.resetPasswordForEmail(email, { redirectTo: location.href });
+  const { error } = await (await client()).auth.resetPasswordForEmail(email, {
+    redirectTo: location.origin + location.pathname + "#/"
+  });
   setBusy(false);
   say(error ? friendly(error) : "Password reset link sent to " + email + ".", error ? "err" : "ok");
 });
@@ -231,6 +249,9 @@ renderSignedOut();
 const returning = /[?&#](code|access_token|error)=/.test(location.search + location.hash);
 if (configured && (hasStoredSession() || returning)) {
   client().then((sb) => sb.auth.getSession()).then(({ data }) => {
-    if (data.session) renderSignedIn(data.session.user);
+    if (data.session) {
+      renderSignedIn(data.session.user);
+      clearAuthCallbackUrl();
+    }
   });
 }

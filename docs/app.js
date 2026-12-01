@@ -15,6 +15,15 @@
     if (t) LEGACY[t] = id;
   });
 
+  // Supabase OAuth / recovery returns with #access_token=... (or ?code=).
+  // That must not be treated as a page route.
+  function isAuthCallback() {
+    var h = location.hash || "", s = location.search || "";
+    if (/(?:^|[?&#])(?:access_token|refresh_token|code|error|error_description|type)=/.test(h + s)) return true;
+    if (/^#(?:access_token|error)=/.test(h)) return true;
+    return false;
+  }
+
   function parse() {
     var raw = location.hash.replace(/^#\/?/, "");
     var q = raw.indexOf("?"), path = q === -1 ? raw : raw.slice(0, q);
@@ -31,6 +40,17 @@
   function route() {
     if (current && current.destroy) current.destroy();
     current = null;
+
+    // Auth tokens live in the hash until auth.js consumes them. Show home
+    // rather than a 404 that prints the token string on screen.
+    if (isAuthCallback()) {
+      view.innerHTML = "";
+      window.scrollTo(0, 0);
+      current = V.home(view);
+      booted = true;
+      return;
+    }
+
     var r = parse(), p = r.parts;
 
     if (p.length === 1 && LEGACY[p[0]]) { location.replace("#/topic/" + LEGACY[p[0]]); return; }

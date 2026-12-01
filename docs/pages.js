@@ -210,9 +210,13 @@
   /* --------------------------------------------------------- missing */
   views.missing = function (view, wanted) {
     document.title = "Not found · SlimeIB";
+    // Never echo OAuth token hashes into the page.
+    var label = /access_token|refresh_token|error_description/.test(String(wanted || ""))
+      ? "that sign-in link"
+      : wanted;
     view.appendChild(h("section.notfound",
       h("h1", { tabindex: "-1" }, "That page is not here"),
-      h("p", "Nothing matches ", h("code", wanted), ". It may have been renamed since the link was shared."),
+      h("p", "Nothing matches ", h("code", label), ". It may have been renamed since the link was shared."),
       h("p", h("a", { href: "#/" }, "Go to the home page →"))));
     return {};
   };

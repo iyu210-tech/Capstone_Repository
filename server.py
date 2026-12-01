@@ -18,15 +18,35 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 ROOT = Path(__file__).parent / "docs"
+ENV_FILE = Path(__file__).parent / ".env"
+
+
+def load_dotenv(path=ENV_FILE):
+    """Load KEY=VALUE pairs from .env into os.environ (without overriding)."""
+    if not path.is_file():
+        return
+    for raw in path.read_text(encoding="utf-8").splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        key = key.strip()
+        value = value.strip().strip('"').strip("'")
+        if key and key not in os.environ:
+            os.environ[key] = value
+
+
+load_dotenv()
+
 PORT = int(os.environ.get("PORT", 8000))
 
-# Supabase credentials may come from the environment instead of the committed
-# docs/auth-config.js, so one repo can point at a dev project locally and the
-# real one on Render without editing a tracked file.
+# Supabase credentials may come from the environment / .env instead of the
+# committed docs/auth-config.js, so one repo can point at a dev project locally
+# and the real one on Render without editing a tracked file.
 #
-# Neither value is a secret - the publishable key is a browser key and reaches
-# every visitor either way. Row Level Security is what protects the data. The
-# service_role / sb_secret key must never be set here.
+# The publishable key is a browser key and reaches every visitor either way.
+# Row Level Security is what protects the data. The service_role / sb_secret
+# key must never be read or served by this file.
 SUPABASE_URL = os.environ.get("SUPABASE_URL", "")
 SUPABASE_KEY = (os.environ.get("SUPABASE_PUBLISHABLE_KEY")
                 or os.environ.get("SUPABASE_ANON_KEY", ""))
