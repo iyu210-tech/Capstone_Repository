@@ -23,6 +23,10 @@ function hasStoredSession() {
   try { return Boolean(localStorage.getItem(STORAGE_KEY)); } catch (e) { return false; }
 }
 
+function isAuthCallbackUrl() {
+  return /[?&#](code|access_token|refresh_token|error)=/.test(location.search + location.hash);
+}
+
 const slot = document.getElementById("account");
 const dlg = document.getElementById("auth-dialog");
 const form = document.getElementById("auth-form");
@@ -39,6 +43,7 @@ const setupEl = document.getElementById("auth-setup");
 
 let supabase = null;
 let loading = null;
+let recovering = isAuthCallbackUrl();
 
 // Resolves to a ready client, loading the library at most once.
 function client() {
@@ -46,17 +51,30 @@ function client() {
   if (loading) return loading;
   loading = import("https://esm.sh/@supabase/supabase-js@2").then(function (mod) {
     supabase = mod.createClient(cfg.url, cfg.anonKey, {
-      auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true }
+      auth: {
+        persistSession: true,
+        autoRefreshToken: true,
+        detectSessionInUrl: true,
+        flowType: "pkce"
+      }
     });
     // Fires on every sign-in, sign-out and token refresh, so this is the only
     // place the header is painted and it cannot drift from the real session.
-    supabase.auth.onAuthStateChange(function (_event, session) {
-      if (session && session.user) renderSignedIn(session.user);
-      else renderSignedOut();
+    supabase.auth.onAuthStateChange(function (event, session) {
+      // While OAuth tokens are still being read from the URL, an early
+      // INITIAL_SESSION with null must not paint "Sign in" and must not wipe
+      // the hash before Supabase finishes exchanging the code/tokens.
+      if (event === "INITIAL_SESSION" && !session && recovering) return;
+
+      if (session && session.user) applySignedIn(session.user);
+      else if (!(recovering && event === "INITIAL_SESSION")) applySignedOut();
+
       if (session && dlg.open) dlg.close();
-      // After Google / email-link return, strip tokens from the URL so the
-      // hash router sees a real page again.
-      if (session) clearAuthCallbackUrl();
+
+      if (session && (event === "SIGNED_IN" || event === "TOKEN_REFRESHED" || event === "INITIAL_SESSION")) {
+        // Defer clearing so detectSessionInUrl can finish first.
+        setTimeout(clearAuthCallbackUrl, 100);
+      }
     });
     window.auth = supabase;
     return supabase;
@@ -66,12 +84,23 @@ function client() {
 
 function clearAuthCallbackUrl() {
   var h = location.hash || "", s = location.search || "";
-  var dirtyHash = /(?:access_token|refresh_token|error|error_description|type)=/.test(h);
+  var dirtyHash = /(?:access_token|refresh_token|error|error_description)=/.test(h);
   var dirtySearch = /(?:^|[?&])code=/.test(s);
-  if (!dirtyHash && !dirtySearch) return;
-  var next = location.pathname + "#/";
-  history.replaceState(null, "", next);
+  if (!dirtyHash && !dirtySearch) {
+    recovering = false;
+    return;
+  }
+  recovering = false;
+  history.replaceState(null, "", location.pathname + "#/");
   if (window.Slime && typeof Slime.route === "function") Slime.route();
+}
+
+function publishAuth(user) {
+  try {
+    document.dispatchEvent(new CustomEvent("auth:change", {
+      detail: { client: supabase, user: user || null }
+    }));
+  } catch (e) { /* older browsers */ }
 }
 
 let mode = "signin";   // "signin" | "signup"
@@ -134,6 +163,25 @@ function label(user) {
   return name || user.email || "Signed in";
 }
 
+function renderSigningIn() {
+  mirrorToNav("Signing in…");
+  slot.innerHTML = "";
+  const who = document.createElement("span");
+  who.className = "account-who";
+  who.textContent = "Signing in…";
+  slot.appendChild(who);
+}
+
+function applySignedOut() {
+  renderSignedOut();
+  publishAuth(null);
+}
+
+function applySignedIn(user) {
+  renderSignedIn(user);
+  publishAuth(user);
+}
+
 function renderSignedOut() {
   mirrorToNav("Sign in");
   slot.innerHTML = "";
@@ -187,10 +235,9 @@ switchBtn.addEventListener("click", () => setMode(mode === "signin" ? "signup" :
 googleBtn.addEventListener("click", async () => {
   setBusy(true);
   say("");
-  // Prefer a clean app route as redirectTo. Supabase replaces the hash with
-  // tokens on return; auth.js then restores "#/".
-  const redirectTo = location.origin + location.pathname +
-    (/^#\//.test(location.hash) ? location.hash : "#/");
+  // OAuth providers strip URL fragments from redirect_uri, so do not put a
+  // hash here. We navigate to "#/" ourselves after the session is restored.
+  const redirectTo = location.origin + location.pathname;
   const { error } = await (await client()).auth.signInWithOAuth({
     provider: "google",
     options: { redirectTo: redirectTo }
@@ -216,7 +263,7 @@ form.addEventListener("submit", async (e) => {
     if (error) { say(friendly(error), "err"); return; }
     dlg.close();                     // onAuthStateChange repaints the header
   } else {
-    const emailRedirectTo = location.origin + location.pathname + "#/";
+    const emailRedirectTo = location.origin + location.pathname;
     const { data, error } = await (await client()).auth.signUp({
       email, password, options: { emailRedirectTo: emailRedirectTo }
     });
@@ -234,7 +281,7 @@ resetBtn.addEventListener("click", async () => {
   if (!email) { say("Type your email above first, then press this.", "err"); emailEl.focus(); return; }
   setBusy(true);
   const { error } = await (await client()).auth.resetPasswordForEmail(email, {
-    redirectTo: location.origin + location.pathname + "#/"
+    redirectTo: location.origin + location.pathname
   });
   setBusy(false);
   say(error ? friendly(error) : "Password reset link sent to " + email + ".", error ? "err" : "ok");
@@ -242,16 +289,44 @@ resetBtn.addEventListener("click", async () => {
 
 /* ----------------------------------------------------------------- start */
 
-renderSignedOut();
-
 // Two reasons to load the client immediately: a session is already stored, or
-// we have just come back from Google with a code in the URL to exchange.
-const returning = /[?&#](code|access_token|error)=/.test(location.search + location.hash);
+// we have just come back from Google with a code / tokens in the URL.
+const returning = isAuthCallbackUrl();
+if (returning) renderSigningIn();
+else renderSignedOut();
+
 if (configured && (hasStoredSession() || returning)) {
-  client().then((sb) => sb.auth.getSession()).then(({ data }) => {
-    if (data.session) {
-      renderSignedIn(data.session.user);
-      clearAuthCallbackUrl();
+  client().then(function (sb) {
+    return sb.auth.getSession();
+  }).then(function (res) {
+    var session = res && res.data && res.data.session;
+    if (session) {
+      applySignedIn(session.user);
+      setTimeout(clearAuthCallbackUrl, 100);
+      return;
     }
+    if (!returning) {
+      applySignedOut();
+      return;
+    }
+    // Still recovering from the URL - give detectSessionInUrl a moment, then
+    // fall back to signed-out if nothing arrived.
+    setTimeout(function () {
+      if (!supabase) return;
+      supabase.auth.getSession().then(function (r2) {
+        var s2 = r2 && r2.data && r2.data.session;
+        if (s2) {
+          applySignedIn(s2.user);
+          setTimeout(clearAuthCallbackUrl, 100);
+        } else {
+          recovering = false;
+          applySignedOut();
+          clearAuthCallbackUrl();
+        }
+      });
+    }, 800);
+  }).catch(function () {
+    recovering = false;
+    applySignedOut();
   });
 }
