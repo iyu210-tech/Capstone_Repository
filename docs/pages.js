@@ -19,11 +19,11 @@
     var wWorking = total ? (100 * working / total) : 0;
     var wIdle = total ? (100 * idle / total) : 0;
     var onAccount = S.ledger() === "account";
-    var whose = onAccount ? "Account dish" : "Browser dish";
+    var whose = onAccount ? "On your account" : "On this browser";
     var shift = null;
     if (onAccount && !S.hasWork() && S.guestHasWork()) {
-      shift = h("p.slime-shift", "This account dish is still clean. ",
-        h("a", { href: "#/profile" }, "The browser dish still has your slime."));
+      shift = h("p.slime-shift", "This account has no slime yet. ",
+        h("a", { href: "#/profile" }, "This browser still does."));
     }
     return h("section.panel.slime-progress",
       h("div.slime-progress-head",
@@ -213,32 +213,96 @@
     view.appendChild(h("section.panel",
       h("h2", "Your data"),
       h("p", onAccount
-        ? "This page is the account dish. Signing out puts the browser dish back, which is why the bar moves. Export keeps a file either way."
-        : "This page is the browser dish. It stays on this device until you sign in. The account has its own dish."),
+        ? "This page is the account's slime. Signing out puts this browser's slime back, which is why the bar moves. Export keeps a file either way."
+        : "This page is the slime saved in this browser. Sign in and the account keeps its own."),
       h("div.actions", exp, imp, reset, file,
-        onAccount ? h("a.btn", { href: "#/profile" }, "Open the dish") : null)));
+        onAccount ? h("a.btn", { href: "#/profile" }, "Open your lanyard") : null)));
     return {};
   };
 
   /* --------------------------------------------------------- profile */
   var SUBJECTS = [
-    { id: "math", label: "Math", tilt: "-7deg" },
-    { id: "physics", label: "Physics", tilt: "4deg" },
-    { id: "chemistry", label: "Chem", tilt: "-2deg" }
+    { id: "math", label: "Math" },
+    { id: "physics", label: "Physics" },
+    { id: "chemistry", label: "Chemistry" }
   ];
 
-  views.profile = function (view) {
-    document.title = "The dish · SlimeIB";
-    var user = Slime.account && Slime.account.user && Slime.account.user();
+  function subjectScore(id) {
+    var nodes = D.nodes.filter(function (n) { return n.subject === id; });
+    if (!nodes.length) return 0;
+    var sum = 0;
+    nodes.forEach(function (n) { sum += S.stage(n.id).index; });
+    return sum / (nodes.length * 4);
+  }
 
-    view.appendChild(h("header.page-head.dish-head",
-      h("p.catalog", "Specimen"),
-      h("h1", { tabindex: "-1" }, "The dish")));
+  function radarChart() {
+    var streak = S.streak();
+    var axes = [
+      { id: "math", label: "Math", score: subjectScore("math") },
+      { id: "physics", label: "Physics", score: subjectScore("physics") },
+      { id: "chemistry", label: "Chemistry", score: subjectScore("chemistry") },
+      { id: "grit", label: "Perseverance", score: Math.min(1, streak.current / 14) }
+    ];
+    var cx = 100, cy = 100, R = 78;
+    var svg = U.svg("svg", {
+      viewBox: "0 0 200 200",
+      class: "radar",
+      role: "img",
+      "aria-label": axes.map(function (a) {
+        return a.label + " " + Math.round(a.score * 100) + "%";
+      }).join(", ") + ". Perseverance is a " + streak.current + " day streak, full at 14 days."
+    });
+    function at(i, scale) {
+      var a = -Math.PI / 2 + i * Math.PI / 2;
+      return [cx + R * scale * Math.cos(a), cy + R * scale * Math.sin(a)];
+    }
+    for (var ring = 1; ring <= 4; ring++) {
+      var pts = [];
+      for (var i = 0; i < 4; i++) pts.push(at(i, ring / 4).map(function (n) { return n.toFixed(1); }).join(","));
+      svg.appendChild(U.svg("polygon", { points: pts.join(" "), class: "radar-ring" }));
+    }
+    for (var s = 0; s < 4; s++) {
+      var tip = at(s, 1);
+      svg.appendChild(U.svg("line", {
+        x1: cx, y1: cy, x2: tip[0].toFixed(1), y2: tip[1].toFixed(1), class: "radar-spoke"
+      }));
+    }
+    var data = axes.map(function (ax, i) {
+      return at(i, Math.max(0.04, ax.score)).map(function (n) { return n.toFixed(1); }).join(",");
+    }).join(" ");
+    svg.appendChild(U.svg("polygon", { points: data, class: "radar-fill" }));
+    axes.forEach(function (ax, i) {
+      var p = at(i, Math.max(0.04, ax.score));
+      svg.appendChild(U.svg("circle", {
+        cx: p[0].toFixed(1), cy: p[1].toFixed(1), r: "4.5", class: "radar-dot radar-dot-" + ax.id
+      }));
+    });
+    function pct(i) { return Math.round(axes[i].score * 100) + "%"; }
+    return h("figure.radar-fig",
+      h("div.radar-wrap",
+        h("span.rl.rl-math", "Math " + pct(0)),
+        h("span.rl.rl-grit", "Perseverance"),
+        svg,
+        h("span.rl.rl-physics", "Physics " + pct(1)),
+        h("span.rl.rl-chem", "Chemistry " + pct(2))),
+      h("figcaption", streak.current
+        ? "Perseverance is your " + U.plural(streak.current, "day") + " streak. The point fills at 14 days."
+        : "Perseverance is your streak. Practice today and the left point starts to grow."));
+  }
+
+  views.profile = function (view) {
+    document.title = "Lanyard · SlimeIB";
+    var user = Slime.account && Slime.account.user && Slime.account.user();
+    var px = Slime.pixels;
+
+    view.appendChild(h("header.page-head",
+      h("p.catalog", "Worn on your name"),
+      h("h1", { tabindex: "-1" }, "Lanyard"),
+      h("p.lede", "The card behind your name in the header. Paint a 32×32 slime, write a short goal, and the chart shows Math, Physics, Chemistry, and how long you have kept practicing.")));
 
     if (!user) {
-      view.appendChild(h("section.slide.slide-empty",
-        h("p.puddle-name", "Empty"),
-        h("p", "Sign in and this slide gets a label: your name, the subjects stuck to it, and a line in the margin. The slime bar on the home page is the browser dish until then."),
+      view.appendChild(h("section.lanyard-empty",
+        h("p", "Sign in to make one. Until then the header just says Sign in, and the slime bar is whatever is on this browser."),
         h("button.btn.primary", { type: "button", onclick: function () {
           var b = document.getElementById("open-auth");
           if (b) b.click();
@@ -247,105 +311,182 @@
     }
 
     var picked = {};
-    var nameInput = h("input.dish-name-input", {
+    var grid = px.defaultGrid();
+    var color = 3;
+    var nameInput = h("input.lanyard-input", {
       type: "text", maxlength: "80", autocomplete: "nickname",
-      "aria-label": "Name on the dish",
-      placeholder: "What should the header call you?"
+      "aria-label": "Name on the lanyard",
+      placeholder: "Name on the lanyard"
     });
-    var nameShow = h("p.puddle-name", "…");
-    nameInput.addEventListener("input", function () {
-      nameShow.textContent = nameInput.value.trim() || "Untitled";
+    var goalsInput = h("input.lanyard-input", {
+      type: "text", maxlength: "120",
+      "aria-label": "Goals",
+      placeholder: "One short line. What you are aiming at."
     });
+    var sessionInput = h("input.lanyard-input", {
+      type: "text", maxlength: "40", placeholder: "May 2027",
+      "aria-label": "Exam session"
+    });
+    var badgeName = h("p.badge-name", "Your name");
+    var badgeGoals = h("p.badge-goals", "A short goal shows here.");
+    function syncBadge() {
+      badgeName.textContent = nameInput.value.trim() || "Your name";
+      badgeGoals.textContent = goalsInput.value.trim() || "A short goal shows here.";
+    }
+    nameInput.addEventListener("input", syncBadge);
+    goalsInput.addEventListener("input", syncBadge);
 
-    var stains = h("div.stains", { role: "group", "aria-label": "Subjects on this dish" });
-    SUBJECTS.forEach(function (s) {
-      var b = h("button.stain.subj-" + s.id, {
+    var badgeCanvas = h("canvas.badge-sprite", { width: "32", height: "32", "aria-hidden": "true" });
+    var editor = h("canvas.pixel-stage", { width: "32", height: "32", "aria-label": "32 by 32 slime. Click and drag to paint." });
+    function renderSprite() {
+      px.paint(badgeCanvas, grid);
+      px.paint(editor, grid);
+    }
+    renderSprite();
+
+    var painting = false;
+    function paintAt(ev) {
+      var r = editor.getBoundingClientRect();
+      var x = Math.floor((ev.clientX - r.left) / r.width * 32);
+      var y = Math.floor((ev.clientY - r.top) / r.height * 32);
+      if (x < 0 || y < 0 || x > 31 || y > 31) return;
+      var next = color;
+      if (grid[y * 32 + x] === next) return;
+      grid[y * 32 + x] = next;
+      renderSprite();
+    }
+    editor.addEventListener("pointerdown", function (ev) {
+      painting = true;
+      editor.setPointerCapture(ev.pointerId);
+      paintAt(ev);
+    });
+    editor.addEventListener("pointermove", function (ev) {
+      if (painting) paintAt(ev);
+    });
+    function stopPaint() { painting = false; }
+    editor.addEventListener("pointerup", stopPaint);
+    editor.addEventListener("pointercancel", stopPaint);
+
+    var palette = h("div.palette", { role: "group", "aria-label": "Colors" });
+    function addSwatch(index, label, extra) {
+      var b = h("button.swatch-btn" + (extra || ""), {
         type: "button",
-        style: "--tilt:" + s.tilt,
-        "aria-pressed": "false"
-      }, s.label);
+        "aria-label": label,
+        "aria-pressed": index === color ? "true" : "false",
+        title: label
+      });
+      if (px.PALETTE[index]) b.style.background = px.PALETTE[index];
+      b.addEventListener("click", function () {
+        color = index;
+        palette.querySelectorAll(".swatch-btn").forEach(function (el) {
+          el.setAttribute("aria-pressed", el === b ? "true" : "false");
+        });
+      });
+      palette.appendChild(b);
+    }
+    addSwatch(0, "Erase", ".swatch-erase");
+    for (var ci = 1; ci < px.PALETTE.length; ci++) addSwatch(ci, "Color " + ci);
+
+    var sitting = h("div.sitting", { role: "group", "aria-label": "Subjects you are sitting" });
+    SUBJECTS.forEach(function (s) {
+      var b = h("button.sit.subj-" + s.id, { type: "button", "aria-pressed": "false" }, s.label);
       b.addEventListener("click", function () {
         picked[s.id] = !picked[s.id];
         b.setAttribute("aria-pressed", picked[s.id] ? "true" : "false");
       });
       b._subject = s.id;
-      stains.appendChild(b);
+      sitting.appendChild(b);
     });
 
-    var sessionInput = h("input.stamp-input", {
-      type: "text", maxlength: "40", placeholder: "May 2027",
-      "aria-label": "Exam session"
-    });
-    var noteInput = h("textarea.margin-note", {
-      maxlength: "280", rows: "5",
-      placeholder: "A line for the margin. What you are sitting, or what keeps going wrong.",
-      "aria-label": "Margin note"
-    });
     var msg = h("p.dish-msg", { role: "status" });
     var emailId = (user.identities || []).some(function (i) { return i.provider === "email"; });
-
     function say(text) { msg.textContent = text || ""; }
 
     function paint(profile) {
       profile = profile || {};
       nameInput.value = profile.display_name || "";
-      nameShow.textContent = nameInput.value.trim() || "Untitled";
-      noteInput.value = profile.note || "";
+      goalsInput.value = profile.note || "";
       sessionInput.value = profile.exam_session || "";
+      grid = px.gridFrom(profile.sprite || "");
+      renderSprite();
+      syncBadge();
       picked = {};
       (profile.subjects || []).forEach(function (id) { picked[id] = true; });
-      stains.querySelectorAll(".stain").forEach(function (b) {
+      sitting.querySelectorAll(".sit").forEach(function (b) {
         b.setAttribute("aria-pressed", picked[b._subject] ? "true" : "false");
       });
     }
 
-    var blobs = U.svg("svg", { viewBox: "0 0 200 240", "aria-hidden": "true", class: "dish-blobs" });
-    blobs.appendChild(U.svg("path", { class: "blob blob-a", d: "M30 150c10-70 50-110 90-90 30 15 50 10 60 40 12 40-10 80-40 100-40 26-100 10-110-50z" }));
-    blobs.appendChild(U.svg("path", { class: "blob blob-b", d: "M20 80c30-40 90-20 100 20 8 30-20 50-50 48-28-2-60-28-50-68z" }));
-
-    var form = h("form.slide", { onsubmit: function (e) {
+    var form = h("form.lanyard-layout", { onsubmit: function (e) {
       e.preventDefault();
-      say("Pressing the label…");
+      say("Clipping it on…");
       Slime.account.saveProfile({
         display_name: nameInput.value,
-        note: noteInput.value,
+        note: goalsInput.value,
         exam_session: sessionInput.value,
-        subjects: SUBJECTS.map(function (s) { return s.id; }).filter(function (id) { return picked[id]; })
-      }).then(function () { say("Label set."); }, function (err) { say(err.message); });
+        subjects: SUBJECTS.map(function (s) { return s.id; }).filter(function (id) { return picked[id]; }),
+        sprite: px.encode(grid)
+      }).then(function () { say("Lanyard saved. Your name in the header is the card."); }, function (err) { say(err.message); });
     } },
-      h("div.puddle",
-        blobs,
-        nameShow,
-        stains),
-      h("div.ruled",
-        h("p.catalog", "Catalog no. ", user.email || "no email"),
-        h("label.field", h("span", "Name on the label"), nameInput),
-        h("label.field.stamp-field", h("span", "Exam session"), sessionInput),
-        h("label.field", h("span", "Margin"), noteInput),
-        h("div.actions",
-          h("button.btn.primary", { type: "submit" }, "Set the label"),
+      h("div.lanyard",
+        h("div.strap", { "aria-hidden": "true" }),
+        h("div.clip", { "aria-hidden": "true" }),
+        h("article.badge",
+          h("div.badge-hole", { "aria-hidden": "true" }),
+          badgeCanvas,
+          badgeName,
+          badgeGoals,
+          h("p.badge-session"))),
+      h("div.studio",
+        h("p.catalog", user.email || "No email on this login"),
+        h("p.studio-lead", "Each square is one pixel. Drag across the grid."),
+        editor,
+        palette,
+        h("div.studio-tools",
           h("button.btn", { type: "button", onclick: function () {
-            if (!confirm("Scrape the label off this dish? The login and the slime stay.")) return;
-            say("Scraping…");
+            grid = px.emptyGrid();
+            renderSprite();
+          } }, "Clear pixels"),
+          h("button.btn", { type: "button", onclick: function () {
+            grid = px.defaultGrid();
+            renderSprite();
+          } }, "Start from the blob")),
+        h("label.field", h("span", "Name"), nameInput),
+        h("label.field", h("span", "Goals"), goalsInput),
+        h("label.field", h("span", "Exam session"), sessionInput),
+        h("p.field-label", "Sitting"),
+        sitting,
+        h("div.actions",
+          h("button.btn.primary", { type: "submit" }, "Clip it on"),
+          h("button.btn", { type: "button", onclick: function () {
+            if (!confirm("Clear the lanyard? The login and your practice stay.")) return;
+            say("Clearing…");
             Slime.account.clearProfile().then(function () {
               paint({});
-              say("Label scraped. The login is still here.");
+              say("Lanyard cleared. You are still signed in.");
             }, function (err) { say(err.message); });
-          } }, "Scrape the label"))));
+          } }, "Clear the lanyard"))));
+
+    sessionInput.addEventListener("input", function () {
+      form.querySelector(".badge-session").textContent = sessionInput.value.trim();
+    });
 
     view.appendChild(form);
+    view.appendChild(h("section.panel.radar-panel",
+      h("h2", "How it's going"),
+      radarChart()));
     view.appendChild(msg);
 
     if (Slime.store.guestHasWork()) {
       view.appendChild(h("section.panel.pour",
         h("h2", "Browser slime"),
-        h("p", "This browser has a dish of its own. Pouring it in replaces the account dish with that one. Signing out still shows the browser dish afterwards."),
+        h("p", "Practice saved on this browser is separate from the account. Pouring it in replaces the account's progress with this browser's. Signing out still shows the browser bar afterwards."),
         h("button.btn", { type: "button", onclick: function () {
-          if (!confirm("Replace the account dish with the slime on this browser?")) return;
+          if (!confirm("Replace the account's progress with the slime on this browser?")) return;
           say("Pouring…");
           Slime.account.pourGuest().then(function () { say("Poured. The account bar matches this browser."); },
             function (err) { say(err.message || "Could not pour."); });
-        } }, "Pour the browser dish in")));
+        } }, "Pour this browser in")));
     }
 
     if (emailId) {
@@ -363,28 +504,28 @@
               say("Password updated.");
             }, function (err) { say(err.message); });
           } }, "Update password"))));
-    } else {
-      view.appendChild(h("section.panel",
-        h("h2", "Sign-in"),
-        h("p", "This login came from Google. The name on the dish is yours to change; the Google password is not.")));
     }
 
     var confirmWord = h("input.dissolve-input", {
       type: "text", autocomplete: "off", spellcheck: "false",
-      "aria-label": "Type SLIME to confirm",
-      placeholder: "SLIME"
+      "aria-label": "Type SLIME to confirm"
     });
     view.appendChild(h("section.dissolve",
       h("h2", "Dissolve the account"),
-      h("p", "Deletes the login, the label, and the account dish. The browser dish on this device stays. This cannot be undone."),
-      h("label.field", h("span", "Type SLIME"), confirmWord),
+      h("p", "Deletes the login, the lanyard, and the account's progress. Practice saved only in this browser stays. This cannot be undone."),
+      h("label.dissolve-field",
+        h("span", "Type SLIME to confirm"),
+        confirmWord),
       h("button.btn.dissolve-btn", { type: "button", onclick: function () {
         if (confirmWord.value.trim() !== "SLIME") { say("Type SLIME, in capitals, to dissolve the account."); return; }
         say("Dissolving…");
         Slime.account.deleteAccount().then(function () { say(""); }, function (err) { say(err.message); });
       } }, "Dissolve")));
 
-    Slime.account.loadProfile().then(paint, function (err) { say(err.message); });
+    Slime.account.loadProfile().then(function (profile) {
+      paint(profile);
+      form.querySelector(".badge-session").textContent = sessionInput.value.trim();
+    }, function (err) { say(err.message); });
     return {};
   };
 

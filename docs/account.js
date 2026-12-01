@@ -12,6 +12,48 @@
   "use strict";
 
   var Slime = window.Slime = window.Slime || {};
+  // 32×32 slime. One hex digit per pixel, index into PALETTE. 0 is empty.
+  var PALETTE = ["", "#000000", "#ffffff", "#2c7a25", "#6cc551", "#e2b000", "#c82828", "#285ac8", "#d7f5c8", "#143d12"];
+
+  function emptyGrid() {
+    var g = new Array(1024);
+    for (var i = 0; i < 1024; i++) g[i] = 0;
+    return g;
+  }
+
+  // Sampled from docs/logo.png: light green body, black outline, white shine.
+  var LOGO_BLOB = "0000000000011111111110000000000000000000011111144111111000000000000000011114444444444111000000000000001114444444444444411100000000000114444444444444444411100000000011442222444444444444441100000001114222224444444444444411000000011422222244444444444444411000001144222224444444444444444411000014442224444444444444444444110001144444444444444444444444444100011444444444444444444444444441000144444444444444444111444444411001444444441114444411114444444410114444444411144444111144444444111144444444111444444111444444441111444444444444444444444444444411114444444444444444444444444444111144444444444114411444444444441111444444444441111144444444444411114444444444444444444444444444111144444444444444444444444444441111444444444444444444444444444411014444444444444444444444444444100144444444444444444444444444411001144444444444444444444444444110001144444444444444444444444411000001444444444444444444444444100000001144444444444444444444110000000000111111111111111111110000000000000000000000000000000000000000000000000000000000000000000000";
+
+  function defaultGrid() {
+    var g = emptyGrid();
+    for (var i = 0; i < 1024; i++) g[i] = parseInt(LOGO_BLOB.charAt(i), 16) || 0;
+    return g;
+  }
+
+  function gridFrom(code) {
+    if (!code || code.length !== 1024 || !/^[0-9a-f]{1024}$/.test(code)) return defaultGrid();
+    var g = emptyGrid();
+    for (var i = 0; i < 1024; i++) g[i] = parseInt(code.charAt(i), 16);
+    return g;
+  }
+
+  function encodeGrid(grid) {
+    var s = "";
+    for (var i = 0; i < 1024; i++) s += (grid[i] & 15).toString(16);
+    return s;
+  }
+
+  function paintGrid(canvas, grid) {
+    var ctx = canvas.getContext("2d");
+    ctx.clearRect(0, 0, 32, 32);
+    for (var i = 0; i < 1024; i++) {
+      var col = PALETTE[grid[i]];
+      if (!col) continue;
+      ctx.fillStyle = col;
+      ctx.fillRect(i % 32, (i / 32) | 0, 1, 1);
+    }
+  }
+
   var sb = null;
   var user = null;
   var ready = false;
@@ -109,6 +151,15 @@
     return m;
   }
 
+  Slime.pixels = {
+    PALETTE: PALETTE,
+    emptyGrid: emptyGrid,
+    defaultGrid: defaultGrid,
+    gridFrom: gridFrom,
+    encode: encodeGrid,
+    paint: paintGrid
+  };
+
   Slime.account = {
     user: function () { return user; },
     flush: function () {
@@ -117,28 +168,50 @@
     },
     loadProfile: function () {
       return need().then(function () {
-        return sb.from("profiles").select("display_name,note,exam_session,subjects,updated_at").maybeSingle();
+        return sb.from("profiles").select("display_name,note,exam_session,subjects,sprite,updated_at").maybeSingle()
+          .then(function (res) {
+            if (res.error && /sprite/i.test(res.error.message || "")) {
+              return sb.from("profiles").select("display_name,note,exam_session,subjects,updated_at").maybeSingle();
+            }
+            return res;
+          });
       }).then(function (res) {
         if (res.error) throw new Error(friendly(res.error));
-        return res.data || { display_name: "", note: "", exam_session: "", subjects: [] };
+        var row = res.data || { display_name: "", note: "", exam_session: "", subjects: [] };
+        if (!row.sprite && user.user_metadata && user.user_metadata.slime_sprite) {
+          row.sprite = user.user_metadata.slime_sprite;
+        }
+        return row;
       });
     },
     saveProfile: function (fields) {
+      var sprite = String(fields.sprite || "");
+      if (!/^[0-9a-f]{1024}$/.test(sprite)) sprite = "";
       var row = {
         user_id: user.id,
         display_name: String(fields.display_name || "").trim().slice(0, 80),
-        note: String(fields.note || "").trim().slice(0, 280),
+        note: String(fields.note || "").trim().slice(0, 120),
         exam_session: String(fields.exam_session || "").trim().slice(0, 40),
         subjects: (fields.subjects || []).filter(function (s) {
           return s === "math" || s === "physics" || s === "chemistry";
         }),
+        sprite: sprite,
         updated_at: new Date().toISOString()
       };
       return need().then(function () {
-        return sb.from("profiles").upsert(row, { onConflict: "user_id" });
+        return sb.from("profiles").upsert(row, { onConflict: "user_id" }).then(function (res) {
+          if (res.error && /sprite/i.test(res.error.message || "")) {
+            var copy = {
+              user_id: row.user_id, display_name: row.display_name, note: row.note,
+              exam_session: row.exam_session, subjects: row.subjects, updated_at: row.updated_at
+            };
+            return sb.from("profiles").upsert(copy, { onConflict: "user_id" });
+          }
+          return res;
+        });
       }).then(function (res) {
         if (res.error) throw new Error(friendly(res.error));
-        return sb.auth.updateUser({ data: { slime_name: row.display_name } });
+        return sb.auth.updateUser({ data: { slime_name: row.display_name, slime_sprite: sprite } });
       }).then(function (res) {
         if (res.error) throw new Error(friendly(res.error));
         return row;
@@ -149,7 +222,7 @@
         return sb.from("profiles").delete().eq("user_id", user.id);
       }).then(function (res) {
         if (res.error) throw new Error(friendly(res.error));
-        return sb.auth.updateUser({ data: { slime_name: "" } });
+        return sb.auth.updateUser({ data: { slime_name: "", slime_sprite: "" } });
       });
     },
     setPassword: function (password) {

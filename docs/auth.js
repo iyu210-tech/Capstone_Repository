@@ -203,10 +203,20 @@ function renderSignedIn(user) {
   slot.innerHTML = "";
 
   const who = document.createElement("a");
-  who.className = "account-who";
+  who.className = "ghost-btn account-who";
   who.href = "#/profile";
-  who.title = user.email || "Your dish";
-  who.textContent = label(user);
+  who.title = "Open your lanyard";
+  const sprite = document.createElement("canvas");
+  sprite.className = "account-sprite";
+  sprite.width = 32;
+  sprite.height = 32;
+  sprite.setAttribute("aria-hidden", "true");
+  if (window.Slime && Slime.pixels) {
+    Slime.pixels.paint(sprite, Slime.pixels.gridFrom((user.user_metadata || {}).slime_sprite || ""));
+  }
+  const name = document.createElement("span");
+  name.textContent = label(user);
+  who.append(sprite, name);
 
   const out = document.createElement("button");
   out.className = "ghost-btn";

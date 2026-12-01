@@ -13,6 +13,9 @@ create table if not exists public.profiles (
   exam_session text not null default '' check (char_length(exam_session) <= 40),
   subjects     text[] not null default '{}'::text[]
                check (subjects <@ array['math', 'physics', 'chemistry']::text[]),
+  -- 32×32 slime, one hex digit per pixel. Empty until the student paints one.
+  sprite       text not null default ''
+               check (sprite = '' or (char_length(sprite) = 1024 and sprite ~ '^[0-9a-f]{1024}$')),
   created_at   timestamptz not null default now(),
   updated_at   timestamptz not null default now()
 );

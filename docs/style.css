@@ -1306,11 +1306,35 @@ details.python[open] summary { margin-bottom: .6rem; }
 
 /* sign in --------------------------------------------------------------- */
 .account { display: flex; align-items: center; gap: .6rem; }
-.account-who {
-  font-size: .85rem; color: var(--ink-soft); text-decoration: none;
-  max-width: 11rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+a.account-who {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  max-width: 14rem;
+  color: var(--ink);
+  cursor: pointer;
 }
-a.account-who:hover { color: var(--accent); }
+a.account-who span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+a.account-who:hover { color: var(--ink); border-color: var(--accent); }
+.account-sprite {
+  width: 28px;
+  height: 28px;
+  flex: none;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  background:
+    linear-gradient(45deg, var(--surface-2) 25%, transparent 25%),
+    linear-gradient(-45deg, var(--surface-2) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, var(--surface-2) 75%),
+    linear-gradient(-45deg, transparent 75%, var(--surface-2) 75%);
+  background-size: 8px 8px;
+  background-position: 0 0, 0 4px, 4px -4px, -4px 0;
+  border: 1px solid var(--border);
+}
 
 .auth-dialog {
   width: min(24rem, calc(100vw - 2rem));
@@ -1426,7 +1450,7 @@ a.account-who:hover { color: var(--accent); }
 /* Sharp rectangles everywhere, with no rounded boxes. */
 *, *::before, *::after { border-radius: 0 !important; }
 
-/* the dish -------------------------------------------------------------- */
+/* lanyard -------------------------------------------------------------- */
 .catalog {
   margin: 0 0 .2rem;
   font-family: var(--subhead);
@@ -1434,129 +1458,232 @@ a.account-who:hover { color: var(--accent); }
   letter-spacing: .14em;
   text-transform: uppercase;
 }
-.dish-head { margin-bottom: .8rem; }
-.slide {
+.lanyard-empty {
+  max-width: 36rem;
+  border: 2px solid var(--ink);
+  padding: 1.4rem 1.3rem 1.5rem;
+}
+.lanyard-layout {
   display: grid;
-  grid-template-columns: minmax(13rem, 17rem) minmax(0, 1fr);
+  grid-template-columns: minmax(16rem, 22rem) minmax(18rem, 1fr);
+  gap: 2rem 2.5rem;
+  align-items: start;
+  margin: 0;
+}
+.lanyard { display: flex; flex-direction: column; align-items: center; }
+.strap {
+  width: 1.15rem;
+  height: 2.6rem;
+  background: repeating-linear-gradient(to bottom, var(--ink) 0 7px, transparent 7px 13px);
+}
+.clip {
+  width: 2.4rem;
+  height: .7rem;
+  border: 2px solid var(--ink);
+  border-bottom: 0;
+  background: var(--surface-2);
+}
+.badge {
+  width: 100%;
   border: 2px solid var(--ink);
   background: var(--surface);
-  margin: 0 0 1rem;
+  padding: 1rem 1.1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .75rem;
 }
-.slide-empty {
-  display: block;
-  padding: 1.3rem 1.3rem 1.4rem;
-  max-width: 36rem;
+.badge-hole {
+  width: 1.35rem;
+  height: 1.35rem;
+  border: 2px solid var(--ink);
+  background: var(--bg);
 }
-.slide-empty .puddle-name { padding: 0; font-size: 2.6rem; }
-.puddle {
-  position: relative;
-  min-height: 18rem;
-  border-right: 2px solid var(--ink);
-  background: var(--accent-soft);
-  overflow: hidden;
+.badge-sprite, .pixel-stage, .account-sprite {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
 }
-.dish-blobs { position: absolute; inset: 0; width: 100%; height: 100%; }
-.blob-a { fill: var(--accent); opacity: .35; }
-.blob-b { fill: var(--accent-strong); opacity: .55; }
-.puddle-name {
-  position: relative;
-  z-index: 1;
-  margin: 0;
-  padding: 1.1rem 1rem 0;
+.badge-sprite {
+  width: 128px;
+  height: 128px;
+  border: 2px solid var(--ink);
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(45deg, var(--surface-2) 25%, transparent 25%),
+    linear-gradient(-45deg, var(--surface-2) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, var(--surface-2) 75%),
+    linear-gradient(-45deg, transparent 75%, var(--surface-2) 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+}
+.badge-name {
+  margin: .2rem 0 0;
   font-family: var(--serif);
-  font-size: clamp(1.8rem, 4vw, 2.5rem);
-  line-height: 1.05;
+  font-size: 1.8rem;
+  line-height: 1.1;
+  text-align: center;
   word-break: break-word;
 }
-.stains {
-  position: relative;
-  z-index: 1;
-  display: flex;
-  gap: .55rem;
-  align-items: flex-end;
-  padding: 1.2rem 1rem 1.1rem;
+.badge-goals, .badge-session {
+  margin: 0;
+  text-align: center;
+  max-width: 16rem;
 }
-.stain {
-  width: 4.1rem;
-  height: 4.1rem;
-  border: 2px solid var(--ink);
-  background: var(--surface);
-  color: var(--ink);
+.badge-goals { font-size: .95rem; }
+.badge-session {
   font-family: var(--subhead);
-  font-size: .72rem;
+  font-size: .75rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  min-height: 1rem;
+}
+.studio-lead { margin: 0 0 .4rem; font-size: .9rem; }
+.pixel-stage {
+  width: min(100%, 384px);
+  height: auto;
+  aspect-ratio: 1;
+  display: block;
+  cursor: crosshair;
+  touch-action: none;
+  border: 2px solid var(--ink);
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(45deg, var(--surface-2) 25%, transparent 25%),
+    linear-gradient(-45deg, var(--surface-2) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, var(--surface-2) 75%),
+    linear-gradient(-45deg, transparent 75%, var(--surface-2) 75%);
+  background-size: 12px 12px;
+  background-position: 0 0, 0 6px, 6px -6px, -6px 0;
+}
+.palette { display: flex; flex-wrap: wrap; gap: .45rem; margin: .8rem 0 .3rem; }
+.swatch-btn {
+  width: 1.85rem;
+  height: 1.85rem;
+  padding: 0;
+  border: 2px solid var(--border);
   cursor: pointer;
-  transform: rotate(var(--tilt, 0deg));
+  background: var(--surface);
 }
-.stain[aria-pressed="true"] { color: #fff; }
-.stain.subj-math[aria-pressed="true"] { background: var(--math); }
-.stain.subj-physics[aria-pressed="true"] { background: var(--physics); }
-.stain.subj-chemistry[aria-pressed="true"] { background: var(--chemistry); }
-.ruled {
-  padding: 1rem 1.1rem 1.15rem;
-  background-image: repeating-linear-gradient(
-    to bottom,
-    transparent 0,
-    transparent 1.65rem,
-    var(--border) 1.65rem,
-    var(--border) calc(1.65rem + 1px)
-  );
-  background-position: 0 .4rem;
+.swatch-btn[aria-pressed="true"] { border-color: var(--ink); outline: 2px solid var(--ink); outline-offset: 2px; }
+.swatch-erase {
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(45deg, var(--border) 25%, transparent 25%),
+    linear-gradient(-45deg, var(--border) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, var(--border) 75%),
+    linear-gradient(-45deg, transparent 75%, var(--border) 75%);
+  background-size: 8px 8px;
+  background-position: 0 0, 0 4px, 4px -4px, -4px 0;
 }
-.ruled .field { display: flex; flex-direction: column; gap: .2rem; margin: 0 0 .85rem; }
-.ruled .field span, .dissolve .field span {
+.studio-tools { display: flex; flex-wrap: wrap; gap: .5rem; margin: .7rem 0 1rem; }
+.studio .field, .dissolve-field {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .4rem;
+  margin: 0 0 1rem;
+}
+.studio .field span, .field-label, .dissolve-field span {
   font-family: var(--subhead);
   font-size: .72rem;
   letter-spacing: .08em;
   text-transform: uppercase;
 }
-.dish-name-input, .stamp-input, .margin-note, .dissolve-input {
-  width: 100%;
-  border: 0;
-  border-bottom: 1.5px solid var(--ink);
-  background: transparent;
+.field-label { margin: .2rem 0 .45rem; }
+.lanyard-input {
+  width: min(100%, 24rem);
+  border: 1.5px solid var(--ink);
+  background: var(--bg);
   color: var(--ink);
   font: inherit;
-  padding: .35rem 0;
+  padding: .6rem .7rem;
 }
+.sitting { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+.sit {
+  border: 2px solid var(--ink);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--subhead);
+  font-size: .8rem;
+  padding: .4rem .7rem;
+  cursor: pointer;
+}
+.sit[aria-pressed="true"] { color: #fff; }
+.sit.subj-math[aria-pressed="true"] { background: var(--math); }
+.sit.subj-physics[aria-pressed="true"] { background: var(--physics); }
+.sit.subj-chemistry[aria-pressed="true"] { background: var(--chemistry); }
+.radar-panel { margin-top: .4rem; }
+.radar-wrap {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(11rem, 16rem) 7.5rem;
+  grid-template-rows: auto auto auto;
+  align-items: center;
+  justify-items: center;
+  max-width: 34rem;
+  gap: .35rem .6rem;
+}
+.rl { font-family: var(--subhead); font-size: .85rem; text-align: center; }
+.rl-math { grid-column: 2; grid-row: 1; color: var(--math); }
+.rl-grit { grid-column: 1; grid-row: 2; color: var(--ink); }
+.rl-physics { grid-column: 3; grid-row: 2; color: var(--physics); }
+.rl-chem { grid-column: 2; grid-row: 3; color: var(--chemistry); }
+.radar { grid-column: 2; grid-row: 2; width: 100%; height: auto; display: block; }
+.radar-ring, .radar-spoke { fill: none; stroke: var(--border); stroke-width: 1; }
+.radar-fill { fill: var(--accent); fill-opacity: .35; stroke: var(--accent); stroke-width: 2; }
+.radar-dot-math { fill: var(--math); }
+.radar-dot-physics { fill: var(--physics); }
+.radar-dot-chemistry { fill: var(--chemistry); }
+.radar-dot-grit { fill: var(--ink); }
+.radar-fig { margin: 0; }
+.radar-fig figcaption { margin: .4rem 0 0; max-width: 28rem; font-size: .9rem; }
 .panel .actions input {
   flex: 1;
   min-width: 12rem;
   max-width: 18rem;
-  border: 0;
-  border-bottom: 1.5px solid var(--ink);
-  background: transparent;
+  border: 1.5px solid var(--ink);
+  background: var(--bg);
   color: var(--ink);
   font: inherit;
-  padding: .35rem 0;
+  padding: .55rem .7rem;
 }
-.stamp-field { max-width: 14rem; transform: rotate(-1.5deg); }
-.margin-note { min-height: 7.5rem; resize: vertical; line-height: 1.65rem; }
-.dish-msg { min-height: 1.4rem; margin: .2rem 0 .8rem; font-size: .9rem; }
+.dish-msg { min-height: 1.4rem; margin: .8rem 0; font-size: .9rem; }
 .pour p { margin-bottom: .7rem; }
 .dissolve {
   background: var(--ink);
   color: var(--bg);
-  padding: 1.15rem 1.2rem 1.3rem;
-  margin-top: .4rem;
+  padding: 2rem 1.6rem 2.2rem;
+  margin-top: 1.5rem;
 }
 .dissolve h2 {
-  margin: 0 0 .4rem;
+  margin: 0 0 .7rem;
   font-family: var(--serif);
-  font-size: 1.7rem;
+  font-size: 1.9rem;
   text-transform: none;
   letter-spacing: 0;
   color: var(--bg);
 }
-.dissolve p { margin: 0 0 .8rem; }
-.dissolve-input { color: var(--bg); border-bottom-color: var(--bg); max-width: 12rem; }
+.dissolve p { margin: 0; max-width: 38rem; line-height: 1.55; }
+.dissolve-input {
+  width: 16rem;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  padding: .75rem .85rem;
+  border: 1.5px solid var(--bg);
+  background: transparent;
+  color: var(--bg);
+  font: inherit;
+  font-size: 1.05rem;
+  letter-spacing: .16em;
+}
 .dissolve-btn {
-  margin-top: .8rem;
+  margin-top: 1.15rem;
+  padding: .7rem 1.3rem;
   background: transparent;
   color: var(--bg);
   border-color: var(--bg);
 }
 .dissolve-btn:hover { background: var(--bg); color: var(--ink); }
-@media (max-width: 720px) {
-  .slide { grid-template-columns: 1fr; }
-  .puddle { border-right: 0; border-bottom: 2px solid var(--ink); }
+@media (max-width: 800px) {
+  .lanyard-layout { grid-template-columns: 1fr; }
 }
