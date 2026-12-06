@@ -36,14 +36,16 @@ def directive(policy, name):
 
 
 def redirected(page):
-    """True for a page vercel.json redirects away, so it is never served."""
-    cfg = json.loads((ROOT / "vercel.json").read_text(encoding="utf-8"))
+    """True for a page vercel.json redirects away, so it is never served.
+
+    Both the file's own path and its folder address (/t/<id>/ for
+    /t/<id>/index.html) have to redirect, matched the way Vercel matches.
+    """
+    from vercel_routes import redirect_for
+
     url = "/" + page.relative_to(DOCS).as_posix()
-    for r in cfg.get("redirects", []):
-        src = r["source"]
-        if src.endswith("/:path*") and url.startswith(src[: -len(":path*")]):
-            return True
-    return False
+    urls = [url] + ([url[: -len("index.html")]] if url.endswith("/index.html") else [])
+    return all(redirect_for(u) is not None for u in urls)
 
 
 def test_every_inline_script_is_allowed_by_hash():

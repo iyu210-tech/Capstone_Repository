@@ -229,6 +229,7 @@
 
     /* clusters */
     var subjectsShown = sid === "all" ? D.subjects : [D.subject(sid)];
+    var clusterLabels = [], clusterFont = 0;
     subjectsShown.forEach(function (s) {
       s.clusters.forEach(function (c) {
         var members = nodes.filter(function (n) { return n.subject === s.id && n.cluster === c.id; });
@@ -243,8 +244,65 @@
         var t = svg("text", { x: cx, y: cy - r + 18, class: "cluster-label", "text-anchor": "middle" });
         t.textContent = sid === "all" ? s.short + " · " + c.name.replace(/^.*· /, "") : c.name;
         gClusters.appendChild(t);
+        // The size shown beside topic labels; read now, before apply() can add "far".
+        clusterFont = clusterFont || parseFloat(getComputedStyle(t).fontSize);
+        clusterLabels.push({ el: t, cy: cy, r: r });
       });
     });
+
+    // Cluster names sit under the nodes, so a topic from the next cluster can
+    // cover one. Once the map is on screen (getBBox needs layout), each name
+    // takes the first clear spot, from the top of its circle down a little,
+    // then just above it, then the bottom, each kept inside the area fit()
+    // shows. "Clear" is checked at the size shown beside topic labels and, at
+    // the larger zoomed-out size (.map-svg.far .cluster-label in style.css),
+    // against the shapes and the hint and zoom buttons over the stage.
+    var labelsPlaced = false;
+    function placeClusterLabels() {
+      if (labelsPlaced || !clusterLabels.length || !svgEl.getBoundingClientRect().width) return;
+      labelsPlaced = true;
+      var area = bounds(), farFont = Math.max(22, 11 / view.k), big = Math.max(clusterFont, farFont);
+      function hits(a, list) {
+        return list.some(function (b) {
+          return a.x < b.x + b.width && b.x < a.x + a.width && a.y < b.y + b.height && b.y < a.y + a.height;
+        });
+      }
+      var shapes = [], taken = [];
+      nodes.forEach(function (n) {
+        var p = pos[n.id], b = nodeEls[n.id].querySelector(".mlabel").getBBox();
+        shapes.push({ x: p.x - R - 6, y: p.y - R - 6, width: 2 * R + 12, height: 2 * R + 12 });
+        taken.push({ x: p.x + b.x, y: p.y + b.y, width: b.width, height: b.height });
+      });
+      var sr = svgEl.getBoundingClientRect();
+      stageEl.querySelectorAll(".map-hint, .map-zooms").forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        if (r.width) shapes.push({ x: (r.left - sr.left - view.x) / view.k, y: (r.top - sr.top - view.y) / view.k,
+          width: r.width / view.k, height: r.height / view.k });
+      });
+      clusterLabels.forEach(function (c) {
+        // Measured once at the size it has now; the box at any other size
+        // scales around the same anchor (centred, on the baseline).
+        var y0 = c.cy - c.r + 18;
+        c.el.setAttribute("y", y0);
+        var m = c.el.getBBox(), now = parseFloat(getComputedStyle(c.el).fontSize);
+        var mid = m.x + m.width / 2, w = m.width / now, up = (y0 - m.y) / now, down = (m.y + m.height - y0) / now;
+        function box(y, size) {
+          return { x: mid - w * size / 2, width: w * size, y: y - up * size, height: (up + down) * size };
+        }
+        var spots = [y0, y0 + 24, y0 + 48, c.cy - c.r - 8, c.cy + c.r - 10, c.cy + c.r - 34, c.cy + c.r + 16].map(function (y) {
+          return Math.min(Math.max(y, area.y0 + up * big), area.y1 - down * big);
+        });
+        var pick = spots[0];
+        spots.some(function (y) {
+          var near = box(y, clusterFont), wide = box(y, farFont);
+          if (hits(near, shapes.concat(taken)) || hits(wide, shapes)) return false;
+          pick = y;
+          taken.push(near, wide);
+          return true;
+        });
+        c.el.setAttribute("y", pick);
+      });
+    }
 
     /* edges */
     var edgeEls = edges.map(function (e) {
@@ -403,9 +461,26 @@
       return { x0: x0 - 90, y0: y0 - 70, x1: x1 + 90, y1: y1 + 90 };
     }
 
+    // Topic labels are 13 units tall, so below k = 0.8 they would show at
+    // under 10.4 px: too small to read. They are hidden then ("far"), and a
+    // topic that is hovered, focused or selected (and its neighbours) shows
+    // its label at a readable size instead; style.css reads --k for that.
+    // Changing --k restyles every label, so mid-zoom it is set at most every
+    // 150 ms, and once more when the zoom stops.
+    var kSet = "", kAt = 0, kTimer = null;
+    function setK() {
+      kTimer = null;
+      kAt = Date.now();
+      var k = view.k.toFixed(3);
+      if (k !== kSet) { kSet = k; svgEl.style.setProperty("--k", k); }
+    }
     function apply() {
       vp.setAttribute("transform", "translate(" + view.x.toFixed(1) + "," + view.y.toFixed(1) + ") scale(" + view.k.toFixed(4) + ")");
-      svgEl.classList.toggle("far", view.k < 0.55);
+      if (!kTimer) {
+        if (Date.now() - kAt > 150) setK();
+        else kTimer = setTimeout(setK, 150);
+      }
+      svgEl.classList.toggle("far", view.k < 0.8);
     }
 
     function fit() {
@@ -545,7 +620,7 @@
       viewBtn.textContent = m === "list" ? "Show as map" : "Show as list";
       viewBtn.setAttribute("aria-label", m === "list" ? "Switch to map view" : "Switch to list view");
       if (m === "list") paintList();
-      else requestAnimationFrame(function () { fit(); if (selected) centerOn(selected); });
+      else requestAnimationFrame(function () { fit(); placeClusterLabels(); if (selected) centerOn(selected); });
     }
     viewBtn.addEventListener("click", function () { setMode(viewMode === "list" ? "map" : "list", true); });
 
@@ -576,7 +651,7 @@
       });
     }
 
-    cleanup.push(function () { if (ro) ro.disconnect(); });
+    cleanup.push(function () { if (ro) ro.disconnect(); clearTimeout(kTimer); });
     return { destroy: function () { cleanup.forEach(function (f) { f(); }); } };
   }
 

@@ -309,7 +309,7 @@
       var cell = Math.max(4, Math.min(9, (plot.w * 0.3) / cols));
       var bw = cols * cell + 16, bh = rows * cell + 16;
       var x0 = plot.w - p.r - bw - 6, y0 = p.t + 6;
-      if (x0 < p.l + 40) return;
+      if (x0 < p.l + 40) return null;
       plot.plate(x0, y0, bw, bh);
       var accent = cssVar("--accent", "#2f7a2a"), ref = cssVar("--plot-ref", "#999");
       g.save();
@@ -320,6 +320,7 @@
         else { g.strokeStyle = ref; g.lineWidth = 1; g.stroke(); }
       }
       g.restore();
+      return { x: x0, y: y0, w: bw, h: bh };
     }
 
     function draw() {
@@ -338,11 +339,18 @@
       plot.line(hist.map(function (h) { return h[0]; }),
         hist.map(function (h) { return yv(h[1]); }), accent, 2.5);
       if (n > 0) plot.dot(t, yv(n), accent, 5);
-      drawNuclei();
-      plot.legend([
+      // The nuclei take the top-right corner, so the legend must not go on top
+      // of them. N against t curves down early, leaving the right side clear
+      // below the nuclei; ln N is a straight line that stays high on the
+      // left, leaving the bottom left clear, above the T½ labels.
+      var grid = drawNuclei(), key = [
         { label: "simulation", color: accent },
         { label: logView ? "ln N₀ − λt" : "N₀e^(−λt)", color: ref, dash: [6, 5] }
-      ]);
+      ];
+      var keyH = key.length * (plot.fs + 8) + 8, labelsTop = plot.h - plot.pad.b - plot.fs - 14, spot = null;
+      if (logView) spot = { top: labelsTop - 6 - keyH, left: plot.pad.l + 4 };
+      else if (grid && grid.y + grid.h + 6 + keyH <= labelsTop - 6) spot = { top: grid.y + grid.h + 6 };
+      plot.legend(key, spot);
 
       var predicted = N0 * Math.exp(-lam * t);
       ctx.say("t = <b>" + t.toFixed(1) + " s</b> (" + (t / half).toFixed(2) + " half-lives) · " +

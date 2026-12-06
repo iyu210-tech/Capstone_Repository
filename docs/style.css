@@ -831,8 +831,12 @@ textarea { width: 100%; resize: vertical; }
 .mnode.is-selected .mlabel { font-weight: 700; }
 .mnode.dim { opacity: .22; }
 .mnode.filtered { opacity: .08; pointer-events: none; }
-.map-svg.far .mnode:not(.near):not(.is-selected):not(:focus) .mlabel { opacity: 0; }
-.map-svg.far .cluster-label { font-size: 22px; }
+/* Zoomed out ("far", see map.js apply): topic labels would be under 10.4 px,
+   so only the ones in play show, at 11 px on screen whatever the zoom. */
+.map-svg.far .mnode:not(.near):not(.is-selected):not(:focus):not(:hover) .mlabel { opacity: 0; }
+.map-svg.far .mnode.near .mlabel, .map-svg.far .mnode.is-selected .mlabel,
+.map-svg.far .mnode:focus .mlabel, .map-svg.far .mnode:hover .mlabel { font-size: calc(11px / var(--k, 1)); }
+.map-svg.far .cluster-label { font-size: max(22px, calc(11px / var(--k, 1))); }
 @media (prefers-reduced-motion: no-preference) {
   .mnode.is-next .halo { animation: march 1.2s linear infinite; }
   .mnode.celebrate .shape { animation: pop .9s ease-in-out 3; transform-box: fill-box; transform-origin: center; }
@@ -1197,6 +1201,22 @@ details.python[open] summary { margin-bottom: .6rem; }
 .topic-result:hover { background: var(--subj-soft); }
 .tr-head { display: flex; flex-wrap: wrap; gap: .45rem; align-items: center; }
 .topic-result .muted { font-size: .84rem; }
+/* Question results: the same card as a topic result, opening in place. */
+.qlist { list-style: none; padding: 0; margin: 0; display: grid; gap: .45rem; }
+.qrow {
+  min-width: 0; border: 1px solid var(--border); border-left: 4px solid var(--subj, var(--border));
+  border-radius: 10px; background: var(--surface);
+}
+.qrow-head {
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: .3rem; width: 100%; margin: 0; padding: .75rem .95rem;
+  border: 0; border-radius: 9px; background: none; color: var(--ink);
+  font: inherit; text-align: left; cursor: pointer;
+}
+.qrow-head:hover { background: var(--subj-soft, var(--accent-soft)); }
+.qrow-prompt { overflow-wrap: anywhere; line-height: 1.4; }
+.qrow-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .7rem; font-size: .84rem; }
+.qrow-body { padding: 0 .95rem .95rem; }
+.search-more { margin: .6rem 0 1.4rem; }
 
 /* progress -------------------------------------------------------------- */
 .stage-explain { list-style: none; padding: 0; margin: 0; display: grid; gap: .5rem; }

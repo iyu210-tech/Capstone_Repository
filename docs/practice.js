@@ -227,7 +227,7 @@
         quiz.focusFirst();
       }
     });
-    return h("li.qrow", toggle, body);
+    return h("li.qrow.subj-" + n.subject, toggle, body);
   }
   views.questionRow = questionRow;
 

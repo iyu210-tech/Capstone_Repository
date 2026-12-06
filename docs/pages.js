@@ -127,6 +127,30 @@
     var results = h("div.search-results", { "aria-live": "polite" });
     view.appendChild(results);
 
+    // Long lists show 30 results at a time, with a button for the next 30, so
+    // every result the heading counts can be reached.
+    function paged(list, items, row) {
+      var shown = 0;
+      var more = h("button.btn.search-more", { type: "button" }, "Show more");
+      function next() {
+        var first = null;
+        items.slice(shown, shown + 30).forEach(function (it) {
+          var li = row(it);
+          first = first || li;
+          list.appendChild(li);
+        });
+        shown = Math.min(items.length, shown + 30);
+        more.hidden = shown >= items.length;
+        return first;
+      }
+      more.addEventListener("click", function () {
+        var first = next(), target = first && first.querySelector("a, button");
+        if (target) target.focus();
+      });
+      next();
+      return more;
+    }
+
     function paint() {
       var cl = clusterSel.value.split("/");
       var filt = { q: f.q, subject: f.subject || (cl[0] || ""), cluster: cl[1] || "", difficulty: diffSel.value, syllabus: syl.value.trim(), spec: specSel.value };
@@ -136,19 +160,19 @@
       var nodes = D.searchNodes(filt), qs = D.searchQuestions(filt);
       results.appendChild(h("h2.section-title", U.plural(nodes.length, "topic")));
       var ul = h("ul.topic-results");
-      nodes.slice(0, 30).forEach(function (n) {
-        ul.appendChild(h("li", h("a.topic-result.subj-" + n.subject, { href: "#/topic/" + n.id },
+      var moreTopics = paged(ul, nodes, function (n) {
+        return h("li", h("a.topic-result.subj-" + n.subject, { href: "#/topic/" + n.id },
           h("span.tr-head", U.subjectPill(n.subject), h("b", n.title), D.lesson(n.id) ? h("span.badge", "Lesson") : null, U.specBadge(n.spec)),
           h("span.muted", n.syllabus + " · " + n.summary),
-          U.stageMeter(S.stage(n.id), { compact: true }))));
+          U.stageMeter(S.stage(n.id), { compact: true })));
       });
       if (!nodes.length) ul.appendChild(h("li.empty", "No topics match."));
-      results.appendChild(ul);
+      results.append(ul, moreTopics);
       results.appendChild(h("h2.section-title", U.plural(qs.length, "question")));
       var ql = h("ul.qlist");
-      qs.slice(0, 30).forEach(function (q) { ql.appendChild(views.questionRow(q)); });
+      var moreQuestions = paged(ql, qs, function (q) { return views.questionRow(q); });
       if (!qs.length) ql.appendChild(h("li.empty", "No questions match."));
-      results.appendChild(ql);
+      results.append(ql, moreQuestions);
       history.replaceState(null, "", "#/search" + (f.q ? "?q=" + encodeURIComponent(f.q) : ""));
     }
     input.addEventListener("input", function () { f.q = input.value.trim(); paint(); });

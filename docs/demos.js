@@ -315,7 +315,9 @@
     });
   };
 
-  Plot.prototype.legend = function (items) {
+  // Top right by default; opts.top and opts.left move it, e.g. away from
+  // another panel drawn in that corner.
+  Plot.prototype.legend = function (items, opts) {
     var ctx = this.ctx, p = this.pad, fs = this.fs, self = this;
     ctx.save();
     ctx.font = fs + "px ui-sans-serif, system-ui, sans-serif";
@@ -325,7 +327,9 @@
     items.forEach(function (it) { tw = Math.max(tw, ctx.measureText(it.label).width); });
     var boxW = tw + sw + gap + padX * 2;
     var boxH = items.length * lh + 8;
-    var x0 = this.w - p.r - boxW - 4, y0 = p.t + 4;
+    opts = opts || {};
+    var x0 = opts.left != null ? opts.left : this.w - p.r - boxW - 4;
+    var y0 = opts.top != null ? opts.top : p.t + 4;
 
     this.plate(x0, y0, boxW, boxH);
 
