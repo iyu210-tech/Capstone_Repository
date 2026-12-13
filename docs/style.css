@@ -1201,6 +1201,8 @@ details.python[open] summary { margin-bottom: .6rem; }
 .topic-result:hover { background: var(--subj-soft); }
 .tr-head { display: flex; flex-wrap: wrap; gap: .45rem; align-items: center; }
 .topic-result .muted { font-size: .84rem; }
+/* A long subject name wraps inside the card instead of being cut off. */
+.tr-head .pill, .qrow-meta .pill { white-space: normal; overflow: visible; text-overflow: clip; }
 /* Question results: the same card as a topic result, opening in place. */
 .qlist { list-style: none; padding: 0; margin: 0; display: grid; gap: .45rem; }
 .qrow {
@@ -1300,7 +1302,8 @@ details.python[open] summary { margin-bottom: .6rem; }
   .m-tools { grid-template-columns: 1fr; }
   .stage-explain li { grid-template-columns: 1fr; gap: .2rem; }
   .bars:not(.bars-v) li { grid-template-columns: 1fr 3fr 1.5rem; }
-  .lesson-nav { margin: 0 -1rem 1rem; padding: .5rem 1rem; }
+  /* The strip scrolls sideways; the faded right edge shows there are more tabs. */
+  .lesson-nav { margin: 0 -1rem 1rem; padding: .5rem 2rem .5rem 1rem; -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); }
   .conf { display: flex; }
   .brand-text small { display: none; }
 }
@@ -1453,7 +1456,7 @@ a.account-who:hover { color: var(--ink); border-color: var(--accent); }
     /* 56px of height, so every tab clears the 44px touch target minimum. */
     min-height: 56px; padding: .45rem .15rem; min-width: 0;
     border: 0; background: none; cursor: pointer;
-    font: inherit; font-size: .66rem; letter-spacing: .01em;
+    font: inherit; font-size: .75rem; letter-spacing: 0;
     color: var(--ink-soft); text-decoration: none;
     -webkit-tap-highlight-color: transparent;
   }
@@ -1462,7 +1465,7 @@ a.account-who:hover { color: var(--ink); border-color: var(--accent); }
   .mnav-item:focus-visible { outline-offset: -3px; }
 
   /* The bar floats over the page, so the end of the page needs room to clear it. */
-  body { padding-bottom: calc(56px + env(safe-area-inset-bottom, 0px)); }
+  body { padding-bottom: calc(60px + env(safe-area-inset-bottom, 0px)); }
   .toast { bottom: calc(70px + env(safe-area-inset-bottom, 0px)); }
   .account { display: none; }
 }
