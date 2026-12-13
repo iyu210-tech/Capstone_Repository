@@ -8,83 +8,73 @@
   var R = 16;                     // node radius in layout units
 
   /* ------------------------------------------------------------ layout */
-  // Deterministic: the same content always produces the same map, so a
-  // student's mental picture of "where things are" survives a reload.
+  // Columns, not orbits. A theme is a vertical list in syllabus order, and
+  // themes sit side by side. The same content always lands in the same place.
+  var COL_W = 172, ROW_H = 92, PER_COL = 8, CLUSTER_PAD_X = 28, CLUSTER_GAP = 48, HEADER = 36;
   var cache = {};
+
+  function syllabusKey(n) {
+    return String(n.syllabus || n.id).split(/[^0-9A-Za-z]+/).filter(Boolean).map(function (p) {
+      return /^\d+$/.test(p) ? ("0000" + p).slice(-4) : p;
+    }).join(".");
+  }
+
+  function packCluster(nodes, ox, oy) {
+    var sorted = nodes.slice().sort(function (a, b) {
+      var ka = syllabusKey(a), kb = syllabusKey(b);
+      if (ka < kb) return -1;
+      if (ka > kb) return 1;
+      return a.title < b.title ? -1 : 1;
+    });
+    var cols = Math.max(1, Math.ceil(sorted.length / PER_COL));
+    var rows = Math.min(PER_COL, sorted.length);
+    var pos = {};
+    sorted.forEach(function (n, i) {
+      var col = Math.floor(i / PER_COL), row = i % PER_COL;
+      pos[n.id] = {
+        x: ox + CLUSTER_PAD_X + col * COL_W + COL_W / 2,
+        y: oy + HEADER + row * ROW_H + ROW_H / 2
+      };
+    });
+    return {
+      pos: pos,
+      w: CLUSTER_PAD_X * 2 + cols * COL_W,
+      h: HEADER + rows * ROW_H + 28
+    };
+  }
+
+  function packSubject(sid, ox, oy) {
+    var nodes = D.nodesOf(sid), pos = {}, groups = [], x = ox, maxH = 0;
+    D.subject(sid).clusters.forEach(function (c) {
+      var members = nodes.filter(function (n) { return n.cluster === c.id; });
+      if (!members.length) return;
+      var packed = packCluster(members, x, oy);
+      Object.keys(packed.pos).forEach(function (id) { pos[id] = packed.pos[id]; });
+      groups.push({ subject: sid, id: c.id, name: c.name, x: x, y: oy, w: packed.w, h: packed.h });
+      maxH = Math.max(maxH, packed.h);
+      x += packed.w + CLUSTER_GAP;
+    });
+    return { pos: pos, groups: groups, width: Math.max(0, x - ox - CLUSTER_GAP), height: maxH };
+  }
 
   function layoutSubject(sid) {
     if (cache[sid]) return cache[sid];
-    var subj = D.subject(sid), nodes = D.nodesOf(sid), K = subj.clusters.length;
-    var anchors = {}, pos = {}, ids = nodes.map(function (n) { return n.id; });
-    subj.clusters.forEach(function (c, i) {
-      var a = -Math.PI / 2 + 2 * Math.PI * i / K;
-      anchors[c.id] = { x: 470 * Math.cos(a), y: 350 * Math.sin(a) };
-    });
-    var count = {};
-    nodes.forEach(function (n) { count[n.cluster] = (count[n.cluster] || 0) + 1; });
-    var seen = {};
-    nodes.forEach(function (n) {
-      var j = seen[n.cluster] = (seen[n.cluster] || 0) + 1;
-      var a = 2 * Math.PI * j / count[n.cluster] + ids.indexOf(n.id) * 0.1;
-      // Orbit grows with cluster size so ~16–20 math codes per unit stay readable.
-      var orbit = 55 + 14 * Math.sqrt(count[n.cluster]);
-      pos[n.id] = { x: anchors[n.cluster].x + orbit * Math.cos(a), y: anchors[n.cluster].y + orbit * Math.sin(a) };
-    });
-    // Only links inside a cluster pull nodes together. Links between clusters
-    // are still drawn, but letting them pull too drags whole clusters on top
-    // of each other and the grouping stops reading as a mind map.
-    var clusterOf = {};
-    nodes.forEach(function (n) { clusterOf[n.id] = n.cluster; });
-    var springs = D.edges.filter(function (e) {
-      return pos[e.from] && pos[e.to] && clusterOf[e.from] === clusterOf[e.to];
-    });
-
-    for (var it = 0; it < 700; it++) {
-      var temp = 1 - it / 700, f = {};
-      ids.forEach(function (id) { f[id] = { x: 0, y: 0 }; });
-      for (var i = 0; i < ids.length; i++) {
-        for (var j = i + 1; j < ids.length; j++) {
-          var A = pos[ids[i]], B = pos[ids[j]];
-          var dx = (A.x - B.x) / 1.8, dy = A.y - B.y;   // labels are wide, so space nodes more sideways
-          var d2 = dx * dx + dy * dy + 0.01, d = Math.sqrt(d2);
-          if (d > 260) continue;
-          var rep = (clusterOf[ids[i]] === clusterOf[ids[j]] ? 9500 : 2500) / d2;
-          f[ids[i]].x += rep * dx / d; f[ids[i]].y += rep * dy / d;
-          f[ids[j]].x -= rep * dx / d; f[ids[j]].y -= rep * dy / d;
-        }
-      }
-      springs.forEach(function (e) {
-        var A = pos[e.from], B = pos[e.to];
-        var dx = B.x - A.x, dy = B.y - A.y, d = Math.sqrt(dx * dx + dy * dy) || 1;
-        var k = 0.02 * (d - 105);
-        f[e.from].x += k * dx / d; f[e.from].y += k * dy / d;
-        f[e.to].x -= k * dx / d; f[e.to].y -= k * dy / d;
-      });
-      nodes.forEach(function (n) {
-        var p = pos[n.id], a = anchors[n.cluster];
-        f[n.id].x += 0.03 * (a.x - p.x); f[n.id].y += 0.03 * (a.y - p.y);
-        var lim = 30 * temp + 0.5;
-        p.x += Math.max(-lim, Math.min(lim, f[n.id].x));
-        p.y += Math.max(-lim, Math.min(lim, f[n.id].y));
-      });
-    }
-    cache[sid] = pos;
-    return pos;
+    cache[sid] = packSubject(sid, 0, 0);
+    return cache[sid];
   }
 
   function layoutAll() {
     if (cache.all) return cache.all;
-    var out = {}, offsets = { math: [-640, -380], physics: [640, -380], chemistry: [0, 540] };
+    var pos = {}, groups = [], y = 0, width = 0;
     D.subjects.forEach(function (s) {
-      var p = layoutSubject(s.id), ids = Object.keys(p), cx = 0, cy = 0;
-      ids.forEach(function (id) { cx += p[id].x; cy += p[id].y; });
-      cx /= ids.length; cy /= ids.length;
-      ids.forEach(function (id) {
-        out[id] = { x: (p[id].x - cx) * 0.82 + offsets[s.id][0], y: (p[id].y - cy) * 0.82 + offsets[s.id][1] };
-      });
+      var packed = packSubject(s.id, 0, y);
+      Object.keys(packed.pos).forEach(function (id) { pos[id] = packed.pos[id]; });
+      groups = groups.concat(packed.groups);
+      width = Math.max(width, packed.width);
+      y += packed.height + 90;
     });
-    cache.all = out;
-    return out;
+    cache.all = { pos: pos, groups: groups, width: width, height: Math.max(0, y - 90) };
+    return cache.all;
   }
 
   function wrapLabel(text) {
@@ -103,7 +93,8 @@
   }
 
   /* ------------------------------------------------------------ panel */
-  function panel(node, onPick) {
+  function panel(node, onPick, opts) {
+    opts = opts || {};
     var st = S.stage(node.id), rec = S.node(node.id), lesson = D.lesson(node.id);
     var qs = D.questionsFor(node.id);
     var wrap = h("div.np");
@@ -111,7 +102,12 @@
       h("div.np-tags", U.subjectPill(node.subject), U.levelBadge(node.level), U.specBadge(node.spec)),
       h("h2.np-title", { tabindex: "-1" }, node.title),
       h("p.np-syl", node.syllabus + " · " + D.cluster(node.subject, node.cluster).name),
-      h("p.np-sum", node.summary),
+      h("p.np-sum", node.summary));
+    if (opts.reading !== false) {
+      var reading = furtherReading(node, 4);
+      if (reading) wrap.appendChild(reading);
+    }
+    wrap.append(
       h("div.np-progress",
         U.stageMeter(st),
         rec.lessonDone ? h("span.done-badge", "✓ Lesson complete") : null)
@@ -183,7 +179,8 @@
   /* ------------------------------------------------------------- map */
   function render(host, opts) {
     var sid = opts.subject;
-    var pos = sid === "all" ? layoutAll() : layoutSubject(sid);
+    var laid = sid === "all" ? layoutAll() : layoutSubject(sid);
+    var pos = laid.pos;
     var nodes = (sid === "all" ? D.nodes : D.nodesOf(sid)).slice();
     var inMap = {};
     nodes.forEach(function (n) { inMap[n.id] = true; });
@@ -191,7 +188,7 @@
     var nexts = {};
     S.nextUp().forEach(function (id) { nexts[id] = true; });
 
-    var filters = { q: "" };
+    var filters = { q: "", theme: "" };
     var selected = null, view = { k: 1, x: 0, y: 0 }, cleanup = [];
     var viewMode = S.setting("mapView") || (window.innerWidth < 640 ? "list" : "map");
 
@@ -225,84 +222,48 @@
     var closeBtn = h("button.np-close", { type: "button", "aria-label": "Close topic details" }, "✕");
     var listHost = h("div.map-list-host");
     var body = h("div.map-body", stageEl, side);
-    host.append(toolbar, countEl, body, listHost, legend(sid));
-
-    /* clusters */
-    var subjectsShown = sid === "all" ? D.subjects : [D.subject(sid)];
-    var clusterLabels = [], clusterFont = 0;
-    subjectsShown.forEach(function (s) {
-      s.clusters.forEach(function (c) {
-        var members = nodes.filter(function (n) { return n.subject === s.id && n.cluster === c.id; });
-        if (!members.length) return;
-        var cx = 0, cy = 0;
-        members.forEach(function (n) { cx += pos[n.id].x; cy += pos[n.id].y; });
-        cx /= members.length; cy /= members.length;
-        var r = 0;
-        members.forEach(function (n) { r = Math.max(r, Math.hypot(pos[n.id].x - cx, pos[n.id].y - cy)); });
-        r += 52;
-        gClusters.appendChild(svg("circle", { cx: cx, cy: cy, r: r, class: "cluster subj-" + s.id }));
-        var t = svg("text", { x: cx, y: cy - r + 18, class: "cluster-label", "text-anchor": "middle" });
-        t.textContent = sid === "all" ? s.short + " · " + c.name.replace(/^.*· /, "") : c.name;
-        gClusters.appendChild(t);
-        // The size shown beside topic labels; read now, before apply() can add "far".
-        clusterFont = clusterFont || parseFloat(getComputedStyle(t).fontSize);
-        clusterLabels.push({ el: t, cy: cy, r: r });
-      });
-    });
-
-    // Cluster names sit under the nodes, so a topic from the next cluster can
-    // cover one. Once the map is on screen (getBBox needs layout), each name
-    // takes the first clear spot, from the top of its circle down a little,
-    // then just above it, then the bottom, each kept inside the area fit()
-    // shows. "Clear" is checked at the size shown beside topic labels and, at
-    // the larger zoomed-out size (.map-svg.far .cluster-label in style.css),
-    // against the shapes and the hint and zoom buttons over the stage.
-    var labelsPlaced = false;
-    function placeClusterLabels() {
-      if (labelsPlaced || !clusterLabels.length || !svgEl.getBoundingClientRect().width) return;
-      labelsPlaced = true;
-      var area = bounds(), farFont = Math.max(22, 11 / view.k), big = Math.max(clusterFont, farFont);
-      function hits(a, list) {
-        return list.some(function (b) {
-          return a.x < b.x + b.width && b.x < a.x + a.width && a.y < b.y + b.height && b.y < a.y + a.height;
+    var themeBar = h("div.map-themes", { role: "group", "aria-label": sid === "all" ? "Subjects" : "Syllabus themes" });
+    var themeButtons = [];
+    function addTheme(id, label, subjectId) {
+      var b = h("button.map-theme" + (subjectId ? ".subj-" + subjectId : ""), {
+        type: "button", "aria-pressed": id ? "false" : "true"
+      }, label);
+      b.dataset.theme = id;
+      b.addEventListener("click", function () {
+        filters.theme = id;
+        themeButtons.forEach(function (x) {
+          x.setAttribute("aria-pressed", x.dataset.theme === id ? "true" : "false");
         });
-      }
-      var shapes = [], taken = [];
-      nodes.forEach(function (n) {
-        var p = pos[n.id], b = nodeEls[n.id].querySelector(".mlabel").getBBox();
-        shapes.push({ x: p.x - R - 6, y: p.y - R - 6, width: 2 * R + 12, height: 2 * R + 12 });
-        taken.push({ x: p.x + b.x, y: p.y + b.y, width: b.width, height: b.height });
+        applyFilters();
+        if (viewMode === "map") fit();
       });
-      var sr = svgEl.getBoundingClientRect();
-      stageEl.querySelectorAll(".map-hint, .map-zooms").forEach(function (el) {
-        var r = el.getBoundingClientRect();
-        if (r.width) shapes.push({ x: (r.left - sr.left - view.x) / view.k, y: (r.top - sr.top - view.y) / view.k,
-          width: r.width / view.k, height: r.height / view.k });
-      });
-      clusterLabels.forEach(function (c) {
-        // Measured once at the size it has now; the box at any other size
-        // scales around the same anchor (centred, on the baseline).
-        var y0 = c.cy - c.r + 18;
-        c.el.setAttribute("y", y0);
-        var m = c.el.getBBox(), now = parseFloat(getComputedStyle(c.el).fontSize);
-        var mid = m.x + m.width / 2, w = m.width / now, up = (y0 - m.y) / now, down = (m.y + m.height - y0) / now;
-        function box(y, size) {
-          return { x: mid - w * size / 2, width: w * size, y: y - up * size, height: (up + down) * size };
-        }
-        var spots = [y0, y0 + 24, y0 + 48, c.cy - c.r - 8, c.cy + c.r - 10, c.cy + c.r - 34, c.cy + c.r + 16].map(function (y) {
-          return Math.min(Math.max(y, area.y0 + up * big), area.y1 - down * big);
-        });
-        var pick = spots[0];
-        spots.some(function (y) {
-          var near = box(y, clusterFont), wide = box(y, farFont);
-          if (hits(near, shapes.concat(taken)) || hits(wide, shapes)) return false;
-          pick = y;
-          taken.push(near, wide);
-          return true;
-        });
-        c.el.setAttribute("y", pick);
-      });
+      themeButtons.push(b);
+      themeBar.appendChild(b);
     }
+    addTheme("", "All");
+    if (sid === "all") D.subjects.forEach(function (s) { addTheme(s.id, s.short, s.id); });
+    else D.subject(sid).clusters.forEach(function (c) { addTheme(c.id, c.name, sid); });
+    var organize = h("p.map-organize", sid === "all"
+      ? "Each subject is a row. Columns are syllabus themes, and topics run down a column in syllabus order. Zoomed out, nodes show syllabus codes."
+      : "Each column is a syllabus theme. Topics run down the column in syllabus order. Choose a theme to read the names.");
+    host.append(toolbar, organize, themeBar, countEl, body, listHost, legend(sid));
+
+    /* clusters: one box per syllabus theme */
+    var groupEls = [];
+    laid.groups.forEach(function (g) {
+      var rect = svg("rect", {
+        x: g.x, y: g.y, width: g.w, height: g.h, rx: "14", ry: "14",
+        class: "cluster cluster-box subj-" + g.subject,
+        "data-cluster": g.id, "data-subject": g.subject
+      });
+      var t = svg("text", {
+        x: g.x + 16, y: g.y + 22, class: "cluster-label", "text-anchor": "start",
+        "data-cluster": g.id, "data-subject": g.subject
+      });
+      t.textContent = sid === "all" ? D.subject(g.subject).short + " · " + g.name : g.name;
+      gClusters.append(rect, t);
+      groupEls.push(rect, t);
+    });
 
     /* edges */
     var edgeEls = edges.map(function (e) {
@@ -351,6 +312,9 @@
         var inner = svg("circle", { r: 4, class: "no-lesson-dot" });
         g.appendChild(inner);
       }
+      var code = svg("text", { class: "mcode", "text-anchor": "middle", y: R + 22 });
+      code.textContent = n.syllabus || "";
+      g.appendChild(code);
       var lines = wrapLabel(n.title);
       var t = svg("text", { class: "mlabel", "text-anchor": "middle", y: R + 22 });
       lines.forEach(function (ln, i) {
@@ -372,7 +336,13 @@
     });
 
     /* --------------------------------------------- highlight & filter */
+    function themeOk(n) {
+      if (!filters.theme) return true;
+      return sid === "all" ? n.subject === filters.theme : n.cluster === filters.theme;
+    }
+
     function matches(n) {
+      if (!themeOk(n)) return false;
       if (filters.q) return D.searchNodes({ q: filters.q, subject: n.subject }).indexOf(n) !== -1;
       return true;
     }
@@ -384,7 +354,15 @@
         nodeEls[n.id].classList.toggle("filtered", !ok);
         if (ok) shown++;
       });
-      countEl.textContent = filters.q ? shown + " of " + nodes.length + " topics match" : U.plural(nodes.length, "topic");
+      groupEls.forEach(function (el) {
+        var on = !filters.theme || (sid === "all"
+          ? el.getAttribute("data-subject") === filters.theme
+          : el.getAttribute("data-cluster") === filters.theme);
+        el.classList.toggle("filtered", !on);
+      });
+      countEl.textContent = (filters.q || filters.theme)
+        ? shown + " of " + nodes.length + " topics"
+        : U.plural(nodes.length, "topic");
       paintEdges();
       if (viewMode === "list") paintList();
     }
@@ -453,12 +431,17 @@
 
     /* --------------------------------------------------- pan & zoom */
     function bounds() {
-      var x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
-      nodes.forEach(function (n) {
+      var x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity, any = false;
+      function take(n) {
+        any = true;
         var p = pos[n.id];
         x0 = Math.min(x0, p.x); y0 = Math.min(y0, p.y); x1 = Math.max(x1, p.x); y1 = Math.max(y1, p.y);
+      }
+      nodes.forEach(function (n) {
+        if (!nodeEls[n.id].classList.contains("filtered")) take(n);
       });
-      return { x0: x0 - 90, y0: y0 - 70, x1: x1 + 90, y1: y1 + 90 };
+      if (!any) nodes.forEach(take);
+      return { x0: x0 - 120, y0: y0 - 96, x1: x1 + 120, y1: y1 + 80 };
     }
 
     // Topic labels are 13 units tall, so below k = 0.8 they would show at
@@ -620,7 +603,7 @@
       viewBtn.textContent = m === "list" ? "Show as map" : "Show as list";
       viewBtn.setAttribute("aria-label", m === "list" ? "Switch to map view" : "Switch to list view");
       if (m === "list") paintList();
-      else requestAnimationFrame(function () { fit(); placeClusterLabels(); if (selected) centerOn(selected); });
+      else requestAnimationFrame(function () { fit(); if (selected) centerOn(selected); });
     }
     viewBtn.addEventListener("click", function () { setMode(viewMode === "list" ? "map" : "list", true); });
 
@@ -696,6 +679,16 @@
           h("li", h("span.badge.badge-next", "NEXT"), " Connected to a finished lesson")))
       )
     );
+  }
+
+  function furtherReading(node, limit) {
+    if (!Slime.resources) return null;
+    var list = Slime.resources.list(node, limit);
+    if (!list) return null;
+    return h("div.np-reading",
+      h("h3", "Further reading"),
+      h("p.muted.small", "Free explanations and simulations. These are not past papers."),
+      list);
   }
 
   Slime.map = { render: render, panel: panel };

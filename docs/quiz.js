@@ -107,6 +107,36 @@
     return "Not quite. Try a hint, or compare your working with the solution.";
   }
 
+  function genericWhy(why) {
+    return !why || /not the best match for the stem/i.test(why);
+  }
+
+  // What a mark is for, without the working. Shown before the explanation
+  // so a retry is still worth attempting.
+  function markingPoints(q) {
+    var steps = (q.solution || []).length;
+    var out = [];
+    if (q.format === "mcq") {
+      out.push("1 mark, all or nothing, for the option that answers the stem.");
+      out.push("A close option is still no mark. No working is required.");
+    } else if (q.format === "short") {
+      out.push("1 mark for the term, symbol, or short phrase.");
+      out.push("Case does not matter. The wrong unit, charge, or state symbol is no mark.");
+    } else {
+      var method = Math.max(1, steps > 1 ? Math.min(steps, 4) - 1 : 1);
+      var units = q.answer && q.answer.units ? " (" + q.answer.units + ")" : "";
+      out.push("About " + (method + 1) + " marks: " + method + " for method and 1 for the final value" + units + ".");
+      out.push("A correct setup with an arithmetic slip can still earn the method marks. The answer mark needs the value inside the allowed tolerance.");
+      out.push("The right number from a wrong method does not earn the method marks.");
+    }
+    if (q.skill === "multi-step") {
+      out.push("Each mark has to follow from the line before it. A later number that ignores an earlier result does not score.");
+    }
+    out.push("Hints are allowed, and recorded. A correct answer after a hint counts for less than an unaided one.");
+    out.push("The explanation comes after this guide. You can retry first.");
+    return out;
+  }
+
   function shuffle(a) {
     a = a.slice();
     for (var i = a.length - 1; i > 0; i--) {
@@ -128,12 +158,16 @@
   }
 
   /* ---------------------------------------------------------- render */
-  // opts.onAttempt(result) fires once, on the first answer that counts.
+  // opts.onAttempt(result) fires each time an attempt is stored. A retry that
+  // gets there replaces the first miss; the caller can keep the latest one.
   function render(q, opts) {
     opts = opts || {};
     var id = "q" + (++uid);
     var started = Date.now();
-    var hintsUsed = 0, recorded = false, solved = false, revealed = false;
+    var hintsUsed = 0, recorded = false, solved = false, revealed = false, guideShown = false;
+    var hintBank = (opts.assist
+      ? ["Name what the question is asking before you reach for a formula. The marking guide says which move earns the mark."]
+      : []).concat(q.hints || []);
 
     var root = h("article.quiz", { "aria-labelledby": id + "-p", "data-q": q.id });
     if (opts.showMeta !== false) root.appendChild(meta(q, opts.showNode));
@@ -175,26 +209,28 @@
 
     var checkBtn = h("button.btn.primary", { type: "submit" }, "Check");
     var hintBtn = h("button.btn", { type: "button" });
-    var solBtn = h("button.btn.ghost", { type: "button" }, "Show worked solution");
-    form.appendChild(h("div.quiz-actions", checkBtn, hintBtn, solBtn));
+    var retryBtn = h("button.btn", { type: "button", hidden: true }, "Retry");
+    var solBtn = h("button.btn.ghost", { type: "button" }, "How this is marked");
+    form.appendChild(h("div.quiz-actions", checkBtn, hintBtn, retryBtn, solBtn));
     root.appendChild(form);
 
     var hintList = h("ol.quiz-hints", { "aria-live": "polite" });
     var feedback = h("div.quiz-feedback", { role: "status", "aria-live": "polite" });
+    var guide = h("div.quiz-guide", { hidden: true });
     var mistakeBox = h("div.quiz-mistake", { hidden: true });
     var solution = h("div.quiz-solution", { hidden: true, tabindex: "-1" });
-    root.append(hintList, feedback, mistakeBox, solution);
+    root.append(hintList, feedback, guide, mistakeBox, solution);
 
     function paintHintBtn() {
-      var left = q.hints.length - hintsUsed;
-      hintBtn.textContent = left ? "Hint " + (hintsUsed + 1) + " of " + q.hints.length : "No more hints";
+      var left = hintBank.length - hintsUsed;
+      hintBtn.textContent = left ? "Hint " + (hintsUsed + 1) + " of " + hintBank.length : "No more hints";
       hintBtn.disabled = !left || solved;
     }
     paintHintBtn();
 
     hintBtn.addEventListener("click", function () {
-      if (hintsUsed >= q.hints.length) return;
-      hintList.appendChild(h("li", { html: q.hints[hintsUsed] }));
+      if (hintsUsed >= hintBank.length) return;
+      hintList.appendChild(h("li", { html: hintBank[hintsUsed] }));
       hintsUsed++;
       paintHintBtn();
     });
@@ -210,16 +246,65 @@
     }
 
     function record(correct, g) {
-      if (recorded) return null;
+      // A later correct retry is stored. A second miss, or anything after the
+      // explanation, is not: the first miss already counts.
+      if (recorded && !(correct && !revealed)) return null;
       recorded = true;
-      var res = S.recordAttempt({
-        q: q.id, correct: correct, hints: hintsUsed, revealed: revealed,
-        ms: Date.now() - started, given: g === null || g === undefined ? "" : givenText(g)
-      });
-      var out = { q: q, correct: correct && !revealed, hints: hintsUsed, revealed: revealed, card: res.card };
+      var out = { q: q, correct: correct && !revealed, hints: hintsUsed, revealed: revealed, card: null };
+      if (!opts.ephemeral) {
+        var res = S.recordAttempt({
+          q: q.id, correct: correct, hints: hintsUsed, revealed: revealed,
+          ms: Date.now() - started, given: g === null || g === undefined ? "" : givenText(g)
+        });
+        out.card = res.card;
+      }
       if (opts.onAttempt) opts.onAttempt(out);
-      return res;
+      return out;
     }
+
+    function showGuide() {
+      if (guideShown) return;
+      guideShown = true;
+      guide.hidden = false;
+      guide.append(
+        h("h4", "How this is marked"),
+        h("ol.mark-points", markingPoints(q).map(function (p) { return h("li", p); }))
+      );
+      solBtn.textContent = "Show the explanation";
+      if (!solved) retryBtn.hidden = false;
+    }
+
+    function explainWrong(g, why) {
+      var bits = [];
+      var yours = g === null || g === undefined || g === "" ? "" : givenText(g);
+      if (yours) bits.push(h("p.why-you", "You answered: ", h("b", yours)));
+      if (!genericWhy(why)) {
+        bits.push(h("p.why-because", h("b", "Why that's wrong. "), h("span", { html: why })));
+      } else if (q.format === "mcq") {
+        bits.push(h("p.why-because", "That option is about the same topic, but it does not answer this stem. Use the marking guide, then retry before you open the explanation."));
+      } else if (q.format === "short") {
+        bits.push(h("p.why-because", "That doesn't match. Check the symbol, the charge, or the exact term. Extra words are fine; a different idea is not."));
+      } else {
+        bits.push(h("p.why-because", why || "That value is outside the range that earns the answer mark."));
+      }
+      return bits;
+    }
+
+    function retryAnswer() {
+      if (solved || revealed) return;
+      radios.forEach(function (r) {
+        r.disabled = false;
+        r.checked = false;
+        r.parentNode.classList.remove("is-wrong", "is-right");
+      });
+      if (input) { input.readOnly = false; input.value = ""; }
+      checkBtn.disabled = false;
+      feedback.className = "quiz-feedback";
+      feedback.innerHTML = "";
+      var el = input || radios[0];
+      if (el) el.focus();
+    }
+    retryBtn.addEventListener("click", retryAnswer);
 
     function lock() {
       radios.forEach(function (r) { r.disabled = true; });
@@ -307,7 +392,8 @@
         if (q.format === "mcq") radios.filter(function (r) { return r.checked; })[0].parentNode.classList.add("is-right");
         feedback.className = "quiz-feedback is-right";
         feedback.innerHTML = "";
-        var note = revealed ? " You had seen the solution, so this one will come back for review soon." :
+        var note = opts.ephemeral ? (firstTime ? "" : " Got there on the retry.") :
+          revealed ? " You had seen the solution, so this one will come back for review soon." :
           !firstTime ? " Got there. It will come back for review, since the first try missed." :
           hintsUsed ? " With " + Slime.ui.plural(hintsUsed, "hint") + ". Next time, try it unaided." :
           " Unaided, too.";
@@ -319,18 +405,25 @@
       } else {
         feedback.className = "quiz-feedback is-wrong";
         feedback.innerHTML = "";
-        feedback.append(h("b", "✗ Not quite. "), h("span", { html: why }), " ",
-          h("span.muted", "Change your answer and check again, or take a hint."));
+        feedback.append(h("b", "Not quite."));
+        explainWrong(g, why).forEach(function (bit) { feedback.appendChild(bit); });
+        showGuide();
         if (firstTime) askCategory();
       }
     });
 
     solBtn.addEventListener("click", function () {
+      if (!guideShown) {
+        showGuide();
+        return;
+      }
       if (!recorded) {
         revealed = true;
         record(false, null);
         askCategory();
       }
+      revealed = true;
+      retryBtn.hidden = true;
       showSolution();
       solution.focus();
     });

@@ -6,7 +6,14 @@
   var D = Slime.data, S = Slime.store, U = Slime.ui, h = U.h;
   var views = Slime.views = Slime.views || {};
 
-  function slimeProgressPanel() {
+  function slimeLegend() {
+    return h("ul.slime-legend",
+      h("li", h("i.swatch.swatch-slimed"), " Slimed", h("span.slime-plain", "Done")),
+      h("li", h("i.swatch.swatch-working"), " Sliming", h("span.slime-plain", "Practicing")),
+      h("li", h("i.swatch.swatch-idle"), " To be slimed", h("span.slime-plain", "Not started")));
+  }
+
+  function slimeCounts() {
     var total = D.nodes.length, slimed = 0, working = 0, idle = 0;
     D.nodes.forEach(function (n) {
       var i = S.stage(n.id).index;
@@ -14,10 +21,15 @@
       else if (i >= 1) working++;
       else idle++;
     });
-    var pct = total ? Math.round(100 * slimed / total) : 0;
-    var wSlimed = total ? (100 * slimed / total) : 0;
-    var wWorking = total ? (100 * working / total) : 0;
-    var wIdle = total ? (100 * idle / total) : 0;
+    return { total: total, slimed: slimed, working: working, idle: idle };
+  }
+
+  function slimeProgressPanel() {
+    var c = slimeCounts();
+    var pct = c.total ? Math.round(100 * c.slimed / c.total) : 0;
+    var wSlimed = c.total ? (100 * c.slimed / c.total) : 0;
+    var wWorking = c.total ? (100 * c.working / c.total) : 0;
+    var wIdle = c.total ? (100 * c.idle / c.total) : 0;
     var onAccount = S.ledger() === "account";
     var whose = onAccount ? "On your account" : "On this browser";
     var shift = null;
@@ -25,26 +37,42 @@
       shift = h("p.slime-shift", "This account has no slime yet. ",
         h("a", { href: "#/profile" }, "This browser still does."));
     }
+    var fresh = c.slimed === 0 && c.working === 0;
+    if (fresh) {
+      return h("section.panel.slime-progress.is-fresh",
+        h("div.slime-progress-head",
+          h("h2", "All subjects"),
+          h("p.slime-pct", h("b", "Start"), " with one topic")),
+        h("p.slime-whose", whose),
+        shift,
+        h("p.slime-welcome", "Nothing is slimed yet, and that is a normal place to begin. Finish one topic and this bar starts to fill. Opening a lesson counts as practicing, not as done."),
+        h("div.slime-bar.slime-bar-fresh", {
+          role: "img",
+          "aria-label": "Not started. The bar fills as you finish topics. Slimed means done, sliming means practicing, to be slimed means not started."
+        }, h("span.seg-fresh", { style: "width:100%" })),
+        slimeLegend(),
+        h("p.slime-go", h("a.btn", { href: "#/map/all" }, "Pick a first topic")));
+    }
+    var headline = c.slimed
+      ? h("p.slime-pct", h("b", pct + "%"), " slimed")
+      : h("p.slime-pct", h("b", String(c.working)), " practicing");
     return h("section.panel.slime-progress",
       h("div.slime-progress-head",
         h("h2", "All Subjects"),
-        h("p.slime-pct", h("b", pct + "%"), " slimed")),
+        headline),
       h("p.slime-whose", whose),
       shift,
       h("div.slime-bar", {
         role: "img",
-        "aria-label": pct + "% slimed. " +
-          U.plural(slimed, "topic") + " slimed, " +
-          U.plural(working, "topic") + " sliming, " +
-          U.plural(idle, "topic") + " to be slimed."
+        "aria-label":
+          U.plural(c.slimed, "topic") + " done (slimed), " +
+          U.plural(c.working, "topic") + " practicing (sliming), " +
+          U.plural(c.idle, "topic") + " not started."
       },
         wSlimed ? h("span.seg-slimed", { style: "width:" + wSlimed + "%" }) : null,
         wWorking ? h("span.seg-working", { style: "width:" + wWorking + "%" }) : null,
         wIdle ? h("span.seg-idle", { style: "width:" + wIdle + "%" }) : null),
-      h("ul.slime-legend",
-        h("li", h("i.swatch.swatch-slimed"), " Slimed"),
-        h("li", h("i.swatch.swatch-working"), " Sliming"),
-        h("li", h("i.swatch.swatch-idle"), " To Be Slimed")));
+      slimeLegend());
   }
 
   function streakPanel() {
@@ -188,8 +216,8 @@
   views.progress = function (view) {
     document.title = "Progress · SlimeIB";
     view.appendChild(h("header.page-head",
-      h("h1", { tabindex: "-1" }, "Progress")));
-    view.appendChild(slimeProgressPanel());
+      h("h1", { tabindex: "-1" }, "Progress"),
+      h("p.lede", "The bar on the home page is the only progress bar. This page is what the stages mean, and when your reviews are due.")));
 
     view.appendChild(h("section.panel",
       h("h2", "The four stages"),
@@ -259,7 +287,7 @@
     return sum / (nodes.length * 4);
   }
 
-  function radarChart() {
+  function radarChart(overlay) {
     var streak = S.streak();
     var axes = [
       { id: "math", label: "Math", score: subjectScore("math") },
@@ -295,6 +323,21 @@
       return at(i, Math.max(0.04, ax.score)).map(function (n) { return n.toFixed(1); }).join(",");
     }).join(" ");
     svg.appendChild(U.svg("polygon", { points: data, class: "radar-fill" }));
+    var friendScores = null;
+    if (overlay && overlay.share) {
+      friendScores = [
+        Number(overlay.share.math) || 0,
+        Number(overlay.share.physics) || 0,
+        Number(overlay.share.chemistry) || 0,
+        Number(overlay.share.grit) || 0
+      ];
+      var fpts = friendScores.map(function (sc, i) {
+        return at(i, Math.max(0.04, Math.min(1, sc))).map(function (n) { return n.toFixed(1); }).join(",");
+      }).join(" ");
+      svg.appendChild(U.svg("polygon", { points: fpts, class: "radar-fill-friend" }));
+      svg.setAttribute("aria-label", svg.getAttribute("aria-label") +
+        " Dashed outline: " + (overlay.name || "a friend") + ".");
+    }
     axes.forEach(function (ax, i) {
       var p = at(i, Math.max(0.04, ax.score));
       svg.appendChild(U.svg("circle", {
@@ -309,10 +352,14 @@
         svg,
         h("span.rl.rl-physics", "Physics " + pct(1)),
         h("span.rl.rl-chem", "Chemistry " + pct(2))),
-      h("figcaption", streak.current
-        ? "Perseverance is your " + U.plural(streak.current, "day") + " streak. The point fills at 14 days."
-        : "Perseverance is your streak. Practice today and the left point starts to grow."));
+      h("figcaption",
+        (overlay && overlay.name ? "Filled shape: you. Dashed outline: " + overlay.name + ". " : "") +
+        (streak.current
+          ? "Perseverance is your " + U.plural(streak.current, "day") + " streak. The point fills at 14 days."
+          : "Perseverance is your streak. Practice today and the left point starts to grow.")));
   }
+
+  Slime.charts = { radar: radarChart };
 
   views.profile = function (view) {
     document.title = "Lanyard · SlimeIB";
@@ -498,7 +545,8 @@
     view.appendChild(form);
     view.appendChild(h("section.panel.radar-panel",
       h("h2", "How it's going"),
-      radarChart()));
+      radarChart(),
+      h("p", h("a", { href: "#/friends" }, "Compare with a friend"))));
     view.appendChild(msg);
 
     if (Slime.store.guestHasWork()) {

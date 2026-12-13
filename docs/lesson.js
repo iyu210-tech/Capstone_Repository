@@ -119,6 +119,217 @@
       steps, answer, h("div.actions", next, all));
   }
 
+  /* Questions about the controls just used, and about an extreme setting.
+     Ephemeral: they check the simulation, they do not move the progress stage. */
+  var SIM_CHECKS = {
+    taylor: [
+      {
+        id: "sim-taylor-terms", node: "m-5-19", difficulty: 2, minutes: 1, skill: "interpretation", syllabus: "5.19",
+        format: "mcq",
+        prompt: "You changed the number of terms. What does adding a term actually do to the approximation of sin x?",
+        hints: ["Watch the region close to x = 0, then look further out."],
+        solution: ["Each new term extends the region where the polynomial stays close to sin x, in both directions.", "Far outside that region the highest power dominates and the curve shoots away."],
+        choices: [
+          { text: "It extends the region of close agreement in both directions.", correct: true },
+          { text: "It makes the approximation exact for every x, immediately.", why: "More terms help near zero. They do not finish the job for all x at once." },
+          { text: "It only shifts the whole curve up or down.", why: "The new term is a higher power of x, so it changes the shape, not just the height." },
+          { text: "It changes the black curve, which is sin x itself.", why: "sin x stays put. Only the polynomial moves." }
+        ]
+      },
+      {
+        id: "sim-taylor-one", node: "m-5-19", difficulty: 2, minutes: 1, skill: "concept", syllabus: "5.19",
+        format: "mcq",
+        prompt: "Set the slider to the extreme of a single term. What approximation is that?",
+        hints: ["The first term of sin x is the small-angle result."],
+        solution: ["With one term, sin x ≈ x.", "That is the straight line through the origin."],
+        choices: [
+          { text: "sin x ≈ x, a straight line through the origin.", correct: true },
+          { text: "sin x ≈ 1, a horizontal line.", why: "The constant term of sin x is 0, not 1. That constant belongs to cos x." },
+          { text: "sin x ≈ x².", why: "sin x is odd, so the first power is x, not an even power." },
+          { text: "sin x ≈ 0 everywhere.", why: "One term is already the line y = x, which is only zero at the origin." }
+        ]
+      }
+    ],
+    projectile: [
+      {
+        id: "sim-proj-drag0", node: "p-a-1", difficulty: 2, minutes: 1, skill: "interpretation", syllabus: "A.1",
+        format: "mcq",
+        prompt: "You can set the drag coefficient to its lowest extreme, zero. What happens to the two curves?",
+        hints: ["One curve is the vacuum parabola. Drag is the only difference."],
+        solution: ["With k = 0 the drag force is zero, so the solid curve is the vacuum parabola.", "The two curves lie on top of each other."],
+        choices: [
+          { text: "They coincide: no drag means the vacuum path.", correct: true },
+          { text: "The solid curve becomes a straight line.", why: "Gravity is still there. Zero drag removes air resistance, not the parabola." },
+          { text: "The dashed curve disappears.", why: "The dashed curve is the vacuum path. It is the one that remains as the comparison." },
+          { text: "Range becomes infinite.", why: "The projectile still returns to the ground. Only the air-resistance loss is gone." }
+        ]
+      },
+      {
+        id: "sim-proj-angle", node: "p-a-1", difficulty: 2, minutes: 1, skill: "interpretation", syllabus: "A.1",
+        format: "mcq",
+        prompt: "Push the launch speed toward the high end, with drag on. What happens to the angle that gives the greatest range?",
+        hints: ["In a vacuum the best angle is 45°. Drag punishes the long time in the air."],
+        solution: ["Faster launches spend the penalty of drag over a longer flight.", "The best angle drops further below 45°."],
+        choices: [
+          { text: "It moves further below 45°.", correct: true },
+          { text: "It stays at 45°, as in a vacuum.", why: "45° is the vacuum result. Drag makes a flatter launch travel further." },
+          { text: "It moves above 45°, so the projectile stays up longer.", why: "Staying up longer means more time for drag to act. The best angle goes down, not up." },
+          { text: "Drag stops mattering once the launch is fast enough.", why: "The opposite: a faster launch makes the drag penalty larger, so the best angle moves more." }
+        ]
+      }
+    ],
+    boltzmann: [
+      {
+        id: "sim-bolt-heat", node: "c-r2-2", difficulty: 2, minutes: 1, skill: "interpretation", syllabus: "R2.2",
+        format: "mcq",
+        prompt: "Nudge the temperature up by a small amount. What changes most?",
+        hints: ["Look at the peak of the curve, then at the shaded tail."],
+        solution: ["A small temperature rise barely moves the peak.", "The shaded fraction beyond the activation energy grows by much more."],
+        choices: [
+          { text: "The shaded fraction grows a lot, while the peak barely moves.", correct: true },
+          { text: "The peak leaps to a much higher speed and the shaded area stays put.", why: "The peak is sluggish. The tail, which is the shaded area, is the sensitive part." },
+          { text: "The area under the whole curve increases.", why: "The curve is a distribution. Its total area stays 1. Only the shape changes." },
+          { text: "Nothing visible happens until the temperature has doubled.", why: "The tail is exponential in 1/T, so a small rise already multiplies the shaded area." }
+        ]
+      },
+      {
+        id: "sim-bolt-ea", node: "c-r2-2", difficulty: 2, minutes: 1, skill: "concept", syllabus: "R2.2",
+        format: "mcq",
+        prompt: "Slide the activation energy down, the way a catalyst does, and leave temperature alone. What happens?",
+        hints: ["A catalyst changes the threshold, not the speeds the molecules already have."],
+        solution: ["Lowering Ea moves the shading threshold left.", "The curve itself is unchanged because the temperature did not change."],
+        choices: [
+          { text: "The shaded area grows, and the curve stays the same.", correct: true },
+          { text: "The whole curve shifts to lower speeds.", why: "Speeds depend on temperature. Ea is a threshold drawn on the same curve." },
+          { text: "The total area under the curve shrinks.", why: "The distribution is still normalized. You only shade a different portion of it." },
+          { text: "Nothing is shaded unless you also heat the gas.", why: "Heating and lowering Ea both increase the shaded fraction. Either one is enough." }
+        ]
+      }
+    ],
+    orbitals: [
+      {
+        id: "sim-orb-order", node: "c-s1-3", difficulty: 2, minutes: 1, skill: "concept", syllabus: "S1.3",
+        format: "mcq",
+        prompt: "The fill order on the simulation is diagonal. Which sub-level is filled first?",
+        hints: ["Read across the diagonal that starts at 4s, not down the third shell."],
+        solution: ["The Aufbau diagonal places 4s before 3d.", "The 3d block starts only after 4s has two electrons, for a neutral atom."],
+        choices: [
+          { text: "4s is filled before 3d.", correct: true },
+          { text: "3d is filled before 4s, because 3 comes before 4.", why: "The number is the shell. The energy order is not the same as that number: 4s comes first." },
+          { text: "3p is filled after 3d.", why: "3p is full by argon, before either 4s or 3d." },
+          { text: "Every shell is finished before the next shell starts.", why: "That would put all of n = 3, including 3d, before 4s. The diagonal order does not do that." }
+        ]
+      },
+      {
+        id: "sim-orb-exception", node: "c-s1-3", difficulty: 2, minutes: 1, skill: "concept", syllabus: "S1.3",
+        format: "mcq",
+        prompt: "Chromium and copper are the exceptions the simulation picks out. What do they do?",
+        hints: ["Compare them with the element just before, and count the 4s electrons."],
+        solution: ["Each moves one electron from 4s into 3d.", "Chromium is 3d⁵ 4s¹ and copper is 3d¹⁰ 4s¹."],
+        choices: [
+          { text: "Each moves one electron from 4s into 3d.", correct: true },
+          { text: "Each loses its 4s electrons and leaves 3d untouched.", why: "The 4s count drops by one, and that electron is still in the atom, in 3d." },
+          { text: "Each fills 3d before 4s from the start, like every other metal.", why: "Only these two break the usual 4s-then-3d order. The neighbours do not." },
+          { text: "Each promotes a 3p electron into 4s.", why: "3p is already full and stays full. The swap is between 4s and 3d." }
+        ]
+      }
+    ],
+    secant: [
+      {
+        id: "sim-sec-h", node: "m-5-1", difficulty: 2, minutes: 1, skill: "interpretation", syllabus: "5.1",
+        format: "mcq",
+        prompt: "You shrink h, the step from P to Q. What is the secant gradient approaching?",
+        hints: ["The readout compares the secant with the derivative at P."],
+        solution: ["As h approaches 0, the secant becomes the tangent at P.", "Its gradient approaches f′(P)."],
+        choices: [
+          { text: "The derivative at P, which is the tangent's gradient.", correct: true },
+          { text: "The value of the function at P.", why: "f(P) is the height. The secant is about the slope, not the height." },
+          { text: "Zero, for every function.", why: "The limit is f′(P). That is zero only at a turning point." },
+          { text: "The gradient of the chord from the origin to P.", why: "Q is a step h from P, not the origin. The chord in question is PQ." }
+        ]
+      },
+      {
+        id: "sim-sec-neg", node: "m-5-1", difficulty: 2, minutes: 1, skill: "interpretation", syllabus: "5.1",
+        format: "mcq",
+        prompt: "Drag h through zero to the negative side. What changes about the tangent you approach?",
+        hints: ["Q swaps from the right of P to the left."],
+        solution: ["A negative h puts Q on the other side of P.", "The secant approaches the same tangent."],
+        choices: [
+          { text: "Nothing about the tangent: you approach the same one from the other side.", correct: true },
+          { text: "The derivative changes sign.", why: "The two one-sided limits agree wherever the derivative exists. The sign of h is not the sign of f′." },
+          { text: "The tangent becomes horizontal.", why: "A horizontal tangent is a turning point. It is not what a negative step does by itself." },
+          { text: "The secant stops existing, because a step cannot be negative.", why: "A negative step is just Q on the left. The gradient (f(P+h) − f(P)) / h is still defined." }
+        ]
+      }
+    ],
+    shm: [
+      {
+        id: "sim-shm-amp", node: "p-c-1", difficulty: 2, minutes: 1, skill: "concept", syllabus: "C.1",
+        format: "mcq",
+        prompt: "Double the amplitude slider and leave the mass and the spring alone. What happens to the period?",
+        hints: ["T = 2π √(m/k). Amplitude is not in that formula."],
+        solution: ["The period depends on m and k only.", "Doubling the amplitude scales the curves and leaves the period unchanged."],
+        choices: [
+          { text: "The period stays the same. The curves just get taller.", correct: true },
+          { text: "The period doubles, because the mass travels twice as far.", why: "It also moves faster, in proportion. The extra distance and the extra speed cancel." },
+          { text: "The period halves.", why: "Nothing in T = 2π √(m/k) got smaller. Amplitude is absent from the formula." },
+          { text: "The motion stops being simple harmonic.", why: "A larger amplitude is still the same oscillator, as long as the spring stays ideal." }
+        ]
+      },
+      {
+        id: "sim-shm-mass", node: "p-c-1", difficulty: 2, minutes: 1, skill: "calculation", syllabus: "C.1",
+        format: "mcq",
+        prompt: "Push the mass to four times its value, the high end of that idea. What happens to the period?",
+        hints: ["T is proportional to the square root of m."],
+        solution: ["T ∝ √m, so multiplying m by 4 multiplies T by 2.", "The spring constant was left alone."],
+        choices: [
+          { text: "The period doubles, because T ∝ √m.", correct: true },
+          { text: "The period quadruples with the mass.", why: "Mass sits under a square root. Four times the mass is twice the period, not four times." },
+          { text: "The period is unchanged, like amplitude.", why: "Amplitude drops out. Mass does not: a heavier mass on the same spring is slower." },
+          { text: "The period halves, because a heavier mass falls faster.", why: "This is a spring, not free fall. More mass means a longer period." }
+        ]
+      }
+    ],
+    decay: [
+      {
+        id: "sim-decay-n", node: "p-e-3", difficulty: 2, minutes: 1, skill: "interpretation", syllabus: "E.3",
+        format: "mcq",
+        prompt: "The simulation draws each nucleus as a dot, and a smooth curve beside them. What does a small sample look like?",
+        hints: ["Restart a small sample a couple of times and compare the jaggedness."],
+        solution: ["Decay is random for each nucleus.", "A small sample wanders visibly around the smooth exponential. A large one hugs it."],
+        choices: [
+          { text: "The dots are jagged around the smooth exponential.", correct: true },
+          { text: "The dots sit exactly on the curve, at every sample size.", why: "The curve is the expected number. A short run of random decays does not hit it exactly." },
+          { text: "A small sample decays with a shorter half-life.", why: "Half-life is a property of the nuclide. A small sample is noisier, not faster." },
+          { text: "The smooth curve only exists for a large sample.", why: "The prediction is drawn either way. The data is what gets noisy when N is small." }
+        ]
+      },
+      {
+        id: "sim-decay-ln", node: "p-e-3", difficulty: 2, minutes: 1, skill: "interpretation", syllabus: "E.3",
+        format: "mcq",
+        prompt: "Switch the plot to ln N, the extreme that straightens the curve. What is the gradient of that line?",
+        hints: ["N = N₀ e^(−λt), so ln N = ln N₀ − λt."],
+        solution: ["ln N against t is a straight line.", "The gradient is −λ, the decay constant with a minus sign."],
+        choices: [
+          { text: "−λ, a straight line sloping down.", correct: true },
+          { text: "−T½, the half-life.", why: "The half-life is a time. The gradient of ln N is the decay constant, and λ = ln 2 / T½." },
+          { text: "Zero, because half-life is constant.", why: "A constant half-life means a constant gradient, not a zero one. N is still falling." },
+          { text: "+λ, sloping up as the nuclei decay.", why: "N falls, so ln N falls. The gradient is negative." }
+        ]
+      }
+    ]
+  };
+
+  function readingBits(node) {
+    if (!Slime.resources) return null;
+    var list = Slime.resources.list(node, 6);
+    if (!list) return null;
+    return [
+      h("p", "Free explanations and simulations for this topic. They are not past papers, and they are not required to finish the lesson."),
+      list
+    ];
+  }
+
   /* ------------------------------------------------------- the page */
   views.topic = function (view, id) {
     var node = D.node(id);
@@ -154,7 +365,9 @@
         qs.forEach(function (q) { host.appendChild(Slime.quiz.render(q, { onAttempt: paintStage })); });
         view.appendChild(h("section.panel", h("h2", "Practice"), host));
       }
-      view.appendChild(h("section.panel.conn-panel", Slime.map.panel(node, function (o) { location.hash = "#/topic/" + o; })));
+      var earlyReading = readingBits(node);
+      if (earlyReading) view.appendChild(h("section.panel", h("h2", "Further reading"), earlyReading));
+      view.appendChild(h("section.panel.conn-panel", Slime.map.panel(node, function (o) { location.hash = "#/topic/" + o; }, { reading: false })));
       return {};
     }
 
@@ -184,8 +397,23 @@
       var controls = h("div.demo-controls");
       var readout = h("p.readout", { "aria-live": "off" });
       demoWrap = h("div.demo", canvas, controls, readout);
+      var checkHost = h("div.sim-check");
+      var checkBtn = h("button.btn", { type: "button" }, "Check what you just did");
+      checkBtn.addEventListener("click", function () {
+        var qs = SIM_CHECKS[lesson.demo.id] || [];
+        checkBtn.hidden = true;
+        if (!qs.length) {
+          checkHost.appendChild(h("p", "No check for this simulation yet. The practice below covers the same topic."));
+          return;
+        }
+        checkHost.appendChild(h("p", "These ask what a slider does, and what the extreme setting does. They stay with this simulation: they do not change your progress."));
+        qs.forEach(function (q) {
+          checkHost.appendChild(Slime.quiz.render(q, { showMeta: false, ephemeral: true }));
+        });
+      });
       parts.push(section("demo", "Interactive demonstration",
         h("p", { html: lesson.demo.intro }), demoWrap,
+        h("div.sim-check-row", checkBtn, checkHost),
         lesson.demo.notice ? h("div.notice", h("h3", "Things to notice"),
           h("ul", lesson.demo.notice.map(function (n) { return h("li", { html: n }); }))) : null));
     }
@@ -209,6 +437,9 @@
 
     parts.push(section("summary", "Key takeaways",
       h("ul.takeaways", lesson.takeaways.map(function (t) { return h("li", { html: t }); }))));
+
+    var laterReading = readingBits(node);
+    if (laterReading) parts.push(section("reading", "Further reading", laterReading));
 
     var nav = h("nav.lesson-nav", { "aria-label": "Lesson sections" });
     sections.forEach(function (s, i) {
@@ -280,7 +511,7 @@
       h("p.small", "Spotted an error, or something that could be explained better? ",
         h("a", { href: U.reportLink(lesson.title), target: "_blank", rel: "noopener" }, "Report it on GitHub ↗"))));
 
-    view.appendChild(h("section.panel.conn-panel", Slime.map.panel(node, function (o) { location.hash = "#/topic/" + o; })));
+    view.appendChild(h("section.panel.conn-panel", Slime.map.panel(node, function (o) { location.hash = "#/topic/" + o; }, { reading: false })));
 
     if (demoWrap) {
       active = window.mountDemo(lesson.demo.id, demoWrap.querySelector("canvas"),

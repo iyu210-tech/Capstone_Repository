@@ -9,7 +9,7 @@
  * Only same-origin GETs are touched. Supabase and the sign-in library are
  * cross-origin and pass straight through: offline, sign-in is simply off.
  */
-var CACHE = "ib-hl-v4";
+var CACHE = "ib-hl-v5";
 
 // The shell a first offline visit needs; topic pages come from the sitemap
 // below, and anything else is added as it is visited.
@@ -30,6 +30,9 @@ var CORE = [
   "share.js",
   "progress.js",
   "account.js",
+  "friends.js",
+  "resources.js",
+  "prompt.js",
   "auth-config.js",
   "auth.js",
   "404.html",

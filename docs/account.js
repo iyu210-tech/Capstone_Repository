@@ -101,6 +101,7 @@
         push();
       }
       ready = true;
+      pushShare();
     }, function (err) {
       console.warn("account:", err && err.message);
       ready = true;
@@ -132,10 +133,21 @@
     }
   });
 
+  function pushShare() {
+    if (!sb || !user || Slime.store.ledger() !== "account") return;
+    sb.from("progress_public").upsert({
+      user_id: user.id,
+      share: Slime.store.progressShare(),
+      updated_at: new Date().toISOString()
+    }, { onConflict: "user_id" }).then(warn, function (err) {
+      console.warn("account:", err && err.message);
+    });
+  }
+
   window.addEventListener("slime:progress", function () {
     if (!ready || !user || Slime.store.ledger() !== "account") return;
     clearTimeout(timer);
-    timer = setTimeout(push, 700);
+    timer = setTimeout(function () { push(); pushShare(); }, 700);
   });
 
   function need() {
@@ -145,8 +157,8 @@
 
   function friendly(error) {
     var m = (error && error.message) || "Something went wrong.";
-    if (/learner_state|profiles|schema cache|does not exist|delete_own_account/i.test(m)) {
-      return "That part of the database is not there yet. Run supabase/migrations/20261201000000_profile.sql in the Supabase SQL editor, then try again.";
+    if (/learner_state|profiles|friendships|progress_public|search_profiles|schema cache|does not exist|delete_own_account/i.test(m)) {
+      return "That part of the database is not there yet. Run the SQL files in supabase/migrations/ in the Supabase SQL editor, then try again.";
     }
     return m;
   }
@@ -236,6 +248,86 @@
       var guest = Slime.store.readLedger(Slime.store.guestKey());
       Slime.store.replace(guest, Date.now());
       return push().then(function () { refresh(); });
+    },
+    searchPeople: function (q) {
+      return need().then(function () {
+        return sb.rpc("search_profiles", { q: String(q || "").slice(0, 80) });
+      }).then(function (res) {
+        if (res.error) throw new Error(friendly(res.error));
+        return res.data || [];
+      });
+    },
+    listFriends: function () {
+      return need().then(function () {
+        return sb.from("friendships").select("requester,addressee,status,created_at");
+      }).then(function (res) {
+        if (res.error) throw new Error(friendly(res.error));
+        var rows = res.data || [];
+        var ids = {};
+        rows.forEach(function (r) {
+          ids[r.requester === user.id ? r.addressee : r.requester] = true;
+        });
+        var list = Object.keys(ids);
+        if (!list.length) return { rows: rows, profiles: {} };
+        return sb.from("profiles").select("user_id,display_name,sprite,subjects,note").in("user_id", list)
+          .then(function (p) {
+            if (p.error) throw new Error(friendly(p.error));
+            var profiles = {};
+            (p.data || []).forEach(function (row) { profiles[row.user_id] = row; });
+            return { rows: rows, profiles: profiles };
+          });
+      });
+    },
+    requestFriend: function (id) {
+      return need().then(function () {
+        if (!/^[0-9a-f-]{36}$/i.test(id)) throw new Error("That account id is not valid.");
+        if (id === user.id) throw new Error("That is your own account.");
+        return sb.from("friendships").insert({ requester: user.id, addressee: id, status: "pending" });
+      }).then(function (res) {
+        if (res.error) {
+          if (/duplicate|unique/i.test(res.error.message || "")) throw new Error("That request is already there.");
+          throw new Error(friendly(res.error));
+        }
+      });
+    },
+    acceptFriend: function (id) {
+      return need().then(function () {
+        return sb.from("friendships").update({ status: "accepted" })
+          .eq("requester", id).eq("addressee", user.id);
+      }).then(function (res) {
+        if (res.error) throw new Error(friendly(res.error));
+      });
+    },
+    endFriend: function (id) {
+      return need().then(function () {
+        if (!/^[0-9a-f-]{36}$/i.test(id)) throw new Error("That account id is not valid.");
+        return sb.from("friendships").delete().or(
+          "and(requester.eq." + id + ",addressee.eq." + user.id + "),and(requester.eq." + user.id + ",addressee.eq." + id + ")"
+        );
+      }).then(function (res) {
+        if (res.error) throw new Error(friendly(res.error));
+      });
+    },
+    openFriend: function (id) {
+      return need().then(function () {
+        if (!/^[0-9a-f-]{36}$/i.test(id)) throw new Error("That account id is not valid.");
+        return Promise.all([
+          sb.from("profiles").select("user_id,display_name,note,exam_session,subjects,sprite").eq("user_id", id).maybeSingle(),
+          sb.from("progress_public").select("share").eq("user_id", id).maybeSingle(),
+          sb.from("friendships").select("status,requester,addressee").or(
+            "and(requester.eq." + id + ",addressee.eq." + user.id + "),and(requester.eq." + user.id + ",addressee.eq." + id + ")"
+          )
+        ]);
+      }).then(function (res) {
+        res.forEach(function (r) { if (r.error) throw new Error(friendly(r.error)); });
+        var link = (res[2].data || [])[0] || null;
+        return {
+          profile: res[0].data,
+          share: res[1].data ? res[1].data.share : null,
+          status: link ? link.status : null,
+          incoming: link ? link.addressee === user.id : false
+        };
+      });
     },
     deleteAccount: function () {
       var id = user && user.id;

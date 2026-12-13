@@ -39,7 +39,9 @@
       daily: {},      // YYYY-MM-DD -> { n, correct }
       ratings: {},    // lesson id -> clarity 1..5
       settings: {},
-      lastCompleted: null
+      lastCompleted: null,
+      repair: {},     // day -> question ids for that day's mistake set
+      assessments: [] // { id, title, at, nodes, excerpt } from a pasted formative
     };
   }
 
@@ -328,6 +330,149 @@
     }).filter(Boolean).sort(function (a, b) { return b.score - a.score; }).slice(0, limit || 3);
   }
 
+  /* --------------------------------------------------------- mistake repair */
+  // A different question on the same topic, biased toward the same skill.
+  // Used to pad a short mistake list so the daily five is not only retries.
+  function similarQuestion(q) {
+    if (!q) return null;
+    var pool = D.questionsFor(q.node).filter(function (x) { return x.id !== q.id; });
+    pool.sort(function (a, b) {
+      function rank(x) {
+        var open = state.mistakes[x.id] && !state.mistakes[x.id].resolved ? 1 : 0;
+        return (x.skill === q.skill ? 0 : 2) + open + Math.abs(x.difficulty - q.difficulty);
+      }
+      return rank(a) - rank(b);
+    });
+    return pool[0] || null;
+  }
+
+  // Up to eight questions: the open mistakes that hurt most, spread across
+  // topics, then a similar question so the set can adapt mid-session.
+  function buildRepairPool() {
+    var open = Object.keys(state.mistakes).map(function (k) { return state.mistakes[k]; })
+      .filter(function (m) { return D.question(m.q) && !m.resolved; });
+    open.sort(function (a, b) {
+      function weight(m) {
+        var card = state.cards[m.q];
+        return m.count * 3 + (m.category ? 0 : 1) + (card && card.due <= Date.now() ? 2 : 0);
+      }
+      return weight(b) - weight(a) || b.t - a.t;
+    });
+    var picked = [], seen = {}, usedNode = {};
+    function take(q) {
+      if (!q || seen[q.id] || picked.length >= 8) return;
+      seen[q.id] = true;
+      picked.push(q);
+    }
+    open.forEach(function (m) {
+      if (usedNode[m.node]) return;
+      usedNode[m.node] = true;
+      take(D.question(m.q));
+    });
+    open.forEach(function (m) { take(D.question(m.q)); });
+    open.forEach(function (m) { take(similarQuestion(D.question(m.q))); });
+    return picked;
+  }
+
+  // Stable for the calendar day. Resolved questions drop out; the rest stay,
+  // so finishing one does not shuffle the other four.
+  function repairPack() {
+    var key = dayKey(Date.now());
+    if (!state.repair || typeof state.repair !== "object" || Array.isArray(state.repair)) state.repair = {};
+    if (!state.repair[key]) {
+      var built = buildRepairPool();
+      state.repair[key] = built.map(function (q) { return q.id; });
+      if (built.length) save();
+      return built;
+    }
+    return state.repair[key].map(function (id) { return D.question(id); }).filter(function (q) {
+      if (!q) return false;
+      var m = state.mistakes[q.id];
+      return !m || !m.resolved;
+    });
+  }
+
+  /* ---------------------------------------------------- school assessments */
+  // Match a pasted formative to topics by syllabus code, then by title words.
+  function topicHits(text) {
+    var hay = String(text || "").toLowerCase();
+    if (hay.trim().length < 8) return [];
+    var scored = [];
+    D.nodes.forEach(function (n) {
+      var s = 0;
+      var syl = String(n.syllabus || "").toLowerCase();
+      if (syl && syl.length >= 2 && hay.indexOf(syl) !== -1) s += 6;
+      String(n.title || "").toLowerCase().split(/[^a-z0-9]+/).forEach(function (w) {
+        if (w.length > 4 && hay.indexOf(w) !== -1) s += 2;
+      });
+      (n.tags || []).forEach(function (t) {
+        var w = String(t).toLowerCase();
+        if (w.length > 3 && hay.indexOf(w) !== -1) s += 2;
+      });
+      if (s) scored.push({ id: n.id, score: s });
+    });
+    scored.sort(function (a, b) { return b.score - a.score || a.id.localeCompare(b.id); });
+    return scored.slice(0, 6);
+  }
+
+  function questionsForHits(hits) {
+    var qs = [], seen = {};
+    hits.forEach(function (hit) {
+      var list = D.questionsFor(hit.id).slice().sort(function (a, b) {
+        var ma = state.mistakes[a.id] && !state.mistakes[a.id].resolved ? 0 : 1;
+        var mb = state.mistakes[b.id] && !state.mistakes[b.id].resolved ? 0 : 1;
+        if (ma !== mb) return ma - mb;
+        return a.difficulty - b.difficulty;
+      });
+      list.slice(0, 3).forEach(function (q) {
+        if (!seen[q.id]) { seen[q.id] = true; qs.push(q); }
+      });
+    });
+    return qs.slice(0, 8);
+  }
+
+  function saveAssessment(text, title) {
+    var hits = topicHits(text);
+    var questions = questionsForHits(hits);
+    if (!hits.length) return { assessment: null, questions: [] };
+    var rec = {
+      id: "a" + Date.now(),
+      title: String(title || "School assessment").trim().slice(0, 80) || "School assessment",
+      at: Date.now(),
+      nodes: hits.map(function (h) { return h.id; }),
+      excerpt: String(text).replace(/\s+/g, " ").trim().slice(0, 240)
+    };
+    if (!Array.isArray(state.assessments)) state.assessments = [];
+    state.assessments.unshift(rec);
+    state.assessments = state.assessments.slice(0, 12);
+    save();
+    return { assessment: rec, questions: questions };
+  }
+
+  function assessmentQuestions(rec) {
+    if (!rec || !rec.nodes) return [];
+    return questionsForHits(rec.nodes.map(function (id) { return { id: id, score: 1 }; }));
+  }
+
+  // What a friend is allowed to compare: four scores, no answers.
+  function progressShare() {
+    function score(subject) {
+      var nodes = D.nodes.filter(function (n) { return n.subject === subject; });
+      if (!nodes.length) return 0;
+      var sum = 0;
+      nodes.forEach(function (n) { sum += stage(n.id).index; });
+      return Math.round(1000 * sum / (nodes.length * 4)) / 1000;
+    }
+    var st = streak();
+    return {
+      math: score("math"),
+      physics: score("physics"),
+      chemistry: score("chemistry"),
+      grit: Math.round(1000 * Math.min(1, st.current / 14)) / 1000,
+      streak: st.current
+    };
+  }
+
   /* ---------------------------------------------------------------- public */
   Slime.store = {
     STAGES: STAGES,
@@ -373,6 +518,10 @@
         .filter(function (m) { return D.question(m.q); })
         .sort(function (a, b) { return b.t - a.t; });
     },
+    repairPack: repairPack,
+    saveAssessment: saveAssessment,
+    assessmentQuestions: assessmentQuestions,
+    progressShare: progressShare,
     setMistake: function (qid, patch) {
       var m = state.mistakes[qid];
       if (!m) return;

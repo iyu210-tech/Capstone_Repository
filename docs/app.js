@@ -67,6 +67,9 @@
     else if (name === "mistakes") current = V.mistakes(view);
     else if (name === "search") current = V.search(view, r.params);
     else if (name === "progress") current = V.progress(view);
+    else if (name === "friends") current = V.friends(view);
+    else if (name === "friend" && p[1]) current = V.friend(view, p[1]);
+    else if (name === "prompt") current = V.prompt(view);
     else if (name === "profile") current = V.profile(view);
     else current = V.missing(view, location.hash);
 
