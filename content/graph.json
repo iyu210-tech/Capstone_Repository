@@ -2697,7 +2697,7 @@
       "from": "m-5-1",
       "to": "m-5-12",
       "type": "similarity",
-      "note": "Both develop differentiation from first principles."
+      "note": "Both define the derivative from first principles."
     },
     {
       "from": "m-5-13",
@@ -2706,16 +2706,460 @@
       "note": "Series expansions resolve 0/0 limits."
     },
     {
+      "from": "m-1-3",
+      "to": "m-1-8",
+      "type": "similarity",
+      "note": "An infinite geometric sum extends the sequence."
+    },
+    {
+      "from": "m-1-5",
+      "to": "m-2-9",
+      "type": "application",
+      "note": "Exponential models are solved with logarithms."
+    },
+    {
+      "from": "m-1-6",
+      "to": "m-2-7",
+      "type": "application",
+      "note": "Solving a quadratic is algebraic rearrangement."
+    },
+    {
+      "from": "m-1-9",
+      "to": "m-4-8",
+      "type": "application",
+      "note": "Binomial probability uses these coefficients."
+    },
+    {
+      "from": "m-1-11",
+      "to": "m-5-16",
+      "type": "application",
+      "note": "Partial fractions split rational integrals."
+    },
+    {
+      "from": "m-1-13",
+      "to": "m-3-4",
+      "type": "application",
+      "note": "The argument of a complex number is a radian angle."
+    },
+    {
+      "from": "m-2-1",
+      "to": "m-5-4",
+      "type": "application",
+      "note": "A tangent is a line with a known gradient."
+    },
+    {
+      "from": "m-2-4",
+      "to": "m-5-1",
+      "type": "application",
+      "note": "The derivative is the gradient on a graph."
+    },
+    {
+      "from": "m-2-11",
+      "to": "m-3-7",
+      "type": "application",
+      "note": "Shifts and stretches build sine and cosine models."
+    },
+    {
+      "from": "m-3-7",
+      "to": "m-5-15",
+      "type": "application",
+      "note": "Sine and cosine are differentiated from these graphs."
+    },
+    {
+      "from": "m-3-7",
+      "to": "m-5-19",
+      "type": "application",
+      "note": "The sine and cosine series match these graphs."
+    },
+    {
+      "from": "m-3-13",
+      "to": "m-3-16",
+      "type": "similarity",
+      "note": "Scalar product for angle, vector product for area."
+    },
+    {
+      "from": "m-3-14",
+      "to": "m-5-9",
+      "type": "application",
+      "note": "One-dimensional motion is the scalar case."
+    },
+    {
+      "from": "m-4-4",
+      "to": "m-4-10",
+      "type": "application",
+      "note": "Swap the regression to predict x from y."
+    },
+    {
+      "from": "m-4-9",
+      "to": "m-4-12",
+      "type": "application",
+      "note": "Standardising turns a normal model into z."
+    },
+    {
+      "from": "m-5-9",
+      "to": "m-5-18",
+      "type": "application",
+      "note": "Constant acceleration is a simple differential equation."
+    },
+    {
+      "from": "m-5-11",
+      "to": "m-5-17",
+      "type": "application",
+      "note": "Volume is a definite integral of cross-sectional area."
+    },
+    {
+      "from": "m-5-18",
+      "to": "m-2-9",
+      "type": "application",
+      "note": "The solution of dy/dx = ky is exponential."
+    },
+    {
       "from": "p-a-1",
       "to": "p-c-1",
       "type": "application",
-      "note": "SHM uses kinematics of oscillating displacement."
+      "note": "SHM is oscillating displacement."
+    },
+    {
+      "from": "p-a-1",
+      "to": "p-a-3",
+      "type": "application",
+      "note": "Work and energy can replace a kinematics calculation."
+    },
+    {
+      "from": "p-a-2",
+      "to": "p-a-4",
+      "type": "application",
+      "note": "Torque extends force to rotation."
+    },
+    {
+      "from": "p-a-2",
+      "to": "p-d-1",
+      "type": "application",
+      "note": "Weight is the gravitational force."
+    },
+    {
+      "from": "p-a-3",
+      "to": "p-b-1",
+      "type": "application",
+      "note": "Mechanical energy dissipates as heat."
+    },
+    {
+      "from": "p-a-3",
+      "to": "p-b-4",
+      "type": "application",
+      "note": "The first law is an energy account."
+    },
+    {
+      "from": "p-b-1",
+      "to": "p-b-3",
+      "type": "application",
+      "note": "Heating a gas changes pressure and volume."
+    },
+    {
+      "from": "p-b-5",
+      "to": "p-d-2",
+      "type": "application",
+      "note": "Current is charge moving in an electric field."
+    },
+    {
+      "from": "p-b-5",
+      "to": "p-d-4",
+      "type": "application",
+      "note": "Induced emf drives a current."
+    },
+    {
+      "from": "p-c-1",
+      "to": "p-c-4",
+      "type": "application",
+      "note": "Points on a standing wave move with SHM."
+    },
+    {
+      "from": "p-c-2",
+      "to": "p-c-5",
+      "type": "application",
+      "note": "Doppler shift changes the wavelength."
+    },
+    {
+      "from": "p-c-2",
+      "to": "p-e-2",
+      "type": "application",
+      "note": "A photon is a wave with energy hf."
+    },
+    {
+      "from": "p-e-1",
+      "to": "p-e-3",
+      "type": "application",
+      "note": "Decay changes the nucleus."
+    },
+    {
+      "from": "c-s1-1",
+      "to": "c-s1-5",
+      "type": "application",
+      "note": "Gas pressure is particles hitting the walls."
+    },
+    {
+      "from": "c-s1-3",
+      "to": "c-s2-1",
+      "type": "application",
+      "note": "Ions are atoms that lost or gained electrons."
+    },
+    {
+      "from": "c-s1-3",
+      "to": "c-s2-2",
+      "type": "application",
+      "note": "A covalent bond is a shared pair."
     },
     {
       "from": "c-s1-3",
       "to": "c-s3-1",
       "type": "application",
       "note": "Periodic trends follow from electron configurations."
+    },
+    {
+      "from": "c-s1-4",
+      "to": "c-r2-1",
+      "type": "application",
+      "note": "Stoichiometry counts with the mole."
+    },
+    {
+      "from": "c-s2-2",
+      "to": "c-s3-2",
+      "type": "application",
+      "note": "Functional groups are covalent patterns."
+    },
+    {
+      "from": "c-r1-1",
+      "to": "c-r2-2",
+      "type": "application",
+      "note": "Only collisions above an energy react."
+    },
+    {
+      "from": "c-r1-4",
+      "to": "c-r2-3",
+      "type": "application",
+      "note": "Equilibrium is where entropy stops increasing."
+    },
+    {
+      "from": "c-r2-1",
+      "to": "c-r3-1",
+      "type": "application",
+      "note": "A titration is acid-base stoichiometry."
+    },
+    {
+      "from": "c-r3-2",
+      "to": "c-s2-3",
+      "type": "application",
+      "note": "Metals react through delocalised electrons."
+    },
+    {
+      "from": "c-r3-3",
+      "to": "c-s2-2",
+      "type": "application",
+      "note": "Organic reactions break and form covalent bonds."
+    },
+    {
+      "from": "m-1-1",
+      "to": "p-a-1",
+      "type": "application",
+      "note": "Mechanics data is written in scientific notation."
+    },
+    {
+      "from": "m-5-4",
+      "to": "p-a-1",
+      "type": "application",
+      "note": "Instantaneous velocity is a tangent on an s-t graph."
+    },
+    {
+      "from": "m-5-9",
+      "to": "p-a-1",
+      "type": "application",
+      "note": "Velocity and acceleration are derivatives of displacement."
+    },
+    {
+      "from": "m-5-11",
+      "to": "p-a-3",
+      "type": "application",
+      "note": "Work is the area under a force-displacement graph."
+    },
+    {
+      "from": "m-3-12",
+      "to": "p-a-2",
+      "type": "application",
+      "note": "Force and momentum add as vectors."
+    },
+    {
+      "from": "m-3-13",
+      "to": "p-a-3",
+      "type": "application",
+      "note": "Work is the scalar product of force and displacement."
+    },
+    {
+      "from": "m-3-14",
+      "to": "p-a-1",
+      "type": "application",
+      "note": "Straight-line motion is a line parameterised by time."
+    },
+    {
+      "from": "m-3-4",
+      "to": "p-c-1",
+      "type": "application",
+      "note": "SHM angles are in radians."
+    },
+    {
+      "from": "m-3-7",
+      "to": "p-c-1",
+      "type": "application",
+      "note": "SHM displacement is a sine or cosine of time."
+    },
+    {
+      "from": "m-3-16",
+      "to": "p-d-3",
+      "type": "application",
+      "note": "The magnetic force is a vector product."
+    },
+    {
+      "from": "m-2-9",
+      "to": "p-e-3",
+      "type": "application",
+      "note": "Activity falls exponentially."
+    },
+    {
+      "from": "m-5-18",
+      "to": "p-e-3",
+      "type": "application",
+      "note": "Decay is dN/dt proportional to -N."
+    },
+    {
+      "from": "m-5-18",
+      "to": "p-b-1",
+      "type": "application",
+      "note": "Newton's law of cooling is a differential equation."
+    },
+    {
+      "from": "m-4-5",
+      "to": "p-e-2",
+      "type": "application",
+      "note": "A quantum measurement is a probability."
+    },
+    {
+      "from": "m-1-1",
+      "to": "c-s1-4",
+      "type": "application",
+      "note": "The mole and Avogadro's number use powers of ten."
+    },
+    {
+      "from": "m-1-5",
+      "to": "c-r3-1",
+      "type": "application",
+      "note": "pH is a base-10 logarithm."
+    },
+    {
+      "from": "m-1-6",
+      "to": "c-r2-1",
+      "type": "application",
+      "note": "Stoichiometry is proportion and rearrangement."
+    },
+    {
+      "from": "m-2-7",
+      "to": "c-r2-3",
+      "type": "application",
+      "note": "Equilibrium constants often give a quadratic."
+    },
+    {
+      "from": "m-2-9",
+      "to": "c-r2-2",
+      "type": "application",
+      "note": "First-order concentration falls exponentially."
+    },
+    {
+      "from": "m-4-9",
+      "to": "c-r2-2",
+      "type": "similarity",
+      "note": "Maxwell-Boltzmann speeds are a distribution."
+    },
+    {
+      "from": "m-5-18",
+      "to": "c-r2-2",
+      "type": "application",
+      "note": "A rate law is a differential equation."
+    },
+    {
+      "from": "p-e-1",
+      "to": "c-s1-2",
+      "type": "similarity",
+      "note": "The same nuclear model."
+    },
+    {
+      "from": "p-e-2",
+      "to": "c-s1-3",
+      "type": "application",
+      "note": "Configurations fill quantum levels."
+    },
+    {
+      "from": "p-e-3",
+      "to": "c-s1-2",
+      "type": "application",
+      "note": "Isotopes and stability belong with the nucleus."
+    },
+    {
+      "from": "p-b-3",
+      "to": "c-s1-5",
+      "type": "similarity",
+      "note": "Both use pV = nRT."
+    },
+    {
+      "from": "p-b-1",
+      "to": "c-r1-1",
+      "type": "application",
+      "note": "Enthalpy is a thermal energy transfer."
+    },
+    {
+      "from": "p-b-4",
+      "to": "c-r1-4",
+      "type": "similarity",
+      "note": "Entropy and the second law."
+    },
+    {
+      "from": "p-b-2",
+      "to": "c-r1-3",
+      "type": "application",
+      "note": "Burning fuels feeds the greenhouse effect."
+    },
+    {
+      "from": "p-b-5",
+      "to": "c-r3-2",
+      "type": "application",
+      "note": "A cell is redox wired into a circuit."
+    },
+    {
+      "from": "p-d-2",
+      "to": "c-s2-1",
+      "type": "application",
+      "note": "Ionic bonds are electric attraction."
+    },
+    {
+      "from": "p-c-2",
+      "to": "c-s3-2",
+      "type": "application",
+      "note": "IR spectroscopy is absorption of infrared waves."
+    },
+    {
+      "from": "c-s1-1",
+      "to": "p-b-3",
+      "type": "application",
+      "note": "Pressure is particle collisions with the walls."
+    },
+    {
+      "from": "c-s2-3",
+      "to": "p-b-5",
+      "type": "application",
+      "note": "Metals conduct because electrons move freely."
+    },
+    {
+      "from": "c-r2-2",
+      "to": "p-b-1",
+      "type": "application",
+      "note": "A higher temperature means more successful collisions."
     }
   ]
 }

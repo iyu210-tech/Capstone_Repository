@@ -20,7 +20,7 @@ TMP = Path("/tmp/qbank")
 
 PDFS = {
     "math": Path("/Users/ian/Desktop/Homework/Capstone/IB_Math_AA_HL_Catalogue_and_2230_Questions.pdf"),
-    "physics": Path("/Users/ian/Desktop/Homework/Capstone/IB_Physics_HL_Catalogue_and_480_Questions.pdf"),
+    "physics": Path("/Users/ian/Desktop/Homework/Capstone/IB_Physics_HL_Catalogue_and_630_Questions.pdf"),
     "chemistry": Path("/Users/ian/Desktop/Homework/Capstone/IB_Chemistry_HL_Catalogue_and_440_Questions.pdf"),
 }
 
@@ -372,6 +372,89 @@ def enrich_summaries(topics: list[dict], text: str):
         t["tags"] = [w.lower() for w in words[:6]]
 
 
+# (from, to, type, note?). Not the next item in the same syllabus list.
+EXTRA_EDGES = [
+    ("m-5-1", "m-5-12", "similarity", "Both define the derivative from first principles."),
+    ("m-5-13", "m-5-19", "application", "Series expansions resolve 0/0 limits."),
+    ("m-1-3", "m-1-8", "similarity", "An infinite geometric sum extends the sequence."),
+    ("m-1-5", "m-2-9", "application", "Exponential models are solved with logarithms."),
+    ("m-1-6", "m-2-7", "application", "Solving a quadratic is algebraic rearrangement."),
+    ("m-1-9", "m-4-8", "application", "Binomial probability uses these coefficients."),
+    ("m-1-11", "m-5-16", "application", "Partial fractions split rational integrals."),
+    ("m-1-13", "m-3-4", "application", "The argument of a complex number is a radian angle."),
+    ("m-2-1", "m-5-4", "application", "A tangent is a line with a known gradient."),
+    ("m-2-4", "m-5-1", "application", "The derivative is the gradient on a graph."),
+    ("m-2-11", "m-3-7", "application", "Shifts and stretches build sine and cosine models."),
+    ("m-3-7", "m-5-15", "application", "Sine and cosine are differentiated from these graphs."),
+    ("m-3-7", "m-5-19", "application", "The sine and cosine series match these graphs."),
+    ("m-3-13", "m-3-16", "similarity", "Scalar product for angle, vector product for area."),
+    ("m-3-14", "m-5-9", "application", "One-dimensional motion is the scalar case."),
+    ("m-4-4", "m-4-10", "application", "Swap the regression to predict x from y."),
+    ("m-4-9", "m-4-12", "application", "Standardising turns a normal model into z."),
+    ("m-5-9", "m-5-18", "application", "Constant acceleration is a simple differential equation."),
+    ("m-5-11", "m-5-17", "application", "Volume is a definite integral of cross-sectional area."),
+    ("m-5-18", "m-2-9", "application", "The solution of dy/dx = ky is exponential."),
+    ("p-a-1", "p-c-1", "application", "SHM is oscillating displacement."),
+    ("p-a-1", "p-a-3", "application", "Work and energy can replace a kinematics calculation."),
+    ("p-a-2", "p-a-4", "application", "Torque extends force to rotation."),
+    ("p-a-2", "p-d-1", "application", "Weight is the gravitational force."),
+    ("p-a-3", "p-b-1", "application", "Mechanical energy dissipates as heat."),
+    ("p-a-3", "p-b-4", "application", "The first law is an energy account."),
+    ("p-b-1", "p-b-3", "application", "Heating a gas changes pressure and volume."),
+    ("p-b-5", "p-d-2", "application", "Current is charge moving in an electric field."),
+    ("p-b-5", "p-d-4", "application", "Induced emf drives a current."),
+    ("p-c-1", "p-c-4", "application", "Points on a standing wave move with SHM."),
+    ("p-c-2", "p-c-5", "application", "Doppler shift changes the wavelength."),
+    ("p-c-2", "p-e-2", "application", "A photon is a wave with energy hf."),
+    ("p-e-1", "p-e-3", "application", "Decay changes the nucleus."),
+    ("c-s1-1", "c-s1-5", "application", "Gas pressure is particles hitting the walls."),
+    ("c-s1-3", "c-s2-1", "application", "Ions are atoms that lost or gained electrons."),
+    ("c-s1-3", "c-s2-2", "application", "A covalent bond is a shared pair."),
+    ("c-s1-3", "c-s3-1", "application", "Periodic trends follow from electron configurations."),
+    ("c-s1-4", "c-r2-1", "application", "Stoichiometry counts with the mole."),
+    ("c-s2-2", "c-s3-2", "application", "Functional groups are covalent patterns."),
+    ("c-r1-1", "c-r2-2", "application", "Only collisions above an energy react."),
+    ("c-r1-4", "c-r2-3", "application", "Equilibrium is where entropy stops increasing."),
+    ("c-r2-1", "c-r3-1", "application", "A titration is acid-base stoichiometry."),
+    ("c-r3-2", "c-s2-3", "application", "Metals react through delocalised electrons."),
+    ("c-r3-3", "c-s2-2", "application", "Organic reactions break and form covalent bonds."),
+    ("m-1-1", "p-a-1", "application", "Mechanics data is written in scientific notation."),
+    ("m-5-4", "p-a-1", "application", "Instantaneous velocity is a tangent on an s-t graph."),
+    ("m-5-9", "p-a-1", "application", "Velocity and acceleration are derivatives of displacement."),
+    ("m-5-11", "p-a-3", "application", "Work is the area under a force-displacement graph."),
+    ("m-3-12", "p-a-2", "application", "Force and momentum add as vectors."),
+    ("m-3-13", "p-a-3", "application", "Work is the scalar product of force and displacement."),
+    ("m-3-14", "p-a-1", "application", "Straight-line motion is a line parameterised by time."),
+    ("m-3-4", "p-c-1", "application", "SHM angles are in radians."),
+    ("m-3-7", "p-c-1", "application", "SHM displacement is a sine or cosine of time."),
+    ("m-3-16", "p-d-3", "application", "The magnetic force is a vector product."),
+    ("m-2-9", "p-e-3", "application", "Activity falls exponentially."),
+    ("m-5-18", "p-e-3", "application", "Decay is dN/dt proportional to -N."),
+    ("m-5-18", "p-b-1", "application", "Newton's law of cooling is a differential equation."),
+    ("m-4-5", "p-e-2", "application", "A quantum measurement is a probability."),
+    ("m-1-1", "c-s1-4", "application", "The mole and Avogadro's number use powers of ten."),
+    ("m-1-5", "c-r3-1", "application", "pH is a base-10 logarithm."),
+    ("m-1-6", "c-r2-1", "application", "Stoichiometry is proportion and rearrangement."),
+    ("m-2-7", "c-r2-3", "application", "Equilibrium constants often give a quadratic."),
+    ("m-2-9", "c-r2-2", "application", "First-order concentration falls exponentially."),
+    ("m-4-9", "c-r2-2", "similarity", "Maxwell-Boltzmann speeds are a distribution."),
+    ("m-5-18", "c-r2-2", "application", "A rate law is a differential equation."),
+    ("p-e-1", "c-s1-2", "similarity", "The same nuclear model."),
+    ("p-e-2", "c-s1-3", "application", "Configurations fill quantum levels."),
+    ("p-e-3", "c-s1-2", "application", "Isotopes and stability belong with the nucleus."),
+    ("p-b-3", "c-s1-5", "similarity", "Both use pV = nRT."),
+    ("p-b-1", "c-r1-1", "application", "Enthalpy is a thermal energy transfer."),
+    ("p-b-4", "c-r1-4", "similarity", "Entropy and the second law."),
+    ("p-b-2", "c-r1-3", "application", "Burning fuels feeds the greenhouse effect."),
+    ("p-b-5", "c-r3-2", "application", "A cell is redox wired into a circuit."),
+    ("p-d-2", "c-s2-1", "application", "Ionic bonds are electric attraction."),
+    ("p-c-2", "c-s3-2", "application", "IR spectroscopy is absorption of infrared waves."),
+    ("c-s1-1", "p-b-3", "application", "Pressure is particle collisions with the walls."),
+    ("c-s2-3", "p-b-5", "application", "Metals conduct because electrons move freely."),
+    ("c-r2-2", "p-b-1", "application", "A higher temperature means more successful collisions."),
+]
+
+
 def build_graph(topics: list[dict]) -> dict:
     subjects = [
         {
@@ -446,15 +529,9 @@ def build_graph(topics: list[dict]) -> dict:
         for a, b in zip(group, group[1:]):
             edges.append({"from": a["id"], "to": b["id"], "type": "prerequisite"})
 
-    # A few useful cross-links (same-subject similarity / application).
-    extra = [
-        ("m-5-1", "m-5-12", "similarity", "Both develop differentiation from first principles."),
-        ("m-5-13", "m-5-19", "application", "Series expansions resolve 0/0 limits."),
-        ("p-a-1", "p-c-1", "application", "SHM uses kinematics of oscillating displacement."),
-        ("p-e-3", "p-e-4", "prerequisite"),
-        ("c-s1-3", "c-s3-1", "application", "Periodic trends follow from electron configurations."),
-        ("c-r2-2", "c-r2-3", "prerequisite"),
-    ]
+    # Links that are not just "next syllabus item": within a subject, and across STEM.
+    # Cross-subject edges need a note (build_site.py).
+    extra = EXTRA_EDGES
     ids = {n["id"] for n in nodes}
     for row in extra:
         frm, to, typ = row[0], row[1], row[2]
