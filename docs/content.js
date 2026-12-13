@@ -16347,7 +16347,7 @@ window.CONTENT = {
    "node": "m-1-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Evaluate 8.5 × 1011 − 8.2 × 1011 6 × 10−4 (2 × 10−7). Give scientific notation. MATHEMATICS AA HL Questions / 1.2 SL 1.2 SL | Arithmetic patterns 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 188",
+   "prompt": "Evaluate 8.5 × 1011 − 8.2 × 1011 6 × 10−4 (2 × 10−7). Give scientific notation. MATHEMATICS AA HL Questions / 1.2 SL 1.2 SL | Arithmetic patterns 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 242",
    "hints": [
     "The subtraction gives 0.3 × 1011."
    ],
@@ -16796,7 +16796,7 @@ window.CONTENT = {
    "node": "m-1-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "An arithmetic sequence has 𝑢3 = 20 and nonzero difference 𝑑. Its terms 𝑢2, 𝑢5, 𝑢14 form a geometric sequence of positive numbers. Find 𝑑. MATHEMATICS AA HL Questions / 1.3 SL 1.3 SL | Geometric patterns 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 190",
+   "prompt": "An arithmetic sequence has 𝑢3 = 20 and nonzero difference 𝑑. Its terms 𝑢2, 𝑢5, 𝑢14 form a geometric sequence of positive numbers. Find 𝑑. MATHEMATICS AA HL Questions / 1.3 SL 1.3 SL | Geometric patterns 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 244",
    "hints": [
     "The three terms are 20 − 𝑑, 20 + 2𝑑, 20 + 11𝑑."
    ],
@@ -17249,7 +17249,7 @@ window.CONTENT = {
    "node": "m-1-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A geometric sequence has positive ratio 𝑟 ≠ 1 . Its partial sums satisfy 𝑆3 = 28 and 𝑆6 = 63 2 . Find (𝑢1, 𝑟). MATHEMATICS AA HL Questions / 1.4 SL 1.4 SL | Growth of money and depreciation 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 193",
+   "prompt": "A geometric sequence has positive ratio 𝑟 ≠ 1 . Its partial sums satisfy 𝑆3 = 28 and 𝑆6 = 63 2 . Find (𝑢1, 𝑟). MATHEMATICS AA HL Questions / 1.4 SL 1.4 SL | Growth of money and depreciation 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 247",
    "hints": [
     "2 ) The next 3 terms are 𝑟3 times the first 3, so 𝑆6 = 𝑆 3(1 + 𝑟3)."
    ],
@@ -17697,7 +17697,7 @@ window.CONTENT = {
    "node": "m-1-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A loan of 9000 currency units charges 0.8% interest per month. It is repaid by 18 equal payments, one at the end of each month, with the first payment after one month. Find the payment to the nearest 0.01. MATHEMATICS AA HL Questions / 1.5 SL 1.5 SL | Integer powers and logarithm notation 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 196",
+   "prompt": "A loan of 9000 currency units charges 0.8% interest per month. It is repaid by 18 equal payments, one at the end of each month, with the first payment after one month. Find the payment to the nearest 0.01. MATHEMATICS AA HL Questions / 1.5 SL 1.5 SL | Integer powers and logarithm notation 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 250",
    "hints": [
     "If the payment is 𝑅, its discounted values sum to 𝑅 ∑ 18 𝑗=1(126 125 )−𝑗 = 9000."
    ],
@@ -18141,7 +18141,7 @@ window.CONTENT = {
    "node": "m-1-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Solve log 10(ln 𝑥) = 1 for real 𝑥. Give an exact expression. MATHEMATICS AA HL Questions / 1.6 SL 1.6 SL | Direct algebraic reasoning 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 198",
+   "prompt": "Solve log 10(ln 𝑥) = 1 for real 𝑥. Give an exact expression. MATHEMATICS AA HL Questions / 1.6 SL 1.6 SL | Direct algebraic reasoning 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 252",
    "hints": [
     "Undo the outer logarithm first: ln 𝑥 = 10."
    ],
@@ -18606,7 +18606,7 @@ window.CONTENT = {
    "node": "m-1-6",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For every 𝑥 ≠ 2, 𝑥2 + 𝑎𝑥 + 𝑏 𝑥 + (−2) ≡ 𝑥 + (7). Find (𝑎, 𝑏). MATHEMATICS AA HL Questions / 1.7 SL 1.7 SL | Rational powers and logarithmic equations 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 201",
+   "prompt": "For every 𝑥 ≠ 2, 𝑥2 + 𝑎𝑥 + 𝑏 𝑥 + (−2) ≡ 𝑥 + (7). Find (𝑎, 𝑏). MATHEMATICS AA HL Questions / 1.7 SL 1.7 SL | Rational powers and logarithmic equations 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 255",
    "hints": [
     "Multiplication by the nonzero denominator gives 𝑥2 + 𝑎𝑥 + 𝑏 ≡ (𝑥 + (−2))(𝑥 + (7)) = 𝑥2 + (5)𝑥 + (−14)."
    ],
@@ -19068,7 +19068,7 @@ window.CONTENT = {
    "node": "m-1-7",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Solve log 5(log4 𝑥) +log5(log4 𝑥 − 4) = 1 for real 𝑥. MATHEMATICS AA HL Questions / 1.8 SL 1.8 SL | Infinite geometric sums 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 204",
+   "prompt": "Solve log 5(log4 𝑥) +log5(log4 𝑥 − 4) = 1 for real 𝑥. MATHEMATICS AA HL Questions / 1.8 SL 1.8 SL | Infinite geometric sums 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 258",
    "hints": [
     "Let 𝑢 = log4 𝑥, with 𝑢 > 4 ."
    ],
@@ -19521,7 +19521,7 @@ window.CONTENT = {
    "node": "m-1-8",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "An infinite geometric series has first term 5 and ratio 1 4 . Find the smallest positive integer 𝑛 for which the error after summing the first 𝑛 terms is less than 1 100 . MATHEMATICS AA HL Questions / 1.9 SL 1.9 SL | Binomial coefficients 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 207",
+   "prompt": "An infinite geometric series has first term 5 and ratio 1 4 . Find the smallest positive integer 𝑛 for which the error after summing the first 𝑛 terms is less than 1 100 . MATHEMATICS AA HL Questions / 1.9 SL 1.9 SL | Binomial coefficients 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 261",
    "hints": [
     "The omitted tail is 𝐸𝑛 = 5(1 4 )𝑛/[1 − 1 4 ]."
    ],
@@ -19971,7 +19971,7 @@ window.CONTENT = {
    "node": "m-1-9",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find the coeﬀicient of 𝑥3 in (1 + (3)𝑥)2(1 + (−1)𝑥)4. MATHEMATICS AA HL Questions / 1.10 AHL 1.10 AHL | Counting and generalized expansions 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 209",
+   "prompt": "Find the coeﬀicient of 𝑥3 in (1 + (3)𝑥)2(1 + (−1)𝑥)4. MATHEMATICS AA HL Questions / 1.10 AHL 1.10 AHL | Counting and generalized expansions 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 263",
    "hints": [
     "Pair terms whose degrees add to 3."
    ],
@@ -20431,7 +20431,7 @@ window.CONTENT = {
    "node": "m-1-10",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For |𝑥| < 1 2 , find the coeﬀicient of 𝑥3 in (1 + (2)𝑥)− 3 2 (1 + (1)𝑥)2. MATHEMATICS AA HL Questions / 1.11 AHL 1.11 AHL | Partial fractions 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 212",
+   "prompt": "For |𝑥| < 1 2 , find the coeﬀicient of 𝑥3 in (1 + (2)𝑥)− 3 2 (1 + (1)𝑥)2. MATHEMATICS AA HL Questions / 1.11 AHL 1.11 AHL | Partial fractions 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 266",
    "hints": [
     "2 Use [𝑥𝑗](1 + (2)𝑥)− 3 2 = (− 3 2 𝑗 )(2)𝑗."
    ],
@@ -20914,7 +20914,7 @@ window.CONTENT = {
    "node": "m-1-11",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Let 𝐹 (𝑥) = 𝑝𝑥 + 𝑞 (𝑥 − (2))(𝑥 − (5))= 𝐴 𝑥 − (2)+ 𝐵 𝑥 − (5). Given 𝐹 (0) =6 5 and 𝐴 = 2𝐵, find (𝑝, 𝑞). MATHEMATICS AA HL Questions / 1.12 AHL 1.12 AHL | Cartesian complex numbers 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 215",
+   "prompt": "Let 𝐹 (𝑥) = 𝑝𝑥 + 𝑞 (𝑥 − (2))(𝑥 − (5))= 𝐴 𝑥 − (2)+ 𝐵 𝑥 − (5). Given 𝐹 (0) =6 5 and 𝐴 = 2𝐵, find (𝑝, 𝑞). MATHEMATICS AA HL Questions / 1.12 AHL 1.12 AHL | Cartesian complex numbers 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 269",
    "hints": [
     "At zero, 𝑞/(10) =6 5 , so 𝑞 = 12."
    ],
@@ -21396,7 +21396,7 @@ window.CONTENT = {
    "node": "m-1-12",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A complex number 𝑧 satisfies |𝑧 − (−6)| = |𝑧 − (−2)|, |𝑧| = 5 and Im 𝑧 > 0. Find 𝑧. MATHEMATICS AA HL Questions / 1.13 AHL 1.13 AHL | Polar and exponential complex forms 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 218",
+   "prompt": "A complex number 𝑧 satisfies |𝑧 − (−6)| = |𝑧 − (−2)|, |𝑧| = 5 and Im 𝑧 > 0. Find 𝑧. MATHEMATICS AA HL Questions / 1.13 AHL 1.13 AHL | Polar and exponential complex forms 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 272",
    "hints": [
     "Writing 𝑧 = 𝑢 + 𝑖𝑣 and squaring the first condition gives (𝑢 − (−6))2 = (𝑢 − (−2))2, hence 𝑢 = −4."
    ],
@@ -21861,7 +21861,7 @@ window.CONTENT = {
    "node": "m-1-13",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Positive real numbers 𝑎 < 𝑏 satisfy (𝑎 + 𝑖)(𝑏 + 𝑖) = √ 85𝑒𝑖(arctan(6 7 )). Find (𝑎, 𝑏). MATHEMATICS AA HL Questions / 1.14 AHL 1.14 AHL | Complex powers and polynomial roots 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 221",
+   "prompt": "Positive real numbers 𝑎 < 𝑏 satisfy (𝑎 + 𝑖)(𝑏 + 𝑖) = √ 85𝑒𝑖(arctan(6 7 )). Find (𝑎, 𝑏). MATHEMATICS AA HL Questions / 1.14 AHL 1.14 AHL | Complex powers and polynomial roots 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 275",
    "hints": [
     "The polar number is 7 + 6𝑖."
    ],
@@ -22317,7 +22317,7 @@ window.CONTENT = {
    "node": "m-1-14",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "How many complex numbers satisfy both 𝑧18 = 1 and 𝑧12 = 1? MATHEMATICS AA HL Questions / 1.15 AHL 1.15 AHL | Induction, contradiction and counterexamples 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 224",
+   "prompt": "How many complex numbers satisfy both 𝑧18 = 1 and 𝑧12 = 1? MATHEMATICS AA HL Questions / 1.15 AHL 1.15 AHL | Induction, contradiction and counterexamples 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 278",
    "hints": [
     "Division gives 𝑧6 = 1."
    ],
@@ -22790,7 +22790,7 @@ window.CONTENT = {
    "node": "m-1-15",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A proof of infinitely many primes assumes a finite list of all primes 𝑝1, … , 𝑝𝑛 and defines 𝑁 = 𝑝 1𝑝2 ⋯ 𝑝𝑛 + 1. Which conclusion supplies the contradiction? A. 𝑁 itself must be prime. B. 𝑁 has a prime factor outside the list. C. Every listed prime divides 𝑁. D. 𝑁 has no prime factor. MATHEMATICS AA HL Questions / 1.16 AHL 1.16 AHL | Linear systems 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 227",
+   "prompt": "A proof of infinitely many primes assumes a finite list of all primes 𝑝1, … , 𝑝𝑛 and defines 𝑁 = 𝑝 1𝑝2 ⋯ 𝑝𝑛 + 1. Which conclusion supplies the contradiction? A. 𝑁 itself must be prime. B. 𝑁 has a prime factor outside the list. C. Every listed prime divides 𝑁. D. 𝑁 has no prime factor. MATHEMATICS AA HL Questions / 1.16 AHL 1.16 AHL | Linear systems 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 281",
    "hints": [
     "Because 𝑁 > 1 , it has a prime factor."
    ],
@@ -23284,7 +23284,7 @@ window.CONTENT = {
    "node": "m-1-16",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Solve 𝑥 − 𝑦 + 2𝑧 = 2; 3𝑥 − 2𝑦 + 𝑧 = 7; 7𝑥 − 5𝑦 + 4𝑧 = 16. Give the general solution (𝑥, 𝑦, 𝑧)in terms of 𝑡 = 𝑧. MATHEMATICS AA HL Questions / 2.1 SL 2.1 SL | Straight lines 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 230",
+   "prompt": "Solve 𝑥 − 𝑦 + 2𝑧 = 2; 3𝑥 − 2𝑦 + 𝑧 = 7; 7𝑥 − 5𝑦 + 4𝑧 = 16. Give the general solution (𝑥, 𝑦, 𝑧)in terms of 𝑡 = 𝑧. MATHEMATICS AA HL Questions / 2.1 SL 2.1 SL | Straight lines 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 284",
    "hints": [
     "The third equation equals (1)times the first plus (2)times the second, so it adds no restriction."
    ],
@@ -23729,7 +23729,7 @@ window.CONTENT = {
    "node": "m-2-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The line 𝑦 = −4𝑥 + 𝑐, with 𝑐 > 0, forms a triangle with the positive coordinate axes of area 25 2 . Find 𝑐. MATHEMATICS AA HL Questions / 2.2 SL 2.2 SL | Function language 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 232",
+   "prompt": "The line 𝑦 = −4𝑥 + 𝑐, with 𝑐 > 0, forms a triangle with the positive coordinate axes of area 25 2 . Find 𝑐. MATHEMATICS AA HL Questions / 2.2 SL 2.2 SL | Function language 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 286",
    "hints": [
     "The intercept lengths are 𝑐/4 and 𝑐."
    ],
@@ -24179,7 +24179,7 @@ window.CONTENT = {
    "node": "m-2-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "𝑓(𝑥) = 4 + 1 𝑥 + 3 on 4 < 𝑥 ≤ 8. Give its range. MATHEMATICS AA HL Questions / 2.3 SL 2.3 SL | Reading and representing graphs 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 235",
+   "prompt": "𝑓(𝑥) = 4 + 1 𝑥 + 3 on 4 < 𝑥 ≤ 8. Give its range. MATHEMATICS AA HL Questions / 2.3 SL 2.3 SL | Reading and representing graphs 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 289",
    "hints": [
     "11 , 29 7 ) The function decreases throughout the domain."
    ],
@@ -24623,7 +24623,7 @@ window.CONTENT = {
    "node": "m-2-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A graph consists of the straight segments joining (−3, 0), (−1, 4), (1, −2), (4, 4)in that order, with no extension beyond the endpoints. How many distinct intersections does it have with 𝑦 = −2? MATHEMATICS AA HL Questions / 2.4 SL 2.4 SL | Graph features and intersections 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 238",
+   "prompt": "A graph consists of the straight segments joining (−3, 0), (−1, 4), (1, −2), (4, 4)in that order, with no extension beyond the endpoints. How many distinct intersections does it have with 𝑦 = −2? MATHEMATICS AA HL Questions / 2.4 SL 2.4 SL | Graph features and intersections 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 292",
    "hints": [
     "Check each segment, retaining endpoints but counting a shared vertex only once."
    ],
@@ -25076,7 +25076,7 @@ window.CONTENT = {
    "node": "m-2-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For which real values of 𝑘 does 𝑦 = (𝑥2 − 4)2 meet 𝑦 = 𝑘 at four distinct points? MATHEMATICS AA HL Questions / 2.5 SL 2.5 SL | Composition and inversion 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 241",
+   "prompt": "For which real values of 𝑘 does 𝑦 = (𝑥2 − 4)2 meet 𝑦 = 𝑘 at four distinct points? MATHEMATICS AA HL Questions / 2.5 SL 2.5 SL | Composition and inversion 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 295",
    "hints": [
     "The intersections satisfy 𝑥2 = 4 ± √ 𝑘."
    ],
@@ -25526,7 +25526,7 @@ window.CONTENT = {
    "node": "m-2-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "𝑓(𝑥) = 𝑥2 − 4. A function 𝑔 has 𝑔(𝑥) ≥ 0 and satisfies (𝑓 ∘ 𝑔)(𝑥) = 𝑥2 + 3 for all real 𝑥. Find 𝑔(𝑥). MATHEMATICS AA HL Questions / 2.6 SL 2.6 SL | Quadratic representations 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 243",
+   "prompt": "𝑓(𝑥) = 𝑥2 − 4. A function 𝑔 has 𝑔(𝑥) ≥ 0 and satisfies (𝑓 ∘ 𝑔)(𝑥) = 𝑥2 + 3 for all real 𝑥. Find 𝑔(𝑥). MATHEMATICS AA HL Questions / 2.6 SL 2.6 SL | Quadratic representations 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 297",
    "hints": [
     "𝑥2 + 7 The identity gives 𝑔(𝑥)2 − 4 = 𝑥 2 + 3, hence 𝑔(𝑥)2 = 𝑥 2 + 7."
    ],
@@ -25990,7 +25990,7 @@ window.CONTENT = {
    "node": "m-2-6",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The two roots of 𝑥2 − 8𝑥 + 𝑐 = 0 differ by 10. Find 𝑐. MATHEMATICS AA HL Questions / 2.7 SL 2.7 SL | Quadratic equations and inequalities 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 245",
+   "prompt": "The two roots of 𝑥2 − 8𝑥 + 𝑐 = 0 differ by 10. Find 𝑐. MATHEMATICS AA HL Questions / 2.7 SL 2.7 SL | Quadratic equations and inequalities 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 299",
    "hints": [
     "The roots have sum 8, so their midpoint is 4."
    ],
@@ -26452,7 +26452,7 @@ window.CONTENT = {
    "node": "m-2-7",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find all real 𝑘 for which 𝑥2 − 8𝑥 + 𝑘 = 0 has two distinct positive roots. MATHEMATICS AA HL Questions / 2.8 SL 2.8 SL | Reciprocal and linear rational graphs 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 248",
+   "prompt": "Find all real 𝑘 for which 𝑥2 − 8𝑥 + 𝑘 = 0 has two distinct positive roots. MATHEMATICS AA HL Questions / 2.8 SL 2.8 SL | Reciprocal and linear rational graphs 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 302",
    "hints": [
     "The root sum is 8 > 0 ."
    ],
@@ -26898,7 +26898,7 @@ window.CONTENT = {
    "node": "m-2-8",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find the 𝑥-coordinate where 𝑦 = 4𝑥 + 3 𝑥 − 5 meets the horizontal line at twice its horizontal-asymptote height. MATHEMATICS AA HL Questions / 2.9 SL 2.9 SL | Exponential and logarithmic models 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 251",
+   "prompt": "Find the 𝑥-coordinate where 𝑦 = 4𝑥 + 3 𝑥 − 5 meets the horizontal line at twice its horizontal-asymptote height. MATHEMATICS AA HL Questions / 2.9 SL 2.9 SL | Exponential and logarithmic models 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 305",
    "hints": [
     "4 The horizontal asymptote is 𝑦 = 4 , so solve (4𝑥 + 3)/(𝑥 − 5) = 8."
    ],
@@ -27341,7 +27341,7 @@ window.CONTENT = {
    "node": "m-2-9",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A model is 𝑓(𝑥) = 𝑎ln 𝑥 + 𝑏. It satisfies 𝑓(1) = 5 and 𝑓(𝑒) = 9. Find the exact 𝑥 for which 𝑓(𝑥) = 21. MATHEMATICS AA HL Questions / 2.10 SL 2.10 SL | Analytic and numerical equations 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 253",
+   "prompt": "A model is 𝑓(𝑥) = 𝑎ln 𝑥 + 𝑏. It satisfies 𝑓(1) = 5 and 𝑓(𝑒) = 9. Find the exact 𝑥 for which 𝑓(𝑥) = 21. MATHEMATICS AA HL Questions / 2.10 SL 2.10 SL | Analytic and numerical equations 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 307",
    "hints": [
     "𝑓(1)gives 𝑏 = 5 , and 𝑓(𝑒)gives 𝑎 = 4."
    ],
@@ -27790,7 +27790,7 @@ window.CONTENT = {
    "node": "m-2-10",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Solve √𝑥 + 3 = 𝑥 − 4 over the reals. MATHEMATICS AA HL Questions / 2.11 SL 2.11 SL | Basic graph transformations 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 256",
+   "prompt": "Solve √𝑥 + 3 = 𝑥 − 4 over the reals. MATHEMATICS AA HL Questions / 2.11 SL 2.11 SL | Basic graph transformations 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 310",
    "hints": [
     "29 2 + 9 2 The right side must be non-negative, so 𝑥 ≥ 4 ."
    ],
@@ -28266,7 +28266,7 @@ window.CONTENT = {
    "node": "m-2-11",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Under 𝑦 = 𝑎𝑓(𝑥) + 𝑏, points (1, 2)and (3, 5)on the original graph become (1, 11)and (3, 23). Find the ordered pair (𝑎, 𝑏). MATHEMATICS AA HL Questions / 2.12 AHL 2.12 AHL | Polynomial structure 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 258",
+   "prompt": "Under 𝑦 = 𝑎𝑓(𝑥) + 𝑏, points (1, 2)and (3, 5)on the original graph become (1, 11)and (3, 23). Find the ordered pair (𝑎, 𝑏). MATHEMATICS AA HL Questions / 2.12 AHL 2.12 AHL | Polynomial structure 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 312",
    "hints": [
     "The outputs give 2𝑎 + 𝑏 = 11 and 5𝑎 + 𝑏 = 23."
    ],
@@ -28718,7 +28718,7 @@ window.CONTENT = {
    "node": "m-2-12",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The nonzero roots of 𝑥3 − 12𝑥2 + 47𝑥 − 60 = 0 are 𝛼, 𝛽, 𝛾. Find 1/𝛼 + 1/𝛽 + 1/𝛾. MATHEMATICS AA HL Questions / 2.13 AHL 2.13 AHL | Further rational functions 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 261",
+   "prompt": "The nonzero roots of 𝑥3 − 12𝑥2 + 47𝑥 − 60 = 0 are 𝛼, 𝛽, 𝛾. Find 1/𝛼 + 1/𝛽 + 1/𝛾. MATHEMATICS AA HL Questions / 2.13 AHL 2.13 AHL | Further rational functions 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 315",
    "hints": [
     "60 Use 1 𝛼 + 1 𝛽 + 1 𝛾 = 𝛼𝛽 + 𝛽𝛾 + 𝛾𝛼 𝛼𝛽𝛾 ."
    ],
@@ -29196,7 +29196,7 @@ window.CONTENT = {
    "node": "m-2-13",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find the range of 𝑓(𝑥) = 𝑥 +16 𝑥 , 𝑥 ≠ 0. MATHEMATICS AA HL Questions / 2.14 AHL 2.14 AHL | Symmetry and restricted inverses 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 264",
+   "prompt": "Find the range of 𝑓(𝑥) = 𝑥 +16 𝑥 , 𝑥 ≠ 0. MATHEMATICS AA HL Questions / 2.14 AHL 2.14 AHL | Symmetry and restricted inverses 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 318",
    "hints": [
     "Set 𝑦 = 𝑥 + 16/𝑥, giving 𝑥2 − 𝑦𝑥 + 16 = 0."
    ],
@@ -29633,7 +29633,7 @@ window.CONTENT = {
    "node": "m-2-14",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "𝑓 is odd with period 10 and 𝑓(1) = 5. Find 𝑓(19). MATHEMATICS AA HL Questions / 2.15 AHL 2.15 AHL | Comparing functions 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 266",
+   "prompt": "𝑓 is odd with period 10 and 𝑓(1) = 5. Find 𝑓(19). MATHEMATICS AA HL Questions / 2.15 AHL 2.15 AHL | Comparing functions 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 320",
    "hints": [
     "Because 19 = −1 + 2(10), periodicity gives 𝑓(19) = 𝑓(−1)."
    ],
@@ -30120,7 +30120,7 @@ window.CONTENT = {
    "node": "m-2-15",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Solve ln (𝑥 − 3) >ln(4 − 𝑥). MATHEMATICS AA HL Questions / 2.16 AHL 2.16 AHL | Further transformations and modulus 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 269",
+   "prompt": "Solve ln (𝑥 − 3) >ln(4 − 𝑥). MATHEMATICS AA HL Questions / 2.16 AHL 2.16 AHL | Further transformations and modulus 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 323",
    "hints": [
     "2 , 4) The logs require 3 < 𝑥 < 4."
    ],
@@ -30582,7 +30582,7 @@ window.CONTENT = {
    "node": "m-2-16",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Solve |𝑥 − 3| + |𝑥 − 7| = 4. MATHEMATICS AA HL Questions / 3.1 SL 3.1 SL | Coordinates and solids 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 271",
+   "prompt": "Solve |𝑥 − 3| + |𝑥 − 7| = 4. MATHEMATICS AA HL Questions / 3.1 SL 3.1 SL | Coordinates and solids 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 325",
    "hints": [
     "The left side is the sum of distances from 𝑥 to 3 and 7."
    ],
@@ -31036,7 +31036,7 @@ window.CONTENT = {
    "node": "m-3-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A right square pyramid has base side 2 cm and height 2 cm. Let 𝜃 be the angle at the apex between the edges joining it to two adjacent base vertices. Find cos 𝜃 exactly. MATHEMATICS AA HL Questions / 3.2 SL 3.2 SL | Triangle calculations 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 274",
+   "prompt": "A right square pyramid has base side 2 cm and height 2 cm. Let 𝜃 be the angle at the apex between the edges joining it to two adjacent base vertices. Find cos 𝜃 exactly. MATHEMATICS AA HL Questions / 3.2 SL 3.2 SL | Triangle calculations 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 328",
    "hints": [
     "3 Each sloping edge has 𝐿2 = 2 2 + 12 + 12 = 6 ."
    ],
@@ -31479,7 +31479,7 @@ window.CONTENT = {
    "node": "m-3-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A triangle has sides 13 and 10 enclosing an obtuse angle 𝐶. Its area is 25. Find the opposite side exactly. MATHEMATICS AA HL Questions / 3.3 SL 3.3 SL | Navigation and sight lines 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 276",
+   "prompt": "A triangle has sides 13 and 10 enclosing an obtuse angle 𝐶. Its area is 25. Find the opposite side exactly. MATHEMATICS AA HL Questions / 3.3 SL 3.3 SL | Navigation and sight lines 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 330",
    "hints": [
     "509 The area gives sin 𝐶 = 5 13 ."
    ],
@@ -31929,7 +31929,7 @@ window.CONTENT = {
    "node": "m-3-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Two ground-level observers lie on the same side of a tower along a horizontal line through its foot. They are 6 m apart. The nearer observer sees elevation 𝜋 3 , the farther 𝜋 4 . Find the exact tower height. MATHEMATICS AA HL Questions / 3.4 SL 3.4 SL | Radians and sectors 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 279",
+   "prompt": "Two ground-level observers lie on the same side of a tower along a horizontal line through its foot. They are 6 m apart. The nearer observer sees elevation 𝜋 3 , the farther 𝜋 4 . Find the exact tower height. MATHEMATICS AA HL Questions / 3.4 SL 3.4 SL | Radians and sectors 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 333",
    "hints": [
     "√ 3 + 9 m For height ℎ, the horizontal distances are ℎcot(𝜋 3 )and ℎcot(𝜋 4 )."
    ],
@@ -32385,7 +32385,7 @@ window.CONTENT = {
    "node": "m-3-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A minor sector has central angle 0 < 𝜃 < 𝜋 , perimeter 22 cm, and area 28 cm2. Find its radius. MATHEMATICS AA HL Questions / 3.5 SL 3.5 SL | Unit circle and ambiguous triangles 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 281",
+   "prompt": "A minor sector has central angle 0 < 𝜃 < 𝜋 , perimeter 22 cm, and area 28 cm2. Find its radius. MATHEMATICS AA HL Questions / 3.5 SL 3.5 SL | Unit circle and ambiguous triangles 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 335",
    "hints": [
     "Eliminate 𝜃 from 2𝑟 + 𝑟𝜃 = 22 and 1 2 𝑟2𝜃 = 28: 𝑟2 − 11𝑟 + 28 = 0."
    ],
@@ -32842,7 +32842,7 @@ window.CONTENT = {
    "node": "m-3-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "In triangle 𝐴𝐵𝐶, 𝐴 = 𝜋/6, 𝑎 = 17, and 𝑏 = 30, with 𝑎, 𝑏, 𝑐 opposite 𝐴, 𝐵, 𝐶. Two triangles are possible. Find the smaller possible value of 𝑐 exactly. MATHEMATICS AA HL Questions / 3.6 SL 3.6 SL | Basic trigonometric identities 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 284",
+   "prompt": "In triangle 𝐴𝐵𝐶, 𝐴 = 𝜋/6, 𝑎 = 17, and 𝑏 = 30, with 𝑎, 𝑏, 𝑐 opposite 𝐴, 𝐵, 𝐶. Two triangles are possible. Find the smaller possible value of 𝑐 exactly. MATHEMATICS AA HL Questions / 3.6 SL 3.6 SL | Basic trigonometric identities 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 338",
    "hints": [
     "√ 3 The cosine rule gives 𝑐2 − 30 √ 3 𝑐 + 611 = 0."
    ],
@@ -33291,7 +33291,7 @@ window.CONTENT = {
    "node": "m-3-6",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Given sin (2𝜃) =5 13 , find sin 6 𝜃 + cos6 𝜃 exactly. MATHEMATICS AA HL Questions / 3.7 SL 3.7 SL | Trigonometric graphs and models 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 287",
+   "prompt": "Given sin (2𝜃) =5 13 , find sin 6 𝜃 + cos6 𝜃 exactly. MATHEMATICS AA HL Questions / 3.7 SL 3.7 SL | Trigonometric graphs and models 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 341",
    "hints": [
     "676 Put 𝑎 = sin2 𝜃, 𝑏 = cos2 𝜃."
    ],
@@ -33751,7 +33751,7 @@ window.CONTENT = {
    "node": "m-3-7",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A water depth is ℎ(𝑡) = 7 + 3 sin(2𝜋𝑡/10)metres, with 𝑡 in hours. During 0 ≤ 𝑡 ≤ 10 , for how many hours is ℎ(𝑡) > 9? Give three significant figures. MATHEMATICS AA HL Questions / 3.8 SL 3.8 SL | Trigonometric equations 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 290",
+   "prompt": "A water depth is ℎ(𝑡) = 7 + 3 sin(2𝜋𝑡/10)metres, with 𝑡 in hours. During 0 ≤ 𝑡 ≤ 10 , for how many hours is ℎ(𝑡) > 9? Give three significant figures. MATHEMATICS AA HL Questions / 3.8 SL 3.8 SL | Trigonometric equations 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 344",
    "hints": [
     "The condition is sin (2𝜋𝑡/10) >2 3 ."
    ],
@@ -34203,7 +34203,7 @@ window.CONTENT = {
    "node": "m-3-8",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "How many distinct real solutions satisfy sin (4𝑥) =cos(1𝑥)for 0 ≤ 𝑥 < 2𝜋? MATHEMATICS AA HL Questions / 3.9 AHL 3.9 AHL | Reciprocal and inverse trigonometry 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 293",
+   "prompt": "How many distinct real solutions satisfy sin (4𝑥) =cos(1𝑥)for 0 ≤ 𝑥 < 2𝜋? MATHEMATICS AA HL Questions / 3.9 AHL 3.9 AHL | Reciprocal and inverse trigonometry 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 347",
    "hints": [
     "Rewrite the cosine as sin (𝜋/2 − 1𝑥)."
    ],
@@ -34662,7 +34662,7 @@ window.CONTENT = {
    "node": "m-3-9",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Solve arccos 𝑥 = 5 arcsin 𝑥 over the reals. Give the exact value of 𝑥. MATHEMATICS AA HL Questions / 3.10 AHL 3.10 AHL | Angle addition 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 295",
+   "prompt": "Solve arccos 𝑥 = 5 arcsin 𝑥 over the reals. Give the exact value of 𝑥. MATHEMATICS AA HL Questions / 3.10 AHL 3.10 AHL | Angle addition 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 349",
    "hints": [
     "√ 2 4 + √ 6 4 For −1 ≤ 𝑥 ≤ 1 , arccos 𝑥 + arcsin 𝑥 = 𝜋/2 ."
    ],
@@ -35120,7 +35120,7 @@ window.CONTENT = {
    "node": "m-3-10",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find the exact maximum of 8 sin 𝑥 + 15 cos 𝑥 on 𝜋 3 ≤ 𝑥 ≤ 𝜋 2 . MATHEMATICS AA HL Questions / 3.11 AHL 3.11 AHL | Trigonometric symmetry 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 298",
+   "prompt": "Find the exact maximum of 8 sin 𝑥 + 15 cos 𝑥 on 𝜋 3 ≤ 𝑥 ≤ 𝜋 2 . MATHEMATICS AA HL Questions / 3.11 AHL 3.11 AHL | Trigonometric symmetry 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 352",
    "hints": [
     "√ 3 + 15 2 Write the expression as √ 289 cos(𝑥 − 𝛼)."
    ],
@@ -35588,7 +35588,7 @@ window.CONTENT = {
    "node": "m-3-11",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find the unique 𝜙 ∈ (0, 𝜋/2)for which 𝑓(𝑥) = 8 sin(𝑥 + 𝜙) + 15 cos(𝑥 + 𝜙)is an even function on ℝ. MATHEMATICS AA HL Questions / 3.12 AHL 3.12 AHL | Vector representation and reasoning 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 301",
+   "prompt": "Find the unique 𝜙 ∈ (0, 𝜋/2)for which 𝑓(𝑥) = 8 sin(𝑥 + 𝜙) + 15 cos(𝑥 + 𝜙)is an even function on ℝ. MATHEMATICS AA HL Questions / 3.12 AHL 3.12 AHL | Vector representation and reasoning 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 355",
    "hints": [
     "15 ) After expansion, the coeﬀicient of sin 𝑥 is 8 cos 𝜙 − 15 sin 𝜙."
    ],
@@ -36058,7 +36058,7 @@ window.CONTENT = {
    "node": "m-3-12",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "In a trapezium, take 𝐴 as origin and let 𝐵 = b, 𝐷 = d, and 𝐶 = 4 b + d, where b, d are independent. The diagonals meet at 𝐺. Find 𝜆 such that ⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗𝐴𝐺 = 𝜆⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗𝐴𝐶. MATHEMATICS AA HL Questions / 3.13 AHL 3.13 AHL | Scalar products 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 304",
+   "prompt": "In a trapezium, take 𝐴 as origin and let 𝐵 = b, 𝐷 = d, and 𝐶 = 4 b + d, where b, d are independent. The diagonals meet at 𝐺. Find 𝜆 such that ⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗𝐴𝐺 = 𝜆⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗𝐴𝐶. MATHEMATICS AA HL Questions / 3.13 AHL 3.13 AHL | Scalar products 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 358",
    "hints": [
     "5 On 𝐴𝐶, 𝐺 = 𝜆(4 b + d)."
    ],
@@ -36518,7 +36518,7 @@ window.CONTENT = {
    "node": "m-3-13",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A vector v = (𝑥, 𝑦, 𝑧)satisfies v ⋅ (1, 1, 1) = 0, v ⋅ (1, −1, 0) = 2, and |v| = √ 26, with 𝑧 > 0. Find v. MATHEMATICS AA HL Questions / 3.14 AHL 3.14 AHL | Lines and motion 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 306",
+   "prompt": "A vector v = (𝑥, 𝑦, 𝑧)satisfies v ⋅ (1, 1, 1) = 0, v ⋅ (1, −1, 0) = 2, and |v| = √ 26, with 𝑧 > 0. Find v. MATHEMATICS AA HL Questions / 3.14 AHL 3.14 AHL | Lines and motion 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 360",
    "hints": [
     "The two dot conditions give 𝑥 = 𝑠 + 1 , 𝑦 = 𝑠 − 1 , and 𝑧 = −2𝑠 ."
    ],
@@ -36989,7 +36989,7 @@ window.CONTENT = {
    "node": "m-3-14",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Two particles have positions r𝐴(𝑡) = (𝑡, 2𝑡, 0)and r𝐵(𝑡) = (10 − 𝑡, 0, 1), in metres, for 𝑡 ≥ 0 seconds. Find their smallest separation exactly. MATHEMATICS AA HL Questions / 3.15 AHL 3.15 AHL | Relationships between lines 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 309",
+   "prompt": "Two particles have positions r𝐴(𝑡) = (𝑡, 2𝑡, 0)and r𝐵(𝑡) = (10 − 𝑡, 0, 1), in metres, for 𝑡 ≥ 0 seconds. Find their smallest separation exactly. MATHEMATICS AA HL Questions / 3.15 AHL 3.15 AHL | Relationships between lines 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 363",
    "hints": [
     "51 m The squared separation is (2𝑡 − 10)2 + 4𝑡2 + 12 = 8(𝑡 −5 2 )2 + 51."
    ],
@@ -37452,7 +37452,7 @@ window.CONTENT = {
    "node": "m-3-15",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Particle 𝐴 starts at time 0 with position r𝐴(𝑡) = (−11, −3, 8) + 𝑡 (2, 1, −1). Particle 𝐵, after it starts, follows r𝐵(𝑠) = (0, 4, 1) + 𝑠 (1, −1, 1), where 𝑠 is time since its own start. All units are metres and seconds. How long should 𝐵 delay its start so they collide? MATHEMATICS AA HL Questions / 3.16 AHL 3.16 AHL | Vector products and area 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 312",
+   "prompt": "Particle 𝐴 starts at time 0 with position r𝐴(𝑡) = (−11, −3, 8) + 𝑡 (2, 1, −1). Particle 𝐵, after it starts, follows r𝐵(𝑠) = (0, 4, 1) + 𝑠 (1, −1, 1), where 𝑠 is time since its own start. All units are metres and seconds. How long should 𝐵 delay its start so they collide? MATHEMATICS AA HL Questions / 3.16 AHL 3.16 AHL | Vector products and area 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 366",
    "hints": [
     "Solving the path-intersection equations gives 𝑡 = 6 for 𝐴 and 𝑠 = 1 for 𝐵."
    ],
@@ -37918,7 +37918,7 @@ window.CONTENT = {
    "node": "m-3-16",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Triangle 𝐴𝐵𝐶 has 𝐴 = (0, 0, 0), 𝐵 = (𝑡, 1, 0), and 𝐶 = (1, 𝑡, 3), where 𝑡 > 0. Its area is 3 √ 6 2 . Find 𝑡. MATHEMATICS AA HL Questions / 3.17 AHL 3.17 AHL | Plane equations 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 315",
+   "prompt": "Triangle 𝐴𝐵𝐶 has 𝐴 = (0, 0, 0), 𝐵 = (𝑡, 1, 0), and 𝐶 = (1, 𝑡, 3), where 𝑡 > 0. Its area is 3 √ 6 2 . Find 𝑡. MATHEMATICS AA HL Questions / 3.17 AHL 3.17 AHL | Plane equations 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 369",
    "hints": [
     "The cross product is (3, −3𝑡, 𝑡2 −1)."
    ],
@@ -38389,7 +38389,7 @@ window.CONTENT = {
    "node": "m-3-17",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find a Cartesian equation of the plane containing the entire intersection line of 𝑥 + 𝑦 + 𝑧 = 1 and 𝑥 − 𝑦 + 2𝑧 = 0, and passing through (1, 0, −1). MATHEMATICS AA HL Questions / 3.18 AHL 3.18 AHL | Intersections and spatial angles 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 318",
+   "prompt": "Find a Cartesian equation of the plane containing the entire intersection line of 𝑥 + 𝑦 + 𝑧 = 1 and 𝑥 − 𝑦 + 2𝑧 = 0, and passing through (1, 0, −1). MATHEMATICS AA HL Questions / 3.18 AHL 3.18 AHL | Intersections and spatial angles 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 372",
    "hints": [
     "Use the plane family (𝑥 + 𝑦 + 𝑧 − 1) + 𝜆(𝑥 − 𝑦 + 2𝑧) = 0."
    ],
@@ -38856,7 +38856,7 @@ window.CONTENT = {
    "node": "m-3-18",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Let 𝐿 be the intersection of 𝑥 + 𝑦 + 𝑧 = 2 and 𝑥 − 𝑦 + 𝑧 = 0. Find the acute angle, in radians, between 𝐿 and the plane 𝑥 + 𝑦 = 4. MATHEMATICS AA HL Questions / 4.1 SL 4.1 SL | Data quality and sampling 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 321",
+   "prompt": "Let 𝐿 be the intersection of 𝑥 + 𝑦 + 𝑧 = 2 and 𝑥 − 𝑦 + 𝑧 = 0. Find the acute angle, in radians, between 𝐿 and the plane 𝑥 + 𝑦 = 4. MATHEMATICS AA HL Questions / 4.1 SL 4.1 SL | Data quality and sampling 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 375",
    "hints": [
     "6 The first two planes give 𝑦 = 1 and 𝑥 + 𝑧 = 1 , so 𝐿 has direction (1, 0, −1)."
    ],
@@ -39318,7 +39318,7 @@ window.CONTENT = {
    "node": "m-4-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "In a spending survey, high-spending households are more likely to omit their spending response. What is a plausible effect of using complete cases only? A. The mean must be unbiased B. The estimated mean must be too high C. The median must equal the population mean D. The estimated mean may be too low MATHEMATICS AA HL Questions / 4.2 SL 4.2 SL | Statistical displays 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 323",
+   "prompt": "In a spending survey, high-spending households are more likely to omit their spending response. What is a plausible effect of using complete cases only? A. The mean must be unbiased B. The estimated mean must be too high C. The median must equal the population mean D. The estimated mean may be too low MATHEMATICS AA HL Questions / 4.2 SL 4.2 SL | Statistical displays 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 377",
    "hints": [
     "Complete cases under-represent high spenders, which can pull the estimated mean downward."
    ],
@@ -39757,7 +39757,7 @@ window.CONTENT = {
    "node": "m-4-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Equal-width histogram classes [0, 10), [10, 20), [20, 30]have frequencies 6, 𝑘, 8. The proportion below 20 is 9 13 . Find 𝑘. MATHEMATICS AA HL Questions / 4.3 SL 4.3 SL | Location and spread 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 325",
+   "prompt": "Equal-width histogram classes [0, 10), [10, 20), [20, 30]have frequencies 6, 𝑘, 8. The proportion below 20 is 9 13 . Find 𝑘. MATHEMATICS AA HL Questions / 4.3 SL 4.3 SL | Location and spread 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 379",
    "hints": [
     "The cumulative proportion is (6 + 𝑘)/(14 + 𝑘) =9 13 ."
    ],
@@ -40198,7 +40198,7 @@ window.CONTENT = {
    "node": "m-4-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The population data are 4, 4, 𝑡, where 𝑡 > 4. The population variance is 8 9 . Find 𝑡. MATHEMATICS AA HL Questions / 4.4 SL 4.4 SL | Correlation and predicting y 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 327",
+   "prompt": "The population data are 4, 4, 𝑡, where 𝑡 > 4. The population variance is 8 9 . Find 𝑡. MATHEMATICS AA HL Questions / 4.4 SL 4.4 SL | Correlation and predicting y 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 381",
    "hints": [
     "The mean is (8 + 𝑡)/3."
    ],
@@ -40652,7 +40652,7 @@ window.CONTENT = {
    "node": "m-4-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The regression is ̂ 𝑦 = 7 + 6𝑥. New variables are 𝑢 = 4𝑥 + 3 and 𝑣 = 5𝑦 + 4 . Give the gradient of the regression of 𝑣 on 𝑢. MATHEMATICS AA HL Questions / 4.5 SL 4.5 SL | Probability foundations 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 329",
+   "prompt": "The regression is ̂ 𝑦 = 7 + 6𝑥. New variables are 𝑢 = 4𝑥 + 3 and 𝑣 = 5𝑦 + 4 . Give the gradient of the regression of 𝑣 on 𝑢. MATHEMATICS AA HL Questions / 4.5 SL 4.5 SL | Probability foundations 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 383",
    "hints": [
     "2 Substitute 𝑥 = (𝑢 − 3)/4 and 𝑣 = 5 ̂ 𝑦 + 4."
    ],
@@ -41088,7 +41088,7 @@ window.CONTENT = {
    "node": "m-4-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "An event occurs 17 times in 70 trials and 24 times in a further 100 trials. Estimate its probability from all trials combined. MATHEMATICS AA HL Questions / 4.6 SL 4.6 SL | Combining events 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 332",
+   "prompt": "An event occurs 17 times in 70 trials and 24 times in a further 100 trials. Estimate its probability from all trials combined. MATHEMATICS AA HL Questions / 4.6 SL 4.6 SL | Combining events 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 386",
    "hints": [
     "170 Pool counts before dividing: the event occurs 41 times in 170 trials, giving 41 170 ."
    ],
@@ -41521,7 +41521,7 @@ window.CONTENT = {
    "node": "m-4-6",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A machine uses mode A with probability 4 5 . Its success probability is 3/4 in mode A and 1/3 in mode B. Find the overall success probability. MATHEMATICS AA HL Questions / 4.7 SL 4.7 SL | Discrete distributions and expectation 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 334",
+   "prompt": "A machine uses mode A with probability 4 5 . Its success probability is 3/4 in mode A and 1/3 in mode B. Find the overall success probability. MATHEMATICS AA HL Questions / 4.7 SL 4.7 SL | Discrete distributions and expectation 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 388",
    "hints": [
     "3 Add the probabilities of the two disjoint success paths: 4 5 (3/4) + (1 −4 5 )(1/3) =2 3 ."
    ],
@@ -41955,7 +41955,7 @@ window.CONTENT = {
    "node": "m-4-7",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A bag holds 5 red and 4 blue counters. Two are drawn without replacement. A game pays 30 units for two reds, 8 for one of each colour, and zero for two blues. The entry fee is 5. Find the expected net gain. MATHEMATICS AA HL Questions / 4.8 SL 4.8 SL | Binomial models 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 336",
+   "prompt": "A bag holds 5 red and 4 blue counters. Two are drawn without replacement. A game pays 30 units for two reds, 8 for one of each colour, and zero for two blues. The entry fee is 5. Find the expected net gain. MATHEMATICS AA HL Questions / 4.8 SL 4.8 SL | Binomial models 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 390",
    "hints": [
     "9 𝑃 (𝑅𝑅) =5 18 and 𝑃 (one of each ) = 5 9 ."
    ],
@@ -42389,7 +42389,7 @@ window.CONTENT = {
    "node": "m-4-8",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Independent trials each succeed with probability 0.20. Find the smallest number of trials for which the probability of at least one success is at least 0.94. MATHEMATICS AA HL Questions / 4.9 SL 4.9 SL | Normal models with known parameters 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 338",
+   "prompt": "Independent trials each succeed with probability 0.20. Find the smallest number of trials for which the probability of at least one success is at least 0.94. MATHEMATICS AA HL Questions / 4.9 SL 4.9 SL | Normal models with known parameters 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 392",
    "hints": [
     "Require 1 − (0.80)𝑛 ≥ 0.94, so 𝑛 ≥ ln(0.06)/ln(0.80) = 12.60808."
    ],
@@ -42830,7 +42830,7 @@ window.CONTENT = {
    "node": "m-4-9",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "𝑋 ∼ 𝑁 (80, 36). Given 𝑋 > 80, find the probability that 𝑋 > 89, to 3 decimal places. MATHEMATICS AA HL Questions / 4.10 SL 4.10 SL | Predicting x from y 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 340",
+   "prompt": "𝑋 ∼ 𝑁 (80, 36). Given 𝑋 > 80, find the probability that 𝑋 > 89, to 3 decimal places. MATHEMATICS AA HL Questions / 4.10 SL 4.10 SL | Predicting x from y 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 394",
    "hints": [
     "Since {𝑋 > 89} ⊂ {𝑋 > 80}, the conditional probability is 𝑃 (𝑋 > 89)/𝑃 (𝑋 > 80) = [1 − Φ(1.5)]/0.5 ≈ 0.134."
    ],
@@ -43282,7 +43282,7 @@ window.CONTENT = {
    "node": "m-4-10",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The regressions are ̂ 𝑦 = 1 +3 2 𝑥 and ̂ 𝑥 =8 3 + 1 3 𝑦. At 𝑦 = 16, how much larger is the prediction obtained by reversing the first line than the correct x-on-y prediction? MATHEMATICS AA HL Questions / 4.11 SL 4.11 SL | Conditional probability and independence 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 342",
+   "prompt": "The regressions are ̂ 𝑦 = 1 +3 2 𝑥 and ̂ 𝑥 =8 3 + 1 3 𝑦. At 𝑦 = 16, how much larger is the prediction obtained by reversing the first line than the correct x-on-y prediction? MATHEMATICS AA HL Questions / 4.11 SL 4.11 SL | Conditional probability and independence 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 396",
    "hints": [
     "The correct prediction is 8 3 + 16/3 = 8 ."
    ],
@@ -43732,7 +43732,7 @@ window.CONTENT = {
    "node": "m-4-11",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "𝐴 and 𝐵 are independent. Given 𝑃 (𝐴) =4 5 and 𝑃 (𝐴 ∣ 𝐴 ∪ 𝐵) =20 23 , find 𝑃 (𝐵). MATHEMATICS AA HL Questions / 4.12 SL 4.12 SL | Standardization and unknown parameters 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 345",
+   "prompt": "𝐴 and 𝐵 are independent. Given 𝑃 (𝐴) =4 5 and 𝑃 (𝐴 ∣ 𝐴 ∪ 𝐵) =20 23 , find 𝑃 (𝐵). MATHEMATICS AA HL Questions / 4.12 SL 4.12 SL | Standardization and unknown parameters 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 399",
    "hints": [
     "5 Write 𝑝 = 𝑃 (𝐵)."
    ],
@@ -44178,7 +44178,7 @@ window.CONTENT = {
    "node": "m-4-12",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A normal distribution has a central interval from 50 to 78 containing probability 0.95, with equal tail probabilities. Find its standard deviation to 3 decimal places. MATHEMATICS AA HL Questions / 4.13 AHL 4.13 AHL | Bayesian updating 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 347",
+   "prompt": "A normal distribution has a central interval from 50 to 78 containing probability 0.95, with equal tail probabilities. Find its standard deviation to 3 decimal places. MATHEMATICS AA HL Questions / 4.13 AHL 4.13 AHL | Bayesian updating 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 401",
    "hints": [
     "The mean is the midpoint 64."
    ],
@@ -44622,7 +44622,7 @@ window.CONTENT = {
    "node": "m-4-13",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "𝑃 (+ ∣ 𝐴) = 3/4, 𝑃 (+ ∣ 𝐴𝑐) = 1/4 and 𝑃 (𝐴 ∣ +) =9 11 . Find 𝑃 (𝐴). MATHEMATICS AA HL Questions / 4.14 AHL 4.14 AHL | Moments and continuous distributions 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 350",
+   "prompt": "𝑃 (+ ∣ 𝐴) = 3/4, 𝑃 (+ ∣ 𝐴𝑐) = 1/4 and 𝑃 (𝐴 ∣ +) =9 11 . Find 𝑃 (𝐴). MATHEMATICS AA HL Questions / 4.14 AHL 4.14 AHL | Moments and continuous distributions 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 404",
    "hints": [
     "5 Let 𝑝 = 𝑃 (𝐴)."
    ],
@@ -45070,7 +45070,7 @@ window.CONTENT = {
    "node": "m-4-14",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "𝑓(𝑥) = 𝑎 + 𝑏𝑥on [0, 4]and zero elsewhere is a density with 𝐸(𝑋) =7 3 . Find 𝑃 (𝑋 > 1). MATHEMATICS AA HL Questions / 5.1 SL 5.1 SL | Limits and the meaning of a derivative 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 353",
+   "prompt": "𝑓(𝑥) = 𝑎 + 𝑏𝑥on [0, 4]and zero elsewhere is a density with 𝐸(𝑋) =7 3 . Find 𝑃 (𝑋 > 1). MATHEMATICS AA HL Questions / 5.1 SL 5.1 SL | Limits and the meaning of a derivative 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 407",
    "hints": [
     "32 Normalization and the mean give 4𝑎 + 8𝑏 = 1 and 8𝑎 + 64 3 𝑏 = 7 3 ."
    ],
@@ -45519,15 +45519,14 @@ window.CONTENT = {
    "node": "m-5-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A mass model uses grams and seconds. Secant rates approach 3500 grams per second. Express the instantaneous rate in kilograms per second. MATHEMATICS AA HL Questions / 5.2 SL 5.2 SL | Increasing and decreasing behaviour 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 356",
+   "prompt": "A mass model uses grams and seconds. Secant rates approach 3500 grams per second. Express the instantaneous rate in kilograms per second. MATHEMATICS AA HL Questions / 5.1 SL",
    "hints": [
     "2 A kilogram contains 1000 grams."
    ],
    "solution": [
     "2 A kilogram contains 1000 grams.",
     "Divide the numerical rate by 1000: 3500/1000 = 3.5 kilograms per second.",
-    "MATHEMATICS AA HL Solutions / 5.2 SL 5.2 SL solutions | Increasing and decreasing behaviour Question numbers link back to the practice section.",
-    "Answers are followed by the essential working."
+    "MATHEMATICS AA HL Solutions / 5.1 SL"
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -45535,6 +45534,718 @@ window.CONTENT = {
    "answer": {
     "value": 7.0,
     "tol": 0.005
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-21",
+   "node": "m-5-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "The measured values of a smooth function are 𝑓(2.98) = 7.9404 and 𝑓(3.02) = 8.0604. Use the secant joining these points to estimate 𝑓′(3).",
+   "hints": [
+    "The interval has width 3.02 − 2.98 = 0.04."
+   ],
+   "solution": [
+    "The interval has width 3.02 − 2.98 = 0.04.",
+    "Its secant gradient is (8.0604 − 7.9404)/0.04 = 3, an estimate of the tangent gradient at the midpoint."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓′(3) ≈ 3.",
+    "accept": []
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-22",
+   "node": "m-5-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Given 𝑓(4) = 7 and 𝑓′(4) = −3, evaluate lim ℎ→0 𝑓(4 + ℎ) − 7 2ℎ .",
+   "hints": [
+    "2 ."
+   ],
+   "solution": [
+    "2 .",
+    "The numerator subtracts 𝑓(4).",
+    "The quotient is one half of the defining difference quotient, so its limit is 𝑓′(4)/2 = −3/2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "− 3",
+    "accept": [
+     "- 3"
+    ]
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-23",
+   "node": "m-5-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A tangent to 𝑦 = 𝑓(𝑥)at 𝑥 = 6 passes through (2, 9)and (8, −3). Find 𝑓′(6)and 𝑓(6).",
+   "hints": [
+    "The tangent slope is (−3 − 9)/(8 − 2) = −2."
+   ],
+   "solution": [
+    "The tangent slope is (−3 − 9)/(8 − 2) = −2.",
+    "Its equation is 𝑦 − 9 = −2(𝑥 − 2), giving 𝑦 = 1 at the point of contact 𝑥 = 6."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓′(6) = −2, 𝑓(6) = 1.",
+    "accept": [
+     "𝑓′(6) = -2, 𝑓(6) = 1."
+    ]
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-24",
+   "node": "m-5-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A printing cost satisfies 𝐶(200) = 750 dollars and 𝐶 ′(200) = 1.8 dollars per copy. Use the local tangent model to estimate the cost of 205 copies.",
+   "hints": [
+    "The change in output is 5 copies."
+   ],
+   "solution": [
+    "The change in output is 5 copies.",
+    "The tangent model gives 𝐶(205) ≈ 𝐶(200)+5𝐶′(200) = 750+9 = 759."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 759.0,
+    "tol": 0.005,
+    "units": "dollars."
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-25",
+   "node": "m-5-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑥 ≠ 3 , 𝑓(𝑥) = (𝑥2 − 9)/(𝑥 − 3), while 𝑓(3) = 10. Find lim 𝑥→3 𝑓(𝑥), and state whether it equals 𝑓(3).",
+   "hints": [
+    "For every permitted nearby input, 𝑓(𝑥) = 𝑥 + 3."
+   ],
+   "solution": [
+    "For every permitted nearby input, 𝑓(𝑥) = 𝑥 + 3.",
+    "These values approach 6 from both sides.",
+    "Changing the value at the single input 3 does not change this limit."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "The limit is 6; it does not equal 𝑓(3) = 10.",
+    "accept": []
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-26",
+   "node": "m-5-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A continuous graph passes through (1, 4). Its left secant gradients at that point approach −2, while its right secant gradients approach 3. State lim 𝑥→1 𝑓(𝑥)and whether 𝑓′(1)exists.",
+   "hints": [
+    "Continuity fixes the limit of the function at its value 4."
+   ],
+   "solution": [
+    "Continuity fixes the limit of the function at its value 4.",
+    "A derivative also requires the left and right limiting gradients to agree.",
+    "Here they are different."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "lim𝑥→1 𝑓(𝑥) = 4; 𝑓′(1)does not exist.",
+    "accept": []
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-27",
+   "node": "m-5-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A graph plots 𝑦 = 1000𝑚, where 𝑚 is mass in kilograms, against time 𝑡 in minutes. Its tangent slope at 𝑡 = 2 is −24. Find the instantaneous rate of change of mass in kilograms per second.",
+   "hints": [
+    "The plotted slope represents −24 grams per minute, or −0.024 kilograms per minute."
+   ],
+   "solution": [
+    "The plotted slope represents −24 grams per minute, or −0.024 kilograms per minute.",
+    "Dividing by 60 gives −0.0004 kilograms per second."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": -0.0004,
+    "tol": 0.005,
+    "units": "kg s-1."
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-28",
+   "node": "m-5-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Given 𝑓(2) = 5 and 𝑓′(2) = −4, use a linear approximation to estimate 𝑓(1.97).",
+   "hints": [
+    "The input increment is ℎ = −0.03."
+   ],
+   "solution": [
+    "The input increment is ℎ = −0.03.",
+    "Thus 𝑓(2 + ℎ) ≈ 5 + (−4)ℎ = 5.12; the negative input change and negative gradient give an increase."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 5.12,
+    "tol": 0.005,
+    "units": "."
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-29",
+   "node": "m-5-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For ℎ > 0, the quantity [𝑓(5) − 𝑓(5 − ℎ)]/ℎapproaches 8 as ℎ → 0. If 𝑓 is differentiable at 5, find 𝑓′(5), and estimate 𝑓(4.99)when 𝑓(5) = 12.",
+   "hints": [
+    "The quotient is the left difference quotient written with a positive denominator, so its limit is 8."
+   ],
+   "solution": [
+    "The quotient is the left difference quotient written with a positive denominator, so its limit is 8.",
+    "The local change over −0.01 is approximately 8(−0.01) = −0.08."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓′(5) = 8; 𝑓(4.99) ≈ 11.92.",
+    "accept": []
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-30",
+   "node": "m-5-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A sensor plots 𝑋 = 𝑡/5 and 𝑌 = 2𝑉 , where 𝑡 is in seconds and 𝑉 is in volts. A tangent has Δ𝑌 /Δ𝑋 = 30. Find 𝑑𝑉 /𝑑𝑡 at that instant.",
+   "hints": [
+    "A small change satisfies Δ𝑌 = 2Δ𝑉 and Δ𝑋 = Δ𝑡/5 ."
+   ],
+   "solution": [
+    "A small change satisfies Δ𝑌 = 2Δ𝑉 and Δ𝑋 = Δ𝑡/5 .",
+    "Hence the plotted slope is 10Δ𝑉 /Δ𝑡, so the physical rate is 30/10 = 3.",
+    "MATHEMATICS AA HL Solutions / 5.1 SL"
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 3.0,
+    "tol": 0.005,
+    "units": "V s-1."
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-31",
+   "node": "m-5-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Let 𝑓(𝑥) = 2𝑥 + 𝑘for 𝑥 < 1, and 𝑓(𝑥) = 𝑥2 + 4 for 𝑥 > 1. Find 𝑘 so that lim 𝑥→1 𝑓(𝑥)exists, and give the limit.",
+   "hints": [
+    "The left limit is 2 + 𝑘and the right limit is 1 + 4 = 5."
+   ],
+   "solution": [
+    "The left limit is 2 + 𝑘and the right limit is 1 + 4 = 5.",
+    "Equality requires 𝑘 = 3, after which the common limiting value is 5."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑘 = 3; the limit is 5.",
+    "accept": []
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-32",
+   "node": "m-5-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑠(𝑡) = (𝑡 − 2)2, find the average rate of change from 𝑡 = 1 to 𝑡 = 3 and the instantaneous rate at 𝑡 = 1. Use the power rule for the latter.",
+   "hints": [
+    "Both endpoint values are 1, giving average rate (1 − 1)/2 = 0."
+   ],
+   "solution": [
+    "Both endpoint values are 1, giving average rate (1 − 1)/2 = 0.",
+    "The derivative is 𝑠′(𝑡) = 2(𝑡 − 2), so 𝑠′(1) = −2.",
+    "Equal endpoint values do not force zero rate at each intervening instant."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Average rate 0; instantaneous rate −2.",
+    "accept": [
+     "Average rate 0; instantaneous rate -2."
+    ]
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-33",
+   "node": "m-5-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A function satisfies 𝑓(2 + ℎ) = 9 + 5ℎ − 3ℎ2 for every ℎ with |ℎ| ≤ 0.1. Find 𝑓(2), 𝑓′(2), and the secant gradient from 𝑥 = 2 to 𝑥 = 2.1. MATHEMATICS AA HL Questions / 5.1 SL",
+   "hints": [
+    "Setting ℎ = 0 gives 9."
+   ],
+   "solution": [
+    "Setting ℎ = 0 gives 9.",
+    "For nonzero ℎ, the difference quotient is 5 − 3ℎ, whose limit is 5.",
+    "At ℎ = 0.1, the quotient equals 4.7."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓(2) = 9; 𝑓 ′(2) = 5; 4.7 .",
+    "accept": []
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-34",
+   "node": "m-5-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Suppose 𝑓′(2) = 6. Evaluate lim ℎ→0 𝑓(2 + ℎ) − 𝑓(2 − ℎ) ℎ .",
+   "hints": [
+    "Split the numerator at 𝑓(2)."
+   ],
+   "solution": [
+    "Split the numerator at 𝑓(2).",
+    "The two terms are [𝑓(2 + ℎ) − 𝑓(2)]/ℎand [𝑓(2) − 𝑓(2 − ℎ)]/ℎ.",
+    "Both limits equal 6, giving 12.",
+    "The denominator here is ℎ, not 2ℎ."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 12.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-35",
+   "node": "m-5-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 0 < |ℎ| < 0.1, a function satisfies 7 − 2|ℎ| ≤ [𝑓(3 + ℎ) − 𝑓(3)]/ℎ ≤ 7 + 2|ℎ|. Determine 𝑓′(3), and give a guaranteed bound on the error in using the quotient at ℎ = 0.02.",
+   "hints": [
+    "Both bounds approach 7 as ℎ → 0 , so the enclosed quotient also approaches 7."
+   ],
+   "solution": [
+    "Both bounds approach 7 as ℎ → 0 , so the enclosed quotient also approaches 7.",
+    "At ℎ = 0.02 , the permitted difference from 7 is at most 2|ℎ| = 0.04."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓′(3) = 7; absolute error at most 0.04.",
+    "accept": []
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-36",
+   "node": "m-5-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Given 𝑓(2) = 5 and 𝑓′(2) = −3, evaluate lim ℎ→0 𝑓(2 + 4ℎ) − 𝑓(2 − ℎ) ℎ .",
+   "hints": [
+    "Split at 𝑓(2)."
+   ],
+   "solution": [
+    "Split at 𝑓(2).",
+    "The first term tends to 4𝑓′(2) = −12; the second, [𝑓(2) − 𝑓(2 − ℎ)]/ℎ, tends to 𝑓′(2) = −3.",
+    "Their sum is −15."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": -15.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-37",
+   "node": "m-5-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A differentiable function has 𝑓(1) = 4 and 𝑓′(1) = 7. Find 𝑘 so that lim ℎ→0 𝑓(1 + 2ℎ) − 𝑘 ℎ is finite, then find that limit.",
+   "hints": [
+    "For a finite limit the numerator must approach zero, requiring 𝑘 = 𝑓(1) = 4."
+   ],
+   "solution": [
+    "For a finite limit the numerator must approach zero, requiring 𝑘 = 𝑓(1) = 4.",
+    "The quotient is then twice a defining difference quotient with increment 2ℎ, so its limit is 2(7) = 14."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑘 = 4; the limit is 14.",
+    "accept": []
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-38",
+   "node": "m-5-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "It is known that lim ℎ→0 𝑓(3 + ℎ) − 8 ℎ = 5. Assume 𝑓 is continuous at 3. Find 𝑓(3)and 𝑓′(3).",
+   "hints": [
+    "A finite quotient limit implies 𝑓(3 + ℎ) − 8 → 0, so the function limit is 8."
+   ],
+   "solution": [
+    "A finite quotient limit implies 𝑓(3 + ℎ) − 8 → 0, so the function limit is 8.",
+    "Continuity gives 𝑓(3) = 8; the given quotient is now precisely the derivative quotient."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓(3) = 8; 𝑓 ′(3) = 5.",
+    "accept": []
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-39",
+   "node": "m-5-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Given 𝑓(2) = 4 and 𝑓′(2) = −2, estimate 1/𝑓(2.04)by first estimating 𝑓(2.04). Give your answer as a fraction.",
+   "hints": [
+    "98 ."
+   ],
+   "solution": [
+    "98 .",
+    "First 𝑓(2.04) ≈ 4 − 2(0.04) = 3.92 = 98/25.",
+    "Taking its reciprocal gives 25/98.",
+    "This uses the specified two-stage approximation, not an exact value."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 25.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-40",
+   "node": "m-5-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A tank model uses hours and litres. At 𝑡 = 1, 𝑉 = 240 and 𝑉 ′ = −36. Estimate the volume 5 minutes later. A second graph plots cubic metres against seconds; find its tangent gradient at the same instant.",
+   "hints": [
+    "Five minutes is 1/12 hour, so the change is approximately −36/12 = −3 litres."
+   ],
+   "solution": [
+    "Five minutes is 1/12 hour, so the change is approximately −36/12 = −3 litres.",
+    "The rate in cubic metres per second is −36/(1000 ⋅ 3600) = −10−5.",
+    "MATHEMATICS AA HL Solutions / 5.1 SL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "237 litres; −10−5 m3 s−1.",
+    "accept": [
+     "237 litres; -10-5 m3 s-1."
+    ]
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-41",
+   "node": "m-5-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "At 𝑥 = 1.99 and 𝑥 = 2.01, a sensor reports 4.97 and 5.03. Each reading has an absolute error at most 0.002. Find the central secant estimate of 𝑓′(2)and the largest possible error in this secant gradient due only to the stated measurement errors.",
+   "hints": [
+    "The reported difference is 0.06 over width 0.02, giving 3."
+   ],
+   "solution": [
+    "The reported difference is 0.06 over width 0.02, giving 3.",
+    "The difference of the readings can be wrong by at most 0.002 + 0.002 = 0.004, so the secant error is at most 0.004/0.02 = 0.2.",
+    "This does not bound the separate approximation error to the derivative."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Estimate 3; measurement-error bound 0.2.",
+    "accept": []
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-42",
+   "node": "m-5-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Differentiable functions satisfy 𝑓(1) = 𝑔(1) = 0, 𝑓′(1) = 6, and 𝑔′(1) = −2. Evaluate lim 𝑥→1 𝑓(𝑥)/𝑔(𝑥) by expressing each function as a difference quotient.",
+   "hints": [
+    "For 𝑥 ≠ 1, divide numerator and denominator by 𝑥 − 1."
+   ],
+   "solution": [
+    "For 𝑥 ≠ 1, divide numerator and denominator by 𝑥 − 1.",
+    "Their limits are 6 and −2, respectively.",
+    "The denominator limit is nonzero, so the ratio tends to 6/(−2) = −3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": -3.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-43",
+   "node": "m-5-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A sensor has voltage 𝑉 = 5 volts and pressure 𝑃 = 120 kPa at temperature 20∘C. At that temperature, voltage changes at −0.04 volts per degree and pressure changes at 0.6 kPa per degree. Find the tangent gradient of a graph of pressure against voltage, including its units. Use the local linear model to estimate pressure when voltage is 4.98 volts.",
+   "hints": [
+    "For a small temperature change, Δ𝑉 ≈ −0.04Δ𝑇 and Δ𝑃 ≈ 0.6Δ𝑇 ."
+   ],
+   "solution": [
+    "For a small temperature change, Δ𝑉 ≈ −0.04Δ𝑇 and Δ𝑃 ≈ 0.6Δ𝑇 .",
+    "Dividing gives limiting gradient 0.6/(−0.04) = −15 kPa per volt.",
+    "The voltage change is −0.02, so the estimated pressure change is (−15)(−0.02) = 0.3 kPa.",
+    "Add this to 120."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Gradient −15 kPa V−1; pressure 120.3 kPa.",
+    "accept": [
+     "Gradient -15 kPa V-1; pressure 120.3 kPa."
+    ]
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-44",
+   "node": "m-5-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "At 𝑥 = 2, 𝑓(2) = 7 and the tangent gradient is −4. New coordinates are 𝑋 = 3𝑥 − 1 and 𝑌 = 5 − 2𝑓(𝑥). Find the point and tangent gradient in the (𝑋, 𝑌 )-plane.",
+   "hints": [
+    "3 ."
+   ],
+   "solution": [
+    "3 .",
+    "The point transforms to (3(2) − 1, 5 − 2(7)) = (5, −9).",
+    "Small changes satisfy Δ𝑋 = 3Δ𝑥 and Δ𝑌 = −2Δ𝑓.",
+    "Thus the limiting slope is (−2/3)(−4) = 8/3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Point (5, −9); gradient 8",
+    "accept": [
+     "Point (5, -9); gradient 8"
+    ]
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-45",
+   "node": "m-5-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑥 < 2 , 𝑓(𝑥) = 𝑥2. For 𝑥 > 2 , 𝑓(𝑥) = 𝑎𝑥 + 𝑏. Choose 𝑎, 𝑏, and the value 𝑓(2), so that the graph joins continuously with the same limiting tangent gradient on both sides. MATHEMATICS AA HL Questions / 5.1 SL",
+   "hints": [
+    "The left value tends to 4 and its gradient tends to 2(2) = 4."
+   ],
+   "solution": [
+    "The left value tends to 4 and its gradient tends to 2(2) = 4.",
+    "Matching the right gradient gives 𝑎 = 4.",
+    "Matching values gives 2𝑎 + 𝑏 = 4, so 𝑏 = −4, and continuity requires the assigned value 4."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 4, 𝑏 = −4, 𝑓(2) = 4.",
+    "accept": [
+     "𝑎 = 4, 𝑏 = -4, 𝑓(2) = 4."
+    ]
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-46",
+   "node": "m-5-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 0 < |ℎ| ≤ 0.1, 𝑓(1 + 3ℎ) = 2 − 12ℎ + 5ℎ2, and 𝑓(1) = 2. Evaluate lim 𝑢→0 𝑓(1 + 𝑢) − 2 𝑢 , and find 𝑓(1.03) exactly.",
+   "hints": [
+    "Put 𝑢 = 3ℎ ."
+   ],
+   "solution": [
+    "Put 𝑢 = 3ℎ .",
+    "The quotient becomes (−12ℎ + 5ℎ2)/(3ℎ) = −4 + 5ℎ/3, tending to −4.",
+    "For 𝑢 = 0.03, ℎ = 0.01, giving 2 − 0.12 + 0.0005 = 1.8805."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "The limit is −4; 𝑓(1.03) = 1.8805.",
+    "accept": [
+     "The limit is -4; 𝑓(1.03) = 1.8805."
+    ]
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-47",
+   "node": "m-5-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Differentiable functions satisfy 𝑓′(0) = 3 and 𝑔′(0) = −2 . Determine 𝑘 for which lim ℎ→0 𝑓(2ℎ) − 𝑓(0) + 𝑘[𝑔(−ℎ) − 𝑔(0)] ℎ = 0.",
+   "hints": [
+    "The first quotient tends to 2𝑓′(0) = 6."
+   ],
+   "solution": [
+    "The first quotient tends to 2𝑓′(0) = 6.",
+    "The second, before multiplying by 𝑘, tends to −𝑔′(0) = 2.",
+    "Thus 6 + 2𝑘 = 0, giving 𝑘 = −3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑘 = −3.",
+    "accept": [
+     "𝑘 = -3."
+    ]
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-48",
+   "node": "m-5-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A table gives 𝑓(−0.01) = −0.01, 𝑓(0) = 0, and 𝑓(0.01) = 0.01. A student claims these data prove 𝑓′(0) = 1. Give the apparent central estimate, then use 𝑔(𝑥) = 𝑥 + 10000𝑥(𝑥2 − 0.0001)to test the claim.",
+   "hints": [
+    "The central quotient is 0.02/0.02 = 1."
+   ],
+   "solution": [
+    "The central quotient is 0.02/0.02 = 1.",
+    "At each sampled input, the added term vanishes.",
+    "Yet 𝑔(𝑥) = 10000𝑥3, so 𝑔′(0) = 0.",
+    "A finite table provides an estimate under a smoothness/model assumption, not a proof of the limiting gradient."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Central estimate 1; the claim is false because 𝑔 matches the table but 𝑔′(0) = 0.",
+    "accept": []
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-49",
+   "node": "m-5-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Each of two function readings has absolute error at most 𝜀 = 0.001. A central difference uses inputs 𝑎 − ℎ and 𝑎 + ℎ. Find the largest possible measurement error in the slope when ℎ = 0.01 and when ℎ = 0.001. State why the smaller step need not give a better estimate.",
+   "hints": [
+    "The numerator error is at most 2𝜀, and the denominator is 2ℎ, giving bound 𝜀/ℎ."
+   ],
+   "solution": [
+    "The numerator error is at most 2𝜀, and the denominator is 2ℎ, giving bound 𝜀/ℎ.",
+    "This is 0.1 and 1 for the two steps.",
+    "Although a smaller step can reduce the ideal secant approximation error, its larger error amplification may dominate.",
+    "MATHEMATICS AA HL Solutions / 5.1 SL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Bounds 0.1 and 1, respectively; smaller spacing amplifies measurement error.",
+    "accept": []
+   },
+   "syllabus": "5.1"
+  },
+  {
+   "id": "m-5-1-50",
+   "node": "m-5-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A differentiable signal 𝑉 (𝑡)satisfies 𝑉 (4) = 3 and 𝑉 ′(4) = −2. A display uses 𝑋 = 𝑎𝑡 + 𝑏 and 𝑌 = 5𝑉 − 1 , with 𝑎 > 0 . At 𝑡 = 4 the displayed point is (10, 14)and its tangent gradient is −5/2. Determine 𝑎, 𝑏, then estimate displayed 𝑌 when 𝑋 = 10.08. MATHEMATICS AA HL Questions / 5.2 SL 5.2 SL | Increasing and decreasing behaviour 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 414",
+   "hints": [
+    "The displayed gradient is 5𝑉 ′(4)/𝑎 = −10/𝑎."
+   ],
+   "solution": [
+    "The displayed gradient is 5𝑉 ′(4)/𝑎 = −10/𝑎.",
+    "Equating it to −5/2 gives 𝑎 = 4; 4𝑎 + 𝑏 = 10 gives 𝑏 = −6.",
+    "The displayed input changes by 0.08, so the tangent estimate is 14 − (5/2)(0.08) = 13.8.",
+    "MATHEMATICS AA HL Solutions / 5.2 SL 5.2 SL solutions | Increasing and decreasing behaviour Question numbers link back to the practice section.",
+    "Answers are followed by the essential working."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 4, 𝑏 = −6; 𝑌 ≈ 13.8 .",
+    "accept": [
+     "𝑎 = 4, 𝑏 = -6; 𝑌 ≈ 13.8 ."
+    ]
    },
    "syllabus": "5.1"
   },
@@ -46005,15 +46716,14 @@ window.CONTENT = {
    "node": "m-5-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "On −3 ≤ 𝑥 ≤ 5 , a function has 𝑓 ′(𝑥) = 𝑘 − 𝑥2. Find the smallest 𝑘 making 𝑓 ′(𝑥) ≥ 0 throughout this interval. MATHEMATICS AA HL Questions / 5.3 SL 5.3 SL | Differentiating integer powers 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 359",
+   "prompt": "On −3 ≤ 𝑥 ≤ 5 , a function has 𝑓 ′(𝑥) = 𝑘 − 𝑥2. Find the smallest 𝑘 making 𝑓 ′(𝑥) ≥ 0 throughout this interval. MATHEMATICS AA HL Questions / 5.2 SL",
    "hints": [
     "We need 𝑘 ≥ 𝑥2 everywhere."
    ],
    "solution": [
     "We need 𝑘 ≥ 𝑥2 everywhere.",
     "The largest 𝑥2 on the interval is max (9, 25) = 25, so the smallest allowed 𝑘 is 25.",
-    "MATHEMATICS AA HL Solutions / 5.3 SL 5.3 SL solutions | Differentiating integer powers Question numbers link back to the practice section.",
-    "Answers are followed by the essential working."
+    "MATHEMATICS AA HL Solutions / 5.2 SL"
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -46021,6 +46731,719 @@ window.CONTENT = {
    "answer": {
     "value": 25.0,
     "tol": 0.005
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-21",
+   "node": "m-5-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For all real 𝑥, 𝑓′(𝑥) = (𝑥 + 1)(𝑥 − 2)(𝑥 − 4). Find the set on which 𝑓′(𝑥) > 0.",
+   "hints": [
+    "The roots divide the line at −1, 2, 4."
+   ],
+   "solution": [
+    "The roots divide the line at −1, 2, 4.",
+    "The product has signs −, +, −, + in order, so its positive intervals are (−1, 2)and (4, ∞)."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(−1, 2) ∪ (4, ∞).",
+    "accept": [
+     "(-1, 2) ∪ (4, ∞)."
+    ]
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-22",
+   "node": "m-5-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A function has 𝑓′(𝑥) = (𝑥2 − 4)/(𝑥2 + 1). Find all 𝑥 for which it has a negative gradient.",
+   "hints": [
+    "The denominator is always positive."
+   ],
+   "solution": [
+    "The denominator is always positive.",
+    "The numerator (𝑥 − 2)(𝑥 + 2)is negative between its roots, giving −2 < 𝑥 < 2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(−2, 2).",
+    "accept": [
+     "(-2, 2)."
+    ]
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-23",
+   "node": "m-5-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑥 ≠ 1 , 𝑓′(𝑥) = (𝑥 + 2)/(𝑥 − 1). Find where 𝑓′(𝑥) > 0, and explain why the intervals cannot be joined through 𝑥 = 1.",
+   "hints": [
+    "The numerator and denominator have the same sign for 𝑥 < −2 and for 𝑥 > 1 ."
+   ],
+   "solution": [
+    "The numerator and denominator have the same sign for 𝑥 < −2 and for 𝑥 > 1 .",
+    "The derivative is undefined at 1, which remains excluded and separates two parts of the domain."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(−∞, −2) ∪ (1, ∞).",
+    "accept": [
+     "(-∞, -2) ∪ (1, ∞)."
+    ]
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-24",
+   "node": "m-5-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑓′(𝑥) = −(𝑥 − 1)2(𝑥 + 3)3, find the set where 𝑓′(𝑥) < 0.",
+   "hints": [
+    "Away from 𝑥 = 1 , the square is positive."
+   ],
+   "solution": [
+    "Away from 𝑥 = 1 , the square is positive.",
+    "The minus sign makes the derivative negative exactly when 𝑥 + 3 > 0.",
+    "Exclude both zeros −3 and 1 because the inequality is strict."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(−3, 1) ∪ (1, ∞).",
+    "accept": [
+     "(-3, 1) ∪ (1, ∞)."
+    ]
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-25",
+   "node": "m-5-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Let 𝑓(𝑥) = 𝑥3 − 3𝑥2 − 9𝑥 + 2. Find the open intervals on which 𝑓′(𝑥) > 0.",
+   "hints": [
+    "𝑓′(𝑥) = 3𝑥2 − 6𝑥 − 9 = 3(𝑥 + 1)(𝑥 − 3)."
+   ],
+   "solution": [
+    "𝑓′(𝑥) = 3𝑥2 − 6𝑥 − 9 = 3(𝑥 + 1)(𝑥 − 3).",
+    "This upward quadratic is positive outside its roots −1 and 3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(−∞, −1) ∪ (3, ∞).",
+    "accept": [
+     "(-∞, -1) ∪ (3, ∞)."
+    ]
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-26",
+   "node": "m-5-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "On 𝑥 > 0, let 𝑓(𝑥) = 𝑥 + 4/𝑥. Determine where 𝑓′(𝑥) < 0.",
+   "hints": [
+    "𝑓′(𝑥) = 1 − 4/𝑥2."
+   ],
+   "solution": [
+    "𝑓′(𝑥) = 1 − 4/𝑥2.",
+    "Since 𝑥2 > 0 , negativity means 𝑥2 < 4 .",
+    "Combining this with the domain gives 0 < 𝑥 < 2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(0, 2).",
+    "accept": []
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-27",
+   "node": "m-5-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "On −𝜋 < 𝑥 < 2𝜋, a function has 𝑓′(𝑥) =sin 𝑥. Find all intervals on which its gradient is negative.",
+   "hints": [
+    "Sine is negative on (−𝜋, 0)and on (𝜋, 2𝜋), and positive on (0, 𝜋)."
+   ],
+   "solution": [
+    "Sine is negative on (−𝜋, 0)and on (𝜋, 2𝜋), and positive on (0, 𝜋).",
+    "The zeros and domain endpoints are not included."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(−𝜋, 0) ∪ (𝜋, 2𝜋).",
+    "accept": [
+     "(-𝜋, 0) ∪ (𝜋, 2𝜋)."
+    ]
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-28",
+   "node": "m-5-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "On 0 < 𝑥 < 𝜋, 𝑓′(𝑥) =cos(2𝑥). Find where 𝑓′(𝑥) > 0.",
+   "hints": [
+    "As 𝑥 ranges from 0 to 𝜋, 2𝑥 ranges from 0 to 2𝜋."
+   ],
+   "solution": [
+    "As 𝑥 ranges from 0 to 𝜋, 2𝑥 ranges from 0 to 2𝜋.",
+    "Cosine is positive before 𝜋/2 and after 3𝜋/2; divide those boundaries by 2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(0, 𝜋/4) ∪ (3𝜋/4, 𝜋).",
+    "accept": []
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-29",
+   "node": "m-5-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A function has 𝑓′(𝑥) = 𝑒𝑥(3 − 𝑥). State the maximal open interval on which the gradient is positive and the interval on which it is negative.",
+   "hints": [
+    "The factor 𝑒𝑥 is strictly positive for every real input."
+   ],
+   "solution": [
+    "The factor 𝑒𝑥 is strictly positive for every real input.",
+    "Thus the sign depends only on 3 − 𝑥, which changes from positive to negative at 3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Positive on (−∞, 3); negative on (3, ∞).",
+    "accept": [
+     "Positive on (-∞, 3); negative on (3, ∞)."
+    ]
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-30",
+   "node": "m-5-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "On 𝑥 > 0, 𝑓′(𝑥) = (1 −ln 𝑥)/𝑥2. Find the set where the gradient is positive.",
+   "hints": [
+    "The denominator is positive."
+   ],
+   "solution": [
+    "The denominator is positive.",
+    "The inequality 1 −ln 𝑥 > 0 is equivalent to ln 𝑥 < 1, or 𝑥 < 𝑒.",
+    "Reta in the domain restriction 𝑥 > 0.",
+    "MATHEMATICS AA HL Solutions / 5.2 SL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(0, 𝑒).",
+    "accept": []
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-31",
+   "node": "m-5-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A differentiable function satisfies 𝑓′(𝑢) > 0 for −1 < 𝑢 < 3 . Define 𝑔(𝑥) = 𝑓(5 − 2𝑥). Find the corresponding interval of 𝑥, and state the sign of 𝑔′(𝑥)there.",
+   "hints": [
+    "Solve −1 < 5 − 2𝑥 < 3, reversing inequalities on division by −2, to get 1 < 𝑥 < 3."
+   ],
+   "solution": [
+    "Solve −1 < 5 − 2𝑥 < 3, reversing inequalities on division by −2, to get 1 < 𝑥 < 3.",
+    "The chain rule gives 𝑔′(𝑥) = −2𝑓′(5 − 2𝑥) < 0."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005,
+    "units": "< 𝑥 < 3"
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-32",
+   "node": "m-5-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑓′(𝑥) = |𝑥| − 2, find where the gradient is positive and where it is negative.",
+   "hints": [
+    "Positivity means |𝑥| > 2, giving the two outside intervals."
+   ],
+   "solution": [
+    "Positivity means |𝑥| > 2, giving the two outside intervals.",
+    "Negativity means |𝑥| < 2, giving the inside interval.",
+    "The gradient is zero at ±2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Positive on (−∞, −2) ∪ (2, ∞); negative on (−2, 2).",
+    "accept": [
+     "Positive on (-∞, -2) ∪ (2, ∞); negative on (-2, 2)."
+    ]
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-33",
+   "node": "m-5-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A differentiable function has 𝑓′(𝑥) < 0 for 𝑥 < 1 , 𝑓′(𝑥) = 0 for 1 ≤ 𝑥 ≤ 3 , and 𝑓′(𝑥) > 0 for 𝑥 > 3 . Which relations among 𝑓(0), 𝑓(2), 𝑓(4)are forced? Can 𝑓(0)and 𝑓(4)be ordered from this information alone?",
+   "hints": [
+    "The graph decreases to its constant section, then increases afterwards."
+   ],
+   "solution": [
+    "The graph decreases to its constant section, then increases afterwards.",
+    "Thus both outside values exceed the value on the flat section.",
+    "The derivative signs specify no sizes of the two changes, so either outside value may be larger."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓(0) > 𝑓(2)and 𝑓(4) > 𝑓(2); the order of 𝑓(0), 𝑓(4)is undetermined.",
+    "accept": []
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-34",
+   "node": "m-5-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A function has 𝑓′(𝑥) = 𝑥2 + 𝑎𝑥 + 9. Determine every real 𝑎 for which 𝑓′(𝑥) > 0 for all real 𝑥.",
+   "hints": [
+    "The upward quadratic must have no real roots."
+   ],
+   "solution": [
+    "The upward quadratic must have no real roots.",
+    "Its discriminant is 𝑎2−36, so strict positivity everywhere requires 𝑎2 − 36 < 0.",
+    "At 𝑎 = ±6 the derivative has a zero and fails the strict condition."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": -6.0,
+    "tol": 0.005,
+    "units": "< 𝑎 < 6."
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-35",
+   "node": "m-5-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "On 0 < 𝑥 < 2𝜋, 𝑓′(𝑥) =cos 𝑥 − 1 2 . Find where 𝑓′(𝑥) < 0. MATHEMATICS AA HL Questions / 5.2 SL",
+   "hints": [
+    "The boundary equation cos 𝑥 = 1/2 has solutions 𝜋/3 and 5𝜋/3 in the stated interval."
+   ],
+   "solution": [
+    "The boundary equation cos 𝑥 = 1/2 has solutions 𝜋/3 and 5𝜋/3 in the stated interval.",
+    "Cosine is below 1/2 between these two inputs."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(𝜋/3, 5𝜋/3).",
+    "accept": []
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-36",
+   "node": "m-5-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑥 ≠ 3, 𝑓′(𝑥) = (𝑥 − 2)2(𝑥 + 1)/(𝑥 − 3). Find where 𝑓′(𝑥) > 0, and state whether its sign changes at 𝑥 = 2.",
+   "hints": [
+    "Away from 2 the square is positive, leaving the sign of (𝑥 + 1)/(𝑥 − 3), positive for 𝑥 < −1 or 𝑥 > 3 ."
+   ],
+   "solution": [
+    "Away from 2 the square is positive, leaving the sign of (𝑥 + 1)/(𝑥 − 3), positive for 𝑥 < −1 or 𝑥 > 3 .",
+    "On both sides of 2 the derivative is negative; its isolated zero does not reverse that sign."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(−∞, −1) ∪ (3, ∞); no sign change at 2.",
+    "accept": [
+     "(-∞, -1) ∪ (3, ∞); no sign change at 2."
+    ]
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-37",
+   "node": "m-5-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A function is defined for 𝑥 ≠ ±2, with 𝑓′(𝑥) = (𝑥2 − 1)/(𝑥2 − 4). Find all intervals where 𝑓′(𝑥) > 0.",
+   "hints": [
+    "The numerator is positive outside [−1, 1], while the denominator is positive outside [−2, 2]."
+   ],
+   "solution": [
+    "The numerator is positive outside [−1, 1], while the denominator is positive outside [−2, 2].",
+    "They have matching signs on the three stated intervals.",
+    "Exclude the zeros ±1 and undefined inputs ±2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(−∞, −2) ∪ (−1, 1) ∪ (2, ∞).",
+    "accept": [
+     "(-∞, -2) ∪ (-1, 1) ∪ (2, ∞)."
+    ]
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-38",
+   "node": "m-5-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A function has 𝑓′(𝑥) = (𝑥 − 𝑎)(𝑥 − 2). Find all real 𝑎 such that 𝑓′(𝑥) < 0 for every 0 < 𝑥 < 2.",
+   "hints": [
+    "On the required interval, 𝑥 − 2 < 0 , so 𝑥 − 𝑎 must be positive for every 𝑥 > 0 in that interval."
+   ],
+   "solution": [
+    "On the required interval, 𝑥 − 2 < 0 , so 𝑥 − 𝑎 must be positive for every 𝑥 > 0 in that interval.",
+    "This holds exactly when 𝑎 ≤ 0.",
+    "Equality is permitted because 𝑥 = 0 is excluded."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 ≤ 0.",
+    "accept": []
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-39",
+   "node": "m-5-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A function satisfies 𝑓′(𝑥) = 𝑥2 − 2𝑎𝑥 + 1. Determine all 𝑎 such that 𝑓′(𝑥) ≥ 0 for every 0 ≤ 𝑥 ≤ 2.",
+   "hints": [
+    "At 𝑥 = 0 the gradient is 1."
+   ],
+   "solution": [
+    "At 𝑥 = 0 the gradient is 1.",
+    "For 𝑥 > 0 , the condition is 𝑎 ≤ (𝑥2 + 1)/(2𝑥).",
+    "Since (𝑥 − 1)2 ≥ 0 , this right-hand side is at least 1, with equality at 𝑥 = 1 in the interval.",
+    "Thus 𝑎 ≤ 1 is necessary and suﬀicient."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 ≤ 1.",
+    "accept": []
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-40",
+   "node": "m-5-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓′(𝑥) = 𝑘 − (𝑥 − 1)2, where 𝑘 > 0. The set where 𝑓′(𝑥) > 0 is an interval of length 6. Find 𝑘 and the interval.",
+   "hints": [
+    "The inequality is |𝑥 − 1| < √ 𝑘, giving an interval of length 2 √ 𝑘."
+   ],
+   "solution": [
+    "The inequality is |𝑥 − 1| < √ 𝑘, giving an interval of length 2 √ 𝑘.",
+    "Setting this equal to 6 gives 𝑘 = 9 , and its endpoints are 1 ± 3.",
+    "MATHEMATICS AA HL Solutions / 5.2 SL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑘 = 9; (−2, 4).",
+    "accept": [
+     "𝑘 = 9; (-2, 4)."
+    ]
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-41",
+   "node": "m-5-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓(𝑥) = (𝑥 − 2)3 + 5. Find where 𝑓′(𝑥) > 0. Is 𝑓 strictly increasing on the whole real line despite the omitted point? Explain.",
+   "hints": [
+    "𝑓′(𝑥) = 3(𝑥−2)2, positive except at 2."
+   ],
+   "solution": [
+    "𝑓′(𝑥) = 3(𝑥−2)2, positive except at 2.",
+    "A zero gradient at one isolated point does not create a decreasing or constant interval.",
+    "More directly, cubing preserves the order of two distinct real inputs, as do the translations here."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓′(𝑥) > 0 for 𝑥 ≠ 2; 𝑓 is strictly increasing on ℝ.",
+    "accept": []
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-42",
+   "node": "m-5-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Functions have derivatives 𝑓′(𝑥) = (𝑥 + 2)(𝑥 − 1)and 𝑔′(𝑥) = 4 − 𝑥2. Find all 𝑥 where both derivatives are positive.",
+   "hints": [
+    "The first derivative is positive on (−∞, −2)∪(1, ∞); the second is positive on (−2, 2)."
+   ],
+   "solution": [
+    "The first derivative is positive on (−∞, −2)∪(1, ∞); the second is positive on (−2, 2).",
+    "Their intersection is (1, 2), with all boundary zeros excluded."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(1, 2).",
+    "accept": []
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-43",
+   "node": "m-5-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "On 𝑥 > 0, 𝑓′(𝑥) = 2𝑥and 𝑔′(𝑥) = 6/𝑥. For ℎ = 𝑓 − 𝑔, find where ℎ has negative gradient and where it has positive gradient.",
+   "hints": [
+    "√ 3); positive on ( √ 3, ∞)."
+   ],
+   "solution": [
+    "√ 3); positive on ( √ 3, ∞).",
+    "ℎ′(𝑥) = 2𝑥 − 6/𝑥 = 2(𝑥2 − 3)/𝑥.",
+    "Its denominator is positive, so the sign changes from negative to positive at 𝑥 = √ 3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Negative on (0,",
+    "accept": []
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-44",
+   "node": "m-5-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑎 > 1 and 𝑓′(𝑥) = (𝑥 − 𝑎)(𝑥 − 1/𝑎). The interval where 𝑓′(𝑥) < 0 has length 3/2. Find 𝑎.",
+   "hints": [
+    "The roots are ordered 1/𝑎 < 𝑎, so the negative interval has length 𝑎 − 1/𝑎."
+   ],
+   "solution": [
+    "The roots are ordered 1/𝑎 < 𝑎, so the negative interval has length 𝑎 − 1/𝑎.",
+    "Thus 𝑎2 − 3 2 𝑎 − 1 = 0, or (2𝑎 + 1)(𝑎 − 2) = 0.",
+    "Only 𝑎 = 2 satisfies 𝑎 > 1."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 2.",
+    "accept": []
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-45",
+   "node": "m-5-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A function has 𝑓′(𝑥) = 𝑘 + 2 sin 𝑥. Find (a) all 𝑘 giving 𝑓′(𝑥) ≥ 0 for every real 𝑥, and (b) the set where 𝑓′(𝑥) < 0 on 0 < 𝑥 < 2𝜋 when 𝑘 = 1.",
+   "hints": [
+    "The smallest possible gradient is 𝑘 − 2, giving 𝑘 ≥ 2."
+   ],
+   "solution": [
+    "The smallest possible gradient is 𝑘 − 2, giving 𝑘 ≥ 2.",
+    "For 𝑘 = 1, negativity requires sin 𝑥 < −1/2, which holds between 7𝜋/6 and 11𝜋/6."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(a) 𝑘 ≥ 2; (b) (7𝜋/6, 11𝜋/6).",
+    "accept": []
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-46",
+   "node": "m-5-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑥 ≥ 0, 𝑓′(𝑥) = 𝑥2 + 𝑝𝑥 + 4. Determine all real 𝑝 for which this derivative is nonnegative throughout the domain.",
+   "hints": [
+    "If 𝑝 ≥ 0, every term is nonnegative."
+   ],
+   "solution": [
+    "If 𝑝 ≥ 0, every term is nonnegative.",
+    "If 𝑝 < 0, the vertex 𝑥 = −𝑝/2 lies in the domain and the minimum is 4 − 𝑝2/4.",
+    "Nonnegativity then gives −4 ≤ 𝑝 < 0 .",
+    "Combining the cases gives 𝑝 ≥ −4."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑝 ≥ −4.",
+    "accept": [
+     "𝑝 ≥ -4."
+    ]
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-47",
+   "node": "m-5-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Suppose 𝑓′(𝑢) = (𝑢 + 1)(𝑢 − 3). Define 𝑔(𝑥) = −2𝑓(4 − 𝑥). Find where 𝑔′(𝑥) < 0.",
+   "hints": [
+    "The chain rule gives 𝑔′(𝑥) = 2𝑓′(4 − 𝑥) = 2(5 − 𝑥)(1 − 𝑥)."
+   ],
+   "solution": [
+    "The chain rule gives 𝑔′(𝑥) = 2𝑓′(4 − 𝑥) = 2(5 − 𝑥)(1 − 𝑥).",
+    "It is negative precisely when the two factors have opposite signs, which occurs for 1 < 𝑥 < 5."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(1, 5).",
+    "accept": []
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-48",
+   "node": "m-5-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A function has 𝑓′(𝑥) = 𝑥4 − 2𝑎𝑥2 + 1. Determine all real 𝑎 for which the gradient is negative at at least one real input. For those 𝑎, express the negative-gradient intervals using 𝑎.",
+   "hints": [
+    "√ 𝑎2 − 1, the intervals are (−𝑟+, −𝑟−) ∪ (𝑟−, 𝑟+)."
+   ],
+   "solution": [
+    "√ 𝑎2 − 1, the intervals are (−𝑟+, −𝑟−) ∪ (𝑟−, 𝑟+).",
+    "Put 𝑢 = 𝑥 2 ≥ 0.",
+    "The quadratic 𝑢2 − 2𝑎𝑢 + 1 can be negative on this domain only if 𝑎 > 1 : its two distinct positive roots are 𝑢± = 𝑎 ± √ 𝑎2 − 1.",
+    "Negativity means 𝑢− < 𝑥2 < 𝑢+, giving the two stated intervals.",
+    "For 𝑎 ≤ 1, 𝑥4 − 2𝑎𝑥2 + 1 = (𝑥2 − 1)2 + 2(1 − 𝑎)𝑥2 ≥ 0."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 > 1. With 𝑟± = √𝑎 ±",
+    "accept": []
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-49",
+   "node": "m-5-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓′(𝑥) = −(𝑥 − 𝑎)2(𝑥 + 1)2, with real 𝑎. A student states that 𝑓 is decreasing only on the intervals separated by 𝑎 and −1. Is 𝑓 actually strictly decreasing on ℝ? Justify without assuming 𝑎 ≠ −1. MATHEMATICS AA HL Questions / 5.2 SL",
+   "hints": [
+    "The derivative is nonpositive everywhere and is zero at at most two isolated inputs."
+   ],
+   "solution": [
+    "The derivative is nonpositive everywhere and is zero at at most two isolated inputs.",
+    "Between any two distinct inputs it is negative on some nonempty interval, so the function has a strictly negative net change.",
+    "The same argument applies when the two zeros coincide; there is still no constant interval.",
+    "MATHEMATICS AA HL Solutions / 5.2 SL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "Yes, for every real 𝑎.",
+    "accept": []
+   },
+   "syllabus": "5.2"
+  },
+  {
+   "id": "m-5-2-50",
+   "node": "m-5-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A function has 𝑓′(𝑥) = (𝑥 − 𝑎)(𝑥 − 𝑏), with 𝑎 < 𝑏. Its gradient is negative throughout (1, 3), positive throughout (4, ∞), and 𝑎 + 𝑏 = 4. Determine all possible ordered pairs (𝑎, 𝑏). MATHEMATICS AA HL Questions / 5.3 SL 5.3 SL | Differentiating integer powers 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 421",
+   "hints": [
+    "Negativity throughout (1, 3)means the root interval contains it: 𝑎 ≤ 1 and 𝑏 ≥ 3 ."
+   ],
+   "solution": [
+    "Negativity throughout (1, 3)means the root interval contains it: 𝑎 ≤ 1 and 𝑏 ≥ 3 .",
+    "Positivity at every 𝑥 > 4 requires 𝑏 ≤ 4; otherwise some such inputs lie between the roots.",
+    "Using 𝑏 = 4 − 𝑎gives 0 ≤ 𝑎 ≤ 1, which also ensures 𝑎 < 𝑏.",
+    "MATHEMATICS AA HL Solutions / 5.3 SL 5.3 SL solutions | Differentiating integer powers Question numbers link back to the practice section.",
+    "Answers are followed by the essential working."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(𝑎, 𝑏) = (𝑎, 4 − 𝑎)with 0 ≤ 𝑎 ≤ 1.",
+    "accept": [
+     "(𝑎, 𝑏) = (𝑎, 4 - 𝑎)with 0 ≤ 𝑎 ≤ 1."
+    ]
    },
    "syllabus": "5.2"
   },
@@ -46474,7 +47897,7 @@ window.CONTENT = {
    "node": "m-5-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For 𝑓(𝑥) = 𝑥3 + 𝑎𝑥2 + 𝑏𝑥, the equation 𝑓 ′(𝑥) = 0 has the single repeated root 𝑥 = 3. Find (𝑎, 𝑏). MATHEMATICS AA HL Questions / 5.4 SL 5.4 SL | Tangents and normals 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 361",
+   "prompt": "For 𝑓(𝑥) = 𝑥3 + 𝑎𝑥2 + 𝑏𝑥, the equation 𝑓 ′(𝑥) = 0 has the single repeated root 𝑥 = 3. Find (𝑎, 𝑏). MATHEMATICS AA HL Questions / 5.3 SL",
    "hints": [
     "The derivative is 3𝑥2 + 2𝑎𝑥 + 𝑏."
    ],
@@ -46482,8 +47905,7 @@ window.CONTENT = {
     "The derivative is 3𝑥2 + 2𝑎𝑥 + 𝑏.",
     "A repeated root at 3 requires 𝑓 ′(𝑥) = 3(𝑥 − 3)2.",
     "Comparing coeﬀicients gives 𝑎 = −9 and 𝑏 = 27.",
-    "MATHEMATICS AA HL Solutions / 5.4 SL 5.4 SL solutions | Tangents and normals Question numbers link back to the practice section.",
-    "Answers are followed by the essential working."
+    "MATHEMATICS AA HL Solutions / 5.3 SL"
    ],
    "misconceptions": [],
    "format": "short",
@@ -46493,6 +47915,717 @@ window.CONTENT = {
     "accept": [
      "−9, 27",
      "(-9, 27)"
+    ]
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-21",
+   "node": "m-5-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑥 ≠ 0, differentiate 𝑓(𝑥) = (3𝑥4 − 2𝑥2 + 5)/𝑥2.",
+   "hints": [
+    "Divide each numerator term by 𝑥2: 𝑓(𝑥) = 3𝑥2 − 2 + 5𝑥−2."
+   ],
+   "solution": [
+    "Divide each numerator term by 𝑥2: 𝑓(𝑥) = 3𝑥2 − 2 + 5𝑥−2.",
+    "The integer-power rule gives 6𝑥 + 5(−2)𝑥−3.",
+    "The restriction 𝑥 ≠ 0 remains."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓′(𝑥) = 6𝑥 − 10𝑥−3.",
+    "accept": [
+     "𝑓′(𝑥) = 6𝑥 - 10𝑥-3."
+    ]
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-22",
+   "node": "m-5-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Without using the product rule, find 𝑓′(−1)for 𝑓(𝑥) = (𝑥2 − 3𝑥)(2𝑥 + 1).",
+   "hints": [
+    "Expansion gives 𝑓(𝑥) = 2𝑥3 − 5𝑥2 − 3𝑥."
+   ],
+   "solution": [
+    "Expansion gives 𝑓(𝑥) = 2𝑥3 − 5𝑥2 − 3𝑥.",
+    "Hence 𝑓′(𝑥) = 6𝑥2 − 10𝑥 − 3, and at −1 this is 6 + 10 − 3 = 13."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 13.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-23",
+   "node": "m-5-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑥 ≠ 0, let 𝑓(𝑥) = (2𝑥3 − 3𝑥 + 1)/𝑥. Find 𝑓′(1).",
+   "hints": [
+    "Write 𝑓(𝑥) = 2𝑥2 − 3 + 𝑥−1, so 𝑓′(𝑥) = 4𝑥 − 𝑥−2."
+   ],
+   "solution": [
+    "Write 𝑓(𝑥) = 2𝑥2 − 3 + 𝑥−1, so 𝑓′(𝑥) = 4𝑥 − 𝑥−2.",
+    "Substitution gives 4 − 1 = 3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 3.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-24",
+   "node": "m-5-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Expand 𝑓(𝑥) = (𝑥 − 1)3, then find 𝑓′(2)using only derivatives of integer powers.",
+   "hints": [
+    "Termwise differentiation of the expansion gives 3𝑥2 − 6𝑥 + 3."
+   ],
+   "solution": [
+    "Termwise differentiation of the expansion gives 3𝑥2 − 6𝑥 + 3.",
+    "At 𝑥 = 2, this is 12 − 12 + 3 = 3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓(𝑥) = 𝑥3 − 3𝑥2 + 3𝑥 − 1; 𝑓 ′(2) = 3.",
+    "accept": [
+     "𝑓(𝑥) = 𝑥3 - 3𝑥2 + 3𝑥 - 1; 𝑓 ′(2) = 3."
+    ]
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-25",
+   "node": "m-5-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑓(𝑥) = (𝑥2 + 2)(𝑥2 − 2), find the gradient at 𝑥 = −2.",
+   "hints": [
+    "The product simplifies to 𝑥4 − 4."
+   ],
+   "solution": [
+    "The product simplifies to 𝑥4 − 4.",
+    "Thus 𝑓′(𝑥) = 4𝑥3, whose value at −2 is 4(−8) = −32."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": -32.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-26",
+   "node": "m-5-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑥 ≠ 0, 𝑓(𝑥) = 𝑥−3 − 2𝑥−1. Find every real 𝑥 satisfying 𝑓′(𝑥) = 0.",
+   "hints": [
+    "2 ."
+   ],
+   "solution": [
+    "2 .",
+    "The derivative is −3𝑥−4 + 2𝑥−2.",
+    "Multiplying its zero equation by 𝑥4 > 0 gives −3 + 2𝑥2 = 0 , so 𝑥 = ±√3/2, both in the domain."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑥 = ±√ 3",
+    "accept": []
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-27",
+   "node": "m-5-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Let 𝑓(𝑥) = 3𝑥−2 + 2𝑥2, for 𝑥 ≠ 0. Find 𝑓′(−1).",
+   "hints": [
+    "𝑓′(𝑥) = −6𝑥−3 + 4𝑥."
+   ],
+   "solution": [
+    "𝑓′(𝑥) = −6𝑥−3 + 4𝑥.",
+    "Because (−1)−3 = −1, the result is 6 − 4 = 2."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-28",
+   "node": "m-5-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Let 𝑓(𝑥) = 𝑎𝑥4 + 𝑏𝑥 + 7. Given 𝑓′(0) = 2 and 𝑓′(1) = 14, find (𝑎, 𝑏).",
+   "hints": [
+    "Differentiate to get 𝑓′(𝑥) = 4𝑎𝑥3 + 𝑏."
+   ],
+   "solution": [
+    "Differentiate to get 𝑓′(𝑥) = 4𝑎𝑥3 + 𝑏.",
+    "The first condition gives 𝑏 = 2 ; the second gives 4𝑎 + 2 = 14, hence 𝑎 = 3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(3, 2).",
+    "accept": []
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-29",
+   "node": "m-5-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Let 𝑓(𝑥) = 𝑥5 + 𝑘𝑥3. If 𝑓′(1) = 2, find 𝑘 and 𝑓′(−1).",
+   "hints": [
+    "𝑓′(𝑥) = 5𝑥4 + 3𝑘𝑥2, so 5 + 3𝑘 = 2 , giving 𝑘 = −1 ."
+   ],
+   "solution": [
+    "𝑓′(𝑥) = 5𝑥4 + 3𝑘𝑥2, so 5 + 3𝑘 = 2 , giving 𝑘 = −1 .",
+    "Only even powers occur in the derivative, so the values at 1 and −1 coincide."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑘 = −1; 𝑓 ′(−1) = 2.",
+    "accept": [
+     "𝑘 = -1; 𝑓 ′(-1) = 2."
+    ]
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-30",
+   "node": "m-5-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑥 ≠ 0, 𝑓(𝑥) = 𝑝/𝑥 + 𝑞𝑥. Given 𝑓′(1) = 1 and 𝑓′(2) = 4, find 𝑝, 𝑞.",
+   "hints": [
+    "The derivative is −𝑝/𝑥2 + 𝑞."
+   ],
+   "solution": [
+    "The derivative is −𝑝/𝑥2 + 𝑞.",
+    "Thus −𝑝 + 𝑞 = 1 and −𝑝/4 + 𝑞 = 4.",
+    "Subtraction gives 3𝑝/4 = 3, so 𝑝 = 4 and 𝑞 = 5 ."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑝 = 4, 𝑞 = 5 .",
+    "accept": []
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-31",
+   "node": "m-5-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Let 𝑓(𝑥) = 2𝑥3 + 𝑎𝑥2 + 𝑏𝑥 + 𝑐. Find 𝑎 if 𝑓′(−1) = 𝑓′(2), without determining 𝑏 or 𝑐.",
+   "hints": [
+    "The derivative is 6𝑥2 + 2𝑎𝑥 + 𝑏."
+   ],
+   "solution": [
+    "The derivative is 6𝑥2 + 2𝑎𝑥 + 𝑏.",
+    "Equality gives 6 − 2𝑎 + 𝑏 = 24 + 4𝑎 + 𝑏.",
+    "Cancel 𝑏, obtaining −6𝑎 = 18, so 𝑎 = −3.",
+    "MATHEMATICS AA HL Solutions / 5.3 SL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = −3.",
+    "accept": [
+     "𝑎 = -3."
+    ]
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-32",
+   "node": "m-5-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "The function 𝑓(𝑥) = (𝑥3 + 1)/𝑥2 has domain 𝑥 ≠ 0. Find 𝑓′(𝑥), and state the domain of the derivative.",
+   "hints": [
+    "Simplify to 𝑓(𝑥) = 𝑥+𝑥−2."
+   ],
+   "solution": [
+    "Simplify to 𝑓(𝑥) = 𝑥+𝑥−2.",
+    "Differentiating gives 1−2𝑥−3.",
+    "Neither the original function nor its derivative is defined at zero."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓′(𝑥) = 1 − 2𝑥−3, for 𝑥 ≠ 0.",
+    "accept": [
+     "𝑓′(𝑥) = 1 - 2𝑥-3, for 𝑥 ≠ 0."
+    ]
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-33",
+   "node": "m-5-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Differentiate 7𝑥6 − 4𝑥−5 + 3, then find the derivative at 𝑥 = 1.",
+   "hints": [
+    "The power rule multiplies each coeﬀicient by its exponent and reduces the exponent by one."
+   ],
+   "solution": [
+    "The power rule multiplies each coeﬀicient by its exponent and reduces the exponent by one.",
+    "The constant contributes zero.",
+    "At 1, the two nonzero terms sum to 42 + 20 = 62."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "42𝑥5 + 20𝑥−6; its value at 1 is 62.",
+    "accept": [
+     "42𝑥5 + 20𝑥-6; its value at 1 is 62."
+    ]
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-34",
+   "node": "m-5-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A student writes 𝑑(5𝑥−2)/𝑑𝑥 = −10𝑥−1. Give the correct derivative and its value at 𝑥 = 2 . Expla in the exponent change.",
+   "hints": [
+    "The exponent must decrease by one: −2 − 1 = −3, not −1."
+   ],
+   "solution": [
+    "The exponent must decrease by one: −2 − 1 = −3, not −1.",
+    "Thus the derivative is 5(−2)𝑥−3, with value −10/8 = −5/4."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": -10.0,
+    "tol": 0.005,
+    "units": "𝑥-3"
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-35",
+   "node": "m-5-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Let 𝑓(𝑥) = 𝑥3 − 6𝑥2 + 9𝑥. Find every real 𝑥 where the gradient equals −3. MATHEMATICS AA HL Questions / 5.3 SL",
+   "hints": [
+    "The derivative is 3𝑥2 − 12𝑥 + 9."
+   ],
+   "solution": [
+    "The derivative is 3𝑥2 − 12𝑥 + 9.",
+    "Setting it equal to −3 gives 3𝑥2 − 12𝑥 + 12 = 3(𝑥 − 2)2 = 0, with the single distinct solution 2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑥 = 2.",
+    "accept": []
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-36",
+   "node": "m-5-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓(𝑥) = 𝑎𝑥𝑛, where 𝑎 ≠ 0 and 𝑛 is a positive integer. Given 𝑓(1) = 3 and 𝑓′(1) = 12, determine 𝑓′(2).",
+   "hints": [
+    "The value at 1 gives 𝑎 = 3."
+   ],
+   "solution": [
+    "The value at 1 gives 𝑎 = 3.",
+    "Since 𝑓′(1) = 𝑎𝑛 = 12, 𝑛 = 4.",
+    "Hence 𝑓′(𝑥) = 12𝑥3 and 𝑓′(2) = 96."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 96.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-37",
+   "node": "m-5-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑓(𝑥) = 𝑐𝑥𝑛, where 𝑐 ≠ 0 and integer 𝑛 ≥ 1, 𝑓′(2) = 16𝑓′(1). Find 𝑛.",
+   "hints": [
+    "The derivatives are 𝑐𝑛2𝑛−1 and 𝑐𝑛."
+   ],
+   "solution": [
+    "The derivatives are 𝑐𝑛2𝑛−1 and 𝑐𝑛.",
+    "Cancelling 𝑐𝑛 ≠ 0 gives 2𝑛−1 = 16 = 24, so 𝑛 = 5."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑛 = 5.",
+    "accept": []
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-38",
+   "node": "m-5-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓(𝑥) = 𝑎𝑥3 + 𝑏𝑥 + 𝑐. Given 𝑓(0) = 4, 𝑓′(1) = 8, and 𝑓′(2) = 26, find 𝑓(2).",
+   "hints": [
+    "𝑐 = 4 , and 𝑓′(𝑥) = 3𝑎𝑥2 + 𝑏."
+   ],
+   "solution": [
+    "𝑐 = 4 , and 𝑓′(𝑥) = 3𝑎𝑥2 + 𝑏.",
+    "The two gradient conditions give 3𝑎 + 𝑏 = 8 , 12𝑎 + 𝑏 = 26 , hence 𝑎 = 2, 𝑏 = 2.",
+    "Therefore 𝑓(2) = 16 + 4 + 4 = 24."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 24.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-39",
+   "node": "m-5-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓(𝑥) = 𝑎𝑥4 + 𝑏𝑥2 + 𝑐𝑥 + 𝑑. If 𝑓′(𝑥) = 8𝑥3 − 6𝑥 + 5 for every real 𝑥, and 𝑓(1) = 4, find 𝑎, 𝑏, 𝑐, 𝑑.",
+   "hints": [
+    "Matching 4𝑎𝑥3 + 2𝑏𝑥 + 𝑐 with the specified derivative gives 𝑎 = 2, 𝑏 = −3, 𝑐 = 5 ."
+   ],
+   "solution": [
+    "Matching 4𝑎𝑥3 + 2𝑏𝑥 + 𝑐 with the specified derivative gives 𝑎 = 2, 𝑏 = −3, 𝑐 = 5 .",
+    "Then 𝑓(1) = 2 − 3 + 5 + 𝑑 = 4, so 𝑑 = 0."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(𝑎, 𝑏, 𝑐, 𝑑) = (2, −3, 5, 0).",
+    "accept": [
+     "(𝑎, 𝑏, 𝑐, 𝑑) = (2, -3, 5, 0)."
+    ]
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-40",
+   "node": "m-5-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑥 ≠ 0, let 𝑓(𝑥) = 𝑥2 + 𝑎/𝑥 + 𝑏. Find 𝑎, 𝑏 if 𝑓(2) = 0 and 𝑓′(2) = 0.",
+   "hints": [
+    "The derivative is 2𝑥 − 𝑎/𝑥2."
+   ],
+   "solution": [
+    "The derivative is 2𝑥 − 𝑎/𝑥2.",
+    "At 2, the zero-gradient condition is 4 − 𝑎/4 = 0, giving 𝑎 = 16.",
+    "The point condition is 4 + 16/2 + 𝑏 = 0, hence 𝑏 = −12."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 16, 𝑏 = −12 .",
+    "accept": [
+     "𝑎 = 16, 𝑏 = -12 ."
+    ]
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-41",
+   "node": "m-5-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑥 ≠ 0, let 𝑓(𝑥) = 𝑥3 + 12/𝑥. Find every real 𝑥 satisfying 𝑓′(𝑥) = 0.",
+   "hints": [
+    "√ 2."
+   ],
+   "solution": [
+    "√ 2.",
+    "𝑓′(𝑥) = 3𝑥2 − 12/𝑥2.",
+    "Multiplication by 𝑥2 gives 3𝑥4 − 12 = 0 , so 𝑥4 = 4.",
+    "The two real solutions are ± √ 2, both nonzero.",
+    "MATHEMATICS AA HL Solutions / 5.3 SL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "𝑥 = ±",
+    "accept": []
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-42",
+   "node": "m-5-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓(𝑥) = 𝑥3 − 3𝑎𝑥2 + 3(𝑎 + 2)𝑥. Find all 𝑎 such that 𝑓′(𝑥) ≥ 0 for every real 𝑥.",
+   "hints": [
+    "𝑓′(𝑥) = 3[𝑥2 − 2𝑎𝑥 + 𝑎 + 2] = 3[(𝑥 − 𝑎)2 + 𝑎 + 2 − 𝑎 2]."
+   ],
+   "solution": [
+    "𝑓′(𝑥) = 3[𝑥2 − 2𝑎𝑥 + 𝑎 + 2] = 3[(𝑥 − 𝑎)2 + 𝑎 + 2 − 𝑎 2].",
+    "Its minimum is nonnegative exactly when 𝑎2 − 𝑎 − 2 ≤ 0, or (𝑎 − 2)(𝑎 + 1) ≤ 0."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": -1.0,
+    "tol": 0.005,
+    "units": "≤ 𝑎 ≤ 2."
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-43",
+   "node": "m-5-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓(𝑥) = 𝑥3 − 3𝑥2 + 𝑘𝑥 + 2. Its smallest gradient is 5. Find 𝑘 and the input at which this occurs.",
+   "hints": [
+    "The derivative is 3𝑥2 − 6𝑥 + 𝑘 = 3(𝑥 − 1)2 + 𝑘 − 3."
+   ],
+   "solution": [
+    "The derivative is 3𝑥2 − 6𝑥 + 𝑘 = 3(𝑥 − 1)2 + 𝑘 − 3.",
+    "Its minimum is 𝑘 − 3 at 1.",
+    "Thus 𝑘 − 3 = 5, giving 𝑘 = 8."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑘 = 8; the input is 𝑥 = 1.",
+    "accept": []
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-44",
+   "node": "m-5-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑥 ≠ 0, 𝑓(𝑥) = (𝑎𝑥3 + 𝑏𝑥2 + 𝑐)/𝑥2. Determine all (𝑎, 𝑏, 𝑐)for which 𝑓′(𝑥) = 4 throughout its domain.",
+   "hints": [
+    "Write 𝑓(𝑥) = 𝑎𝑥 + 𝑏 + 𝑐𝑥−2, so 𝑓′(𝑥) = 𝑎 − 2𝑐𝑥−3."
+   ],
+   "solution": [
+    "Write 𝑓(𝑥) = 𝑎𝑥 + 𝑏 + 𝑐𝑥−2, so 𝑓′(𝑥) = 𝑎 − 2𝑐𝑥−3.",
+    "A constant derivative requires 𝑐 = 0 , after which 𝑎 = 4.",
+    "The constant term 𝑏 disappears on differentiation."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 4, 𝑐 = 0 , with 𝑏 arbitrary.",
+    "accept": []
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-45",
+   "node": "m-5-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓(𝑥) = 2𝑥3 + 𝑎𝑥2 + 𝑏𝑥 + 1. The gradient is zero at 𝑥 = −2 and 𝑥 = 3 . Find 𝑎, 𝑏, then calculate 𝑓′(0).",
+   "hints": [
+    "The leading derivative coeﬀicient is 6, so 𝑓′(𝑥) = 6(𝑥 + 2)(𝑥 − 3) = 6𝑥2 − 6𝑥 − 36."
+   ],
+   "solution": [
+    "The leading derivative coeﬀicient is 6, so 𝑓′(𝑥) = 6(𝑥 + 2)(𝑥 − 3) = 6𝑥2 − 6𝑥 − 36.",
+    "Comparing with 6𝑥2 + 2𝑎𝑥 + 𝑏 gives 𝑎 = −3, 𝑏 = −36."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = −3, 𝑏 = −36; 𝑓 ′(0) = −36.",
+    "accept": [
+     "𝑎 = -3, 𝑏 = -36; 𝑓 ′(0) = -36."
+    ]
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-46",
+   "node": "m-5-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑓(𝑥) = 𝑥4 + 𝑎𝑥3 + 𝑏𝑥2 + 𝑐𝑥, suppose 𝑓(1) = 𝑓(−1)and 𝑓′(1) = 𝑓′(−1). Express 𝑏, 𝑐 in terms of 𝑎.",
+   "hints": [
+    "The value difference is 2𝑎 + 2𝑐, so 𝑐 = −𝑎."
+   ],
+   "solution": [
+    "The value difference is 2𝑎 + 2𝑐, so 𝑐 = −𝑎.",
+    "The derivative is 4𝑥3 + 3𝑎𝑥2 + 2𝑏𝑥 + 𝑐; its difference between 1 and −1 is 8 + 4𝑏, giving 𝑏 = −2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑏 = −2, 𝑐 = −𝑎 .",
+    "accept": [
+     "𝑏 = -2, 𝑐 = -𝑎 ."
+    ]
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-47",
+   "node": "m-5-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓(𝑥) = 𝑎𝑥3 + 𝑏𝑥2 + 𝑐𝑥 + 𝑑. The identity 𝑥𝑓′(𝑥) − 2𝑓(𝑥) = 4𝑥3 − 3𝑥 + 10 holds for every real 𝑥, and 𝑓(1) = 6. Find 𝑓(𝑥).",
+   "hints": [
+    "The left side simplifies to 𝑎𝑥3 − 𝑐𝑥 − 2𝑑."
+   ],
+   "solution": [
+    "The left side simplifies to 𝑎𝑥3 − 𝑐𝑥 − 2𝑑.",
+    "Matching coeﬀicients gives 𝑎 = 4, 𝑐 = 3, 𝑑 = −5 , while 𝑏 is initially free.",
+    "At 1, 4 + 𝑏 + 3 − 5 = 6, so 𝑏 = 4."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓(𝑥) = 4𝑥3 + 4𝑥2 + 3𝑥 − 5.",
+    "accept": [
+     "𝑓(𝑥) = 4𝑥3 + 4𝑥2 + 3𝑥 - 5."
+    ]
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-48",
+   "node": "m-5-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓(𝑥) = 𝑥𝑛 + 𝑎𝑥, where integer 𝑛 ≥ 2. Given 𝑓′(1) = 0 and 𝑓′(2) = 21, determine 𝑛, 𝑎.",
+   "hints": [
+    "The first condition gives 𝑎 = −𝑛."
+   ],
+   "solution": [
+    "The first condition gives 𝑎 = −𝑛.",
+    "The second becomes 𝑛(2𝑛−1 − 1) = 21.",
+    "For 𝑛 = 2 it is 2, for 𝑛 = 3 it is 9, and for every 𝑛 ≥ 4 it is at least 28 because both positive factors increase with 𝑛.",
+    "Thus no permitted integer gives 21."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "No pair satisfies the conditions.",
+    "accept": []
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-49",
+   "node": "m-5-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A quartic 𝑓(𝑥) = 𝑎𝑥4 + 𝑏𝑥3 + 𝑐𝑥2 + 𝑑 has derivative zeros at −1, 0, 2, and 𝑓′(1) = −8. Also 𝑓(0) = 3. Find 𝑓(𝑥).",
+   "hints": [
+    "3 𝑥3 − 4𝑥2 + 3."
+   ],
+   "solution": [
+    "3 𝑥3 − 4𝑥2 + 3.",
+    "Write 𝑓′(𝑥) = 𝐾𝑥(𝑥 + 1)(𝑥 − 2).",
+    "At 1 this is −2𝐾 = −8 , so 𝐾 = 4 .",
+    "Matching 4𝑎𝑥3 + 3𝑏𝑥2 + 2𝑐𝑥 = 4𝑥3 − 4𝑥2 − 8𝑥 gives 𝑎 = 1, 𝑏 = −4/3, 𝑐 = −4; the initial value gives 𝑑 = 3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓(𝑥) = 𝑥4 − 4",
+    "accept": [
+     "𝑓(𝑥) = 𝑥4 - 4"
+    ]
+   },
+   "syllabus": "5.3"
+  },
+  {
+   "id": "m-5-3-50",
+   "node": "m-5-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑥 > 0 , 𝑓(𝑥) = 𝑥3 + 𝑝𝑥 + 𝑞/𝑥. The equation 𝑓′(𝑥) = 0, after multiplication by 𝑥2, has a repeated root in 𝑢 = 𝑥2 at 𝑢 = 4. Find 𝑝, 𝑞 and the positive input with zero gradient. MATHEMATICS AA HL Questions / 5.4 SL 5.4 SL | Tangents and normals 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 426",
+   "hints": [
+    "The derivative is 3𝑥2 + 𝑝 − 𝑞/𝑥2, so its equation becomes 3𝑢2 + 𝑝𝑢 − 𝑞 = 0."
+   ],
+   "solution": [
+    "The derivative is 3𝑥2 + 𝑝 − 𝑞/𝑥2, so its equation becomes 3𝑢2 + 𝑝𝑢 − 𝑞 = 0.",
+    "The repeated-root condition requires 3(𝑢 − 4)2 = 3𝑢2 − 24𝑢 + 48.",
+    "Hence 𝑝 = −24, 𝑞 = −48, and the domain gives 𝑥 = √ 4 = 2.",
+    "MATHEMATICS AA HL Solutions / 5.4 SL 5.4 SL solutions | Tangents and normals Question numbers link back to the practice section.",
+    "Answers are followed by the essential working."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑝 = −24, 𝑞 = −48; 𝑥 = 2 .",
+    "accept": [
+     "𝑝 = -24, 𝑞 = -48; 𝑥 = 2 ."
     ]
    },
    "syllabus": "5.3"
@@ -46937,7 +49070,7 @@ window.CONTENT = {
    "node": "m-5-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A line is tangent to both 𝑦 = 𝑥2 and 𝑦 = −(𝑥 − 5)2 + 12. Find all possible gradients of the line. MATHEMATICS AA HL Questions / 5.5 SL 5.5 SL | Antiderivatives and numerical integrals 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 364",
+   "prompt": "A line is tangent to both 𝑦 = 𝑥2 and 𝑦 = −(𝑥 − 5)2 + 12. Find all possible gradients of the line. MATHEMATICS AA HL Questions / 5.4 SL",
    "hints": [
     "A tangent of gradient 𝑚 to 𝑥2 has intercept −𝑚2/4."
    ],
@@ -46945,8 +49078,7 @@ window.CONTENT = {
     "A tangent of gradient 𝑚 to 𝑥2 has intercept −𝑚2/4.",
     "Tangency to the second parabola gives intercept 12 − 5𝑚 + 𝑚2/4.",
     "Equating gives 𝑚2 − 10𝑚 + 24 = 0, whose roots are {4, 6}.",
-    "MATHEMATICS AA HL Solutions / 5.5 SL 5.5 SL solutions | Antiderivatives and numerical integrals Question numbers link back to the practice section.",
-    "Answers are followed by the essential working."
+    "MATHEMATICS AA HL Solutions / 5.4 SL"
    ],
    "misconceptions": [],
    "format": "short",
@@ -46954,6 +49086,738 @@ window.CONTENT = {
    "answer": {
     "text": "{4, 6}",
     "accept": []
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-21",
+   "node": "m-5-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the tangent to 𝑦 = 𝑥2 + 3𝑥 at 𝑥 = 1.",
+   "hints": [
+    "The contact point is (1, 4), and 𝑑𝑦/𝑑𝑥 = 2𝑥 + 3 = 5 there."
+   ],
+   "solution": [
+    "The contact point is (1, 4), and 𝑑𝑦/𝑑𝑥 = 2𝑥 + 3 = 5 there.",
+    "Thus 𝑦 − 4 = 5(𝑥 − 1), giving the stated equation."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = 5𝑥 − 1.",
+    "accept": [
+     "𝑦 = 5𝑥 - 1."
+    ]
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-22",
+   "node": "m-5-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the normal to 𝑦 = 𝑥3 at (1, 1).",
+   "hints": [
+    "3 𝑥 + 4 3 ."
+   ],
+   "solution": [
+    "3 𝑥 + 4 3 .",
+    "The tangent gradient is 3𝑥2 = 3 at 1.",
+    "The perpendicular gradient is −1/3, so 𝑦 − 1 = −(𝑥 − 1)/3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = − 1",
+    "accept": [
+     "𝑦 = - 1"
+    ]
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-23",
+   "node": "m-5-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑦 = 𝑥2 − 4𝑥 + 7, find the tangent and normal at 𝑥 = 2.",
+   "hints": [
+    "The contact point is (2, 3)."
+   ],
+   "solution": [
+    "The contact point is (2, 3).",
+    "Since 𝑑𝑦/𝑑𝑥 = 2𝑥 − 4 = 0, the tangent is horizontal.",
+    "Its perpendicular is a vertical line through the same point, not a line with a finite reciprocal slope."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Tangent 𝑦 = 3; normal 𝑥 = 2.",
+    "accept": []
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-24",
+   "node": "m-5-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the tangent to 𝑦 = 6/𝑥 at the point where 𝑥 = 2.",
+   "hints": [
+    "2 𝑥 + 6."
+   ],
+   "solution": [
+    "2 𝑥 + 6.",
+    "The point is (2, 3).",
+    "Differentiating gives −6/𝑥2, equal to −3/2 at 2.",
+    "Hence 𝑦 − 3 = −(3/2)(𝑥 − 2)."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = − 3",
+    "accept": [
+     "𝑦 = - 3"
+    ]
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-25",
+   "node": "m-5-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the input where the tangent to 𝑦 = 𝑥2 + 2𝑥 is parallel to 3𝑥 + 2𝑦 = 7.",
+   "hints": [
+    "4 ."
+   ],
+   "solution": [
+    "4 .",
+    "The given line has gradient −3/2.",
+    "Set the curve gradient 2𝑥 + 2 equal to −3/2: 2𝑥 = −7/2 , giving 𝑥 = −7/4."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑥 = − 7",
+    "accept": [
+     "𝑥 = - 7"
+    ]
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-26",
+   "node": "m-5-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the input where the normal to 𝑦 = 𝑥2 − 3𝑥 is parallel to 𝑦 = 2𝑥 + 1.",
+   "hints": [
+    "4 ."
+   ],
+   "solution": [
+    "4 .",
+    "A normal gradient of 2 requires tangent gradient −1/2.",
+    "Thus 2𝑥 − 3 = −1/2 , giving 𝑥 = 5/4 .",
+    "The tangent gradient is nonzero, so this normal is well-defined."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑥 = 5",
+    "accept": []
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-27",
+   "node": "m-5-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "The tangent to 𝑦 = 𝑥3 + 𝑥 at 𝑥 = 1 meets the 𝑥-axis at 𝐴. Find the coordinates of 𝐴.",
+   "hints": [
+    "2 , 0)."
+   ],
+   "solution": [
+    "2 , 0).",
+    "The contact point is (1, 2), with slope 3(1)2 + 1 = 4 .",
+    "The tangent is 𝑦 = 4𝑥 − 2, so its zero occurs at 𝑥 = 1/2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝐴 = (1",
+    "accept": []
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-28",
+   "node": "m-5-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "The normal to 𝑦 = 𝑥2 at (1, 1)meets the 𝑦-axis at 𝐵. Find 𝐵.",
+   "hints": [
+    "2 )."
+   ],
+   "solution": [
+    "2 ).",
+    "The normal has slope −1/2, so 𝑦 − 1 = −(𝑥 − 1)/2.",
+    "Setting 𝑥 = 0 gives 𝑦 = 3/2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝐵 = (0,3",
+    "accept": []
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-29",
+   "node": "m-5-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑦 = ln 𝑥, use 𝑑𝑦/𝑑𝑥 = 1/𝑥 to find the tangent at 𝑥 = 𝑒.",
+   "hints": [
+    "The point is (𝑒, 1), and the gradient is 1/𝑒."
+   ],
+   "solution": [
+    "The point is (𝑒, 1), and the gradient is 1/𝑒.",
+    "Thus 𝑦 − 1 = (𝑥 − 𝑒)/𝑒, which simplifies to 𝑦 = 𝑥/𝑒."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "𝑦 = 𝑥/𝑒.",
+    "accept": []
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-30",
+   "node": "m-5-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑦 = √𝑥, use 𝑑𝑦/𝑑𝑥 = 1/(2√𝑥)to find the tangent and normal at 𝑥 = 4.",
+   "hints": [
+    "The contact point is (4, 2)."
+   ],
+   "solution": [
+    "The contact point is (4, 2).",
+    "The tangent slope is 1/4, and the normal slope is −4.",
+    "Substitution into point-slope form gives the two equations."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Tangent 𝑦 = 𝑥/4 + 1; normal 𝑦 = −4𝑥 + 18.",
+    "accept": [
+     "Tangent 𝑦 = 𝑥/4 + 1; normal 𝑦 = -4𝑥 + 18."
+    ]
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-31",
+   "node": "m-5-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "The line 𝑦 = 3𝑥 − 1 is tangent to 𝑦 = 𝑎𝑥2 + 𝑏𝑥 + 1 at 𝑥 = 1. Find 𝑎, 𝑏.",
+   "hints": [
+    "The point of contact lies on the line, so 𝑎 + 𝑏 + 1 = 2 , or 𝑎 + 𝑏 = 1 ."
+   ],
+   "solution": [
+    "The point of contact lies on the line, so 𝑎 + 𝑏 + 1 = 2 , or 𝑎 + 𝑏 = 1 .",
+    "Its gradient is 3, so 2𝑎 + 𝑏 = 3 .",
+    "Subtraction gives 𝑎 = 2, then 𝑏 = −1.",
+    "MATHEMATICS AA HL Solutions / 5.4 SL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 2, 𝑏 = −1 .",
+    "accept": [
+     "𝑎 = 2, 𝑏 = -1 ."
+    ]
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-32",
+   "node": "m-5-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A curve passes through (2, 5)and has tangent gradient −3 there. Find the 𝑥-intercept of its normal.",
+   "hints": [
+    "The normal gradient is 1/3."
+   ],
+   "solution": [
+    "The normal gradient is 1/3.",
+    "Its equation is 𝑦 − 5 = (𝑥 − 2)/3.",
+    "At 𝑦 = 0, 𝑥 − 2 = −15, giving 𝑥 = −13."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(−13, 0).",
+    "accept": [
+     "(-13, 0)."
+    ]
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-33",
+   "node": "m-5-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the area of the triangle bounded by the coordinate axes and the tangent to 𝑦 = 𝑥2 at 𝑥 = 2.",
+   "hints": [
+    "The tangent at (2, 4)has slope 4, so it is 𝑦 = 4𝑥 − 4."
+   ],
+   "solution": [
+    "The tangent at (2, 4)has slope 4, so it is 𝑦 = 4𝑥 − 4.",
+    "Its intercepts are (1, 0)and (0, −4).",
+    "The positive geometric area is 1 2 |1(−4)| = 2."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005,
+    "units": "square units."
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-34",
+   "node": "m-5-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the point on 𝑦 = 𝑥2 whose tangent is parallel to the normal to 𝑦 = 1/𝑥 at 𝑥 = 1.",
+   "hints": [
+    "2 , 1 4 )."
+   ],
+   "solution": [
+    "2 , 1 4 ).",
+    "The reciprocal curve has tangent slope −1 at 1, so its normal slope is 1.",
+    "On the parabola, set 2𝑥 = 1, giving 𝑥 = 1/2 and 𝑦 = 1/4."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(1",
+    "accept": []
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-35",
+   "node": "m-5-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the intersection of the tangents to 𝑦 = 𝑥2 at 𝑥 = 1 and 𝑥 = 3. MATHEMATICS AA HL Questions / 5.4 SL",
+   "hints": [
+    "The tangent equations are 𝑦 = 2𝑥 − 1 and 𝑦 = 6𝑥 − 9."
+   ],
+   "solution": [
+    "The tangent equations are 𝑦 = 2𝑥 − 1 and 𝑦 = 6𝑥 − 9.",
+    "Equating them gives 4𝑥 = 8, hence 𝑥 = 2 and 𝑦 = 3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(2, 3).",
+    "accept": []
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-36",
+   "node": "m-5-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find both tangents to 𝑦 = 𝑥2 that pass through (0, −9).",
+   "hints": [
+    "The tangent at 𝑥 = 𝑡 is 𝑦 = 2𝑡𝑥 − 𝑡2."
+   ],
+   "solution": [
+    "The tangent at 𝑥 = 𝑡 is 𝑦 = 2𝑡𝑥 − 𝑡2.",
+    "At (0, −9), this requires 𝑡2 = 9, so 𝑡 = ±3.",
+    "Substituting gives the two lines."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = 6𝑥 − 9 and 𝑦 = −6𝑥 − 9.",
+    "accept": [
+     "𝑦 = 6𝑥 - 9 and 𝑦 = -6𝑥 - 9."
+    ]
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-37",
+   "node": "m-5-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find every point on 𝑦 = 𝑥2 whose normal passes through (0, 3/2).",
+   "hints": [
+    "At 𝑡 = 0, the normal is 𝑥 = 0, so it qualifies."
+   ],
+   "solution": [
+    "At 𝑡 = 0, the normal is 𝑥 = 0, so it qualifies.",
+    "For 𝑡 ≠ 0, its equation is 𝑦 − 𝑡2 = −(𝑥 − 𝑡)/(2𝑡).",
+    "At 𝑥 = 0, 𝑦 = 𝑡2 + 1/2.",
+    "Equate this to 3/2, giving 𝑡 = ±1."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(0, 0), (1, 1), (−1, 1).",
+    "accept": [
+     "(0, 0), (1, 1), (-1, 1)."
+    ]
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-38",
+   "node": "m-5-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "The tangent to 𝑦 = 𝑥3 at 𝑥 = 1 meets the curve again at 𝑅. Find 𝑅.",
+   "hints": [
+    "The tangent is 𝑦 = 3𝑥 − 2."
+   ],
+   "solution": [
+    "The tangent is 𝑦 = 3𝑥 − 2.",
+    "Intersections satisfy 𝑥3 − 3𝑥 + 2 = (𝑥 − 1)2(𝑥 + 2) = 0.",
+    "The repeated root is the contact point; the other root is −2, giving 𝑦 = −8."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑅 = (−2, −8).",
+    "accept": [
+     "𝑅 = (-2, -8)."
+    ]
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-39",
+   "node": "m-5-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑡 > 0, the tangent to 𝑦 = 𝑥 2 at 𝑥 = 𝑡 has 𝑥- and 𝑦-intercepts of equal absolute value. Find 𝑡 and the tangent equation.",
+   "hints": [
+    "2 ; 𝑦 = 𝑥 − 1 4 ."
+   ],
+   "solution": [
+    "2 ; 𝑦 = 𝑥 − 1 4 .",
+    "The tangent is 𝑦 = 2𝑡𝑥 − 𝑡2.",
+    "Its intercepts are 𝑡/2 and −𝑡2, so 𝑡/2 = 𝑡2.",
+    "Since 𝑡 > 0, 𝑡 = 1/2, yielding the stated line."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑡 = 1",
+    "accept": []
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-40",
+   "node": "m-5-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "The normal to 𝑦 = 𝑥2 + 𝑐 at 𝑥 = 1 passes through the origin. Find 𝑐.",
+   "hints": [
+    "2 ."
+   ],
+   "solution": [
+    "2 .",
+    "The point is (1, 1 + 𝑐), and the normal slope is −1/2.",
+    "At the origin, −(1 + 𝑐) = (−1/2)(−1) = 1/2.",
+    "Thus 1 + 𝑐 = −1/2, so 𝑐 = −3/2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑐 = − 3",
+    "accept": [
+     "𝑐 = - 3"
+    ]
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-41",
+   "node": "m-5-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find the common tangent to 𝑦 = 𝑥2 and 𝑦 = (𝑥 − 2)2 + 4.",
+   "hints": [
+    "A slope- 𝑚 tangent to the first parabola has intercept −𝑚2/4."
+   ],
+   "solution": [
+    "A slope- 𝑚 tangent to the first parabola has intercept −𝑚2/4.",
+    "To the second it has intercept 4 − 2𝑚 − 𝑚2/4.",
+    "Equating intercepts gives 4 − 2𝑚 = 0, so 𝑚 = 2 and the common intercept is −1.",
+    "MATHEMATICS AA HL Solutions / 5.4 SL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = 2𝑥 − 1.",
+    "accept": [
+     "𝑦 = 2𝑥 - 1."
+    ]
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-42",
+   "node": "m-5-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "On 𝑦 = 𝑥2, tangents at 𝑥 = 𝑎 and 𝑥 = 𝑎 + 1 are perpendicular. Find all real 𝑎.",
+   "hints": [
+    "2 ."
+   ],
+   "solution": [
+    "2 .",
+    "The gradients are 2𝑎 and 2(𝑎 + 1), so perpendicularity requires 4𝑎(𝑎 + 1) = −1.",
+    "This is (2𝑎 + 1)2 = 0, giving 𝑎 = −1/2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = − 1",
+    "accept": [
+     "𝑎 = - 1"
+    ]
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-43",
+   "node": "m-5-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "At 𝑥 = 𝑡 > 0 , a tangent to 𝑦 = 4/𝑥 and the coordinate axes bound a triangle. Find its area, and determine whether any 𝑡 makes the area 10.",
+   "hints": [
+    "The tangent is 𝑦 = −4𝑥/𝑡 2 + 8/𝑡."
+   ],
+   "solution": [
+    "The tangent is 𝑦 = −4𝑥/𝑡 2 + 8/𝑡.",
+    "The intercepts are 2𝑡 and 8/𝑡, so the area is 1 2 (2𝑡)(8/𝑡) = 8, independent of the contact point."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Area 8 square units for all 𝑡 > 0; no such 𝑡.",
+    "accept": []
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-44",
+   "node": "m-5-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find every point on 𝑦 = 𝑥3 whose normal passes through (0, 0).",
+   "hints": [
+    "At zero the tangent is horizontal and the normal 𝑥 = 0 passes through the origin."
+   ],
+   "solution": [
+    "At zero the tangent is horizontal and the normal 𝑥 = 0 passes through the origin.",
+    "For 𝑡 ≠ 0, substitute the origin into 𝑦 − 𝑡3 = −(𝑥 − 𝑡)/(3𝑡2): −𝑡3 = 1/(3𝑡), giving −3𝑡4 = 1, impossible for real 𝑡."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Only (0, 0).",
+    "accept": []
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-45",
+   "node": "m-5-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find all tangents to 𝑦 = 𝑥3 − 3𝑥 that pass through (1, −2).",
+   "hints": [
+    "4 𝑥 + 1 4 ."
+   ],
+   "solution": [
+    "4 𝑥 + 1 4 .",
+    "The tangent at 𝑡 is 𝑦 = (3𝑡2−3)𝑥−2𝑡3.",
+    "Passing through (1, −2)requires 2𝑡3−3𝑡2+1 = (𝑡−1)2(2𝑡+1) = 0.",
+    "Thus 𝑡 = 1 or −1/2, producing the two stated lines."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = −2 and 𝑦 = − 9",
+    "accept": [
+     "𝑦 = -2 and 𝑦 = - 9"
+    ]
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-46",
+   "node": "m-5-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑡 > 0, the normals to 𝑦 = 𝑥2 at 𝑥 = 𝑡 and 𝑥 = −𝑡 meet at 𝑃 . If 𝑃 = (0, 5), find 𝑡.",
+   "hints": [
+    "2 ."
+   ],
+   "solution": [
+    "2 .",
+    "The normal at either symmetric point has 𝑦-intercept 𝑡2 + 1/2, and the different slopes make this their unique intersection.",
+    "Hence 𝑡2 + 1/2 = 5, giving 𝑡2 = 9/2, with the positive root required."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑡 = 3√",
+    "accept": []
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-47",
+   "node": "m-5-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "At (1, 1)on 𝑦 = 𝑥 2, the tangent and normal meet the 𝑥-axis at 𝐴 and 𝐵. Find the area of triangle 𝐴𝑃 𝐵, where 𝑃 = (1, 1).",
+   "hints": [
+    "4 square units."
+   ],
+   "solution": [
+    "4 square units.",
+    "The tangent 𝑦 = 2𝑥 − 1 gives 𝐴 = (1/2, 0).",
+    "The normal 𝑦 = −𝑥/2 + 3/2 gives 𝐵 = (3, 0).",
+    "The base length is 5/2 and the perpendicular height from 𝑃 is 1, so the area is 5/4."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 5.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-48",
+   "node": "m-5-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑘 be real. Determine how many distinct tangents to 𝑦 = 𝑥2 pass through (2, 𝑘), in terms of 𝑘.",
+   "hints": [
+    "The tangent at 𝑡 is 𝑦 = 2𝑡𝑥 − 𝑡2, so the point condition gives 𝑡2 − 4𝑡 + 𝑘 = 0."
+   ],
+   "solution": [
+    "The tangent at 𝑡 is 𝑦 = 2𝑡𝑥 − 𝑡2, so the point condition gives 𝑡2 − 4𝑡 + 𝑘 = 0.",
+    "Its discriminant is 16 − 4𝑘.",
+    "Two, one, or zero real contact inputs correspond to two, one, or zero distinct tangent gradients."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Two if 𝑘 < 4; one if 𝑘 = 4; none if 𝑘 > 4.",
+    "accept": []
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-49",
+   "node": "m-5-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find all inputs 𝑡 on 𝑦 = 𝑥2 whose normals pass through (3, 3). Give exact values.",
+   "hints": [
+    "√ 7 2 , 1+ √ 7 2 ."
+   ],
+   "solution": [
+    "√ 7 2 , 1+ √ 7 2 .",
+    "The vertical normal at 𝑡 = 0 does not contain (3, 3).",
+    "For 𝑡 ≠ 0 , 3 − 𝑡 2 = −(3 − 𝑡)/(2𝑡), giving 2𝑡3 − 5𝑡 − 3 = 0.",
+    "Factor as (𝑡 + 1)(2𝑡2 − 2𝑡 − 3) = 0.",
+    "Thus 𝑡 = −1, (1 ± √ 7)/2, all nonzero."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑡 = −1, 1−",
+    "accept": [
+     "𝑡 = -1, 1-"
+    ]
+   },
+   "syllabus": "5.4"
+  },
+  {
+   "id": "m-5-4-50",
+   "node": "m-5-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "The curve 𝑦 = 𝑎𝑥2 + 𝑏𝑥 + 𝑐has tangent 𝑦 = 4𝑥 − 1 at 𝑥 = 1. Its normal at 𝑥 = 2 is parallel to 𝑦 = −𝑥/6. Determine the curve and the normal at 𝑥 = 2. MATHEMATICS AA HL Questions / 5.5 SL 5.5 SL | Antiderivatives and numerical integrals 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 432",
+   "hints": [
+    "6 (𝑥 − 2)."
+   ],
+   "solution": [
+    "6 (𝑥 − 2).",
+    "At 1, the curve value is 3 and gradient is 4, giving 𝑎 + 𝑏 + 𝑐 = 3 and 2𝑎 + 𝑏 = 4.",
+    "A normal slope −1/6 at 2 requires 4𝑎 + 𝑏 = 6 .",
+    "Hence 𝑎 = 1, 𝑏 = 2, 𝑐 = 0 .",
+    "The point at 2 is (2, 8), which fixes the normal equation.",
+    "MATHEMATICS AA HL Solutions / 5.5 SL 5.5 SL solutions | Antiderivatives and numerical integrals Question numbers link back to the practice section."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = 𝑥2 + 2𝑥; normal 𝑦 − 8 = − 1",
+    "accept": [
+     "𝑦 = 𝑥2 + 2𝑥; normal 𝑦 - 8 = - 1"
+    ]
    },
    "syllabus": "5.4"
   },
@@ -47391,7 +50255,7 @@ window.CONTENT = {
    "node": "m-5-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The area under 𝑦 = 𝑒−𝑥2 from 𝑥 = 0 to 𝑥 = 𝑢, where 𝑢 > 0, is 7 10 . Find 𝑢 to three significant figures. MATHEMATICS AA HL Questions / 5.6 SL 5.6 SL | Differentiation rules 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 367",
+   "prompt": "The area under 𝑦 = 𝑒−𝑥2 from 𝑥 = 0 to 𝑥 = 𝑢, where 𝑢 > 0, is 7 10 . Find 𝑢 to three significant figures. MATHEMATICS AA HL Questions / 5.5 SL",
    "hints": [
     "Solve ∫ 𝑢 0 𝑒−𝑥2 𝑑𝑥 = 7 10 numerically."
    ],
@@ -47399,8 +50263,7 @@ window.CONTENT = {
     "Solve ∫ 𝑢 0 𝑒−𝑥2 𝑑𝑥 = 7 10 numerically.",
     "The integrand is positive, so the area increases with 𝑢 and the solution is unique.",
     "Numerical solving gives 𝑢 = 0.886143006 …, hence 0.886.",
-    "MATHEMATICS AA HL Solutions / 5.6 SL 5.6 SL solutions | Differentiation rules Question numbers link back to the practice section.",
-    "Answers are followed by the essential working."
+    "MATHEMATICS AA HL Solutions / 5.5 SL"
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -47408,6 +50271,701 @@ window.CONTENT = {
    "answer": {
     "value": 0.886,
     "tol": 0.005
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-21",
+   "node": "m-5-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A function has 𝑓′(𝑥) = 6𝑥2 − 4𝑥 + 2 and 𝑓(1) = 5. Find 𝑓(2).",
+   "hints": [
+    "An antiderivative is 2𝑥3 −2𝑥2 +2𝑥+𝐶 ."
+   ],
+   "solution": [
+    "An antiderivative is 2𝑥3 −2𝑥2 +2𝑥+𝐶 .",
+    "At 1, 2+𝐶 = 5 , so 𝐶 = 3 .",
+    "Substituting 2 gives 16−8+4+3 = 15."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 15.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-22",
+   "node": "m-5-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑥 > 0, 𝑓′(𝑥) = 3/𝑥4 and 𝑓(1) = 4. Find 𝑓(2).",
+   "hints": [
+    "8 ."
+   ],
+   "solution": [
+    "8 .",
+    "Integrating 3𝑥−4 gives −𝑥−3 + 𝐶.",
+    "The condition gives 𝐶 = 5 , so 𝑓(2) = 5 − 1/8 = 39/8."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 39.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-23",
+   "node": "m-5-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Given 𝑓′(𝑥) = 4𝑥3 − 6𝑥 and 𝑓(−1) = 2, find 𝑓(0).",
+   "hints": [
+    "Integration gives 𝑓(𝑥) = 𝑥4 − 3𝑥2 + 𝐶."
+   ],
+   "solution": [
+    "Integration gives 𝑓(𝑥) = 𝑥4 − 3𝑥2 + 𝐶.",
+    "At −1, 1 − 3 + 𝐶 = 2 , so 𝐶 = 4 .",
+    "Therefore 𝑓(0) = 4."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 4.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-24",
+   "node": "m-5-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A continuous function has 𝑓(0) = 5, 𝑓′(𝑥) = 2 for 0 < 𝑥 < 1 , and 𝑓′(𝑥) = −1 for 1 < 𝑥 < 3 . It need not be differentiable at 1. Find 𝑓(1)and 𝑓(3).",
+   "hints": [
+    "The first interval adds 2(1) = 2, so continuity gives 𝑓(1) = 7."
+   ],
+   "solution": [
+    "The first interval adds 2(1) = 2, so continuity gives 𝑓(1) = 7.",
+    "The next interval has length 2 and adds (−1)(2) = −2, giving 𝑓(3) = 5."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓(1) = 7; 𝑓(3) = 5.",
+    "accept": []
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-25",
+   "node": "m-5-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For every real 𝑥, 𝐹 ′(𝑥) = 𝐺′(𝑥) = 𝑥4 + 1. Given 𝐹 (1) = 6 and 𝐺(1) = 2, find 𝐹 (4) − 𝐺(4).",
+   "hints": [
+    "The derivative of 𝐹 − 𝐺 is zero on the whole real line, so the difference is constant."
+   ],
+   "solution": [
+    "The derivative of 𝐹 − 𝐺 is zero on the whole real line, so the difference is constant.",
+    "Its value at 1 is 6 − 2 = 4, and it has the same value at 4."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 4.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-26",
+   "node": "m-5-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A function has 𝑓′(𝑥) = 𝑎𝑥2, 𝑓(0) = 1, and 𝑓(2) = 17. Find 𝑎 and 𝑓(1).",
+   "hints": [
+    "Integration gives 𝑓(𝑥) = 𝑎𝑥3/3 + 1."
+   ],
+   "solution": [
+    "Integration gives 𝑓(𝑥) = 𝑎𝑥3/3 + 1.",
+    "At 2, 8𝑎/3 + 1 = 17, so 𝑎 = 6.",
+    "Then 𝑓(1) = 6/3 + 1 = 3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 6; 𝑓(1) = 3 .",
+    "accept": []
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-27",
+   "node": "m-5-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑥 ≥ 0, 𝑓′(𝑥) = 1/(𝑥2 + 2)and 𝑓(0) = 1. Use numerical integration to find 𝑓(2)to three significant figures.",
+   "hints": [
+    "The change is 𝑓(2) − 𝑓(0) =∫ 2 0 (𝑥2 + 2)−1 𝑑𝑥 ≈ 0.675510859."
+   ],
+   "solution": [
+    "The change is 𝑓(2) − 𝑓(0) =∫ 2 0 (𝑥2 + 2)−1 𝑑𝑥 ≈ 0.675510859.",
+    "Add the initial value 1 to obtain 1.675510859, which rounds to 1.68."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.68,
+    "tol": 0.005,
+    "units": "."
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-28",
+   "node": "m-5-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the area bounded by 𝑦 = 𝑒−𝑥4 , the 𝑥-axis, 𝑥 = 0, and 𝑥 = 1. Give three significant figures.",
+   "hints": [
+    "The integrand is positive, so the area is ∫ 1 0 𝑒−𝑥4 𝑑𝑥."
+   ],
+   "solution": [
+    "The integrand is positive, so the area is ∫ 1 0 𝑒−𝑥4 𝑑𝑥.",
+    "Numerical integration gives 0.844838595, hence 0.845."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 0.845,
+    "tol": 0.005,
+    "units": "square units."
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-29",
+   "node": "m-5-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the area under 𝑦 = √ 1 + 𝑥4 from 𝑥 = 0 to 𝑥 = 2, to three significant figures.",
+   "hints": [
+    "The curve is positive on the interval."
+   ],
+   "solution": [
+    "The curve is positive on the interval.",
+    "Its area is ∫ 2 0 √ 1 + 𝑥4 𝑑𝑥 ≈ 3.653484493, which rounds to 3.65."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 3.65,
+    "tol": 0.005,
+    "units": "square units."
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-30",
+   "node": "m-5-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A function has 𝑓′(𝑥) =cos(𝑥2)and 𝑓(0) = 2. Find 𝑓(1)to three significant figures.",
+   "hints": [
+    "Use 𝑓(1) = 2 +∫ 1 0 cos(𝑥2) 𝑑𝑥."
+   ],
+   "solution": [
+    "Use 𝑓(1) = 2 +∫ 1 0 cos(𝑥2) 𝑑𝑥.",
+    "The integral is approximately 0.904524238, giving 2.904524238, or 2.90 to three significant figures."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.9,
+    "tol": 0.005,
+    "units": "."
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-31",
+   "node": "m-5-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find ∫ 2 0 𝑒−𝑥/(1 + 𝑥2) 𝑑𝑥to three significant figures. State why this integral equals the geometric area under its integrand on the interval.",
+   "hints": [
+    "Numerical integration gives 0.605326031."
+   ],
+   "solution": [
+    "Numerical integration gives 0.605326031.",
+    "Since both 𝑒−𝑥 and 1 + 𝑥2 are positive, there is no region below the axis to cancel, so the integral is the area.",
+    "MATHEMATICS AA HL Solutions / 5.5 SL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "0.605; the integrand is positive throughout [0, 2].",
+    "accept": []
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-32",
+   "node": "m-5-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Water enters a tank at 𝑟(𝑡) = 2 +sin(𝑡2)litres per minute, for 0 ≤ 𝑡 ≤ 2 . Initially it contains 7 litres and none leaves. Find its volume after 2 minutes to three significant figures.",
+   "hints": [
+    "The added volume is ∫ 2 0 [2 + sin(𝑡2)] 𝑑𝑡 ≈ 4.804776489 litres."
+   ],
+   "solution": [
+    "The added volume is ∫ 2 0 [2 + sin(𝑡2)] 𝑑𝑡 ≈ 4.804776489 litres.",
+    "Add 7 to obtain 11.804776489, which rounds to 11.8 litres."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 11.8,
+    "tol": 0.005,
+    "units": "litres."
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-33",
+   "node": "m-5-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A quantity satisfies 𝑁 ′(𝑡) = 1/(1 + 𝑡3)for 𝑡 ≥ 0, and 𝑁 (0) = 0. Find 𝑁 (3)to three significant figures.",
+   "hints": [
+    "The value equals the accumulated derivative: 𝑁 (3) =∫ 3 0 (1 + 𝑡3)−1 𝑑𝑡 ≈ 1.154448513."
+   ],
+   "solution": [
+    "The value equals the accumulated derivative: 𝑁 (3) =∫ 3 0 (1 + 𝑡3)−1 𝑑𝑡 ≈ 1.154448513.",
+    "Thus 𝑁 (3) ≈ 1.15."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.15,
+    "tol": 0.005,
+    "units": "."
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-34",
+   "node": "m-5-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A function satisfies 𝑓′(𝑥) = 𝑒−𝑥2 and 𝑓(2) = 5. Find 𝑓(0)to three significant figures.",
+   "hints": [
+    "The increase from 0 to 2 is ∫ 2 0 𝑒−𝑥2 𝑑𝑥 ≈ 0.882081391."
+   ],
+   "solution": [
+    "The increase from 0 to 2 is ∫ 2 0 𝑒−𝑥2 𝑑𝑥 ≈ 0.882081391.",
+    "Subtract it from the final value: 𝑓(0) = 5 − 0.882081391 ≈ 4.117918609, hence 4.12."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 4.12,
+    "tol": 0.005,
+    "units": "."
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-35",
+   "node": "m-5-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑓′(𝑥) = √ 1 + 𝑥2 and 𝑓(−1) = −2, find 𝑓(2)to three significant figures. Explain whether 𝑓 increases or decreases over this interval. MATHEMATICS AA HL Questions / 5.5 SL",
+   "hints": [
+    "The change is ∫ 2 −1 √ 1 + 𝑥2 𝑑𝑥 ≈ 4.105679290, so 𝑓(2) ≈ 2.105679290."
+   ],
+   "solution": [
+    "The change is ∫ 2 −1 √ 1 + 𝑥2 𝑑𝑥 ≈ 4.105679290, so 𝑓(2) ≈ 2.105679290.",
+    "The derivative is positive every- where on the interval, ensuring an increase."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓(2) ≈ 2.11; it increases.",
+    "accept": []
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-36",
+   "node": "m-5-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A function satisfies 𝑓′(𝑥) = 𝑎𝑥2 + 𝑏, with 𝑓(0) = 2, 𝑓(1) = 4, and 𝑓(2) = 12. Find 𝑓(𝑥).",
+   "hints": [
+    "Integration gives 𝑓(𝑥) = 𝑎𝑥3/3 + 𝑏𝑥 + 2."
+   ],
+   "solution": [
+    "Integration gives 𝑓(𝑥) = 𝑎𝑥3/3 + 𝑏𝑥 + 2.",
+    "The values give 𝑎/3 + 𝑏 = 2 and 8𝑎/3 + 2𝑏 = 10.",
+    "Subtract twice the first equation to get 2𝑎 = 6, so 𝑎 = 3, 𝑏 = 1."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓(𝑥) = 𝑥3 + 𝑥 + 2.",
+    "accept": []
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-37",
+   "node": "m-5-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑥 > 0, 𝑓′(𝑥) = 𝑎/𝑥2 + 𝑏𝑥. Given 𝑓(1) = 0, 𝑓(2) = 9/2, and 𝑓(3) = 10, find 𝑎, 𝑏, and 𝑓(𝑥).",
+   "hints": [
+    "Write 𝑓(𝑥) = −𝑎/𝑥 + 𝑏𝑥2/2 + 𝐶 ."
+   ],
+   "solution": [
+    "Write 𝑓(𝑥) = −𝑎/𝑥 + 𝑏𝑥2/2 + 𝐶 .",
+    "The value at 1 gives 𝐶 = 𝑎 − 𝑏/2 .",
+    "The changes to 2 and 3 give 𝑎/2 + 3𝑏/2 = 9/2 and 2𝑎/3 + 4𝑏 = 10.",
+    "Thus 𝑎 + 3𝑏 = 9, 2𝑎 + 12𝑏 = 30, yielding 𝑏 = 2, 𝑎 = 3, 𝐶 = 2 ."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 3, 𝑏 = 2; 𝑓(𝑥) = −3/𝑥 + 𝑥 2 + 2.",
+    "accept": [
+     "𝑎 = 3, 𝑏 = 2; 𝑓(𝑥) = -3/𝑥 + 𝑥 2 + 2."
+    ]
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-38",
+   "node": "m-5-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑓′(𝑥) = 3𝑥2 − 2𝑎𝑥, suppose 𝑓(0) = 𝑓(2) = 0. Find 𝑎 and 𝑓(1).",
+   "hints": [
+    "Integration and 𝑓(0) = 0 give 𝑓(𝑥) = 𝑥3 − 𝑎𝑥2."
+   ],
+   "solution": [
+    "Integration and 𝑓(0) = 0 give 𝑓(𝑥) = 𝑥3 − 𝑎𝑥2.",
+    "At 2, 8 − 4𝑎 = 0, so 𝑎 = 2.",
+    "Hence 𝑓(1) = 1 − 2 = −1; equal endpoint values do not force a constant function."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 2; 𝑓(1) = −1 .",
+    "accept": [
+     "𝑎 = 2; 𝑓(1) = -1 ."
+    ]
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-39",
+   "node": "m-5-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A function has 𝑓′(𝑥) = (𝑥 − 1)(𝑥 − 3)and 𝑓(1) = 0. Find 𝑓(0)and 𝑓(3).",
+   "hints": [
+    "3 ."
+   ],
+   "solution": [
+    "3 .",
+    "Expand and integrate: 𝑓(𝑥) = 𝑥3/3 − 2𝑥2 + 3𝑥 + 𝐶 .",
+    "At 1, 4/3 + 𝐶 = 0 , so 𝐶 = −4/3 .",
+    "At 3, the polynomial part is 9 − 18 + 9 = 0, leaving the same constant."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓(0) = 𝑓(3) = −4",
+    "accept": [
+     "𝑓(0) = 𝑓(3) = -4"
+    ]
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-40",
+   "node": "m-5-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find 𝑏 > 0 such that the area under 𝑦 = √ 1 + 𝑥4 from 0 to 𝑏 equals 2. Give 𝑏 to three significant figures and explain uniqueness.",
+   "hints": [
+    "Solve ∫ 𝑏 0 √ 1 + 𝑥4 𝑑𝑥 = 2 numerically to obtain 𝑏 ≈ 1.487385636."
+   ],
+   "solution": [
+    "Solve ∫ 𝑏 0 √ 1 + 𝑥4 𝑑𝑥 = 2 numerically to obtain 𝑏 ≈ 1.487385636.",
+    "The integrand is positive, so the accumulated area strictly increases from zero and eventually exceeds 2, ensuring a unique boundary."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑏 = 1.49 to three significant figures; the solution is unique.",
+    "accept": []
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-41",
+   "node": "m-5-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑘 > 0, the area under 𝑦 = 𝑒−𝑘𝑥2 on [0, 2] is 1. Find 𝑘 to three significant figures. Explain why two different positive values of 𝑘 cannot satisfy the condition.",
+   "hints": [
+    "Numerically solve ∫ 2 0 𝑒−𝑘𝑥2 𝑑𝑥 = 1, giving 𝑘 ≈ 0.764495761."
+   ],
+   "solution": [
+    "Numerically solve ∫ 2 0 𝑒−𝑘𝑥2 𝑑𝑥 = 1, giving 𝑘 ≈ 0.764495761.",
+    "Increasing 𝑘 reduces the integrand at every 𝑥 > 0, so the area strictly decreases; hence there is at most one solution.",
+    "MATHEMATICS AA HL Solutions / 5.5 SL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑘 = 0.764.",
+    "accept": []
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-42",
+   "node": "m-5-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find 𝑐 such that ∫ 2 −1(𝑒−𝑥2 − 𝑐) 𝑑𝑥 = 0. Give three significant figures.",
+   "hints": [
+    "The constant contributes 3𝑐, because the interval has length 3."
+   ],
+   "solution": [
+    "The constant contributes 3𝑐, because the interval has length 3.",
+    "Thus 𝑐 = 1 3 ∫ 2 −1 𝑒−𝑥2 𝑑𝑥 ≈ 0.542968508, which rounds to 0.543."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑐 = 0.543.",
+    "accept": []
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-43",
+   "node": "m-5-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "The region under 𝑦 = 𝐴/(1 + 𝑥4)for 0 ≤ 𝑥 ≤ 2 has area 3, where 𝐴 > 0. Find 𝐴 to three significant figures.",
+   "hints": [
+    "Factor out the scale: 𝐴∫ 2 0 (1 + 𝑥4)−1 𝑑𝑥 = 3."
+   ],
+   "solution": [
+    "Factor out the scale: 𝐴∫ 2 0 (1 + 𝑥4)−1 𝑑𝑥 = 3.",
+    "Dividing by the numerical integral gives 𝐴 ≈ 2.803403772, hence 2.80."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝐴 = 2.80.",
+    "accept": []
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-44",
+   "node": "m-5-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A machine produces material at rate 𝑟(𝑡) = 1/(1 + 𝑡2)kilograms per hour for 𝑡 ≥ 0 . Find the time needed to produce 0.8 kilograms, to three significant figures. Set up the equation before solving.",
+   "hints": [
+    "The required time 𝑏 satisfies ∫ 𝑏 0 (1 + 𝑡2)−1 𝑑𝑡 = 0.8."
+   ],
+   "solution": [
+    "The required time 𝑏 satisfies ∫ 𝑏 0 (1 + 𝑡2)−1 𝑑𝑡 = 0.8.",
+    "Numerical solution gives 𝑏 ≈ 1.029638557.",
+    "The rate stays positive, so the accumulation is strictly increasing and the solution is unique."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.03,
+    "tol": 0.005,
+    "units": "hours."
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-45",
+   "node": "m-5-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A container initially holds 4 litres. Liquid enters at 𝑟(𝑡) = 5 + 2𝑒−𝑡2 litres per minute. Find when the volume first reaches 12 litres, to three significant figures.",
+   "hints": [
+    "The required increase is 12 − 4 = 8 , so solve ∫ 𝑏 0 (5 + 2𝑒−𝑡2 ) 𝑑𝑡 = 8."
+   ],
+   "solution": [
+    "The required increase is 12 − 4 = 8 , so solve ∫ 𝑏 0 (5 + 2𝑒−𝑡2 ) 𝑑𝑡 = 8.",
+    "This gives 𝑏 ≈ 1.271116124.",
+    "The positive inflow makes this the first and only time the target is reached."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.27,
+    "tol": 0.005,
+    "units": "minutes."
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-46",
+   "node": "m-5-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A process has rate 𝑟(𝑡) = 2 +sin(𝑡2)for 0 ≤ 𝑡 ≤ 2 . A second process runs at constant rate 𝑐 for 4 time units. Find 𝑐 so that both processes have the same total change, to three significant figures.",
+   "hints": [
+    "The first change is ∫ 2 0 [2 + sin(𝑡2)] 𝑑𝑡 ≈ 4.804776489."
+   ],
+   "solution": [
+    "The first change is ∫ 2 0 [2 + sin(𝑡2)] 𝑑𝑡 ≈ 4.804776489.",
+    "The second change is 4𝑐, so 𝑐 ≈ 4.804776489/4 = 1.201194122, giving 1.20."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑐 = 1.20.",
+    "accept": []
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-47",
+   "node": "m-5-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find 𝑎 ∈ (0, 2)such that ∫ 𝑎 0 𝑒−𝑥2 𝑑𝑥 = 1 2 ∫ 2 0 𝑒−𝑥2 𝑑𝑥. Give three significant figures and explain why 𝑎 < 1.",
+   "hints": [
+    "The total integral is approximately 0.882081391; solving for half gives 𝑎 ≈ 0.474337306."
+   ],
+   "solution": [
+    "The total integral is approximately 0.882081391; solving for half gives 𝑎 ≈ 0.474337306.",
+    "The integrand is strictly decreasing on (0, 2), so the first unit interval contains more area than the second.",
+    "Half the area is therefore reached before 1."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 0.474.",
+    "accept": []
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-48",
+   "node": "m-5-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A vertical line 𝑥 = 𝑎 divides the region under 𝑦 = √ 1 + 𝑥4 on [0, 2] into equal areas. Find 𝑎 to three significant figures, and determine whether it lies to the left or right of 1. MATHEMATICS AA HL Questions / 5.5 SL",
+   "hints": [
+    "Solve ∫ 𝑎 0 √ 1 + 𝑥4 𝑑𝑥 = 1 2 ∫ 2 0 √ 1 + 𝑥4 𝑑𝑥."
+   ],
+   "solution": [
+    "Solve ∫ 𝑎 0 √ 1 + 𝑥4 𝑑𝑥 = 1 2 ∫ 2 0 √ 1 + 𝑥4 𝑑𝑥.",
+    "The numerical solution is 𝑎 ≈ 1.413003004.",
+    "Since the integrand is increasing, the interval [1, 2] contains more area than [0, 1], so the halfway boundary must exceed 1."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 1.41, to the right of 1.",
+    "accept": []
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-49",
+   "node": "m-5-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find 𝑎 ≥ 0 such that ∫ 𝑎+1 𝑎 𝑒−𝑥2 𝑑𝑥 = 0.2 , to three significant figures. Explain why the solution is unique.",
+   "hints": [
+    "Numerically solving gives 𝑎 ≈ 0.839840873."
+   ],
+   "solution": [
+    "Numerically solving gives 𝑎 ≈ 0.839840873.",
+    "Shifting the length-one interval to the right reduces every integrand value because 𝑒−𝑥2 decreases for positive 𝑥.",
+    "The integral decreases from about 0.747 to zero, so it crosses 0.2 exactly once."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 0.840.",
+    "accept": []
+   },
+   "syllabus": "5.5"
+  },
+  {
+   "id": "m-5-5-50",
+   "node": "m-5-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A detector records a signal at rate 𝑟(𝑡) = 𝐴𝑒−𝑡2 , where 𝐴 > 0 is unknown. Its total recorded amount from 𝑡 = 0 to 𝑡 = 3 is 50 units. Find 𝐴 and the time when 45 units have accumulated. Give both to three significant figures. MATHEMATICS AA HL Questions / 5.6 SL 5.6 SL | Differentiation rules 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 438",
+   "hints": [
+    "First 𝐴∫ 3 0 𝑒−𝑡2 𝑑𝑡 = 50, giving 𝐴 ≈ 56.4202."
+   ],
+   "solution": [
+    "First 𝐴∫ 3 0 𝑒−𝑡2 𝑑𝑡 = 50, giving 𝐴 ≈ 56.4202.",
+    "For the required time 𝑏, divide the 45-unit equation by the 50-unit equation to eliminate 𝐴: ∫ 𝑏 0 𝑒−𝑡2 𝑑𝑡 = 0.9∫ 3 0 𝑒−𝑡2 𝑑𝑡.",
+    "Numerical solution gives 𝑏 ≈ 1.163019005.",
+    "MATHEMATICS AA HL Solutions / 5.6 SL 5.6 SL solutions | Differentiation rules Question numbers link back to the practice section.",
+    "Answers are followed by the essential working."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝐴 = 56.4; time 1.16.",
+    "accept": []
    },
    "syllabus": "5.5"
   },
@@ -47844,7 +51402,7 @@ window.CONTENT = {
    "node": "m-5-6",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Near 𝑥 = 1, let 𝑓(𝑥) =ln( 𝑥2 + 2 𝑥 + 3 ). Find 𝑓 ′(1). MATHEMATICS AA HL Questions / 5.7 SL 5.7 SL | Second derivatives and graphs 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 370",
+   "prompt": "Near 𝑥 = 1, let 𝑓(𝑥) =ln( 𝑥2 + 2 𝑥 + 3 ). Find 𝑓 ′(1). MATHEMATICS AA HL Questions / 5.6 SL",
    "hints": [
     "12 Use logarithm laws to write 𝑓(𝑥) =ln(𝑥2 + 2) −ln(𝑥 + 3)."
    ],
@@ -47852,8 +51410,7 @@ window.CONTENT = {
     "12 Use logarithm laws to write 𝑓(𝑥) =ln(𝑥2 + 2) −ln(𝑥 + 3).",
     "Then 𝑓 ′(𝑥) = 2𝑥/(𝑥2 + 2) − 1/(𝑥 + 3).",
     "At 1, this equals 5 12 .",
-    "MATHEMATICS AA HL Solutions / 5.7 SL 5.7 SL solutions | Second derivatives and graphs Question numbers link back to the practice section.",
-    "Answers are followed by the essential working."
+    "MATHEMATICS AA HL Solutions / 5.6 SL"
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -47861,6 +51418,712 @@ window.CONTENT = {
    "answer": {
     "value": 5.0,
     "tol": 0.005
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-21",
+   "node": "m-5-6",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Differentiate 𝑦 = sin(𝑥2 + 1).",
+   "hints": [
+    "𝑑𝑥 = 2𝑥cos(𝑥2 + 1)."
+   ],
+   "solution": [
+    "𝑑𝑥 = 2𝑥cos(𝑥2 + 1).",
+    "The outer sine contributes cos (𝑥2 + 1); the inner derivative is 2𝑥.",
+    "Multiply these factors by the chain rule."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "𝑑𝑦",
+    "accept": []
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-22",
+   "node": "m-5-6",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Let 𝑓(𝑥) = 𝑒3𝑥2 −2𝑥. Find 𝑓′(0).",
+   "hints": [
+    "The chain rule gives 𝑓′(𝑥) = (6𝑥 − 2)𝑒3𝑥2 −2𝑥."
+   ],
+   "solution": [
+    "The chain rule gives 𝑓′(𝑥) = (6𝑥 − 2)𝑒3𝑥2 −2𝑥.",
+    "At zero the exponential is 1, so the derivative is −2."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": -2.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-23",
+   "node": "m-5-6",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑓(𝑥) =ln(5 − 2𝑥), find the real domain and 𝑓′(𝑥).",
+   "hints": [
+    "The logarithm requires 5 − 2𝑥 > 0 ."
+   ],
+   "solution": [
+    "The logarithm requires 5 − 2𝑥 > 0 .",
+    "Its derivative is the inner derivative −2 divided by the inner expression 5 − 2𝑥."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Domain 𝑥 < 5/2; 𝑓′(𝑥) = −2/(5 − 2𝑥).",
+    "accept": [
+     "Domain 𝑥 < 5/2; 𝑓′(𝑥) = -2/(5 - 2𝑥)."
+    ]
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-24",
+   "node": "m-5-6",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Differentiate 𝑦 = √ 4 + 𝑥2, and find the gradient at 𝑥 = 3.",
+   "hints": [
+    "√ 4 + 𝑥2; at 3 the gradient is 3/ √ 13."
+   ],
+   "solution": [
+    "√ 4 + 𝑥2; at 3 the gradient is 3/ √ 13.",
+    "Write 𝑦 = (4 + 𝑥2)1/2.",
+    "Differentiating gives 1 2 (4 + 𝑥2)−1/2(2𝑥), simplifying to the stated expression."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "𝑦′ = 𝑥/",
+    "accept": []
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-25",
+   "node": "m-5-6",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Differentiate 𝑓(𝑥) = (1 − 3𝑥)−2 and state where the formula is defined.",
+   "hints": [
+    "The outer derivative contributes −2(1 − 3𝑥)−3; multiply by the inner derivative −3."
+   ],
+   "solution": [
+    "The outer derivative contributes −2(1 − 3𝑥)−3; multiply by the inner derivative −3.",
+    "The original denominator excludes 𝑥 = 1/3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓′(𝑥) = 6(1 − 3𝑥)−3, for 𝑥 ≠ 1/3.",
+    "accept": [
+     "𝑓′(𝑥) = 6(1 - 3𝑥)-3, for 𝑥 ≠ 1/3."
+    ]
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-26",
+   "node": "m-5-6",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Let 𝑓(𝑥) = 𝑥sin(2𝑥). Find 𝑓′(𝜋/4).",
+   "hints": [
+    "The product and chain rules give 𝑓′(𝑥) =sin(2𝑥) + 2𝑥cos(2𝑥)."
+   ],
+   "solution": [
+    "The product and chain rules give 𝑓′(𝑥) =sin(2𝑥) + 2𝑥cos(2𝑥).",
+    "At 𝑥 = 𝜋/4, sine is 1 and cosine is zero."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-27",
+   "node": "m-5-6",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑓(𝑥) = (𝑥2 + 1)𝑒−𝑥, obtain 𝑓′(𝑥)in factored form and evaluate 𝑓′(2).",
+   "hints": [
+    "The product rule gives 2𝑥𝑒−𝑥 − (𝑥2 + 1)𝑒−𝑥 = 𝑒−𝑥(2𝑥 − 𝑥2 − 1)."
+   ],
+   "solution": [
+    "The product rule gives 2𝑥𝑒−𝑥 − (𝑥2 + 1)𝑒−𝑥 = 𝑒−𝑥(2𝑥 − 𝑥2 − 1).",
+    "The polynomial is −(𝑥 − 1)2, giving the factorization and value."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓′(𝑥) = −𝑒−𝑥(𝑥 − 1)2; 𝑓′(2) = −𝑒−2.",
+    "accept": [
+     "𝑓′(𝑥) = -𝑒-𝑥(𝑥 - 1)2; 𝑓′(2) = -𝑒-2."
+    ]
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-28",
+   "node": "m-5-6",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑥 > 0, differentiate 𝑓(𝑥) =ln 𝑥/𝑥.",
+   "hints": [
+    "The quotient rule gives [𝑥(1/𝑥) −ln 𝑥]/𝑥2, which simplifies to (1 −ln 𝑥)/𝑥2."
+   ],
+   "solution": [
+    "The quotient rule gives [𝑥(1/𝑥) −ln 𝑥]/𝑥2, which simplifies to (1 −ln 𝑥)/𝑥2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓′(𝑥) = (1 −ln 𝑥)/𝑥2.",
+    "accept": [
+     "𝑓′(𝑥) = (1 -ln 𝑥)/𝑥2."
+    ]
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-29",
+   "node": "m-5-6",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Using the quotient rule and sin 2 𝑥 + cos2 𝑥 = 1, differentiate 𝑓(𝑥) =sin 𝑥/cos 𝑥, for cos 𝑥 ≠ 0.",
+   "hints": [
+    "The numerator of the derivative is cos 𝑥cos 𝑥 −sin 𝑥(−sin 𝑥) =cos2 𝑥 +sin2 𝑥 = 1."
+   ],
+   "solution": [
+    "The numerator of the derivative is cos 𝑥cos 𝑥 −sin 𝑥(−sin 𝑥) =cos2 𝑥 +sin2 𝑥 = 1.",
+    "Divide by the square of the original denominator."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓′(𝑥) = 1/cos2 𝑥.",
+    "accept": []
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-30",
+   "node": "m-5-6",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Differentiate 𝑦 = ln √ 1 + 𝑥2.",
+   "hints": [
+    "Use the logarithm law 𝑦 = 1 2 ln(1 + 𝑥2)."
+   ],
+   "solution": [
+    "Use the logarithm law 𝑦 = 1 2 ln(1 + 𝑥2).",
+    "Differentiation gives 1 2 (2𝑥)/(1 + 𝑥2).",
+    "The inner expression is positive for every real 𝑥."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦′ = 𝑥/(1 + 𝑥2).",
+    "accept": []
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-31",
+   "node": "m-5-6",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "At 𝑥 = 2, 𝑓 = 3 , 𝑓′ = −1, 𝑔 = 4 , and 𝑔′ = 2. If ℎ(𝑥) = 𝑓(𝑥)𝑔(𝑥), find ℎ′(2).",
+   "hints": [
+    "The product rule gives ℎ′ = 𝑓 ′𝑔 + 𝑓𝑔 ′."
+   ],
+   "solution": [
+    "The product rule gives ℎ′ = 𝑓 ′𝑔 + 𝑓𝑔 ′.",
+    "Substitute the data: (−1)(4) + (3)(2) = 2.",
+    "MATHEMATICS AA HL Solutions / 5.6 SL"
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-32",
+   "node": "m-5-6",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Given 𝑔(1) = 2, 𝑔′(1) = 3, and 𝑓′(2) = −5, find ℎ′(1)for ℎ = 𝑓 ∘ 𝑔 .",
+   "hints": [
+    "ℎ′(1) = 𝑓′(𝑔(1))𝑔′(1) = 𝑓′(2) ⋅ 3 = (−5)(3) = −15."
+   ],
+   "solution": [
+    "ℎ′(1) = 𝑓′(𝑔(1))𝑔′(1) = 𝑓′(2) ⋅ 3 = (−5)(3) = −15.",
+    "The outer derivative must be evaluated at the inner output 2."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": -15.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-33",
+   "node": "m-5-6",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A differentiable function satisfies 𝑓(2) = −3 and 𝑓′(2) = 4. Find ℎ′(2)for ℎ(𝑥) = [𝑓(𝑥)]2.",
+   "hints": [
+    "The chain rule gives ℎ′(𝑥) = 2𝑓(𝑥)𝑓′(𝑥)."
+   ],
+   "solution": [
+    "The chain rule gives ℎ′(𝑥) = 2𝑓(𝑥)𝑓′(𝑥).",
+    "At 2, this is 2(−3)(4) = −24, retaining the sign of the original function value."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": -24.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-34",
+   "node": "m-5-6",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Let 𝑓(𝑥) = 𝑒𝑥/(2 + 𝑒𝑥). Find 𝑓′(0).",
+   "hints": [
+    "The quotient rule gives 𝑓′(𝑥) = [𝑒𝑥(2 + 𝑒𝑥) − 𝑒2𝑥]/(2 + 𝑒𝑥)2 = 2𝑒𝑥/(2 + 𝑒𝑥)2."
+   ],
+   "solution": [
+    "The quotient rule gives 𝑓′(𝑥) = [𝑒𝑥(2 + 𝑒𝑥) − 𝑒2𝑥]/(2 + 𝑒𝑥)2 = 2𝑒𝑥/(2 + 𝑒𝑥)2.",
+    "At zero, this is 2/32."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005,
+    "units": "/9."
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-35",
+   "node": "m-5-6",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑥 < 1, differentiate 𝑓(𝑥) = 𝑥2√ 1 − 𝑥, giving a single fraction. MATHEMATICS AA HL Questions / 5.6 SL",
+   "hints": [
+    "2 √ 1−𝑥 ."
+   ],
+   "solution": [
+    "2 √ 1−𝑥 .",
+    "The product rule yields 2𝑥 √ 1 − 𝑥 − 𝑥2/(2 √ 1 − 𝑥).",
+    "Combine over the common denominator: [4𝑥(1 − 𝑥) − 𝑥2]/(2 √ 1 − 𝑥), then factor the numerator."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓′(𝑥) =𝑥(4−5𝑥)",
+    "accept": [
+     "𝑓′(𝑥) =𝑥(4-5𝑥)"
+    ]
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-36",
+   "node": "m-5-6",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑥 > 0, let 𝑓(𝑥) =ln((1 + 𝑥2)3/𝑥2). Find every positive input where 𝑓′(𝑥) = 0.",
+   "hints": [
+    "√ 2."
+   ],
+   "solution": [
+    "√ 2.",
+    "Logarithm laws give 𝑓 = 3 ln(1 + 𝑥2) − 2 ln 𝑥, so 𝑓′ = 6𝑥/(1 + 𝑥2) − 2/𝑥.",
+    "Multiplying the zero equation by 𝑥(1 + 𝑥2) > 0 gives 6𝑥2 − 2 − 2𝑥2 = 0, hence 𝑥2 = 1/2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑥 = 1/",
+    "accept": []
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-37",
+   "node": "m-5-6",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Differentiate 𝑦 = 𝑒sin(3𝑥), then find 𝑦′(𝜋/6).",
+   "hints": [
+    "The outer exponential is unchanged, differentiation of sine gives cosine, and the innermost input gives a factor 3."
+   ],
+   "solution": [
+    "The outer exponential is unchanged, differentiation of sine gives cosine, and the innermost input gives a factor 3.",
+    "At 𝑥 = 𝜋/6, the cosine factor is cos (𝜋/2) = 0."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦′ = 3𝑒sin(3𝑥)cos(3𝑥); the value is 0.",
+    "accept": []
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-38",
+   "node": "m-5-6",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A differentiable function satisfies 𝑓(1) = 2 and 𝑓′(1) = 3. Define ℎ(𝑥) = 𝑓(𝑥)/(𝑥2 + 𝑓(𝑥)). Find ℎ′(1).",
+   "hints": [
+    "The quotient rule gives ℎ′ = [𝑓 ′(𝑥)(𝑥2+𝑓)−𝑓(2𝑥+𝑓′)]/(𝑥2+𝑓)2."
+   ],
+   "solution": [
+    "The quotient rule gives ℎ′ = [𝑓 ′(𝑥)(𝑥2+𝑓)−𝑓(2𝑥+𝑓′)]/(𝑥2+𝑓)2.",
+    "At 1, its numerator is 3(3)−2(2+3) = −1, and its denominator is 9."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": -1.0,
+    "tol": 0.005,
+    "units": "/9."
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-39",
+   "node": "m-5-6",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Given 𝑓(2) = 1, 𝑓′(2) = 4, and 𝑓′(1) = −3, find ℎ′(2)for ℎ(𝑥) = 𝑓(𝑓(𝑥)) + [𝑓(𝑥)]2.",
+   "hints": [
+    "The derivative is 𝑓′(𝑓(𝑥))𝑓′(𝑥) + 2𝑓(𝑥)𝑓′(𝑥)."
+   ],
+   "solution": [
+    "The derivative is 𝑓′(𝑓(𝑥))𝑓′(𝑥) + 2𝑓(𝑥)𝑓′(𝑥).",
+    "At 2, this is (−3)(4) + 2(1)(4) = −12 + 8 = −4."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": -4.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-40",
+   "node": "m-5-6",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑥 > 0, 𝑓(𝑥) = 𝑥𝑎𝑒−𝑥, with real constant 𝑎. The gradient at 𝑥 = 3 is zero. Find 𝑎 and 𝑓′(1).",
+   "hints": [
+    "Using the product rule, 𝑓′(𝑥) = 𝑒−𝑥𝑥𝑎−1(𝑎 − 𝑥)."
+   ],
+   "solution": [
+    "Using the product rule, 𝑓′(𝑥) = 𝑒−𝑥𝑥𝑎−1(𝑎 − 𝑥).",
+    "The nonzero factors at 3 force 𝑎 = 3.",
+    "Then 𝑓′(1) = 𝑒−1(3 − 1) = 2/𝑒."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 3; 𝑓 ′(1) = 2/𝑒.",
+    "accept": []
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-41",
+   "node": "m-5-6",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓(𝑥) =sin2 𝑥cos 𝑥. Find all 𝑥 ∈ (0, 𝜋)for which 𝑓′(𝑥) = 0.",
+   "hints": [
+    "Product and chain rules give 𝑓′ = 2 sin 𝑥cos2 𝑥 − sin3 𝑥 = sin 𝑥(2 − 3 sin2 𝑥)."
+   ],
+   "solution": [
+    "Product and chain rules give 𝑓′ = 2 sin 𝑥cos2 𝑥 − sin3 𝑥 = sin 𝑥(2 − 3 sin2 𝑥).",
+    "Since sin 𝑥 ≠ 0 on this open interval, sin 2 𝑥 = 2/3, giving the two stated inputs.",
+    "MATHEMATICS AA HL Solutions / 5.6 SL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑥 = arcsin √2/3 or 𝑥 = 𝜋 − arcsin √2/3.",
+    "accept": [
+     "𝑥 = arcsin √2/3 or 𝑥 = 𝜋 - arcsin √2/3."
+    ]
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-42",
+   "node": "m-5-6",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑥 > 1, differentiate 𝑓(𝑥) = 𝑥ln(ln 𝑥), and find 𝑓′(𝑒).",
+   "hints": [
+    "The derivative of ln (ln 𝑥)is 1/(𝑥ln 𝑥)."
+   ],
+   "solution": [
+    "The derivative of ln (ln 𝑥)is 1/(𝑥ln 𝑥).",
+    "The product rule therefore gives ln (ln 𝑥) + 𝑥/(𝑥ln 𝑥).",
+    "At 𝑒, the two terms are 0 and 1."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓′(𝑥) =ln(ln 𝑥) + 1/ln 𝑥; 𝑓′(𝑒) = 1.",
+    "accept": []
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-43",
+   "node": "m-5-6",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑥 > 0, 𝑓(𝑥) = 𝑥ln 𝑥 − 𝑥. Find and simplify the derivative of 𝑓(𝑥)/𝑥.",
+   "hints": [
+    "Either simplify 𝑓(𝑥)/𝑥 =ln 𝑥 − 1, or use 𝑓′(𝑥) =ln 𝑥 in the quotient rule."
+   ],
+   "solution": [
+    "Either simplify 𝑓(𝑥)/𝑥 =ln 𝑥 − 1, or use 𝑓′(𝑥) =ln 𝑥 in the quotient rule.",
+    "The latter gives [𝑥ln 𝑥 − (𝑥ln 𝑥 − 𝑥)]/𝑥2 = 1/𝑥."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005,
+    "units": "/𝑥."
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-44",
+   "node": "m-5-6",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓(𝑥) = (𝑎𝑥 + 𝑏)𝑒𝑥. Given 𝑓(0) = 3 and 𝑓′(1) = 7𝑒, determine 𝑎, 𝑏 and 𝑓′(0).",
+   "hints": [
+    "The first condition gives 𝑏 = 3 ."
+   ],
+   "solution": [
+    "The first condition gives 𝑏 = 3 .",
+    "The product rule gives 𝑓′(𝑥) = (𝑎𝑥 + 𝑎 + 𝑏)𝑒𝑥.",
+    "At 1, 2𝑎 + 𝑏 = 7 , so 𝑎 = 2.",
+    "At zero, the derivative is 𝑎 + 𝑏 = 5."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 2, 𝑏 = 3; 𝑓 ′(0) = 5.",
+    "accept": []
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-45",
+   "node": "m-5-6",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑥 > 0, differentiate 𝑓(𝑥) =√𝑥/(1 + 𝑥). Find the unique positive zero of the derivative.",
+   "hints": [
+    "2√𝑥(1+𝑥)2 ; zero at 𝑥 = 1."
+   ],
+   "solution": [
+    "2√𝑥(1+𝑥)2 ; zero at 𝑥 = 1.",
+    "The quotient rule gives [(1 + 𝑥)/(2√𝑥) −√𝑥]/(1 + 𝑥)2.",
+    "Combine the numerator to obtain (1 − 𝑥)/(2√𝑥).",
+    "The denominator is positive, leaving the single root 𝑥 = 1."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓′(𝑥) = 1−𝑥",
+    "accept": [
+     "𝑓′(𝑥) = 1-𝑥"
+    ]
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-46",
+   "node": "m-5-6",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓(𝑥) =sin(𝑥2)/(1 + 𝑥2). Find 𝑓′(𝑥), then evaluate it exactly at 𝑥 = √𝜋/2.",
+   "hints": [
+    "(1+𝑥2 )2 ; value − 2√𝜋/2 (1+𝜋/2)2 ."
+   ],
+   "solution": [
+    "(1+𝑥2 )2 ; value − 2√𝜋/2 (1+𝜋/2)2 .",
+    "Differentiate numerator and denominator with their inner factors 2𝑥, then use the quotient rule.",
+    "At the specified input, 𝑥2 = 𝜋/2, so cosine is zero and sine is 1, leaving the stated negative value."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓′(𝑥) =2𝑥[(1+𝑥2 )cos(𝑥2 )−sin(𝑥2 )]",
+    "accept": [
+     "𝑓′(𝑥) =2𝑥[(1+𝑥2 )cos(𝑥2 )-sin(𝑥2 )]"
+    ]
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-47",
+   "node": "m-5-6",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑥 > 0, let 𝑓(𝑥) =ln 𝑥 + 𝑎𝑥 + 𝑏/𝑥. The gradient is zero at both 𝑥 = 1 and 𝑥 = 2. Find 𝑎, 𝑏.",
+   "hints": [
+    "3 , 𝑏 = 2 3 ."
+   ],
+   "solution": [
+    "3 , 𝑏 = 2 3 .",
+    "The derivative is 1/𝑥 + 𝑎 − 𝑏/𝑥2.",
+    "The conditions are 1 + 𝑎 − 𝑏 = 0 and 1/2 + 𝑎 − 𝑏/4 = 0.",
+    "Subtraction gives 1/2 − 3𝑏/4 = 0, so 𝑏 = 2/3, then 𝑎 = −1/3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = − 1",
+    "accept": [
+     "𝑎 = - 1"
+    ]
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-48",
+   "node": "m-5-6",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Given 𝑓(1) = 2, 𝑓′(1) = 3, and 𝑓′(2) = −4, define ℎ(𝑥) = 𝑒𝑓(𝑥)+ 𝑓(𝑥2). Find ℎ′(1).",
+   "hints": [
+    "The derivative is 𝑒𝑓(𝑥)𝑓′(𝑥) + 2𝑥𝑓′(𝑥2)."
+   ],
+   "solution": [
+    "The derivative is 𝑒𝑓(𝑥)𝑓′(𝑥) + 2𝑥𝑓′(𝑥2).",
+    "At 1, both derivatives are evaluated at 1, giving 3𝑒2 + 2(1)(3).",
+    "The supplied value 𝑓′(2)is not used; the input of 𝑓′ is determined by the composition."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 3.0,
+    "tol": 0.005,
+    "units": "𝑒2 + 6."
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-49",
+   "node": "m-5-6",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓(𝑥) =ln(1 + 𝑥2) + 𝑘𝑥. Find 𝑘 so that 𝑓′(2) = 0, and then find every real zero of 𝑓′.",
+   "hints": [
+    "The derivative is 2𝑥/(1 + 𝑥2) + 𝑘."
+   ],
+   "solution": [
+    "The derivative is 2𝑥/(1 + 𝑥2) + 𝑘.",
+    "At 2 the condition gives 4/5 + 𝑘 = 0.",
+    "Substituting 𝑘 = −4/5, the zero equation becomes 4𝑥2 − 10𝑥 + 4 = 2(2𝑥 − 1)(𝑥 − 2) = 0.",
+    "The denominator is positive, so both resulting inputs are valid."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑘 = −4/5; the zeros are 𝑥 = 1/2 and 𝑥 = 2.",
+    "accept": [
+     "𝑘 = -4/5; the zeros are 𝑥 = 1/2 and 𝑥 = 2."
+    ]
+   },
+   "syllabus": "5.6"
+  },
+  {
+   "id": "m-5-6-50",
+   "node": "m-5-6",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓(𝑥) = 𝐴𝑒𝑘𝑥/(1 + 𝑥)for 𝑥 > −1 , with 𝐴 > 0. Given 𝑓(0) = 2 and 𝑓′(1) = 3𝑓(1), find 𝐴, 𝑘, then simplify 𝑓′(0). MATHEMATICS AA HL Questions / 5.7 SL 5.7 SL | Second derivatives and graphs 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 444",
+   "hints": [
+    "2 ; 𝑓 ′(0) = 5."
+   ],
+   "solution": [
+    "2 ; 𝑓 ′(0) = 5.",
+    "The initial value gives 𝐴 = 2 .",
+    "The quotient rule gives 𝑓′/𝑓 = 𝑘 − 1/(1 + 𝑥).",
+    "At 1, 𝑘 − 1/2 = 3 , so 𝑘 = 7/2.",
+    "At zero, 𝑓′(0) = 𝑓(0)(𝑘 − 1) = 2(5/2) = 5.",
+    "MATHEMATICS AA HL Solutions / 5.7 SL 5.7 SL solutions | Second derivatives and graphs Question numbers link back to the practice section."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝐴 = 2, 𝑘 = 7",
+    "accept": []
    },
    "syllabus": "5.6"
   },
@@ -48302,15 +52565,14 @@ window.CONTENT = {
    "node": "m-5-7",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For 𝑓(𝑥) = 𝑥4 + 𝑏𝑥2, find the smallest 𝑏 such that 𝑓 ″(𝑥) ≥ 10 for every real 𝑥. MATHEMATICS AA HL Questions / 5.8 SL 5.8 SL | Extrema, inflexions and optimization 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 373",
+   "prompt": "For 𝑓(𝑥) = 𝑥4 + 𝑏𝑥2, find the smallest 𝑏 such that 𝑓 ″(𝑥) ≥ 10 for every real 𝑥. MATHEMATICS AA HL Questions / 5.7 SL",
    "hints": [
     "Here 𝑓 ″(𝑥) = 12𝑥2 + 2𝑏, whose minimum is 2𝑏 at 𝑥 = 0."
    ],
    "solution": [
     "Here 𝑓 ″(𝑥) = 12𝑥2 + 2𝑏, whose minimum is 2𝑏 at 𝑥 = 0.",
     "Thus 2𝑏 ≥ 10, giving the smallest value 𝑏 = 5 .",
-    "MATHEMATICS AA HL Solutions / 5.8 SL 5.8 SL solutions | Extrema, inflexions and optimization Question numbers link back to the practice section.",
-    "Answers are followed by the essential working."
+    "MATHEMATICS AA HL Solutions / 5.7 SL"
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -48318,6 +52580,712 @@ window.CONTENT = {
    "answer": {
     "value": 5.0,
     "tol": 0.005
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-21",
+   "node": "m-5-7",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑓(𝑥) = 𝑥3 − 6𝑥2 + 2, find 𝑓″(3)and state the local concavity there.",
+   "hints": [
+    "The derivatives are 𝑓′ = 3𝑥2 − 12𝑥and 𝑓″ = 6𝑥 − 12."
+   ],
+   "solution": [
+    "The derivatives are 𝑓′ = 3𝑥2 − 12𝑥and 𝑓″ = 6𝑥 − 12.",
+    "At 3 the second derivative is 6, which is positive in a neighbourhood of that input."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓″(3) = 6; concave up.",
+    "accept": []
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-22",
+   "node": "m-5-7",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Let 𝑓(𝑥) = 𝑥−2, for 𝑥 ≠ 0. Find 𝑓″(2).",
+   "hints": [
+    "The first derivative is −2𝑥−3, and the second is 6𝑥−4."
+   ],
+   "solution": [
+    "The first derivative is −2𝑥−3, and the second is 6𝑥−4.",
+    "At 2, this is 6/16 = 3/8."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 3.0,
+    "tol": 0.005,
+    "units": "/8."
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-23",
+   "node": "m-5-7",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑓(𝑥) = 𝑥𝑒𝑥, find 𝑓″(0).",
+   "hints": [
+    "The product rule gives 𝑓′ = (𝑥 + 1)𝑒𝑥, then 𝑓″ = (𝑥 + 2)𝑒𝑥."
+   ],
+   "solution": [
+    "The product rule gives 𝑓′ = (𝑥 + 1)𝑒𝑥, then 𝑓″ = (𝑥 + 2)𝑒𝑥.",
+    "Substitution at zero gives 2."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-24",
+   "node": "m-5-7",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑓(𝑥) =ln(1 + 𝑥), find its domain and the sign of 𝑓″ throughout that domain.",
+   "hints": [
+    "The logarithm requires 1 + 𝑥 > 0."
+   ],
+   "solution": [
+    "The logarithm requires 1 + 𝑥 > 0.",
+    "Its derivatives are 1/(1 + 𝑥)and −1/(1 + 𝑥)2.",
+    "The latter is negative, so the graph is concave down throughout its domain."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Domain 𝑥 > −1; 𝑓″(𝑥) < 0 everywhere in the domain.",
+    "accept": [
+     "Domain 𝑥 > -1; 𝑓″(𝑥) < 0 everywhere in the domain."
+    ]
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-25",
+   "node": "m-5-7",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑓(𝑥) =sin(3𝑥), find 𝑓″(𝜋/6).",
+   "hints": [
+    "Differentiate twice: 𝑓′ = 3 cos(3𝑥), then 𝑓″ = −9 sin(3𝑥)."
+   ],
+   "solution": [
+    "Differentiate twice: 𝑓′ = 3 cos(3𝑥), then 𝑓″ = −9 sin(3𝑥).",
+    "At 𝜋/6, the sine argument is 𝜋/2, giving −9."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": -9.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-26",
+   "node": "m-5-7",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A function has 𝑓′(𝑥) = 𝑥2 − 4𝑥 + 1. Find where its gradient is decreasing, and state the corresponding concavity of 𝑓.",
+   "hints": [
+    "The gradient decreases when its derivative is negative."
+   ],
+   "solution": [
+    "The gradient decreases when its derivative is negative.",
+    "Since 𝑓″(𝑥) = 2𝑥 − 4, this occurs for 𝑥 < 2 , exactly the region of downward concavity."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "For 𝑥 < 2; 𝑓 is concave down there.",
+    "accept": []
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-27",
+   "node": "m-5-7",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Given 𝑓″(𝑥) = (𝑥 − 1)(𝑥 + 2), determine the open intervals of upward and downward concavity.",
+   "hints": [
+    "The upward quadratic is positive outside its roots −2, 1, and negative between them."
+   ],
+   "solution": [
+    "The upward quadratic is positive outside its roots −2, 1, and negative between them.",
+    "The sign of the second derivative gives the stated concavity intervals."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Up on (−∞, −2) ∪ (1, ∞); down on (−2, 1).",
+    "accept": [
+     "Up on (-∞, -2) ∪ (1, ∞); down on (-2, 1)."
+    ]
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-28",
+   "node": "m-5-7",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "At a point and throughout a small interval around it, 𝑓′ > 0 and 𝑓″ < 0. Describe whether the function and its gradient are increasing or decreasing.",
+   "hints": [
+    "A positive first derivative means increasing function values."
+   ],
+   "solution": [
+    "A positive first derivative means increasing function values.",
+    "A negative second derivative means the first derivative is falling.",
+    "These conditions can hold simultaneously: the graph rises while becoming less steep."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "The function is increasing; its gradient is decreasing.",
+    "accept": []
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-29",
+   "node": "m-5-7",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Given 𝑓′(𝑥) = (𝑥 − 2)2, find the sign of 𝑓″ on either side of 2. Does the function change from increasing to decreasing at 2?",
+   "hints": [
+    "𝑓″ = 2(𝑥 − 2), giving the curvature sign change."
+   ],
+   "solution": [
+    "𝑓″ = 2(𝑥 − 2), giving the curvature sign change.",
+    "However, 𝑓′ is positive on both sides of 2.",
+    "Its zero at 2 does not reverse the increasing behaviour."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓″ < 0 for 𝑥 < 2 and 𝑓″ > 0 for 𝑥 > 2; no reversal of increase.",
+    "accept": []
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-30",
+   "node": "m-5-7",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑓(𝑥) = 𝑥4, compute 𝑓″(0)and decide whether the graph changes concavity at zero. Justify using nearby values of 𝑓″.",
+   "hints": [
+    "𝑓″(𝑥) = 12𝑥2, which is positive for every nonzero input on either side of zero."
+   ],
+   "solution": [
+    "𝑓″(𝑥) = 12𝑥2, which is positive for every nonzero input on either side of zero.",
+    "Thus upward concavity persists despite the zero second derivative at the point.",
+    "MATHEMATICS AA HL Solutions / 5.7 SL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓″(0) = 0; there is no change of concavity.",
+    "accept": []
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-31",
+   "node": "m-5-7",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑓(𝑥) = −𝑥3 + 3𝑥, find the open interval where 𝑓′(𝑥) > 0 and 𝑓″(𝑥) < 0 both hold.",
+   "hints": [
+    "𝑓′ = 3(1 − 𝑥2) > 0 requires −1 < 𝑥 < 1."
+   ],
+   "solution": [
+    "𝑓′ = 3(1 − 𝑥2) > 0 requires −1 < 𝑥 < 1.",
+    "Also 𝑓″ = −6𝑥 < 0 requires 𝑥 > 0.",
+    "Intersecting gives (0, 1)."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(0, 1).",
+    "accept": []
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-32",
+   "node": "m-5-7",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑓(𝑥) = 𝑒−𝑥, state the signs of 𝑓′ and 𝑓″, and describe the graph for all real 𝑥.",
+   "hints": [
+    "The derivatives are −𝑒−𝑥 and 𝑒−𝑥."
+   ],
+   "solution": [
+    "The derivatives are −𝑒−𝑥 and 𝑒−𝑥.",
+    "The exponential is always positive, so the function decreases while its negative gradient increases towards zero."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓′ < 0, 𝑓 ″ > 0; decreasing and concave up.",
+    "accept": []
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-33",
+   "node": "m-5-7",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑥 > 0 , let 𝑓(𝑥) = 𝑥ln 𝑥. Find where the function has positive gradient and upward concavity simultaneously.",
+   "hints": [
+    "𝑓′ = ln 𝑥 + 1, positive when 𝑥 > 𝑒−1."
+   ],
+   "solution": [
+    "𝑓′ = ln 𝑥 + 1, positive when 𝑥 > 𝑒−1.",
+    "The second derivative is 1/𝑥 > 0 throughout the domain.",
+    "Thus only the first condition restricts the interval."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(𝑒−1, ∞).",
+    "accept": [
+     "(𝑒-1, ∞)."
+    ]
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-34",
+   "node": "m-5-7",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "On an interval, 𝑓′(𝑥) < 0 and 𝑓″(𝑥) > 0. Let 𝑔(𝑥) = 7 − 2𝑓(𝑥). State the signs of 𝑔′, 𝑔″ and describe the graph of 𝑔. MATHEMATICS AA HL Questions / 5.7 SL",
+   "hints": [
+    "Both derivatives are multiplied by −2: 𝑔′ = −2𝑓′ and 𝑔″ = −2𝑓″."
+   ],
+   "solution": [
+    "Both derivatives are multiplied by −2: 𝑔′ = −2𝑓′ and 𝑔″ = −2𝑓″.",
+    "Thus both signs reverse; the vertical translation 7 has no effect."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑔′ > 0, 𝑔 ″ < 0; increasing and concave down.",
+    "accept": []
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-35",
+   "node": "m-5-7",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Let 𝑔(𝑥) = 𝑓(3𝑥 − 2), where 𝑓″(1) = −4. Find 𝑔″(1).",
+   "hints": [
+    "The first chain-rule differentiation gives 𝑔′(𝑥) = 3𝑓′(3𝑥 − 2); the second gives 𝑔″(𝑥) = 9𝑓″(3𝑥 − 2)."
+   ],
+   "solution": [
+    "The first chain-rule differentiation gives 𝑔′(𝑥) = 3𝑓′(3𝑥 − 2); the second gives 𝑔″(𝑥) = 9𝑓″(3𝑥 − 2).",
+    "At 1, the inner input is 1, giving 9(−4) = −36."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": -36.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-36",
+   "node": "m-5-7",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑓(𝑥) = 𝑥4 − 4𝑥3, find where 𝑓″(𝑥) < 0, then determine on which of those inputs 𝑓′(𝑥) < 0 also holds.",
+   "hints": [
+    "𝑓′ = 4𝑥2(𝑥 − 3)and 𝑓″ = 12𝑥(𝑥 − 2)."
+   ],
+   "solution": [
+    "𝑓′ = 4𝑥2(𝑥 − 3)and 𝑓″ = 12𝑥(𝑥 − 2).",
+    "The second derivative is negative on (0, 2).",
+    "On that interval the square is positive and 𝑥 − 3 < 0, so the first derivative is also negative."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Both conditions hold throughout (0, 2).",
+    "accept": []
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-37",
+   "node": "m-5-7",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑓(𝑥) = 𝑥𝑒−𝑥, find the interval where the function is decreasing and concave up, using strict deriva- tive inequalities.",
+   "hints": [
+    "The derivatives are 𝑓′ = 𝑒−𝑥(1 − 𝑥)and 𝑓″ = 𝑒−𝑥(𝑥 − 2)."
+   ],
+   "solution": [
+    "The derivatives are 𝑓′ = 𝑒−𝑥(1 − 𝑥)and 𝑓″ = 𝑒−𝑥(𝑥 − 2).",
+    "Because the exponential is positive, decrease requires 𝑥 > 1 and upward concavity requires 𝑥 > 2.",
+    "Their intersection is 𝑥 > 2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(2, ∞).",
+    "accept": []
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-38",
+   "node": "m-5-7",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑓(𝑥) =ln(1 + 𝑥2), find all open intervals of upward concavity. Then find where the graph is both increasing and concave up.",
+   "hints": [
+    "𝑓′ = 2𝑥/(1 + 𝑥2)and 𝑓″ = 2(1 − 𝑥2)/(1 + 𝑥2)2."
+   ],
+   "solution": [
+    "𝑓′ = 2𝑥/(1 + 𝑥2)and 𝑓″ = 2(1 − 𝑥2)/(1 + 𝑥2)2.",
+    "The denominator is positive, so upward concavity requires |𝑥| < 1.",
+    "Positive gradient additionally requires 𝑥 > 0."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Upward concavity on (−1, 1); increasing and concave up on (0, 1).",
+    "accept": [
+     "Upward concavity on (-1, 1); increasing and concave up on (0, 1)."
+    ]
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-39",
+   "node": "m-5-7",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑓(𝑥) = 𝑥/(1 + 𝑥2)and 𝑥 > 0, find the interval on which the graph is decreasing and concave up.",
+   "hints": [
+    "√ 3, ∞)."
+   ],
+   "solution": [
+    "√ 3, ∞).",
+    "𝑓′ = (1 − 𝑥2)/(1 + 𝑥2)2, while a second differentiation gives 𝑓″ = 2𝑥(𝑥2 − 3)/(1 + 𝑥2)3.",
+    "For positive 𝑥, the required signs are 𝑥 > 1 and 𝑥 > √ 3, respectively.",
+    "Their intersection is the stated interval."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "(",
+    "accept": []
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-40",
+   "node": "m-5-7",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓(𝑥) = 𝑎𝑥4 + 𝑏𝑥3 + 𝑐𝑥2 + 𝑑. Given 𝑓″(0) = 4, 𝑓″(1) = 10, and 𝑓″(−1) = −2, find 𝑎, 𝑏, 𝑐.",
+   "hints": [
+    "𝑓″ = 12𝑎𝑥2 + 6𝑏𝑥 + 2𝑐."
+   ],
+   "solution": [
+    "𝑓″ = 12𝑎𝑥2 + 6𝑏𝑥 + 2𝑐.",
+    "The zero input gives 𝑐 = 2 .",
+    "The other conditions reduce to 12𝑎 + 6𝑏 = 6 and 12𝑎 − 6𝑏 = −6.",
+    "Addition gives 𝑎 = 0, then 𝑏 = 1.",
+    "MATHEMATICS AA HL Solutions / 5.7 SL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 0, 𝑏 = 1, 𝑐 = 2 .",
+    "accept": []
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-41",
+   "node": "m-5-7",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓(𝑥) = 𝑥4 + 𝑎𝑥3 + 6𝑥2. Find every real 𝑎 such that 𝑓″(𝑥) ≥ 0 for all real 𝑥.",
+   "hints": [
+    "The second derivative is 12𝑥2 + 6𝑎𝑥 + 12."
+   ],
+   "solution": [
+    "The second derivative is 12𝑥2 + 6𝑎𝑥 + 12.",
+    "Its leading coeﬀicient is positive, so nonnegativity everywhere is equivalent to discriminant 36𝑎2 − 576 ≤ 0.",
+    "Hence 𝑎2 ≤ 16.",
+    "Equality allows one zero without negative curvature."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": -4.0,
+    "tol": 0.005,
+    "units": "≤ 𝑎 ≤ 4."
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-42",
+   "node": "m-5-7",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓(𝑥) = 𝑥3 − 𝑎𝑥2. Find all 𝑎 for which the graph is concave down or has zero second derivative throughout −1 ≤ 𝑥 ≤ 2.",
+   "hints": [
+    "𝑓″(𝑥) = 6𝑥 − 2𝑎increases with 𝑥, so its largest value on the interval occurs at 𝑥 = 2 ."
+   ],
+   "solution": [
+    "𝑓″(𝑥) = 6𝑥 − 2𝑎increases with 𝑥, so its largest value on the interval occurs at 𝑥 = 2 .",
+    "Requiring this maximum 12 − 2𝑎to be nonpositive gives 𝑎 ≥ 6."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 ≥ 6.",
+    "accept": []
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-43",
+   "node": "m-5-7",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Given 𝑓′(2) = 3 and 𝑓″(2) = −1, define 𝑔(𝑥) = 𝑓(𝑥2 + 1). Find 𝑔″(1).",
+   "hints": [
+    "First 𝑔′(𝑥) = 2𝑥𝑓′(𝑥2 + 1)."
+   ],
+   "solution": [
+    "First 𝑔′(𝑥) = 2𝑥𝑓′(𝑥2 + 1).",
+    "Differentiating the product gives 𝑔″(𝑥) = 2𝑓′(𝑥2 + 1) + 4𝑥2𝑓″(𝑥2 + 1).",
+    "At 1, this is 2(3) + 4(−1) = 2."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-44",
+   "node": "m-5-7",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "At 𝑥 = 1, a function satisfies 𝑓 = 2 , 𝑓′ = −3, and 𝑓″ = 4. For 𝑔(𝑥) = 𝑥2𝑓(𝑥), find 𝑔″(1).",
+   "hints": [
+    "𝑔′ = 2𝑥𝑓 + 𝑥2𝑓′, so 𝑔″ = 2𝑓 + 4𝑥𝑓′ + 𝑥2𝑓″."
+   ],
+   "solution": [
+    "𝑔′ = 2𝑥𝑓 + 𝑥2𝑓′, so 𝑔″ = 2𝑓 + 4𝑥𝑓′ + 𝑥2𝑓″.",
+    "At 1 this gives 4 − 12 + 4 = −4."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": -4.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-45",
+   "node": "m-5-7",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓′(𝑥) = 𝑥3 − 3𝑥. Find the inputs where the graph of 𝑓′ changes from increasing to decreasing or vice versa, and give the corresponding concavity intervals for 𝑓.",
+   "hints": [
+    "(−1, 1)."
+   ],
+   "solution": [
+    "(−1, 1).",
+    "The derivative of the gradient is 𝑓″ = 3(𝑥2 − 1).",
+    "Its signs are positive, negative, positive across −1, 1, so the gradient has a local maximum at −1 and a local minimum at 1.",
+    "The same signs determine the concavity of 𝑓."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Inputs 𝑥 = −1, 1. The graph of 𝑓 is concave up on (−∞, −1) ∪ (1, ∞)and concave down on",
+    "accept": [
+     "Inputs 𝑥 = -1, 1. The graph of 𝑓 is concave up on (-∞, -1) ∪ (1, ∞)and concave down on"
+    ]
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-46",
+   "node": "m-5-7",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A function has 𝑓″(𝑢) > 0 exactly when −2 < 𝑢 < 1 . Define 𝑔(𝑥) = −3𝑓(4 − 2𝑥). Determine exactly where 𝑔″(𝑥) < 0.",
+   "hints": [
+    "Two chain-rule differentiations give 𝑔″(𝑥) = −12𝑓″(4 − 2𝑥)."
+   ],
+   "solution": [
+    "Two chain-rule differentiations give 𝑔″(𝑥) = −12𝑓″(4 − 2𝑥).",
+    "Negativity thus requires −2 < 4 − 2𝑥 < 1.",
+    "Solving both inequalities gives 3/2 < 𝑥 < 3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(3/2, 3).",
+    "accept": []
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-47",
+   "node": "m-5-7",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑥 > 0, let 𝑓(𝑥) = (ln 𝑥)2. Find where the graph has negative gradient and positive second derivative simultaneously.",
+   "hints": [
+    "𝑓′ = 2 ln 𝑥/𝑥, so the gradient is negative for 0 < 𝑥 < 1 ."
+   ],
+   "solution": [
+    "𝑓′ = 2 ln 𝑥/𝑥, so the gradient is negative for 0 < 𝑥 < 1 .",
+    "Also 𝑓″ = 2(1 −ln 𝑥)/𝑥2 > 0 for 0 < 𝑥 < 𝑒 .",
+    "The intersection is (0, 1)."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(0, 1).",
+    "accept": []
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-48",
+   "node": "m-5-7",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓(𝑥) = 𝑒𝑥 + 𝑎𝑒−𝑥, with real 𝑎. Determine the values of 𝑎 for which 𝑓″(𝑥) > 0 for every real 𝑥. When 𝑎 < 0, find the input where the second derivative changes sign. MATHEMATICS AA HL Questions / 5.7 SL",
+   "hints": [
+    "2 ln(−𝑎)."
+   ],
+   "solution": [
+    "2 ln(−𝑎).",
+    "The second derivative is 𝑒𝑥 + 𝑎𝑒−𝑥 = 𝑒−𝑥(𝑒2𝑥 + 𝑎).",
+    "If 𝑎 ≥ 0, it is positive everywhere.",
+    "If 𝑎 < 0, 𝑒2𝑥 + 𝑎 changes from negative to positive at 𝑒2𝑥 = −𝑎, giving the stated input."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 ≥ 0; for 𝑎 < 0, the sign change is at 𝑥 = 1",
+    "accept": []
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-49",
+   "node": "m-5-7",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A quartic is 𝑓(𝑥) = 𝑥4 + 𝑎𝑥3 + 𝑏𝑥2 + 𝑐𝑥 + 𝑑. Its second derivative changes sign at 𝑥 = −1 and 𝑥 = 2. Also 𝑓′(0) = 5 and 𝑓(0) = 1. Determine 𝑓(𝑥).",
+   "hints": [
+    "The leading second-derivative coeﬀicient is 12, so 𝑓″(𝑥) = 12(𝑥 + 1)(𝑥 − 2) = 12𝑥2 − 12𝑥 − 24."
+   ],
+   "solution": [
+    "The leading second-derivative coeﬀicient is 12, so 𝑓″(𝑥) = 12(𝑥 + 1)(𝑥 − 2) = 12𝑥2 − 12𝑥 − 24.",
+    "Compare with 12𝑥2 + 6𝑎𝑥 + 2𝑏, giving 𝑎 = −2, 𝑏 = −12.",
+    "The remaining conditions give 𝑐 = 5, 𝑑 = 1 .",
+    "The simple roots do produce sign changes.",
+    "MATHEMATICS AA HL Solutions / 5.7 SL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓(𝑥) = 𝑥4 − 2𝑥3 − 12𝑥2 + 5𝑥 + 1.",
+    "accept": [
+     "𝑓(𝑥) = 𝑥4 - 2𝑥3 - 12𝑥2 + 5𝑥 + 1."
+    ]
+   },
+   "syllabus": "5.7"
+  },
+  {
+   "id": "m-5-7-50",
+   "node": "m-5-7",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓(𝑥) = 𝑥4 + 𝑎𝑥3 + 𝑏𝑥2 + 𝑐𝑥 + 𝑑. Its second derivative is negative exactly on an interval of length 4 whose midpoint is 1. The tangent at 𝑥 = 0 is 𝑦 = 3𝑥 − 2. Find 𝑓(𝑥). MATHEMATICS AA HL Questions / 5.8 SL 5.8 SL | Extrema, inflexions and optimization 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 451",
+   "hints": [
+    "The curvature interval has endpoints −1 and 3."
+   ],
+   "solution": [
+    "The curvature interval has endpoints −1 and 3.",
+    "Since the leading second-derivative coeﬀicient is 12, 𝑓″ = 12(𝑥 + 1)(𝑥 − 3) = 12𝑥2 − 24𝑥 − 36.",
+    "Matching gives 𝑎 = −4, 𝑏 = −18.",
+    "The tangent at zero supplies 𝑓′(0) = 𝑐 = 3 and 𝑓(0) = 𝑑 = −2.",
+    "MATHEMATICS AA HL Solutions / 5.8 SL 5.8 SL solutions | Extrema, inflexions and optimization Question numbers link back to the practice section.",
+    "Answers are followed by the essential working."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓(𝑥) = 𝑥4 − 4𝑥3 − 18𝑥2 + 3𝑥 − 2.",
+    "accept": [
+     "𝑓(𝑥) = 𝑥4 - 4𝑥3 - 18𝑥2 + 3𝑥 - 2."
+    ]
    },
    "syllabus": "5.7"
   },
@@ -48759,7 +53727,7 @@ window.CONTENT = {
    "node": "m-5-8",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For 𝑓(𝑥) = 𝑥3 − 3𝑎𝑥, where 𝑎 > 0, the vertical distance between the local maximum and local minimum is 256. Find 𝑎. MATHEMATICS AA HL Questions / 5.9 SL 5.9 SL | Motion in one dimension 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 376",
+   "prompt": "For 𝑓(𝑥) = 𝑥3 − 3𝑎𝑥, where 𝑎 > 0, the vertical distance between the local maximum and local minimum is 256. Find 𝑎. MATHEMATICS AA HL Questions / 5.8 SL",
    "hints": [
     "Stationary points satisfy 𝑥 = ±√𝑎."
    ],
@@ -48767,8 +53735,7 @@ window.CONTENT = {
     "Stationary points satisfy 𝑥 = ±√𝑎.",
     "Their function values are ±2𝑎3/2, so the vertical separation is 4𝑎3/2.",
     "Solving 4𝑎3/2 = 256 gives 𝑎 = 16.",
-    "MATHEMATICS AA HL Solutions / 5.9 SL 5.9 SL solutions | Motion in one dimension Question numbers link back to the practice section.",
-    "Answers are followed by the essential working."
+    "MATHEMATICS AA HL Solutions / 5.8 SL"
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -48776,6 +53743,752 @@ window.CONTENT = {
    "answer": {
     "value": 16.0,
     "tol": 0.005
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-21",
+   "node": "m-5-8",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find and classify the stationary points of 𝑓(𝑥) = 𝑥3 − 6𝑥2 + 9𝑥 + 1.",
+   "hints": [
+    "𝑓′(𝑥) = 3(𝑥 − 1)(𝑥 − 3), so the stationary abscissas are 1 and 3."
+   ],
+   "solution": [
+    "𝑓′(𝑥) = 3(𝑥 − 1)(𝑥 − 3), so the stationary abscissas are 1 and 3.",
+    "Since 𝑓′′(𝑥) = 6𝑥 − 12, its values there are −6 and 6.",
+    "Substitution in 𝑓 gives the stated coordinates."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Local maximum (1, 5); local minimum (3, 1).",
+    "accept": []
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-22",
+   "node": "m-5-8",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the local maximum and local minimum values of 𝑓(𝑥) = 𝑥4 − 4𝑥2, giving the corresponding values of 𝑥.",
+   "hints": [
+    "√ 2."
+   ],
+   "solution": [
+    "√ 2.",
+    "𝑓′ = 4𝑥(𝑥2 − 2)vanishes at 0, ± √ 2.",
+    "The second derivative 12𝑥2 − 8 is negative at 0 and positive at both other points.",
+    "Evaluating 𝑓 gives 0 and −4."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Maximum 0 at 𝑥 = 0; minima −4 at 𝑥 = ±",
+    "accept": [
+     "Maximum 0 at 𝑥 = 0; minima -4 at 𝑥 = ±"
+    ]
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-23",
+   "node": "m-5-8",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑥 ≥ 0, find the greatest value of 𝑓(𝑥) = 𝑥𝑒−𝑥 and state where it occurs.",
+   "hints": [
+    "𝑓′ = 𝑒 −𝑥(1 − 𝑥)is positive for 0 < 𝑥 < 1 and negative for 𝑥 > 1 ."
+   ],
+   "solution": [
+    "𝑓′ = 𝑒 −𝑥(1 − 𝑥)is positive for 0 < 𝑥 < 1 and negative for 𝑥 > 1 .",
+    "Thus 𝑥 = 1 is the global maximum on the stated domain, with value 1/𝑒."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑒−1, at 𝑥 = 1.",
+    "accept": [
+     "𝑒-1, at 𝑥 = 1."
+    ]
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-24",
+   "node": "m-5-8",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the maximum value of 𝑓(𝑥) =ln 𝑥 − 𝑥 2 for 𝑥 > 0.",
+   "hints": [
+    "𝑓′ = 1/𝑥 − 1/2 = 0 gives 𝑥 = 2 ."
+   ],
+   "solution": [
+    "𝑓′ = 1/𝑥 − 1/2 = 0 gives 𝑥 = 2 .",
+    "The derivative changes from positive to negative there (also 𝑓′′ = −1/𝑥2 < 0).",
+    "Hence the maximum is 𝑓(2) =ln 2 − 1."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "ln 2 − 1, attained at 𝑥 = 2.",
+    "accept": [
+     "ln 2 - 1, attained at 𝑥 = 2."
+    ]
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-25",
+   "node": "m-5-8",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the least value of 2𝑥 + 8/𝑥for 𝑥 > 0, using differentiation.",
+   "hints": [
+    "The derivative is 2 − 8/𝑥2, zero at the positive value 𝑥 = 2 ."
+   ],
+   "solution": [
+    "The derivative is 2 − 8/𝑥2, zero at the positive value 𝑥 = 2 .",
+    "It is negative before 2 and positive afterwards.",
+    "The minimum value is 4 + 4 = 8."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 8.0,
+    "tol": 0.005,
+    "units": "at 𝑥 = 2."
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-26",
+   "node": "m-5-8",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find all abscissas of points of inflexion of 𝑓(𝑥) = 𝑥5 − 5𝑥3, and justify that each is an inflexion.",
+   "hints": [
+    "𝑓′′ = 20𝑥3 − 30𝑥 = 10𝑥(2𝑥2 − 3)."
+   ],
+   "solution": [
+    "𝑓′′ = 20𝑥3 − 30𝑥 = 10𝑥(2𝑥2 − 3).",
+    "Its three distinct real zeros are those stated.",
+    "Each is a simple zero, so the second derivative changes sign at each, giving three inflexions."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑥 = −√3/2, 0, √3/2.",
+    "accept": [
+     "𝑥 = -√3/2, 0, √3/2."
+    ]
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-27",
+   "node": "m-5-8",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A rectangular field uses an existing wall as one side. The other three sides use 36 m of fencing. Find its greatest possible area and its dimensions.",
+   "hints": [
+    "If the perpendicular side is 𝑥, the remaining side is 36 − 2𝑥, with 0 < 𝑥 < 18 ."
+   ],
+   "solution": [
+    "If the perpendicular side is 𝑥, the remaining side is 36 − 2𝑥, with 0 < 𝑥 < 18 .",
+    "Thus 𝐴 = 36𝑥 − 2𝑥2, whose derivative vanishes at 𝑥 = 9.",
+    "Since 𝐴′′ = −4, this gives the maximum, with the other side 18 m."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "162 m2; 9 m perpendicular to the wall and 18 m along it.",
+    "accept": []
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-28",
+   "node": "m-5-8",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Positive numbers 𝑢 and 𝑣 satisfy 𝑢 + 𝑣 = 12. Find their values when 3𝑢2 + 𝑣2 is least, and give the least value.",
+   "hints": [
+    "Substitute 𝑣 = 12 − 𝑢 ."
+   ],
+   "solution": [
+    "Substitute 𝑣 = 12 − 𝑢 .",
+    "Then 𝐹 (𝑢) = 4𝑢2 − 24𝑢 + 144, so 𝐹 ′ = 8𝑢 − 24 = 0 at 𝑢 = 3 .",
+    "The positive second derivative 8 proves a minimum.",
+    "Its value is 3(9) + 81 = 108."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑢 = 3, 𝑣 = 9 ; least value 108.",
+    "accept": []
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-29",
+   "node": "m-5-8",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "An open cylindrical container has volume 54𝜋 cm3. Find the radius and height that minimize the area of its base and curved side.",
+   "hints": [
+    "3√ 54 cm."
+   ],
+   "solution": [
+    "3√ 54 cm.",
+    "From 𝜋𝑟2ℎ = 54𝜋, ℎ = 54/𝑟2.",
+    "The material area is 𝐴 = 𝜋𝑟2 + 108𝜋/𝑟, so 𝐴′ = 2𝜋𝑟 − 108𝜋/𝑟2 = 0 gives 𝑟3 = 54.",
+    "Also 𝐴′′ = 2𝜋 + 216𝜋/𝑟3 > 0.",
+    "Thus 𝑟 = 3√ 54 and ℎ = 𝑟."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "Radius and height both",
+    "accept": []
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-30",
+   "node": "m-5-8",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A rectangle has its lower side on the 𝑥-axis and its upper vertices on 𝑦 = 16 − 𝑥2, symmetrically about the 𝑦-axis. Find its greatest area.",
+   "hints": [
+    "3 √ 3 square units."
+   ],
+   "solution": [
+    "3 √ 3 square units.",
+    "Let the upper-right vertex have abscissa 𝑥, where 0 < 𝑥 < 4 .",
+    "The area is 𝐴 = 2𝑥(16 − 𝑥2).",
+    "Setting 𝐴′ = 32 − 6𝑥 2 = 0 gives 𝑥 = 4/ √ 3.",
+    "Area tends to zero at both ends and this is the only interior stationary point.",
+    "Substitution gives 256/(3 √ 3)."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 256.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-31",
+   "node": "m-5-8",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A firm sells 𝑞 units at 80 − 2𝑞 dollars each, with total cost 200 + 20𝑞dollars. For 0 ≤ 𝑞 ≤ 40 , find the output maximizing profit and the maximum profit.",
+   "hints": [
+    "Profit is 𝑃 = 𝑞(80 − 2𝑞) − (200 + 20𝑞) = −2𝑞2 + 60𝑞 − 200."
+   ],
+   "solution": [
+    "Profit is 𝑃 = 𝑞(80 − 2𝑞) − (200 + 20𝑞) = −2𝑞2 + 60𝑞 − 200.",
+    "Its derivative is 60 − 4𝑞, so 𝑞 = 15 .",
+    "The quadratic opens downwards and 𝑃 (15) = 250."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 15.0,
+    "tol": 0.005,
+    "units": "units"
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-32",
+   "node": "m-5-8",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the absolute maximum and minimum of 𝑓(𝑥) = 𝑥3 − 6𝑥2 + 9𝑥 on [0, 4], giving every point where each is attained.",
+   "hints": [
+    "𝑓′ = 3(𝑥 − 1)(𝑥 − 3)."
+   ],
+   "solution": [
+    "𝑓′ = 3(𝑥 − 1)(𝑥 − 3).",
+    "Check both stationary points and both endpoints: 𝑓(0) = 0, 𝑓(1) = 4, 𝑓(3) = 0, 𝑓(4) = 4.",
+    "Comparing these four values gives all global extrema."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Maximum 4 at 𝑥 = 1, 4; minimum 0 at 𝑥 = 0, 3.",
+    "accept": []
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-33",
+   "node": "m-5-8",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A function has derivative 𝑓′(𝑥) = (𝑥 − 1)2(𝑥 + 2). Classify its stationary points at 𝑥 = −2 and 𝑥 = 1.",
+   "hints": [
+    "The first derivative changes from negative to positive at −2, giving a minimum."
+   ],
+   "solution": [
+    "The first derivative changes from negative to positive at −2, giving a minimum.",
+    "At 1 it stays positive on both sides, so there is no extremum.",
+    "Since 𝑓′′ = 3(𝑥 − 1)(𝑥 + 1)changes sign at 1, that point is a stationary inflexion."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑥 = −2: local minimum; 𝑥 = 1: stationary inflexion.",
+    "accept": [
+     "𝑥 = -2: local minimum; 𝑥 = 1: stationary inflexion."
+    ]
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-34",
+   "node": "m-5-8",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑓(𝑥) = 𝑥3 + 𝑎𝑥2 + 𝑏𝑥, the point with 𝑥 = 1 is a stationary point of inflexion. Find (𝑎, 𝑏). MATHEMATICS AA HL Questions / 5.8 SL",
+   "hints": [
+    "The conditions are 𝑓′(1) = 3 + 2𝑎 + 𝑏 = 0 and 𝑓′′(1) = 6 + 2𝑎 = 0."
+   ],
+   "solution": [
+    "The conditions are 𝑓′(1) = 3 + 2𝑎 + 𝑏 = 0 and 𝑓′′(1) = 6 + 2𝑎 = 0.",
+    "Thus 𝑎 = −3 and 𝑏 = 3.",
+    "With these values 𝑓′′ = 6(𝑥 − 1)changes sign at 1, so the inflexion condition is satisfied."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(−3, 3).",
+    "accept": [
+     "(-3, 3)."
+    ]
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-35",
+   "node": "m-5-8",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the point of inflexion of 𝑓(𝑥) = 𝑥𝑒−𝑥. Determine whether it is stationary.",
+   "hints": [
+    "𝑓′ = 𝑒 −𝑥(1 − 𝑥)and 𝑓′′ = 𝑒 −𝑥(𝑥 − 2)."
+   ],
+   "solution": [
+    "𝑓′ = 𝑒 −𝑥(1 − 𝑥)and 𝑓′′ = 𝑒 −𝑥(𝑥 − 2).",
+    "The second derivative changes sign at 2.",
+    "At that point 𝑓′(2) = −𝑒−2 ≠ 0, so the inflexion is not stationary."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(2, 2𝑒−2); it is not stationary.",
+    "accept": [
+     "(2, 2𝑒-2); it is not stationary."
+    ]
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-36",
+   "node": "m-5-8",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A closed cylinder has total surface area 96𝜋 cm2. Find its maximum volume and the dimensions that attain it.",
+   "hints": [
+    "2𝜋𝑟2 + 2𝜋𝑟ℎ = 96𝜋 gives ℎ = 48/𝑟 − 𝑟 , with 0 < 𝑟 < √ 48."
+   ],
+   "solution": [
+    "2𝜋𝑟2 + 2𝜋𝑟ℎ = 96𝜋 gives ℎ = 48/𝑟 − 𝑟 , with 0 < 𝑟 < √ 48.",
+    "Hence 𝑉 = 𝜋(48𝑟 − 𝑟 3).",
+    "Its derivative vanishes at 𝑟 = 4, changing from positive to negative.",
+    "Volume tends to zero at both domain ends.",
+    "Then ℎ = 8 and 𝑉 = 128𝜋."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "128𝜋cm3; radius 4 cm and height 8 cm.",
+    "accept": []
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-37",
+   "node": "m-5-8",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Three identical rectangular pens stand side by side. The exterior fence and two internal dividing fences use 120 m in total. Find the greatest combined area and the overall rectangle dimensions.",
+   "hints": [
+    "Let the overall width be 𝑤 and depth 𝑑."
+   ],
+   "solution": [
+    "Let the overall width be 𝑤 and depth 𝑑.",
+    "Two widths and four depths are fenced, so 𝑤 = 60 − 2𝑑.",
+    "The combined area 𝐴 = 60𝑑 − 2𝑑2 is maximized at 𝑑 = 15, since 𝐴′ = 60 − 4𝑑and 𝐴′′ = −4.",
+    "Then 𝑤 = 30."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "450 m2; 30 m across the three pens and 15 m deep.",
+    "accept": []
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-38",
+   "node": "m-5-8",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find all points on 𝑦 = 𝑥2 nearest to (0, 3), and the minimum distance.",
+   "hints": [
+    "√ 11/2."
+   ],
+   "solution": [
+    "√ 11/2.",
+    "Minimize the squared distance 𝐷 = 𝑥 2 + (𝑥2 − 3)2 = 𝑥 4 − 5𝑥2 + 9.",
+    "Its derivative is 2𝑥(2𝑥2 − 5).",
+    "At 𝑥 = 0, 𝐷 = 9 ; at 𝑥 = ±√5/2, 𝐷 = 11/4.",
+    "Since 𝐷 → ∞ at both ends, these two points give the global minimum.",
+    "Take the positive square root for distance."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(±√5/2, 5/2); distance",
+    "accept": []
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-39",
+   "node": "m-5-8",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑓(𝑥) = 𝑥3 − 3𝑘𝑥 + 2, where 𝑘 > 0, find all 𝑘 for which both stationary points lie strictly above the 𝑥-axis.",
+   "hints": [
+    "𝑓′ = 3(𝑥2 − 𝑘)gives stationary points at ± √ 𝑘."
+   ],
+   "solution": [
+    "𝑓′ = 3(𝑥2 − 𝑘)gives stationary points at ± √ 𝑘.",
+    "Their ordinates are 2 + 2𝑘3/2 and 2 − 2𝑘3/2.",
+    "The first is automatically positive; the second is positive exactly when 𝑘 < 1.",
+    "Combine this with 𝑘 > 0.",
+    "MATHEMATICS AA HL Solutions / 5.8 SL"
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 0.0,
+    "abs": 0.01,
+    "units": "< 𝑘 < 1 ."
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-40",
+   "node": "m-5-8",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For real 𝑎, classify every stationary point of 𝑓(𝑥) = 𝑥4 − 2𝑎𝑥2, separating the cases 𝑎 < 0, 𝑎 = 0 and 𝑎 > 0.",
+   "hints": [
+    "𝑓′ = 4𝑥(𝑥2 − 𝑎)."
+   ],
+   "solution": [
+    "𝑓′ = 4𝑥(𝑥2 − 𝑎).",
+    "For 𝑎 < 0, the derivative has the sign of 𝑥, so 0 is the only stationary point and is a minimum.",
+    "For 𝑎 = 0, 𝑥4 ≥ 0 gives the same conclusion despite 𝑓′′(0) = 0.",
+    "For 𝑎 > 0, 𝑓′′(0) = −4𝑎 < 0, whereas 𝑓′′(±√𝑎) = 8𝑎 > 0."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "For 𝑎 ≤ 0: a minimum at (0, 0). For 𝑎 > 0: a maximum at (0, 0), and minima at (±√𝑎, −𝑎2).",
+    "accept": [
+     "For 𝑎 ≤ 0: a minimum at (0, 0). For 𝑎 > 0: a maximum at (0, 0), and minima at (±√𝑎, -𝑎2)."
+    ]
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-41",
+   "node": "m-5-8",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "The curve 𝑦 = 2𝑥3 + 𝑎𝑥2 + 𝑏𝑥 + 𝑐 has an inflexion at (1, 4), where its tangent has gradient −3. Find (𝑎, 𝑏, 𝑐).",
+   "hints": [
+    "The second derivative is 12𝑥 + 2𝑎, so its zero at 1 gives 𝑎 = −6."
+   ],
+   "solution": [
+    "The second derivative is 12𝑥 + 2𝑎, so its zero at 1 gives 𝑎 = −6.",
+    "The gradient condition 6 + 2𝑎 + 𝑏 = −3 gives 𝑏 = 3.",
+    "The point condition 2 + 𝑎 + 𝑏 + 𝑐 = 4 then gives 𝑐 = 5 .",
+    "The second derivative changes sign at 1."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(−6, 3, 5).",
+    "accept": [
+     "(-6, 3, 5)."
+    ]
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-42",
+   "node": "m-5-8",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Squares of side 𝑥 cm are removed from the corners of a 20 cm by 12 cm sheet, which is folded into an open box. Find the exact cut size giving the greatest volume.",
+   "hints": [
+    "√ 19 3 cm."
+   ],
+   "solution": [
+    "√ 19 3 cm.",
+    "𝑉 = 𝑥(20 − 2𝑥)(12 − 2𝑥)with 0 < 𝑥 < 6 .",
+    "Differentiating gives 𝑉 ′ = 240 − 128𝑥 + 12𝑥2.",
+    "Its zeros are (16 ± 2 √ 19)/3, and only the minus sign lies in the domain.",
+    "The volume is positive there and tends to zero at both endpoints, proving a maximum."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑥 = 16−2",
+    "accept": [
+     "𝑥 = 16-2"
+    ]
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-43",
+   "node": "m-5-8",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A traveller is 3 km perpendicular from a straight road. A destination lies 12 km along the road from the nearest point. The traveller moves at 5 km/h off-road and 8 km/h on-road, joining the road 𝑥 km towards the destination, 0 ≤ 𝑥 ≤ 12 . Minimize 𝑇 (𝑥) = √ 9 + 𝑥2/5 + (12 − 𝑥)/8. Give 𝑥 and the minimum time exactly.",
+   "hints": [
+    "√ 39 km; 𝑇min = 3 2 + 3 √ 39 40 h."
+   ],
+   "solution": [
+    "√ 39 km; 𝑇min = 3 2 + 3 √ 39 40 h.",
+    "𝑇 ′ = 𝑥/(5 √ 9 + 𝑥2) − 1/8.",
+    "Setting this to zero gives 8𝑥 = 5 √ 9 + 𝑥2, hence 𝑥 = 15/ √ 39.",
+    "Also 𝑇 ′′ = 9/[5(9 + 𝑥2)3/2] > 0 , so this feasible critical point is the unique minimum.",
+    "Substitution yields the stated time."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑥 = 15/",
+    "accept": []
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-44",
+   "node": "m-5-8",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "The tangent to 𝑦 = 𝑒−𝑥 at 𝑥 = 𝑎, where 𝑎 ≥ 0, meets both coordinate axes. Find the greatest possible area of the triangle bounded by the tangent and the axes.",
+   "hints": [
+    "The tangent is 𝑦 = 𝑒−𝑎(𝑎 + 1 − 𝑥), so the intercepts are 𝑎 + 1 and 𝑒−𝑎(𝑎 + 1)."
+   ],
+   "solution": [
+    "The tangent is 𝑦 = 𝑒−𝑎(𝑎 + 1 − 𝑥), so the intercepts are 𝑎 + 1 and 𝑒−𝑎(𝑎 + 1).",
+    "Area is 𝐴 = 1 2 𝑒−𝑎(𝑎 + 1)2, with derivative 1 2 𝑒−𝑎(𝑎 + 1)(1 − 𝑎).",
+    "It increases up to 1 and decreases thereafter, giving 𝐴(1) = 2/𝑒."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "2/𝑒 square units, attained when 𝑎 = 1.",
+    "accept": []
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-45",
+   "node": "m-5-8",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For each real 𝑘, determine the number of positive solutions of ln 𝑥 = 𝑘𝑥. Justify the transition values.",
+   "hints": [
+    "Write 𝑘 = 𝑔(𝑥) =ln 𝑥/𝑥."
+   ],
+   "solution": [
+    "Write 𝑘 = 𝑔(𝑥) =ln 𝑥/𝑥.",
+    "Then 𝑔′ = (1 −ln 𝑥)/𝑥2, so 𝑔 increases to its maximum 1/𝑒 at 𝑥 = 𝑒 , then decreases to 0 from above.",
+    "As 𝑥 → 0 +, 𝑔 → −∞ , and 𝑔(1) = 0.",
+    "Horizontal-line intersections give the stated cases; the limiting value 0 on the right is never attained there."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "One for 𝑘 ≤ 0; two for 0 < 𝑘 < 1/𝑒; one for 𝑘 = 1/𝑒; none for 𝑘 > 1/𝑒.",
+    "accept": []
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-46",
+   "node": "m-5-8",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑎 ≥ 1. Find the absolute maximum of 𝑓(𝑥) = 𝑥3 − 3𝑥 on [−𝑎, 𝑎], and every 𝑥 where it is attained, in terms of 𝑎.",
+   "hints": [
+    "The stationary values are 𝑓(−1) = 2 and 𝑓(1) = −2."
+   ],
+   "solution": [
+    "The stationary values are 𝑓(−1) = 2 and 𝑓(1) = −2.",
+    "Endpoint values are ±(𝑎3 − 3𝑎).",
+    "For 𝑎 ≥ 1 , 𝑎3 − 3𝑎 increases from −2, and it equals 2 when (𝑎 − 2)(𝑎 + 1)2 = 0, namely 𝑎 = 2.",
+    "Comparing these candidates gives all cases."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "For 1 ≤ 𝑎 < 2: 2 at 𝑥 = −1. For 𝑎 = 2: 2 at 𝑥 = −1, 2. For 𝑎 > 2: 𝑎3 − 3𝑎 at 𝑥 = 𝑎.",
+    "accept": [
+     "For 1 ≤ 𝑎 < 2: 2 at 𝑥 = -1. For 𝑎 = 2: 2 at 𝑥 = -1, 2. For 𝑎 > 2: 𝑎3 - 3𝑎 at 𝑥 = 𝑎."
+    ]
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-47",
+   "node": "m-5-8",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑏 ≥ 1 , find the absolute minimum and maximum of 𝑓(𝑥) = 𝑥 + 4/𝑥on [1, 𝑏]. Give the extremal values as piecewise expressions in 𝑏. MATHEMATICS AA HL Questions / 5.8 SL",
+   "hints": [
+    "for 𝑏 ≥ 4."
+   ],
+   "solution": [
+    "for 𝑏 ≥ 4.",
+    "𝑓′ = 1−4/𝑥2, so the function decreases to 𝑓(2) = 4 and increases after 2.",
+    "This determines the minimum.",
+    "The maximum is at an endpoint: compare 𝑓(1) = 5 with 𝑓(𝑏) = 𝑏+4/𝑏.",
+    "The difference is (𝑏−1)(𝑏−4)/𝑏, which changes sign at 4 on the stated range.",
+    "MATHEMATICS AA HL Solutions / 5.8 SL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Minimum: 𝑏 + 4/𝑏 for 1 ≤ 𝑏 ≤ 2 , and 4 for 𝑏 ≥ 2 . Maximum: 5 for 1 ≤ 𝑏 ≤ 4 , and 𝑏 + 4/𝑏",
+    "accept": []
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-48",
+   "node": "m-5-8",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A rectangle lies above the 𝑥-axis with lower vertices on that axis and upper vertices on 𝑥2 + 𝑦2 = 25, 𝑦 ≥ 0. It is symmetric about the 𝑦-axis. Find its greatest perimeter and its width and height.",
+   "hints": [
+    "√ 5; width 4 √ 5, height √ 5."
+   ],
+   "solution": [
+    "√ 5; width 4 √ 5, height √ 5.",
+    "If the upper-right vertex has abscissa 𝑥, then 𝑃 = 4𝑥 + 2 √ 25 − 𝑥2, 0 < 𝑥 < 5 .",
+    "Its derivative vanishes when 2 √ 25 − 𝑥2 = 𝑥 , giving 𝑥 = 2 √ 5.",
+    "The derivative changes from positive to negative; endpoint limits are 10 and 20, both smaller than 10 √ 5.",
+    "The dimensions follow."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Perimeter 10",
+    "accept": []
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-49",
+   "node": "m-5-8",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Total cost is 𝐶(𝑞) = 0.02𝑞3 +10𝑞 +1000 dollars for positive output 𝑞. Find the positive real 𝑞 minimizing average cost, to 3 decimal places. Then determine the positive integer output minimizing average cost and give that cost to 2 decimal places.",
+   "hints": [
+    "Average cost is 𝐴 = 0.02𝑞2 + 10 + 1000/𝑞."
+   ],
+   "solution": [
+    "Average cost is 𝐴 = 0.02𝑞2 + 10 + 1000/𝑞.",
+    "Solving 𝐴′ = 0.04𝑞 − 1000/𝑞2 = 0 gives 𝑞 = 3√ 25000 ≈ 29.240.",
+    "Since 𝐴′′ = 0.04 + 2000/𝑞3 > 0, only the adjacent integers need comparing.",
+    "𝐴(29) ≈ 61.3028, whereas 𝐴(30) ≈ 61.3333, so 29 is optimal."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Real optimum 𝑞 = 29.240; integer optimum 29; average cost 61.30 dollars per unit.",
+    "accept": []
+   },
+   "syllabus": "5.8"
+  },
+  {
+   "id": "m-5-8-50",
+   "node": "m-5-8",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find every real 𝑎 for which 𝑓(𝑥) = 𝑥4 − 4𝑥3 + 𝑎𝑥2 has exactly two distinct stationary points. Classify both points for each such 𝑎. MATHEMATICS AA HL Questions / 5.9 SL 5.9 SL | Motion in one dimension 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 458",
+   "hints": [
+    "stationary inflexion at 𝑥 = 3/2."
+   ],
+   "solution": [
+    "stationary inflexion at 𝑥 = 3/2.",
+    "𝑓′ = 2𝑥(2𝑥2 − 6𝑥 + 𝑎).",
+    "Exactly two distinct real roots occur either when the quadratic has roots 0 and 3, giving 𝑎 = 0 , or when it has a repeated nonzero root, giving discriminant 36 − 8𝑎 = 0, so 𝑎 = 9/2.",
+    "For 𝑎 = 0 , 𝑓′ = 4𝑥 2(𝑥 − 3); for 𝑎 = 9/2 , 𝑓′ = 𝑥(2𝑥 − 3)2.",
+    "Sign changes classify the simple roots as minima.",
+    "At each double root, the first derivative keeps its sign and the second derivative changes sign, giving a stationary inflexion."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 0 : stationary inflexion at 𝑥 = 0 , minimum at 𝑥 = 3 . 𝑎 = 9/2 : minimum at 𝑥 = 0 ,",
+    "accept": []
    },
    "syllabus": "5.8"
   },
@@ -49201,7 +54914,7 @@ window.CONTENT = {
    "node": "m-5-9",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A particle has acceleration 𝑎(𝑡) = 6𝑡 − 24 metres per second squared, with 𝑠(0) = 0 and 𝑠(4) = 52 metres. Find the first positive time at which it is at rest. MATHEMATICS AA HL Questions / 5.10 SL 5.10 SL | Standard integrals and reverse chain rule 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 378",
+   "prompt": "A particle has acceleration 𝑎(𝑡) = 6𝑡 − 24 metres per second squared, with 𝑠(0) = 0 and 𝑠(4) = 52 metres. Find the first positive time at which it is at rest. MATHEMATICS AA HL Questions / 5.9 SL",
    "hints": [
     "Integrating gives 𝑣 = 3𝑡2 − 24𝑡 + 𝐶 and 𝑠 = 𝑡 3 − 12𝑡2 + 𝐶𝑡."
    ],
@@ -49209,8 +54922,7 @@ window.CONTENT = {
     "Integrating gives 𝑣 = 3𝑡2 − 24𝑡 + 𝐶 and 𝑠 = 𝑡 3 − 12𝑡2 + 𝐶𝑡.",
     "The displacement condition gives 𝐶 = 45 .",
     "Hence 𝑣 = 3(𝑡 − 3)(𝑡 − 5), whose first positive zero is 3 seconds.",
-    "MATHEMATICS AA HL Solutions / 5.10 SL 5.10 SL solutions | Standard integrals and reverse chain rule Question numbers link back to the practice section.",
-    "Answers are followed by the essential working."
+    "MATHEMATICS AA HL Solutions / 5.9 SL"
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -49218,6 +54930,750 @@ window.CONTENT = {
    "answer": {
     "value": 3.0,
     "tol": 0.005
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-21",
+   "node": "m-5-9",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A particle has velocity 𝑣(𝑡) = 3𝑡2 − 12𝑡 + 9 m s −1, for 0 ≤ 𝑡 ≤ 4 seconds. Find the open time intervals on which its speed is increasing.",
+   "hints": [
+    "𝑣 = 3(𝑡 − 1)(𝑡 − 3)and 𝑎 = 6(𝑡 − 2)."
+   ],
+   "solution": [
+    "𝑣 = 3(𝑡 − 1)(𝑡 − 3)and 𝑎 = 6(𝑡 − 2).",
+    "Speed increases when velocity and acceleration have the same sign.",
+    "Both are negative on (1, 2), and both are positive on (3, 4).",
+    "On the other intervals their signs differ."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(1, 2)and (3, 4)seconds.",
+    "accept": []
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-22",
+   "node": "m-5-9",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "The position of a particle is 𝑠(𝑡) = 𝑡3 − 3𝑡2 + 2 metres for 𝑡 ≥ 0 seconds. Find the first positive time when it is at rest, its position then, and its direction immediately afterwards.",
+   "hints": [
+    "𝑣 = 𝑠′ = 3𝑡(𝑡 − 2), so the first strictly positive zero is 2."
+   ],
+   "solution": [
+    "𝑣 = 𝑠′ = 3𝑡(𝑡 − 2), so the first strictly positive zero is 2.",
+    "Substitution gives 𝑠(2) = −2.",
+    "For 𝑡 > 2, both factors in the velocity are positive, so motion is in the positive direction."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑡 = 2 s, 𝑠 = −2 m; afterwards it moves in the positive direction.",
+    "accept": [
+     "𝑡 = 2 s, 𝑠 = -2 m; afterwards it moves in the positive direction."
+    ]
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-23",
+   "node": "m-5-9",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A particle has acceleration 𝑎(𝑡) = 4𝑡 − 2 m s −2. Initially its velocity is 3 m s −1 and its position is −1 m. Find its position at 𝑡 = 2 s.",
+   "hints": [
+    "Integrating and using 𝑣(0) = 3 gives 𝑣 = 2𝑡 2 − 2𝑡 + 3."
+   ],
+   "solution": [
+    "Integrating and using 𝑣(0) = 3 gives 𝑣 = 2𝑡 2 − 2𝑡 + 3.",
+    "Integrating again and using 𝑠(0) = −1 gives 𝑠 = 2 3 𝑡3 − 𝑡2 + 3𝑡 − 1.",
+    "Hence 𝑠(2) = 16/3 − 4 + 6 − 1 = 19/3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 19.0,
+    "tol": 0.005,
+    "units": "/3 m."
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-24",
+   "node": "m-5-9",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A particle has velocity 𝑣(𝑡) = 6𝑒−𝑡 − 2 m s −1, 𝑡 ≥ 0 . Find the time of its change of direction and its displacement from 𝑡 = 0 to that time.",
+   "hints": [
+    "𝑣 = 0 gives 𝑒−𝑡 = 1/3, so 𝑡 = ln 3."
+   ],
+   "solution": [
+    "𝑣 = 0 gives 𝑒−𝑡 = 1/3, so 𝑡 = ln 3.",
+    "Velocity changes from positive to negative there.",
+    "The displacement is ∫ ln 3 0 (6𝑒−𝑡 − 2) 𝑑𝑡 = 6(1 − 1/3) − 2 ln 3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "ln 3 s; 4 − 2 ln 3 m.",
+    "accept": [
+     "ln 3 s; 4 - 2 ln 3 m."
+    ]
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-25",
+   "node": "m-5-9",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A particle has position 𝑠(𝑡) = 2 sin 𝑡 metres on 0 ≤ 𝑡 ≤ 2𝜋 seconds. Find its displacement and total distance travelled over this interval.",
+   "hints": [
+    "The initial and final positions are both 0."
+   ],
+   "solution": [
+    "The initial and final positions are both 0.",
+    "Velocity 2 cos 𝑡 vanishes at 𝜋/2 and 3𝜋/2, where positions are 2 and −2.",
+    "The successive distances are 2, 4, 2, whose sum is 8 m."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Displacement 0 m; distance 8 m.",
+    "accept": []
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-26",
+   "node": "m-5-9",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A particle has velocity 4 cos(2𝑡)m s −1 for 0 ≤ 𝑡 ≤ 𝜋/2 seconds. Find its displacement and total distance.",
+   "hints": [
+    "An antiderivative is 2 sin(2𝑡)."
+   ],
+   "solution": [
+    "An antiderivative is 2 sin(2𝑡).",
+    "It takes the values 0, 2 and 0 at 𝑡 = 0, 𝜋/4, 𝜋/2.",
+    "The velocity changes sign at 𝜋/4, so distance is 2 + 2 = 4, whereas displacement is zero."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Displacement 0 m; distance 4 m.",
+    "accept": []
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-27",
+   "node": "m-5-9",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 0 < 𝑡 < 4 , a particle has velocity 𝑣(𝑡) = (𝑡 − 1)𝑒−𝑡 m s −1. Find the interval on which its speed is increasing.",
+   "hints": [
+    "Acceleration is 𝑎 = 𝑒−𝑡(2 − 𝑡)."
+   ],
+   "solution": [
+    "Acceleration is 𝑎 = 𝑒−𝑡(2 − 𝑡).",
+    "Velocity is negative before 1 and positive after 1; acceleration is positive before 2 and negative after 2.",
+    "They have the same sign only on (1, 2)."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005,
+    "units": "< 𝑡 < 2 ."
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-28",
+   "node": "m-5-9",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A particle has constant acceleration −3 m s −2 and initial velocity 𝑢. It returns to its starting point after 6 seconds. Find 𝑢 and the total distance travelled in those 6 seconds.",
+   "hints": [
+    "Displacement is 6𝑢 −3 2 (6)2, which is zero, giving 𝑢 = 9."
+   ],
+   "solution": [
+    "Displacement is 6𝑢 −3 2 (6)2, which is zero, giving 𝑢 = 9.",
+    "Velocity 9 − 3𝑡changes sign at 𝑡 = 3.",
+    "Outward displacement is 9(3) −3 2 (3)2 = 13.5 m.",
+    "Returning to the start gives total distance 27 m."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑢 = 9 m s −1; distance 27 m.",
+    "accept": [
+     "𝑢 = 9 m s -1; distance 27 m."
+    ]
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-29",
+   "node": "m-5-9",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A particle has velocity 𝑣(𝑡) = 1 − 2/(𝑡 + 1)m s −1 for 0 ≤ 𝑡 ≤ 3 seconds. Find its displacement and total distance.",
+   "hints": [
+    "𝑣 = (𝑡 − 1)/(𝑡 + 1)changes sign at 1."
+   ],
+   "solution": [
+    "𝑣 = (𝑡 − 1)/(𝑡 + 1)changes sign at 1.",
+    "Let 𝐹 (𝑡) = 𝑡 − 2 ln(𝑡 + 1).",
+    "Displacement is 𝐹 (3) − 𝐹 (0) = 3 − 4 ln 2.",
+    "Distance is −[𝐹 (1) − 𝐹 (0)] + [𝐹 (3) − 𝐹 (1)] = 𝐹 (3) − 2𝐹 (1) = 1."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Displacement 3 − 4 ln 2 m; distance 1 m.",
+    "accept": [
+     "Displacement 3 - 4 ln 2 m; distance 1 m."
+    ]
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-30",
+   "node": "m-5-9",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A particle is at positions 1 m, 5 m and −4 m at times 0 s, 2 s and 5 s. It moves only in the positive direction between 0 and 2 s, and only in the negative direction between 2 and 5 s. Find its average velocity and average speed for the full journey.",
+   "hints": [
+    "The displacement is −4 − 1 = −5 m, so average velocity is −5/5 = −1 ."
+   ],
+   "solution": [
+    "The displacement is −4 − 1 = −5 m, so average velocity is −5/5 = −1 .",
+    "The directional information ensures total distance is (5 − 1) + (5 − (−4)) = 13 m, so average speed is 13/5.",
+    "MATHEMATICS AA HL Solutions / 5.9 SL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Average velocity−1 m s −1; average speed 13/5 m s −1.",
+    "accept": [
+     "Average velocity-1 m s -1; average speed 13/5 m s -1."
+    ]
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-31",
+   "node": "m-5-9",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A particle has velocity 𝑣(𝑡) = 2𝑡for 0 ≤ 𝑡 ≤ 2 , and 𝑣(𝑡) = 8 − 2𝑡for 2 ≤ 𝑡 ≤ 5 , in m s −1. Find its displacement and total distance over 5 seconds.",
+   "hints": [
+    "The first interval contributes ∫ 2 0 2𝑡 𝑑𝑡 = 4."
+   ],
+   "solution": [
+    "The first interval contributes ∫ 2 0 2𝑡 𝑑𝑡 = 4.",
+    "The second velocity crosses zero at 4.",
+    "Its positive area from 2 to 4 is 4, and its negative signed area from 4 to 5 is −1.",
+    "Thus displacement is 4 + 4 − 1 = 7 , while distance is 4 + 4 + 1 = 9."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Displacement 7 m; distance 9 m.",
+    "accept": []
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-32",
+   "node": "m-5-9",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A particle starts at the origin with position 𝑠(𝑡) = 𝑡(𝑡 − 3)2 metres for 𝑡 ≥ 0 . Find its first positive return time and its total distance up to that time. MATHEMATICS AA HL Questions / 5.9 SL",
+   "hints": [
+    "The next zero of 𝑠 is 𝑡 = 3."
+   ],
+   "solution": [
+    "The next zero of 𝑠 is 𝑡 = 3.",
+    "Velocity is 3(𝑡 − 1)(𝑡 − 3), positive up to 1 and negative from 1 to 3.",
+    "Position at the turning point is 𝑠(1) = 4.",
+    "The particle travels 4 m out and 4 m back."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 3.0,
+    "tol": 0.005,
+    "units": "s"
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-33",
+   "node": "m-5-9",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A particle has velocity 𝑣(𝑡) = 12𝑒−𝑡/2 m s −1. Find its average velocity from 𝑡 = 0 to 𝑡 = 2 ln 3 seconds.",
+   "hints": [
+    "The displacement is [−24𝑒−𝑡/2]2 ln 3 0 = 24(1 − 1/3) = 16 m."
+   ],
+   "solution": [
+    "The displacement is [−24𝑒−𝑡/2]2 ln 3 0 = 24(1 − 1/3) = 16 m.",
+    "Divide by the elapsed time 2 ln 3 to obta in the average velocity 8/ln 3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 8.0,
+    "tol": 0.005,
+    "units": "/ln 3 m s -1."
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-34",
+   "node": "m-5-9",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Two particles have positions 𝑠𝐴(𝑡) = 𝑡2 + 1 and 𝑠𝐵(𝑡) = 5𝑡 − 3 metres for 𝑡 ≥ 0 . Find their meeting times, and state which has greater speed at each meeting.",
+   "hints": [
+    "Equating positions gives 𝑡2 − 5𝑡 + 4 = (𝑡 − 1)(𝑡 − 4) = 0."
+   ],
+   "solution": [
+    "Equating positions gives 𝑡2 − 5𝑡 + 4 = (𝑡 − 1)(𝑡 − 4) = 0.",
+    "Velocities are 2𝑡 and 5, both positive at the meetings.",
+    "Thus the speeds are 2 and 5 at 1 s, and 8 and 5 at 4 s."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "At 1 s, B is faster; at 4 s, A is faster.",
+    "accept": []
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-35",
+   "node": "m-5-9",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A particle has velocity 𝑣(𝑡) = 𝑘(𝑡 − 2)m s −1, where 𝑘 > 0, on 0 ≤ 𝑡 ≤ 5 seconds. Its displacement is 10 m. Find 𝑘 and the total distance.",
+   "hints": [
+    "Displacement is 𝑘[𝑡2/2 − 2𝑡]5 0 = 5𝑘/2, giving 𝑘 = 4 ."
+   ],
+   "solution": [
+    "Displacement is 𝑘[𝑡2/2 − 2𝑡]5 0 = 5𝑘/2, giving 𝑘 = 4 .",
+    "Velocity changes sign at 2.",
+    "The two positive triangular areas for speed are 1 2 (2)(2𝑘) = 2𝑘and 1 2 (3)(3𝑘) = 9𝑘/2.",
+    "Their sum is 13𝑘/2 = 26."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑘 = 4; distance 26 m.",
+    "accept": []
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-36",
+   "node": "m-5-9",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A particle has acceleration 𝑎(𝑡) = 6𝑡 − 15 m s −2, initial velocity 12 m s −1, and initial position 2 m. Find its total distance travelled during the first 5 seconds.",
+   "hints": [
+    "Integrating gives 𝑣 = 3𝑡2 −15𝑡+12 = 3(𝑡−1)(𝑡−4)and 𝑠 = 𝑡 3 − 15 2 𝑡2 +12𝑡+2."
+   ],
+   "solution": [
+    "Integrating gives 𝑣 = 3𝑡2 −15𝑡+12 = 3(𝑡−1)(𝑡−4)and 𝑠 = 𝑡 3 − 15 2 𝑡2 +12𝑡+2.",
+    "Reversals occur at 1 and 4.",
+    "The positions at 0, 1, 4, 5 are 2, 15/2, −6, −1/2.",
+    "Add absolute consecutive changes: 11/2+27/2+11/2 = 49/2."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 49.0,
+    "tol": 0.005,
+    "units": "/2 m."
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-37",
+   "node": "m-5-9",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A particle has velocity 𝑣(𝑡) = 𝑡2 − 𝑘𝑡 + 4 m s −1 on [0, 4] seconds and displacement 16/3 m. Find 𝑘, determine whether it reverses direction, and find its total distance.",
+   "hints": [
+    "Integrating gives displacement 112/3 − 8𝑘 = 16/3, so 𝑘 = 4."
+   ],
+   "solution": [
+    "Integrating gives displacement 112/3 − 8𝑘 = 16/3, so 𝑘 = 4.",
+    "Consequently 𝑣 = (𝑡 − 2)2 ≥ 0: the particle is briefly at rest at 2 s but never has negative velocity.",
+    "Thus distance equals the positive displacement."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑘 = 4; no reversal; total distance 16/3 m.",
+    "accept": []
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-38",
+   "node": "m-5-9",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A particle starts at the origin with velocity 𝑣(𝑡) = 6𝑡 − 𝑡2 m s −1, 𝑡 ≥ 0 . Find its first positive return time and its average speed up to that time.",
+   "hints": [
+    "Position is 𝑠 = 3𝑡2 − 𝑡3/3 = 𝑡2(9 − 𝑡)/3, so the first positive return is at 9."
+   ],
+   "solution": [
+    "Position is 𝑠 = 3𝑡2 − 𝑡3/3 = 𝑡2(9 − 𝑡)/3, so the first positive return is at 9.",
+    "Velocity changes sign at 6, where 𝑠(6) = 36 m.",
+    "Distance is 36 + 36 = 72 m, and average speed is 72/9 = 8."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Return time 9 s; average speed 8 m s −1.",
+    "accept": [
+     "Return time 9 s; average speed 8 m s -1."
+    ]
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-39",
+   "node": "m-5-9",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A particle has velocity 𝑣(𝑡) = 2 sin 𝑡 − 1 m s −1 for 0 ≤ 𝑡 ≤ 2𝜋 seconds. Find its total distance travelled exactly.",
+   "hints": [
+    "√ 3 + 2𝜋/3 m."
+   ],
+   "solution": [
+    "√ 3 + 2𝜋/3 m.",
+    "Velocity is positive only between 𝜋/6 and 5𝜋/6.",
+    "The positive displacement there is [−2 cos 𝑡 − 𝑡]5𝜋/6 𝜋/6 = 2 √ 3 − 2𝜋/3.",
+    "The signed displacement for the whole interval is −2𝜋.",
+    "Hence distance is twice the positive displacement minus the signed displacement, giving 4 √ 3 + 2𝜋/3.",
+    "MATHEMATICS AA HL Solutions / 5.9 SL"
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 4.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-40",
+   "node": "m-5-9",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "On 0 ≤ 𝑡 ≤ 4 seconds, two particles have positions 𝑠𝐴 = 𝑡3 − 6𝑡2 + 9𝑡 and 𝑠𝐵 = 𝑡 metres. Find their greatest separation and all times when it occurs.",
+   "hints": [
+    "√ 3)m, at 𝑡 = 2 ± 2/ √ 3 s."
+   ],
+   "solution": [
+    "√ 3)m, at 𝑡 = 2 ± 2/ √ 3 s.",
+    "The signed separation is 𝑑 = 𝑡 3 − 6𝑡2 + 8𝑡.",
+    "Its zeros are 0, 2 and 4.",
+    "Stationary values satisfy 𝑑′ = 3(𝑡 − 2)2 − 4 = 0 , so 𝑡 = 2 ± 2/ √ 3.",
+    "Writing 𝑢 = 𝑡 − 2 gives 𝑑 = 𝑢 3 − 4𝑢, whose values there are ∓16/(3 √ 3).",
+    "Endpoint separations are zero, so both magnitudes are global maxima."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 16.0,
+    "tol": 0.005,
+    "units": "/(3"
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-41",
+   "node": "m-5-9",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A particle has velocity 𝑣(𝑡) = 𝑢 − 2𝑡m s −1 for 0 ≤ 𝑡 ≤ 4 seconds. Its total distance is 10 m. Find all real values of 𝑢.",
+   "hints": [
+    "For 𝑢 ≤ 0 , distance is 16 − 4𝑢 ≥ 16; for 𝑢 ≥ 8 , it is 4𝑢 − 16 ≥ 16."
+   ],
+   "solution": [
+    "For 𝑢 ≤ 0 , distance is 16 − 4𝑢 ≥ 16; for 𝑢 ≥ 8 , it is 4𝑢 − 16 ≥ 16.",
+    "Thus 0 < 𝑢 < 8 , with reversal at 𝑢/2.",
+    "The two speed-triangle areas sum to [𝑢2 + (8 − 𝑢)2]/4.",
+    "Equating this to 10 gives 𝑢2 − 8𝑢 + 12 = 0, hence 𝑢 = 2, 6."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑢 = 2 or 𝑢 = 6 m s −1.",
+    "accept": [
+     "𝑢 = 2 or 𝑢 = 6 m s -1."
+    ]
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-42",
+   "node": "m-5-9",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A particle has position 𝑠(𝑡) = 𝑡𝑒−𝑡 metres for 𝑡 ≥ 0 seconds. Find its total distance over [0, 3] and the limiting total distance as the final time tends to infinity.",
+   "hints": [
+    "Velocity is 𝑒−𝑡(1 − 𝑡), so position increases to 1/𝑒 at 1 s and then decreases towards zero."
+   ],
+   "solution": [
+    "Velocity is 𝑒−𝑡(1 − 𝑡), so position increases to 1/𝑒 at 1 s and then decreases towards zero.",
+    "Up to 3 s, distance is 1/𝑒 + (1/𝑒 − 3𝑒−3).",
+    "As final position tends to zero, the return distance tends to 1/𝑒, so the total tends to 2/𝑒."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Over [0, 3]: 2/𝑒 − 3/𝑒3 m. Limiting distance: 2/𝑒 m.",
+    "accept": [
+     "Over [0, 3]: 2/𝑒 - 3/𝑒3 m. Limiting distance: 2/𝑒 m."
+    ]
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-43",
+   "node": "m-5-9",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A particle has acceleration 𝑎(𝑡) = 2𝑡m s −2. Its positions at 𝑡 = 0 and 𝑡 = 3 seconds are equal. Find its initial velocity and its total distance on this interval.",
+   "hints": [
+    "√ 3 m."
+   ],
+   "solution": [
+    "√ 3 m.",
+    "Integrating gives 𝑣 = 𝑡 2 + 𝑢.",
+    "Zero displacement gives ∫ 3 0 (𝑡2 + 𝑢) 𝑑𝑡 = 9 + 3𝑢 = 0, so 𝑢 = −3.",
+    "Velocity changes sign at √ 3.",
+    "Displacement to that time is [𝑡3/3 − 3𝑡] √ 3 0 = −2 √ 3.",
+    "Equal starting and ending positions make the total distance twice its magnitude."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Initial velocity −3 m s −1; distance 4",
+    "accept": [
+     "Initial velocity -3 m s -1; distance 4"
+    ]
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-44",
+   "node": "m-5-9",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A particle has velocity 𝑣(𝑡) = 𝐴𝑒−𝑘𝑡 m s −1, with 𝐴, 𝑘 > 0 . Its velocities at 2 s and 5 s are 4 and 1/2 m s −1. Find 𝐴, 𝑘, and its distance during the first 4 s.",
+   "hints": [
+    "Dividing the two measurements gives 𝑒−3𝑘 = 1/8, so 𝑘 = ln 2."
+   ],
+   "solution": [
+    "Dividing the two measurements gives 𝑒−3𝑘 = 1/8, so 𝑘 = ln 2.",
+    "Then 𝐴𝑒−2 ln 2 = 4 gives 𝐴 = 16.",
+    "Velocity is positive, so distance is ∫ 4 0 16𝑒−𝑘𝑡 𝑑𝑡 = 16(1 − 𝑒−4𝑘)/𝑘 = 15/ln 2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝐴 = 16, 𝑘 = ln 2; distance 15/ln 2 m.",
+    "accept": []
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-45",
+   "node": "m-5-9",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A particle has velocity 𝑣(𝑡) = 𝑡2 − 2𝑎𝑡 + 3 m s −1 on 0 ≤ 𝑡 ≤ 4 . Find all real 𝑎 for which it never moves in the negative direction. Being instantaneously at rest is allowed. MATHEMATICS AA HL Questions / 5.9 SL",
+   "hints": [
+    "√ 3."
+   ],
+   "solution": [
+    "√ 3.",
+    "If 𝑎 ≤ 0, velocity is increasing on the interval and its minimum is 3.",
+    "If 0 < 𝑎 < 4 , the vertex is inside, with minimum 3 − 𝑎2, requiring 𝑎 ≤ √ 3.",
+    "If 𝑎 ≥ 4 , the endpoint minimum is 𝑣(4) = 19 − 8𝑎 < 0.",
+    "Combining the admissible cases gives 𝑎 ≤ √ 3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "𝑎 ≤",
+    "accept": []
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-46",
+   "node": "m-5-9",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A particle has continuous velocity 𝑣(𝑡) = 𝑎𝑡for 0 ≤ 𝑡 ≤ 2 , then 𝑣(𝑡) = 𝑏𝑒−(𝑡−2)for 2 ≤ 𝑡 ≤ 2 + ln 4, in m s −1, with 𝑎, 𝑏 > 0. Its total distance is 42 m. Find 𝑎, 𝑏, its greatest speed, and the acceleration on each side of 𝑡 = 2.",
+   "hints": [
+    "Continuity requires 𝑏 = 2𝑎."
+   ],
+   "solution": [
+    "Continuity requires 𝑏 = 2𝑎.",
+    "Since velocity stays positive, distance is 2𝑎 + 𝑏(1 − 1/4) = 2𝑎 + 3𝑏/4 = 42.",
+    "Thus 𝑎 = 12, 𝑏 = 24 .",
+    "Speed increases to 24 and then decreases.",
+    "The left acceleration is 𝑎 = 12 ; the right-hand acceleration at 2 is −𝑏 = −24, so acceleration is not continuous there."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 12, 𝑏 = 24 ; greatest speed 24 m s −1; left acceleration 12, right acceleration −24 m s −2.",
+    "accept": [
+     "𝑎 = 12, 𝑏 = 24 ; greatest speed 24 m s -1; left acceleration 12, right acceleration -24 m s -2."
+    ]
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-47",
+   "node": "m-5-9",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A particle has velocity 𝑣(𝑡) = 𝑒−𝑡/5 cos 𝑡 m s −1 on 0 ≤ 𝑡 ≤ 8 seconds. Find its displacement and total distance, each to 3 decimal places.",
+   "hints": [
+    "The velocity changes sign at 𝜋/2, 3𝜋/2, 5𝜋/2."
+   ],
+   "solution": [
+    "The velocity changes sign at 𝜋/2, 3𝜋/2, 5𝜋/2.",
+    "Numerically integrate the velocity over the whole interval for displacement.",
+    "For distance, add the absolute values of its integrals over the four intervals separated by those zeros.",
+    "An optional check is the antiderivative 𝐹 (𝑡) = 𝑒−𝑡/5(−1 5 cos 𝑡 + sin 𝑡)/(1 + 1/25), whose consecutive changes give the same results.",
+    "MATHEMATICS AA HL Solutions / 5.9 SL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Displacement 0.390 m; distance 2.548 m.",
+    "accept": []
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-48",
+   "node": "m-5-9",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A particle has position 𝑠(𝑡) = 𝑡4/4 − 2𝑡3 + 9𝑡2/2 metres on [0, 4] seconds. Find its positive rest time, explain whether direction changes there, determine when its speed increases, and find total distance.",
+   "hints": [
+    "𝑣 = 𝑡(𝑡 − 3)2 ≥ 0, with positive rest time 3."
+   ],
+   "solution": [
+    "𝑣 = 𝑡(𝑡 − 3)2 ≥ 0, with positive rest time 3.",
+    "The squared factor causes no sign change.",
+    "Acceleration is 𝑎 = 3(𝑡 − 1)(𝑡 − 3), positive on (0, 1)and (3, 4).",
+    "Since velocity is never negative, total distance is 𝑠(4) − 𝑠(0) = 8 m."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Rest at 3 s without reversal; speed increases on (0, 1)and (3, 4); distance 8 m.",
+    "accept": []
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-49",
+   "node": "m-5-9",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A particle has velocity 𝑣(𝑡) = 4 cos 𝑡 − 𝑡 m s −1, 𝑡 ≥ 0 . Find the earliest time when its total distance from time 0 is 10 m. Give the answer to 3 decimal places.",
+   "hints": [
+    "The first zero of velocity solves 4 cos 𝑟 − 𝑟 = 0, giving 𝑟 ≈ 1.252."
+   ],
+   "solution": [
+    "The first zero of velocity solves 4 cos 𝑟 − 𝑟 = 0, giving 𝑟 ≈ 1.252.",
+    "Up to the sought time the velocity is positive before 𝑟 and negative after it.",
+    "With 𝐹 (𝑡) = 4 sin 𝑡−𝑡2/2, total distance for 𝑡 > 𝑟 is 2𝐹 (𝑟)−𝐹 (𝑡).",
+    "Solving 2𝐹 (𝑟) − 𝐹 (𝑡) = 10 gives 𝑡 ≈ 3.005, which lies between 𝑟 and 𝜋; velocity is negative throughout that portion, so distance is increasing and this is the earliest time."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 3.005,
+    "tol": 0.005,
+    "units": "s."
+   },
+   "syllabus": "5.9"
+  },
+  {
+   "id": "m-5-9-50",
+   "node": "m-5-9",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Two particles start at the origin with positions 𝑠𝐴(𝑡) = 𝑢𝑡 − 𝑡2 and 𝑠𝐵(𝑡) = 6𝑡 − 𝑡2/2 metres, where 𝑢 > 6 and 𝑡 ≥ 0 seconds. Their next meeting occurs strictly after A reverses direction and strictly before B reverses. Find the possible values of 𝑢 and the greatest separation before that meeting. MATHEMATICS AA HL Questions / 5.10 SL 5.10 SL | Standard integrals and reverse chain rule 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 464",
+   "hints": [
+    "2 (𝑢 − 6)2 m."
+   ],
+   "solution": [
+    "2 (𝑢 − 6)2 m.",
+    "Equating positions gives the positive meeting time 𝑇 = 2(𝑢 − 6).",
+    "A reverses at 𝑢/2, B at 6, so 𝑢/2 < 𝑇 < 6 gives 8 < 𝑢 < 9 .",
+    "Before meeting, signed separation is 𝑑 = (𝑢 − 6)𝑡 − 𝑡2/2 ≥ 0 .",
+    "Its maximum occurs at 𝑡 = 𝑢 − 6 = 𝑇 /2, where 𝑑 = (𝑢 − 6)2/2.",
+    "MATHEMATICS AA HL Solutions / 5.10 SL 5.10 SL solutions | Standard integrals and reverse chain rule Question numbers link back to the practice section."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "8 < 𝑢 < 9; greatest separation 1",
+    "accept": []
    },
    "syllabus": "5.9"
   },
@@ -49659,7 +56115,7 @@ window.CONTENT = {
    "node": "m-5-10",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find 𝑢 > 0 such that ∫ 𝑢 0 2𝑥 1 + 𝑥2 𝑑𝑥 = ln 17. MATHEMATICS AA HL Questions / 5.11 SL 5.11 SL | Definite integrals and enclosed areas 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 381",
+   "prompt": "Find 𝑢 > 0 such that ∫ 𝑢 0 2𝑥 1 + 𝑥2 𝑑𝑥 = ln 17. MATHEMATICS AA HL Questions / 5.10 SL",
    "hints": [
     "The integral is [ln(1 + 𝑥2)]𝑢 0 = ln(1 + 𝑢2)."
    ],
@@ -49667,8 +56123,7 @@ window.CONTENT = {
     "The integral is [ln(1 + 𝑥2)]𝑢 0 = ln(1 + 𝑢2).",
     "Hence 1 + 𝑢2 = 17.",
     "The positive solution is 𝑢 = 4.",
-    "MATHEMATICS AA HL Solutions / 5.11 SL 5.11 SL solutions | Definite integrals and enclosed areas Question numbers link back to the practice section.",
-    "Answers are followed by the essential working."
+    "MATHEMATICS AA HL Solutions / 5.10 SL"
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -49676,6 +56131,719 @@ window.CONTENT = {
    "answer": {
     "value": 4.0,
     "tol": 0.005
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-21",
+   "node": "m-5-10",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑥 > 0, find ∫(3√𝑥 − 2𝑥−2) 𝑑𝑥.",
+   "hints": [
+    "Integrate each power separately: ∫3𝑥1/2𝑑𝑥 = 2𝑥 3/2, while ∫−2𝑥−2𝑑𝑥 = 2𝑥 −1."
+   ],
+   "solution": [
+    "Integrate each power separately: ∫3𝑥1/2𝑑𝑥 = 2𝑥 3/2, while ∫−2𝑥−2𝑑𝑥 = 2𝑥 −1.",
+    "Add one arbitrary constant."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005,
+    "units": "𝑥3/2 + 2/𝑥 + 𝐶."
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-22",
+   "node": "m-5-10",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find ∫(2𝑥 − 5)4 𝑑𝑥.",
+   "hints": [
+    "The derivative of (2𝑥 − 5)5 is 10(2𝑥 − 5)4."
+   ],
+   "solution": [
+    "The derivative of (2𝑥 − 5)5 is 10(2𝑥 − 5)4.",
+    "Dividing by 10 reverses both the power and chain rules."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(2𝑥 − 5)5/10 + 𝐶.",
+    "accept": [
+     "(2𝑥 - 5)5/10 + 𝐶."
+    ]
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-23",
+   "node": "m-5-10",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find ∫ 1 (3 − 2𝑥)2 𝑑𝑥 on an interval not containing 3/2.",
+   "hints": [
+    "2(3−2𝑥)+ 𝐶."
+   ],
+   "solution": [
+    "2(3−2𝑥)+ 𝐶.",
+    "Let 𝑢 = 3 − 2𝑥 , so 𝑑𝑢 = −2 𝑑𝑥.",
+    "The integral becomes − 1 2 ∫𝑢−2𝑑𝑢 = 1 2 𝑢−1 + 𝐶 .",
+    "The two negative factors give a positive coeﬀicient."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-24",
+   "node": "m-5-10",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find ∫ 𝑥 + 2√ 𝑥2 + 4𝑥 + 8 𝑑𝑥.",
+   "hints": [
+    "𝑥2 + 4𝑥 + 8 + 𝐶."
+   ],
+   "solution": [
+    "𝑥2 + 4𝑥 + 8 + 𝐶.",
+    "The denominator is √𝑢 with 𝑢 = 𝑥2 + 4𝑥 + 8 and 𝑑𝑢 = 2(𝑥 + 2)𝑑𝑥.",
+    "Thus the integral is 1 2 ∫𝑢−1/2𝑑𝑢 =√𝑢 + 𝐶.",
+    "The expression under the square root is positive for all real 𝑥."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "√",
+    "accept": []
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-25",
+   "node": "m-5-10",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find ∫[cos(3𝑥) +sin(2𝑥)] 𝑑𝑥.",
+   "hints": [
+    "3 sin(3𝑥) −1 2 cos(2𝑥) + 𝐶."
+   ],
+   "solution": [
+    "3 sin(3𝑥) −1 2 cos(2𝑥) + 𝐶.",
+    "Reversing the chain rule gives a factor 1/3 for cos(3𝑥)and −1/2 for sin(2𝑥).",
+    "Add the two antiderivatives and an arbitrary constant."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-26",
+   "node": "m-5-10",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find ∫ 𝑒4−3𝑥 𝑑𝑥.",
+   "hints": [
+    "3 𝑒4−3𝑥 + 𝐶."
+   ],
+   "solution": [
+    "3 𝑒4−3𝑥 + 𝐶.",
+    "The derivative of the exponent is −3.",
+    "Therefore the antiderivative must conta in the factor −1/3, so differentiation returns the original integrand."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "− 1",
+    "accept": [
+     "- 1"
+    ]
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-27",
+   "node": "m-5-10",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find ∫ 5𝑥 + 1 5𝑥2 + 2𝑥 + 7 𝑑𝑥.",
+   "hints": [
+    "2 ln(5𝑥2 + 2𝑥 + 7) + 𝐶."
+   ],
+   "solution": [
+    "2 ln(5𝑥2 + 2𝑥 + 7) + 𝐶.",
+    "The numerator is half the derivative of the denominator.",
+    "Hence the integral is half its logarithm.",
+    "The quadratic is always positive because its leading coeﬀicient is positive and its discriminant is negative, so absolute-value signs are optional here."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-28",
+   "node": "m-5-10",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find ∫ sin 𝑥cos3 𝑥 𝑑𝑥.",
+   "hints": [
+    "4 cos4 𝑥 + 𝐶."
+   ],
+   "solution": [
+    "4 cos4 𝑥 + 𝐶.",
+    "Set 𝑢 = cos 𝑥, so 𝑑𝑢 = − sin 𝑥 𝑑𝑥.",
+    "Then the integral is − ∫𝑢3𝑑𝑢 = −𝑢4/4 + 𝐶."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "− 1",
+    "accept": [
+     "- 1"
+    ]
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-29",
+   "node": "m-5-10",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find ∫ 𝑒𝑥 2 + 𝑒𝑥 𝑑𝑥.",
+   "hints": [
+    "With 𝑢 = 2 + 𝑒𝑥, the numerator is 𝑑𝑢/𝑑𝑥."
+   ],
+   "solution": [
+    "With 𝑢 = 2 + 𝑒𝑥, the numerator is 𝑑𝑢/𝑑𝑥.",
+    "Thus the integral is ln 𝑢 + 𝐶.",
+    "Since 𝑢 > 0, no absolute-value qualification is needed."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "ln(2 + 𝑒𝑥) + 𝐶.",
+    "accept": []
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-30",
+   "node": "m-5-10",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑥 > 0, find ∫ (ln 𝑥)2 𝑥 𝑑𝑥.",
+   "hints": [
+    "Set 𝑢 = ln 𝑥, so 𝑑𝑢 = 𝑑𝑥/𝑥."
+   ],
+   "solution": [
+    "Set 𝑢 = ln 𝑥, so 𝑑𝑢 = 𝑑𝑥/𝑥.",
+    "The integral becomes ∫𝑢2𝑑𝑢 = 𝑢3/3 + 𝐶.",
+    "MATHEMATICS AA HL Solutions / 5.10 SL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(ln 𝑥)3/3 + 𝐶.",
+    "accept": []
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-31",
+   "node": "m-5-10",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find ∫ 3𝑥2 (1 + 𝑥3)2 𝑑𝑥, on any interval avoiding 𝑥 = −1.",
+   "hints": [
+    "Use 𝑢 = 1 + 𝑥3, so 𝑑𝑢 = 3𝑥2𝑑𝑥."
+   ],
+   "solution": [
+    "Use 𝑢 = 1 + 𝑥3, so 𝑑𝑢 = 3𝑥2𝑑𝑥.",
+    "Integrating 𝑢−2 gives −𝑢−1, then substitute back."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": -1.0,
+    "tol": 0.005,
+    "units": "/(1 + 𝑥3) + 𝐶."
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-32",
+   "node": "m-5-10",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A function satisfies 𝑓′(𝑥) = 6𝑥(3𝑥2 + 1)2 and 𝑓(0) = 4. Find 𝑓(𝑥).",
+   "hints": [
+    "3 (3𝑥2 + 1)3 + 11 3 ."
+   ],
+   "solution": [
+    "3 (3𝑥2 + 1)3 + 11 3 .",
+    "The derivative of 3𝑥2 + 1 is 6𝑥, so integration gives 𝑓 = (3𝑥2 + 1)3/3 + 𝐶.",
+    "At zero this is 1/3 + 𝐶 = 4, so 𝐶 = 11/3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓(𝑥) =1",
+    "accept": []
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-33",
+   "node": "m-5-10",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate ∫ 𝜋/6 0 cos(3𝑥) 𝑑𝑥exactly. MATHEMATICS AA HL Questions / 5.10 SL",
+   "hints": [
+    "An antiderivative is sin (3𝑥)/3."
+   ],
+   "solution": [
+    "An antiderivative is sin (3𝑥)/3.",
+    "Evaluating at the limits gives [sin(𝜋/2) −sin 0]/3 = 1/3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005,
+    "units": "/3."
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-34",
+   "node": "m-5-10",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate ∫ 𝑒 1 2 ln 𝑥 + 3 𝑥 𝑑𝑥 exactly.",
+   "hints": [
+    "An antiderivative is (ln 𝑥)2 + 3 ln 𝑥."
+   ],
+   "solution": [
+    "An antiderivative is (ln 𝑥)2 + 3 ln 𝑥.",
+    "Its value at 𝑒 is 1 + 3 = 4, and its value at 1 is zero."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 4.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-35",
+   "node": "m-5-10",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate ∫ ln 2 0 𝑒2𝑥 1 + 𝑒2𝑥 𝑑𝑥 exactly.",
+   "hints": [
+    "2 ln(5/2)."
+   ],
+   "solution": [
+    "2 ln(5/2).",
+    "The denominator has derivative 2𝑒2𝑥, so an antiderivative is 1 2 ln(1 + 𝑒2𝑥).",
+    "The values inside the logarithm at the bounds are 2 and 5, giving 1 2 (ln 5 − ln 2)."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-36",
+   "node": "m-5-10",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find ∫ 𝑥3 + 2𝑥 𝑥4 + 4𝑥2 + 1 𝑑𝑥.",
+   "hints": [
+    "4 ln(𝑥4 + 4𝑥2 + 1) + 𝐶."
+   ],
+   "solution": [
+    "4 ln(𝑥4 + 4𝑥2 + 1) + 𝐶.",
+    "The derivative of the denominator is 4𝑥3 + 8𝑥 = 4(𝑥3 + 2𝑥).",
+    "Reverse the logarithmic chain rule with coeﬀicient 1/4.",
+    "The denominator is positive for all real 𝑥, so the logarithm is defined everywhere."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-37",
+   "node": "m-5-10",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate ∫ 2 0 (2𝑥 + 1)√𝑥2 + 𝑥 + 3 𝑑𝑥exactly.",
+   "hints": [
+    "√ 3."
+   ],
+   "solution": [
+    "√ 3.",
+    "Use 𝑢 = 𝑥2 + 𝑥 + 3, so 𝑑𝑢 = (2𝑥 + 1)𝑑𝑥, with bounds 3 and 9.",
+    "The integral is 2 3 [𝑢3/2]9 3 = 2 3 (27 − 3 √ 3) = 18 − 2 √ 3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 18.0,
+    "tol": 0.005,
+    "units": "- 2"
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-38",
+   "node": "m-5-10",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate ∫ 1 0 𝑥 (1 + 𝑥2)3 𝑑𝑥 exactly.",
+   "hints": [
+    "Let 𝑢 = 1 + 𝑥2, giving 1 2 ∫ 2 1 𝑢−3𝑑𝑢."
+   ],
+   "solution": [
+    "Let 𝑢 = 1 + 𝑥2, giving 1 2 ∫ 2 1 𝑢−3𝑑𝑢.",
+    "This is [−1/(4𝑢2)]2 1 = −1/16 + 1/4 = 3/16."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 3.0,
+    "tol": 0.005,
+    "units": "/16."
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-39",
+   "node": "m-5-10",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate ∫ 𝜋/2 0 sin 𝑥 (2 +cos 𝑥)2 𝑑𝑥 exactly.",
+   "hints": [
+    "With 𝑢 = 2 + cos 𝑥, 𝑑𝑢 = − sin 𝑥 𝑑𝑥, and the bounds change from 3 to 2."
+   ],
+   "solution": [
+    "With 𝑢 = 2 + cos 𝑥, 𝑑𝑢 = − sin 𝑥 𝑑𝑥, and the bounds change from 3 to 2.",
+    "Thus the integral is − ∫ 2 3 𝑢−2𝑑𝑢 = [1/𝑢]2 3 = 1/2 − 1/3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005,
+    "units": "/6."
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-40",
+   "node": "m-5-10",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate ∫ 𝑒2 1 √ 1 + ln 𝑥 𝑥 𝑑𝑥 exactly.",
+   "hints": [
+    "√ 3 − 2/3."
+   ],
+   "solution": [
+    "√ 3 − 2/3.",
+    "Set 𝑢 = 1 + ln 𝑥, so 𝑑𝑢 = 𝑑𝑥/𝑥, and the bounds become 1 and 3.",
+    "Then ∫ 3 1 𝑢1/2𝑑𝑢 = 2 3 (3 √ 3 − 1)."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-41",
+   "node": "m-5-10",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate ∫ ln 3 0 𝑒𝑥 √1 + 2𝑒𝑥 𝑑𝑥 exactly.",
+   "hints": [
+    "7 − √ 3."
+   ],
+   "solution": [
+    "7 − √ 3.",
+    "The derivative of √1 + 2𝑒𝑥 is exactly the integrand.",
+    "At the two bounds the radicands are 3 and 7, so subtracting the antiderivative values gives the result.",
+    "MATHEMATICS AA HL Solutions / 5.10 SL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "√",
+    "accept": []
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-42",
+   "node": "m-5-10",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate ∫ −1 −2 1 2𝑥 + 1 𝑑𝑥 as a real number. State the real logarithmic antiderivative you use.",
+   "hints": [
+    "2 ln 3; antiderivative 1 2 ln |2𝑥 + 1|."
+   ],
+   "solution": [
+    "2 ln 3; antiderivative 1 2 ln |2𝑥 + 1|.",
+    "The argument 2𝑥 + 1 is negative throughout the interval, but ln |2𝑥 + 1| is real and has the required derivative after multiplying by 1/2.",
+    "Its endpoint values are 1 2 ln 1 = 0 and 1 2 ln 3, so their difference is negative."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "− 1",
+    "accept": [
+     "- 1"
+    ]
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-43",
+   "node": "m-5-10",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑥 > 2, a function satisfies 𝑓′(𝑥) = 2𝑥/(𝑥2 − 4)and 𝑓(3) = 0. Find 𝑓, then solve 𝑓(𝑥) =ln 3.",
+   "hints": [
+    "√ 19."
+   ],
+   "solution": [
+    "√ 19.",
+    "Integration gives 𝑓 = ln(𝑥2 − 4) + 𝐶.",
+    "The initial condition gives 𝐶 = − ln 5.",
+    "Therefore 𝑓(𝑥) =ln 3 means (𝑥2 − 4)/5 = 3, giving 𝑥2 = 19.",
+    "Only the positive root lies in 𝑥 > 2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓(𝑥) =ln((𝑥2 − 4)/5); 𝑥 =",
+    "accept": [
+     "𝑓(𝑥) =ln((𝑥2 - 4)/5); 𝑥 ="
+    ]
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-44",
+   "node": "m-5-10",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find the positive value of 𝑎 satisfying ∫ 𝑎 0 𝑥𝑒−𝑥2 𝑑𝑥 = 3/8.",
+   "hints": [
+    "√ ln 4."
+   ],
+   "solution": [
+    "√ ln 4.",
+    "An antiderivative is −𝑒−𝑥2 /2.",
+    "Thus (1 − 𝑒−𝑎2 )/2 = 3/8, which gives 𝑒−𝑎2 = 1/4.",
+    "Taking logarithms gives 𝑎2 = ln 4, and the condition 𝑎 > 0 selects the positive root."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "𝑎 =",
+    "accept": []
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-45",
+   "node": "m-5-10",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find every 𝑎 ∈ [0, 𝜋/2] satisfying ∫ 𝑎 0 cos(2𝑥) 𝑑𝑥 = 1/4. MATHEMATICS AA HL Questions / 5.10 SL",
+   "hints": [
+    "The integral is 1 2 sin(2𝑎)."
+   ],
+   "solution": [
+    "The integral is 1 2 sin(2𝑎).",
+    "Hence sin (2𝑎) = 1/2, with 2𝑎 ∈ [0, 𝜋].",
+    "Both angles 𝜋/6 and 5𝜋/6 are valid, giving the two stated upper limits."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 𝜋/12 or 5𝜋/12.",
+    "accept": []
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-46",
+   "node": "m-5-10",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find 𝑘 > 0 such that ∫ 1 0 𝑘𝑥 1 + 𝑘𝑥2 𝑑𝑥 = ln 2.",
+   "hints": [
+    "The integrand is half the logarithmic derivative of its denominator."
+   ],
+   "solution": [
+    "The integrand is half the logarithmic derivative of its denominator.",
+    "Thus the integral is 1 2 ln(1 + 𝑘).",
+    "Equating this to ln 2 gives 1 + 𝑘 = 4, so 𝑘 = 3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑘 = 3.",
+    "accept": []
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-47",
+   "node": "m-5-10",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate ∫ ln 2 0 𝑒𝑥 − 1 𝑒𝑥 + 1 𝑑𝑥 exactly.",
+   "hints": [
+    "Write the integrand as −1 + 2𝑒𝑥/(1 + 𝑒𝑥)."
+   ],
+   "solution": [
+    "Write the integrand as −1 + 2𝑒𝑥/(1 + 𝑒𝑥).",
+    "An antiderivative is −𝑥 + 2 ln(1 + 𝑒𝑥).",
+    "Evaluating gives − ln 2 + 2 ln 3 − 2 ln 2 = 2 ln 3 − 3 ln 2 = ln(9/8)."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "ln(9/8).",
+    "accept": []
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-48",
+   "node": "m-5-10",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate ∫ 4 1 (√𝑥 − 1)2 √𝑥 𝑑𝑥 exactly.",
+   "hints": [
+    "Expanding and dividing gives 𝑥1/2 − 2 + 𝑥−1/2."
+   ],
+   "solution": [
+    "Expanding and dividing gives 𝑥1/2 − 2 + 𝑥−1/2.",
+    "An antiderivative is 2 3 𝑥3/2 − 2𝑥 + 2√𝑥, whose values at 4 and 1 are 4/3 and 2/3.",
+    "Subtraction gives 2/3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005,
+    "units": "/3."
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-49",
+   "node": "m-5-10",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A function on ℝ satisfies 𝑓′(𝑥) = 𝑒𝑥/(1 + 𝑒𝑥)2 and 𝑓(0) = 0. Find 𝑓(𝑥), its range, and 𝑓−1(𝑦).",
+   "hints": [
+    "2 − 1 1+𝑒𝑥 ; range (−1/2, 1/2); 𝑓−1(𝑦) =ln 1+2𝑦 1−2𝑦 ."
+   ],
+   "solution": [
+    "2 − 1 1+𝑒𝑥 ; range (−1/2, 1/2); 𝑓−1(𝑦) =ln 1+2𝑦 1−2𝑦 .",
+    "Integration gives −1/(1 + 𝑒𝑥) + 𝐶, with 𝐶 = 1/2.",
+    "Its derivative is positive, while its limits at −∞ and +∞ are −1/2 and 1/2, neither attained.",
+    "From 𝑦 = 1/2 − 1/(1 + 𝑒𝑥), rearrange to 𝑒𝑥 = (1 + 2𝑦)/(1 − 2𝑦), then take logarithms on that range."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓(𝑥) =1",
+    "accept": []
+   },
+   "syllabus": "5.10"
+  },
+  {
+   "id": "m-5-10-50",
+   "node": "m-5-10",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "An antiderivative of (𝑥 − 1)2𝑒−𝑥 has the form (𝐴𝑥2 + 𝐵𝑥 + 𝐶)𝑒−𝑥. Determine 𝐴, 𝐵, 𝐶, then evaluate ∫ 1 0 (𝑥 − 1)2𝑒−𝑥 𝑑𝑥 exactly. MATHEMATICS AA HL Questions / 5.11 SL 5.11 SL | Definite integrals and enclosed areas 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 470",
+   "hints": [
+    "Differentiating the proposed expression gives 𝑒−𝑥[−𝐴𝑥2 + (2𝐴 − 𝐵)𝑥 + 𝐵 − 𝐶]."
+   ],
+   "solution": [
+    "Differentiating the proposed expression gives 𝑒−𝑥[−𝐴𝑥2 + (2𝐴 − 𝐵)𝑥 + 𝐵 − 𝐶].",
+    "Match coeﬀicients with 𝑒−𝑥(𝑥2 − 2𝑥 + 1): −𝐴 = 1, 2𝐴 − 𝐵 = −2, 𝐵 − 𝐶 = 1 .",
+    "Thus the antiderivative is −(𝑥2 + 1)𝑒−𝑥, whose change from 0 to 1 is −2/𝑒 − (−1).",
+    "MATHEMATICS AA HL Solutions / 5.11 SL 5.11 SL solutions | Definite integrals and enclosed areas Question numbers link back to the practice section.",
+    "Answers are followed by the essential working."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(𝐴, 𝐵, 𝐶) = (−1, 0, −1); integral 1 − 2/𝑒.",
+    "accept": [
+     "(𝐴, 𝐵, 𝐶) = (-1, 0, -1); integral 1 - 2/𝑒."
+    ]
    },
    "syllabus": "5.10"
   },
@@ -50108,15 +57276,14 @@ window.CONTENT = {
    "node": "m-5-11",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Given ∫ 3 1 𝑓(𝑥) 𝑑𝑥 = 5 and ∫ 5 1 𝑓(𝑥) 𝑑𝑥 = 8, find ∫ 3 5 (−2𝑓(𝑥) + 1) 𝑑𝑥. MATHEMATICS AA HL Questions / 5.12 AHL 5.12 AHL | First principles and higher derivatives 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 384",
+   "prompt": "Given ∫ 3 1 𝑓(𝑥) 𝑑𝑥 = 5 and ∫ 5 1 𝑓(𝑥) 𝑑𝑥 = 8, find ∫ 3 5 (−2𝑓(𝑥) + 1) 𝑑𝑥. MATHEMATICS AA HL Questions / 5.11 SL",
    "hints": [
     "First ∫ 3 5 𝑓 = ∫ 3 1 𝑓 − ∫ 5 1 𝑓 = −3 ."
    ],
    "solution": [
     "First ∫ 3 5 𝑓 = ∫ 3 1 𝑓 − ∫ 5 1 𝑓 = −3 .",
     "Linearity gives −2(−3) + (1)(3 − 5) = 4.",
-    "MATHEMATICS AA HL Solutions / 5.12 AHL 5.12 AHL solutions | First principles and higher derivatives Question numbers link back to the practice section.",
-    "Answers are followed by the essential working."
+    "MATHEMATICS AA HL Solutions / 5.11 SL"
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -50124,6 +57291,719 @@ window.CONTENT = {
    "answer": {
     "value": 4.0,
     "tol": 0.005
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-21",
+   "node": "m-5-11",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Given ∫ 1 −2 𝑓(𝑥) 𝑑𝑥 = 5 and ∫ 4 1 𝑓(𝑥) 𝑑𝑥 = −2, evaluate ∫ −2 4 [3𝑓(𝑥) − 1] 𝑑𝑥.",
+   "hints": [
+    "Adding the given integrals gives ∫ 4 −2 𝑓 = 3 , so ∫ −2 4 𝑓 = −3 ."
+   ],
+   "solution": [
+    "Adding the given integrals gives ∫ 4 −2 𝑓 = 3 , so ∫ −2 4 𝑓 = −3 .",
+    "The requested result is 3(−3) − [(−2) − 4] = −9 + 6 = −3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": -3.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-22",
+   "node": "m-5-11",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate ∫ 2 −2 (𝑥5 + 3𝑥 + 4) 𝑑𝑥without finding an antiderivative of the entire expression.",
+   "hints": [
+    "The terms 𝑥5 + 3𝑥 form an odd function, whose integral over symmetric limits is zero."
+   ],
+   "solution": [
+    "The terms 𝑥5 + 3𝑥 form an odd function, whose integral over symmetric limits is zero.",
+    "The constant term contributes 4(2 − (−2)) = 16."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 16.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-23",
+   "node": "m-5-11",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "An even continuous function satisfies ∫ 3 0 𝑓(𝑥) 𝑑𝑥 = 7. Evaluate ∫ 3 −3 [2𝑓(𝑥) − 1] 𝑑𝑥.",
+   "hints": [
+    "Evenness gives ∫ 3 −3 𝑓 = 2 ∫ 3 0 𝑓 = 14."
+   ],
+   "solution": [
+    "Evenness gives ∫ 3 −3 𝑓 = 2 ∫ 3 0 𝑓 = 14.",
+    "By linearity, the requested integral is 2(14) − 6 = 22."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 22.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-24",
+   "node": "m-5-11",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate ∫ 2 0 |𝑥2 − 1| 𝑑𝑥 exactly.",
+   "hints": [
+    "The expression inside the absolute value changes sign at 1."
+   ],
+   "solution": [
+    "The expression inside the absolute value changes sign at 1.",
+    "Thus the result is ∫ 1 0 (1 − 𝑥2)𝑑𝑥 +∫ 2 1 (𝑥2 − 1)𝑑𝑥 = 2/3 + 4/3 = 2."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-25",
+   "node": "m-5-11",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the area enclosed by 𝑦 = 𝑥2 and 𝑦 = 2 − 𝑥2.",
+   "hints": [
+    "Intersections satisfy 2𝑥2 = 2, giving 𝑥 = ±1."
+   ],
+   "solution": [
+    "Intersections satisfy 2𝑥2 = 2, giving 𝑥 = ±1.",
+    "Between them, 2 − 𝑥2 is the upper curve.",
+    "Hence area is ∫ 1 −1(2 − 2𝑥2)𝑑𝑥 = 8/3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 8.0,
+    "tol": 0.005,
+    "units": "/3 square units."
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-26",
+   "node": "m-5-11",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the area enclosed by 𝑦 = √𝑥 and 𝑦 = 𝑥2.",
+   "hints": [
+    "The curves meet at 𝑥 = 0, 1, and √𝑥 > 𝑥2 on (0, 1)."
+   ],
+   "solution": [
+    "The curves meet at 𝑥 = 0, 1, and √𝑥 > 𝑥2 on (0, 1).",
+    "Therefore area is [ 2 3 𝑥3/2 − 𝑥3/3]1 0 = 2/3 − 1/3 = 1/3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005,
+    "units": "/3 square unit."
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-27",
+   "node": "m-5-11",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the area between 𝑦 = 𝑒𝑥 and 𝑦 = 1 on 0 ≤ 𝑥 ≤ ln 2.",
+   "hints": [
+    "Since 𝑒𝑥 ≥ 1 on the interval, area is ∫ ln 2 0 (𝑒𝑥 − 1)𝑑𝑥 = [𝑒𝑥 − 𝑥]ln 2 0 = 2 − ln 2 − 1."
+   ],
+   "solution": [
+    "Since 𝑒𝑥 ≥ 1 on the interval, area is ∫ ln 2 0 (𝑒𝑥 − 1)𝑑𝑥 = [𝑒𝑥 − 𝑥]ln 2 0 = 2 − ln 2 − 1."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005,
+    "units": "- ln 2 square units."
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-28",
+   "node": "m-5-11",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the total area between 𝑦 = sin 𝑥 and 𝑦 = cos 𝑥 on [0, 𝜋/2].",
+   "hints": [
+    "√ 2 − 2 square units."
+   ],
+   "solution": [
+    "√ 2 − 2 square units.",
+    "The curves meet at 𝜋/4.",
+    "Integrate cos 𝑥 − sin 𝑥 before that point and sin 𝑥 − cos 𝑥 afterwards.",
+    "Each area is √ 2 − 1, giving total 2 √ 2 − 2."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-29",
+   "node": "m-5-11",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the total area between 𝑦 = 1/𝑥 and 𝑦 = 𝑥/4 for 1 ≤ 𝑥 ≤ 4.",
+   "hints": [
+    "The curves meet at the positive value 𝑥 = 2."
+   ],
+   "solution": [
+    "The curves meet at the positive value 𝑥 = 2.",
+    "The first area is [ln 𝑥 − 𝑥2/8]2 1 = ln 2 − 3/8.",
+    "The second is [𝑥2/8 − ln 𝑥]4 2 = 3/2 − ln 2.",
+    "Adding cancels the logarithms and gives 9/8."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 9.0,
+    "tol": 0.005,
+    "units": "/8 square units."
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-30",
+   "node": "m-5-11",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "The vertical line 𝑥 = 𝑎 , with 0 < 𝑎 < 3 , divides the area under 𝑦 = 2𝑥 on [0, 3] into two equal parts. Find 𝑎.",
+   "hints": [
+    "√ 2."
+   ],
+   "solution": [
+    "√ 2.",
+    "The total area is ∫ 3 0 2𝑥 𝑑𝑥 = 9.",
+    "The left area is 𝑎2, so 𝑎2 = 9/2.",
+    "The positive solution in the required interval is 3/ √ 2.",
+    "MATHEMATICS AA HL Solutions / 5.11 SL"
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 3.0,
+    "tol": 0.005,
+    "units": "/"
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-31",
+   "node": "m-5-11",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Choose 𝑐 so that ∫ 3 0 (𝑥2 − 𝑐) 𝑑𝑥 = 0. For this value, find the total area between 𝑦 = 𝑥 2 − 𝑐 and the 𝑥-axis on [0, 3].",
+   "hints": [
+    "√ 3 square units."
+   ],
+   "solution": [
+    "√ 3 square units.",
+    "The signed integral is 9 − 3𝑐, so 𝑐 = 3 .",
+    "The curve crosses at √ 3.",
+    "The magnitude of its negative integral is ∫ √ 3 0 (3 − 𝑥2)𝑑𝑥 = 2 √ 3.",
+    "Since the total signed integral is zero, the positive area is the same; total area is 4 √ 3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑐 = 3 ; area 4",
+    "accept": []
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-32",
+   "node": "m-5-11",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "The tangent to 𝑦 = 𝑥2 + 1 at 𝑥 = 1 is 𝑦 = 2𝑥. Find the area between these curves on 0 ≤ 𝑥 ≤ 2.",
+   "hints": [
+    "The curve is never below the tangent because their difference is (𝑥 − 1)2."
+   ],
+   "solution": [
+    "The curve is never below the tangent because their difference is (𝑥 − 1)2.",
+    "Thus area is ∫ 2 0 (𝑥 − 1)2𝑑𝑥 = [(𝑥 − 1)3/3]2 0 = 2/3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005,
+    "units": "/3 square unit."
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-33",
+   "node": "m-5-11",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the total area between 𝑦 = 2𝑥 − 𝑥2 and the 𝑥-axis on [0, 3].",
+   "hints": [
+    "The curve is positive on (0, 2)and negative on (2, 3)."
+   ],
+   "solution": [
+    "The curve is positive on (0, 2)and negative on (2, 3).",
+    "The first area is [𝑥2 − 𝑥3/3]2 0 = 4/3.",
+    "The second is [𝑥3/3 − 𝑥2]3 2 = 4/3.",
+    "Add them to get 8/3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 8.0,
+    "tol": 0.005,
+    "units": "/3 square units."
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-34",
+   "node": "m-5-11",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the area enclosed by 𝑦 = 𝑥3 and 𝑦 = 2𝑥2. MATHEMATICS AA HL Questions / 5.11 SL",
+   "hints": [
+    "Intersections satisfy 𝑥2(𝑥 − 2) = 0, giving bounds 0 and 2."
+   ],
+   "solution": [
+    "Intersections satisfy 𝑥2(𝑥 − 2) = 0, giving bounds 0 and 2.",
+    "On this interval 2𝑥2 ≥ 𝑥 3, so area is [2𝑥3/3 − 𝑥4/4]2 0 = 16/3 − 4 = 4/3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 4.0,
+    "tol": 0.005,
+    "units": "/3 square units."
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-35",
+   "node": "m-5-11",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate ∫ 1 −1 |2𝑥 + 1| 𝑑𝑥, and state the signed integral without the absolute-value signs.",
+   "hints": [
+    "The zero is at −1/2."
+   ],
+   "solution": [
+    "The zero is at −1/2.",
+    "Integrating the negative of 2𝑥 + 1 from −1 to −1/2 gives 1/4; integrating it from −1/2 to 1 gives 9/4.",
+    "Their sum is 5/2, while their signed difference is 9/4 − 1/4 = 2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Absolute-value integral 5/2; signed integral 2.",
+    "accept": []
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-36",
+   "node": "m-5-11",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find the total area of all bounded regions between 𝑦 = 𝑥3 − 𝑥 and 𝑦 = 𝑥.",
+   "hints": [
+    "Intersections satisfy 𝑥3 −2𝑥 = 0, giving − √ 2, 0, √ 2."
+   ],
+   "solution": [
+    "Intersections satisfy 𝑥3 −2𝑥 = 0, giving − √ 2, 0, √ 2.",
+    "The two regions have equal areas by odd symmetry of the difference.",
+    "On (0, √ 2), the line is above the cubic, so total area is 2∫ √ 2 0 (2𝑥−𝑥3)𝑑𝑥 = 2(2−1) = 2."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005,
+    "units": "square units."
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-37",
+   "node": "m-5-11",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find the total area of the bounded regions between 𝑦 = 𝑥 4 and 𝑦 = 𝑥 2. Explain why the intersection at zero does not change which curve is uppermost.",
+   "hints": [
+    "Intersections occur at −1, 0, 1."
+   ],
+   "solution": [
+    "Intersections occur at −1, 0, 1.",
+    "Their difference is 𝑥2 − 𝑥4 = 𝑥2(1 − 𝑥2) ≥ 0 for |𝑥| ≤ 1, including either side of zero.",
+    "Thus total area is 2∫ 1 0 (𝑥2 − 𝑥4)𝑑𝑥 = 2(1/3 − 1/5) = 4/15."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 4.0,
+    "tol": 0.005,
+    "units": "/15 square unit."
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-38",
+   "node": "m-5-11",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑎 > 0, the region between 𝑦 = 𝑥(𝑎 − 𝑥)and the 𝑥-axis has area 36 square units. Find 𝑎.",
+   "hints": [
+    "The curve is nonnegative between its zeros 0 and 𝑎."
+   ],
+   "solution": [
+    "The curve is nonnegative between its zeros 0 and 𝑎.",
+    "Its area is ∫ 𝑎 0 (𝑎𝑥 − 𝑥2)𝑑𝑥 = 𝑎3/2 − 𝑎3/3 = 𝑎 3/6.",
+    "Setting this equal to 36 gives 𝑎3 = 216, so 𝑎 = 6."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 6.",
+    "accept": []
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-39",
+   "node": "m-5-11",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "The line 𝑦 = 𝑘, where 𝑘 > 0, and the parabola 𝑦 = 𝑥2 enclose area 36 square units. Find 𝑘.",
+   "hints": [
+    "The intersection abscissas are ± √ 𝑘."
+   ],
+   "solution": [
+    "The intersection abscissas are ± √ 𝑘.",
+    "Area is 2∫ √ 𝑘 0 (𝑘 − 𝑥2)𝑑𝑥 = 4𝑘3/2/3.",
+    "Hence 𝑘3/2 = 27, giving 𝑘 = 9."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑘 = 9.",
+    "accept": []
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-40",
+   "node": "m-5-11",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A vertical line 𝑥 = 𝑏 divides the region under 𝑦 = 𝑒−𝑥, above the axis and between 𝑥 = 0 and 𝑥 = ln 16, into equal areas. Find 𝑏 exactly.",
+   "hints": [
+    "The total area is 1−𝑒− ln 16 = 15/16."
+   ],
+   "solution": [
+    "The total area is 1−𝑒− ln 16 = 15/16.",
+    "Thus 1−𝑒−𝑏 = 15/32, which gives 𝑒−𝑏 = 17/32.",
+    "Taking logarithms yields 𝑏 = ln(32/17), with in the stated bounds.",
+    "MATHEMATICS AA HL Solutions / 5.11 SL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑏 = ln(32/17).",
+    "accept": []
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-41",
+   "node": "m-5-11",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 0 < 𝑎 < 4 , the areas above and below the 𝑥-axis for 𝑦 = 𝑥 2 − 𝑎 on [−2, 2] are equal. Find 𝑎 and their combined area.",
+   "hints": [
+    "√ 3)square units."
+   ],
+   "solution": [
+    "√ 3)square units.",
+    "Equal positive and negative areas mean ∫ 2 −2(𝑥2 − 𝑎)𝑑𝑥 = 16/3 − 4𝑎 = 0 , so 𝑎 = 4/3 .",
+    "The central negative area has magnitude ∫ √𝑎 −√𝑎(𝑎 − 𝑥2)𝑑𝑥 = 4𝑎3/2/3.",
+    "Double it to obtain 8𝑎3/2/3 = 64/(9 √ 3)."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 4/3; combined area 64/(9",
+    "accept": []
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-42",
+   "node": "m-5-11",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find, to 3 decimal places, the area bounded by 𝑦 = 𝑒−𝑥2 , 𝑦 = 𝑥/2, and the 𝑦-axis in the first quadrant.",
+   "hints": [
+    "The positive intersection solves 𝑒−𝑟2 = 𝑟/2 , giving 𝑟 ≈ 0.896050."
+   ],
+   "solution": [
+    "The positive intersection solves 𝑒−𝑟2 = 𝑟/2 , giving 𝑟 ≈ 0.896050.",
+    "It is unique because the left side decreases and the right side increases for 𝑟 > 0.",
+    "Evaluate ∫ 𝑟 0 (𝑒−𝑥2 − 𝑥/2)𝑑𝑥 ≈ 0.503752, which rounds to 0.504."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 0.504,
+    "tol": 0.005,
+    "units": "square unit."
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-43",
+   "node": "m-5-11",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find the area enclosed by 𝑦 = ln 𝑥 and 𝑦 = 𝑥/4, correct to 3 decimal places.",
+   "hints": [
+    "Solve ln 𝑥 = 𝑥/4 to obtain 𝑟1 ≈ 1.429612 and 𝑟2 ≈ 8.613169."
+   ],
+   "solution": [
+    "Solve ln 𝑥 = 𝑥/4 to obtain 𝑟1 ≈ 1.429612 and 𝑟2 ≈ 8.613169.",
+    "The logarithm is above the line between them.",
+    "Area is [𝑥ln 𝑥 − 𝑥 − 𝑥2/8]𝑟2 𝑟1 ≈ 1.834305.",
+    "There are exactly two intersections because ln 𝑥 − 𝑥/4 has one positive maximum at 𝑥 = 4, with negative limits at both ends of its domain."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.834,
+    "tol": 0.005,
+    "units": "square units."
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-44",
+   "node": "m-5-11",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find the area enclosed by 𝑦 = 𝑥3 − 3𝑥 and 𝑦 = 2. State whether the curves cross at 𝑥 = −1.",
+   "hints": [
+    "Intersections satisfy 𝑥3 − 3𝑥 − 2 = (𝑥 − 2)(𝑥 + 1)2 = 0 ."
+   ],
+   "solution": [
+    "Intersections satisfy 𝑥3 − 3𝑥 − 2 = (𝑥 − 2)(𝑥 + 1)2 = 0 .",
+    "Between −1 and 2, the line is above the cubic.",
+    "Area is [2𝑥 + 3𝑥2/2 − 𝑥4/4]2 −1 = 27/4.",
+    "The squared factor (𝑥 + 1)2 does not change sign, so the intersection at −1 is tangential rather than a crossing."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "27/4 square units; they do not cross at 𝑥 = −1.",
+    "accept": [
+     "27/4 square units; they do not cross at 𝑥 = -1."
+    ]
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-45",
+   "node": "m-5-11",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑎 > 1, the area between 𝑦 = 1/𝑥 and 𝑦 = 1/𝑎, from 𝑥 = 1 to 𝑥 = 𝑎, is ln 2 − 1/2. Find 𝑎 and justify uniqueness.",
+   "hints": [
+    "The area is 𝐴(𝑎) =∫ 𝑎 1 (1/𝑥 − 1/𝑎)𝑑𝑥 =ln 𝑎 − 1 + 1/𝑎."
+   ],
+   "solution": [
+    "The area is 𝐴(𝑎) =∫ 𝑎 1 (1/𝑥 − 1/𝑎)𝑑𝑥 =ln 𝑎 − 1 + 1/𝑎.",
+    "The value 𝑎 = 2 satisfies the condition.",
+    "Also 𝐴′(𝑎) = (𝑎 − 1)/𝑎2 > 0 for 𝑎 > 1, so no other value gives the same area."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 2, uniquely.",
+    "accept": []
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-46",
+   "node": "m-5-11",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A continuous function satisfies ∫ 3 −1 𝑓(𝑥)𝑑𝑥 = 1 and ∫ 3 −1 |𝑓(𝑥)|𝑑𝑥 = 9. Let 𝑔(𝑡) = 3𝑓(2𝑡 − 1). Find ∫ 2 0 𝑔(𝑡)𝑑𝑡and the total area between 𝑔 and the axis on [0, 2].",
+   "hints": [
+    "Use 𝑥 = 2𝑡 − 1, so 𝑑𝑡 = 𝑑𝑥/2 and the bounds become −1, 3."
+   ],
+   "solution": [
+    "Use 𝑥 = 2𝑡 − 1, so 𝑑𝑡 = 𝑑𝑥/2 and the bounds become −1, 3.",
+    "The signed integral is (3/2)∫ 3 −1 𝑓 = 3/2 .",
+    "Since the multiplier 3 is positive, the absolute-value integral is (3/2)∫ 3 −1 |𝑓| = 27/2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Signed integral 3/2; total area 27/2.",
+    "accept": []
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-47",
+   "node": "m-5-11",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find all real 𝑘 for which the total area between 𝑦 = 𝑥2 − 𝑘𝑥 and the axis on [0, 1] is 1/3.",
+   "hints": [
+    "For 𝑘 ≤ 0 , the curve is nonnegative and area is 1/3 − 𝑘/2, giving 𝑘 = 0 ."
+   ],
+   "solution": [
+    "For 𝑘 ≤ 0 , the curve is nonnegative and area is 1/3 − 𝑘/2, giving 𝑘 = 0 .",
+    "For 𝑘 ≥ 1 , it is nonpositive and area is 𝑘/2 − 1/3, giving 𝑘 = 4/3.",
+    "For 0 < 𝑘 < 1 , split at 𝑥 = 𝑘: area is 1/3 − 𝑘/2 + 𝑘3/3.",
+    "Equating to 1/3 gives 𝑘 = √3/2, outside this case, so there are no additional values."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑘 = 0 or 𝑘 = 4/3.",
+    "accept": []
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-48",
+   "node": "m-5-11",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "The line 𝑦 = 𝑚𝑥 + 1 and parabola 𝑦 = 𝑥 2 enclose an area 𝐴(𝑚). Find 𝐴(𝑚)for real 𝑚, then find its least possible value. MATHEMATICS AA HL Questions / 5.11 SL",
+   "hints": [
+    "The roots of 𝑥2 − 𝑚𝑥 − 1 = 0 are separated by 𝑑 = √ 𝑚2 + 4."
+   ],
+   "solution": [
+    "The roots of 𝑥2 − 𝑚𝑥 − 1 = 0 are separated by 𝑑 = √ 𝑚2 + 4.",
+    "After shifting to the lower root, the vertical difference is 𝑢(𝑑 − 𝑢), 0 ≤ 𝑢 ≤ 𝑑 .",
+    "Its integral is 𝑑3/6.",
+    "Since 𝑚2 + 4 ≥ 4 , the minimum is 8/6 = 4/3, attained only at 𝑚 = 0.",
+    "MATHEMATICS AA HL Solutions / 5.11 SL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝐴(𝑚) = (𝑚2 + 4)3/2/6; minimum 4/3 at 𝑚 = 0.",
+    "accept": []
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-49",
+   "node": "m-5-11",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 0 < 𝑎 < 𝑏 . For 𝑦 = 𝑥(𝑥 − 𝑎)(𝑥 − 𝑏), the bounded regions above and below the axis on [0, 𝑏] have equal area. Find 𝑎 in terms of 𝑏, and find their combined area when 𝑏 = 4.",
+   "hints": [
+    "Equal lobe areas imply zero signed integral."
+   ],
+   "solution": [
+    "Equal lobe areas imply zero signed integral.",
+    "Expanding and integrating gives ∫ 𝑏 0 𝑥(𝑥 − 𝑎)(𝑥 − 𝑏)𝑑𝑥 = 𝑏3(2𝑎 − 𝑏)/12, so 𝑎 = 𝑏/2.",
+    "With 𝑏 = 4, integrate the positive lobe 𝑥(𝑥 − 2)(𝑥 − 4)over [0, 2], obtaining 4.",
+    "The equally sized negative lobe makes the combined area 8."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 𝑏/2; combined area 8 square units when 𝑏 = 4.",
+    "accept": []
+   },
+   "syllabus": "5.11"
+  },
+  {
+   "id": "m-5-11-50",
+   "node": "m-5-11",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑘 ≥ 0, let 𝐴(𝑘)be the total area between 𝑦 = 𝑥2 and 𝑦 = 𝑘 on [0, 2]. Find the value of 𝑘 minimizing 𝐴(𝑘), and the minimum area. MATHEMATICS AA HL Questions / 5.12 AHL 5.12 AHL | First principles and higher derivatives 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 477",
+   "hints": [
+    "For 0 ≤ 𝑘 ≤ 4 , split at √ 𝑘: 𝐴 = ∫ √ 𝑘 0 (𝑘−𝑥2)𝑑𝑥+∫ 2√ 𝑘(𝑥2−𝑘)𝑑𝑥 = 8/3−2𝑘+4𝑘3/2/3."
+   ],
+   "solution": [
+    "For 0 ≤ 𝑘 ≤ 4 , split at √ 𝑘: 𝐴 = ∫ √ 𝑘 0 (𝑘−𝑥2)𝑑𝑥+∫ 2√ 𝑘(𝑥2−𝑘)𝑑𝑥 = 8/3−2𝑘+4𝑘3/2/3.",
+    "Thus 𝐴′ = −2+2 √ 𝑘, changing from negative to positive at 1.",
+    "For 𝑘 ≥ 4 , 𝐴 = 2𝑘 − 8/3, which is increasing.",
+    "Therefore the global minimum is 𝐴(1) = 2.",
+    "MATHEMATICS AA HL Solutions / 5.12 AHL 5.12 AHL solutions | First principles and higher derivatives Question numbers link back to the practice section.",
+    "Answers are followed by the essential working."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑘 = 1; minimum area 2 square units.",
+    "accept": []
    },
    "syllabus": "5.11"
   },
@@ -50553,7 +58433,7 @@ window.CONTENT = {
    "node": "m-5-12",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For 𝑓(𝑥) = 1/(𝑥 + 3), write 𝑓 (6)(𝑥) = 𝐶/(𝑥 + 3)7. Find 𝐶. MATHEMATICS AA HL Questions / 5.13 AHL 5.13 AHL | Indeterminate limits 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 386",
+   "prompt": "For 𝑓(𝑥) = 1/(𝑥 + 3), write 𝑓 (6)(𝑥) = 𝐶/(𝑥 + 3)7. Find 𝐶. MATHEMATICS AA HL Questions / 5.12 AHL",
    "hints": [
     "Each differentiation multiplies the coeﬀicient by the next negative integer."
    ],
@@ -50561,8 +58441,7 @@ window.CONTENT = {
     "Each differentiation multiplies the coeﬀicient by the next negative integer.",
     "Thus 𝐶 = (−1)66!",
     "= 720.",
-    "MATHEMATICS AA HL Solutions / 5.13 AHL 5.13 AHL solutions | Indeterminate limits Question numbers link back to the practice section.",
-    "Answers are followed by the essential working."
+    "MATHEMATICS AA HL Solutions / 5.12 AHL"
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -50570,6 +58449,727 @@ window.CONTENT = {
    "answer": {
     "value": 720.0,
     "tol": 0.005
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-21",
+   "node": "m-5-12",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑓(𝑥) = 𝑥3, simplify [𝑓(2 + ℎ) − 𝑓(2)]/ℎ, where ℎ ≠ 0, and hence find 𝑓′(2)from first principles.",
+   "hints": [
+    "Expand (2 + ℎ)3 = 8 + 12ℎ + 6ℎ2 + ℎ3."
+   ],
+   "solution": [
+    "Expand (2 + ℎ)3 = 8 + 12ℎ + 6ℎ2 + ℎ3.",
+    "Subtract 8 and divide by ℎ to get 12 + 6ℎ + ℎ2.",
+    "Its limit as ℎ → 0 is 12."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Quotient 12 + 6ℎ + ℎ2; 𝑓′(2) = 12.",
+    "accept": []
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-22",
+   "node": "m-5-12",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Use the limit of the difference quotient to find the derivative of 𝑓(𝑥) = 𝑥3 − 2𝑥 at a general real 𝑥.",
+   "hints": [
+    "[𝑓(𝑥 + ℎ) − 𝑓(𝑥)]/ℎ = 3𝑥2 + 3𝑥ℎ + ℎ2 − 2 after expansion and cancellation."
+   ],
+   "solution": [
+    "[𝑓(𝑥 + ℎ) − 𝑓(𝑥)]/ℎ = 3𝑥2 + 3𝑥ℎ + ℎ2 − 2 after expansion and cancellation.",
+    "Taking ℎ → 0 leaves 3𝑥2 − 2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓′(𝑥) = 3𝑥2 − 2.",
+    "accept": [
+     "𝑓′(𝑥) = 3𝑥2 - 2."
+    ]
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-23",
+   "node": "m-5-12",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Let 𝑓(𝑥) = (𝑥2 − 4)/(𝑥 − 2)for 𝑥 ≠ 2, and 𝑓(2) = 𝑘. Find the unique 𝑘 making 𝑓 continuous at 2, and its derivative there after that choice.",
+   "hints": [
+    "For 𝑥 ≠ 2, factor and cancel to get 𝑓(𝑥) = 𝑥 + 2, whose limit at 2 is 4."
+   ],
+   "solution": [
+    "For 𝑥 ≠ 2, factor and cancel to get 𝑓(𝑥) = 𝑥 + 2, whose limit at 2 is 4.",
+    "With 𝑘 = 4, the function equals 𝑥 + 2 everywhere.",
+    "Alternatively its difference quotient at 2 is [(4 + ℎ) − 4]/ℎ = 1."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑘 = 4; 𝑓′(2) = 1.",
+    "accept": []
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-24",
+   "node": "m-5-12",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Let 𝑓(𝑥) = 𝑥2 for 𝑥 ≤ 1, and 𝑓(𝑥) = 𝑎𝑥 + 𝑏for 𝑥 > 1. Find 𝑎, 𝑏 so that 𝑓 is differentiable at 1.",
+   "hints": [
+    "Continuity requires 𝑎 + 𝑏 = 1."
+   ],
+   "solution": [
+    "Continuity requires 𝑎 + 𝑏 = 1.",
+    "The left derivative at 1 is 2 and the right derivative is 𝑎, so 𝑎 = 2.",
+    "Hence 𝑏 = −1; these conditions ensure both continuity and matching one-sided derivatives."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 2, 𝑏 = −1 .",
+    "accept": [
+     "𝑎 = 2, 𝑏 = -1 ."
+    ]
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-25",
+   "node": "m-5-12",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑓(𝑥) = |𝑥 − 3|, calculate the left and right derivatives at 3 and determine whether 𝑓′(3)exists.",
+   "hints": [
+    "The difference quotient at 3 is |ℎ|/ℎ."
+   ],
+   "solution": [
+    "The difference quotient at 3 is |ℎ|/ℎ.",
+    "For ℎ < 0 it equals −1; for ℎ > 0 it equals 1.",
+    "The unequal one-sided limits prevent a derivative, although the function itself is continuous."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Left derivative −1; right derivative 1; 𝑓′(3)does not exist.",
+    "accept": [
+     "Left derivative -1; right derivative 1; 𝑓′(3)does not exist."
+    ]
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-26",
+   "node": "m-5-12",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Let 𝑓(𝑥) = 𝑥|𝑥|. Determine 𝑓′(0)and whether 𝑓′′(0)exists.",
+   "hints": [
+    "The difference quotient at zero is ℎ|ℎ|/ℎ = |ℎ| → 0."
+   ],
+   "solution": [
+    "The difference quotient at zero is ℎ|ℎ|/ℎ = |ℎ| → 0.",
+    "For 𝑥 ≠ 0 , differentiating the two branches gives 𝑓′(𝑥) = 2|𝑥|; this formula also holds at 0.",
+    "Its left derivative at zero is −2, while its right derivative is 2.",
+    "Thus no second derivative exists there."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓′(0) = 0; 𝑓′′(0)does not exist.",
+    "accept": []
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-27",
+   "node": "m-5-12",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑓(𝑥) =sin(2𝑥), find 𝑓(5)(𝜋/6).",
+   "hints": [
+    "The trigonometric derivatives repeat every four differentiations, and each differentiation supplies a factor 2."
+   ],
+   "solution": [
+    "The trigonometric derivatives repeat every four differentiations, and each differentiation supplies a factor 2.",
+    "Hence 𝑓(5)(𝑥) = 32 cos(2𝑥).",
+    "At 𝑥 = 𝜋/6, the cosine is 1/2, giving 16."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 16.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-28",
+   "node": "m-5-12",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑓(𝑥) = 𝑒−3𝑥, find 𝑓(4)(0)and 𝑓(5)(0).",
+   "hints": [
+    "Each derivative multiplies by −3, so 𝑓(𝑛)(𝑥) = (−3)𝑛𝑒−3𝑥."
+   ],
+   "solution": [
+    "Each derivative multiplies by −3, so 𝑓(𝑛)(𝑥) = (−3)𝑛𝑒−3𝑥.",
+    "At zero the exponential factor is 1, giving (−3)4 = 81 and (−3)5 = −243."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "81 and −243, respectively.",
+    "accept": [
+     "81 and -243, respectively."
+    ]
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-29",
+   "node": "m-5-12",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑓(𝑥) =ln(1 + 𝑥), 𝑥 > −1, find 𝑓(3)(𝑥)and 𝑓(3)(0).",
+   "hints": [
+    "The successive derivatives are (1 + 𝑥)−1, −(1 + 𝑥)−2, and 2(1 + 𝑥)−3."
+   ],
+   "solution": [
+    "The successive derivatives are (1 + 𝑥)−1, −(1 + 𝑥)−2, and 2(1 + 𝑥)−3.",
+    "Substitution of zero into the third derivative gives 2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓(3)(𝑥) = 2/(1 + 𝑥)3; 𝑓(3)(0) = 2.",
+    "accept": []
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-30",
+   "node": "m-5-12",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Let 𝑓(𝑥) = (2𝑥 − 1)6. Find 𝑓(4)(1).",
+   "hints": [
+    "Four differentiations give 𝑓(4)(𝑥) = 6 ⋅ 5 ⋅ 4 ⋅ 3 ⋅ 24(2𝑥 − 1)2."
+   ],
+   "solution": [
+    "Four differentiations give 𝑓(4)(𝑥) = 6 ⋅ 5 ⋅ 4 ⋅ 3 ⋅ 24(2𝑥 − 1)2.",
+    "At 𝑥 = 1, the remaining power is 1.",
+    "Thus the value is 360 ⋅ 16 = 5760.",
+    "MATHEMATICS AA HL Solutions / 5.12 AHL"
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 5760.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-31",
+   "node": "m-5-12",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate lim 𝑥→−∞ 4𝑥3 − 𝑥 2𝑥3 + 5, and explain why the negative direction of approach does not change the answer.",
+   "hints": [
+    "Divide both numerator and denominator by 𝑥3, obtaining (4 − 1/𝑥2)/(2 + 5/𝑥3)."
+   ],
+   "solution": [
+    "Divide both numerator and denominator by 𝑥3, obtaining (4 − 1/𝑥2)/(2 + 5/𝑥3).",
+    "As 𝑥 → −∞, both reciprocal terms tend to zero.",
+    "The same leading-power ratio therefore gives 2."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-32",
+   "node": "m-5-12",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate lim 𝑥→+∞ (√𝑥2 + 6𝑥 − 𝑥)without using l'Hopital's rule.",
+   "hints": [
+    "Rationalizing gives 6𝑥/( √ 𝑥2 + 6𝑥 + 𝑥)."
+   ],
+   "solution": [
+    "Rationalizing gives 6𝑥/( √ 𝑥2 + 6𝑥 + 𝑥).",
+    "For positive 𝑥, divide by 𝑥 to obtain 6/(√1 + 6/𝑥 + 1), which tends to 6/2 = 3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 3.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-33",
+   "node": "m-5-12",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Determine lim 𝑥→0 𝑥sin(1/𝑥), giving a bound that supports your answer.",
+   "hints": [
+    "For all nonzero 𝑥, |𝑥sin(1/𝑥)| ≤ |𝑥|."
+   ],
+   "solution": [
+    "For all nonzero 𝑥, |𝑥sin(1/𝑥)| ≤ |𝑥|.",
+    "Both bounds −|𝑥| and |𝑥| tend to zero.",
+    "Consequently the function tends to zero despite its oscillation."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 0.0,
+    "abs": 0.01
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-34",
+   "node": "m-5-12",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Determine lim 𝑥→+∞ sin 𝑥 𝑥 , and explain why the absence of a limit for sin 𝑥 alone is not decisive.",
+   "hints": [
+    "For 𝑥 > 0, −1/𝑥 ≤ sin 𝑥/𝑥 ≤ 1/𝑥."
+   ],
+   "solution": [
+    "For 𝑥 > 0, −1/𝑥 ≤ sin 𝑥/𝑥 ≤ 1/𝑥.",
+    "Both bounds tend to zero, forcing the quotient to zero.",
+    "The changing numerator is bounded, while the denominator makes the amplitude shrink."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 0.0,
+    "abs": 0.01
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-35",
+   "node": "m-5-12",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A polynomial 𝑝 of degree at most 4 satisfies 𝑝(0) = −1, 𝑝′(0) = 2, 𝑝′′(0) = 6, 𝑝(3)(0) = −12, and 𝑝(4)(0) = 24. Find 𝑝(𝑥). MATHEMATICS AA HL Questions / 5.12 AHL",
+   "hints": [
+    "Write 𝑝 = 𝑎𝑥4 + 𝑏𝑥3 + 𝑐𝑥2 + 𝑑𝑥 + 𝑒."
+   ],
+   "solution": [
+    "Write 𝑝 = 𝑎𝑥4 + 𝑏𝑥3 + 𝑐𝑥2 + 𝑑𝑥 + 𝑒.",
+    "Evaluating its derivatives at zero gives 𝑒 = −1, 𝑑 = 2, 2𝑐 = 6, 6𝑏 = −12, 24𝑎 = 24.",
+    "Thus 𝑎 = 1, 𝑏 = −2, 𝑐 = 3, giving the polynomial."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑝(𝑥) = 𝑥4 − 2𝑥3 + 3𝑥2 + 2𝑥 − 1.",
+    "accept": [
+     "𝑝(𝑥) = 𝑥4 - 2𝑥3 + 3𝑥2 + 2𝑥 - 1."
+    ]
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-36",
+   "node": "m-5-12",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For the real cube-root function 𝑓(𝑥) =3√𝑥, evaluate the one-sided limits of [𝑓(ℎ) − 𝑓(0)]/ℎat zero. Is 𝑓 differentiable at zero?",
+   "hints": [
+    "For ℎ ≠ 0, the quotient is ℎ−2/3 = 1/( 3√ ℎ)2 > 0."
+   ],
+   "solution": [
+    "For ℎ ≠ 0, the quotient is ℎ−2/3 = 1/( 3√ ℎ)2 > 0.",
+    "It grows without bound from either side.",
+    "The graph is continuous and has a vertical tangent, but differentiability requires a finite real limit."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "Both one-sided quotients tend to +∞; no finite derivative exists at zero.",
+    "accept": []
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-37",
+   "node": "m-5-12",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓(𝑥) = 𝑎𝑥2 + 𝑏𝑥 + 𝑐 for 𝑥 ≤ 0, and 𝑓(𝑥) = 𝑒𝑥 for 𝑥 > 0. Find 𝑎, 𝑏, 𝑐 so that 𝑓, 𝑓′, and 𝑓′′ are all continuous at zero.",
+   "hints": [
+    "Continuity of the function requires 𝑐 = 1 ."
+   ],
+   "solution": [
+    "Continuity of the function requires 𝑐 = 1 .",
+    "Matching first derivatives gives 𝑏 = 1 .",
+    "Matching second derivatives gives 2𝑎 = 1 , so 𝑎 = 1/2 .",
+    "These equalities also ensure that the derivatives at the joining point exist."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(𝑎, 𝑏, 𝑐) = (1/2, 1, 1).",
+    "accept": []
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-38",
+   "node": "m-5-12",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓(0) = 0 and 𝑓(𝑥) = 𝑥2 sin(1/𝑥)for 𝑥 ≠ 0. Use first principles to find 𝑓′(0). Determine whether 𝑓′ is continuous at zero.",
+   "hints": [
+    "The difference quotient at zero is ℎsin(1/ℎ) → 0 because its magnitude is at most |ℎ|."
+   ],
+   "solution": [
+    "The difference quotient at zero is ℎsin(1/ℎ) → 0 because its magnitude is at most |ℎ|.",
+    "For nonzero 𝑥, 𝑓′(𝑥) = 2𝑥sin(1/𝑥) −cos(1/𝑥).",
+    "The first term tends to zero, but the cosine term has different subsequential limits, for example along 𝑥 = 1/(2𝑛𝜋)and 𝑥 = 1/((2𝑛 + 1)𝜋).",
+    "Thus 𝑓′ has no limit at zero."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓′(0) = 0, but 𝑓′ is not continuous there.",
+    "accept": []
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-39",
+   "node": "m-5-12",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑝 > 0, let 𝑓(𝑥) = |𝑥|𝑝. Find the values of 𝑝 for which 𝑓′(0)exists, and those for which 𝑓′′(0)exists. Give each derivative when it exists.",
+   "hints": [
+    "𝑝 = 2, and 0 if 𝑝 > 2."
+   ],
+   "solution": [
+    "𝑝 = 2, and 0 if 𝑝 > 2.",
+    "The first difference quotient is sgn (ℎ)|ℎ|𝑝−1, which has a finite two-sided limit exactly when 𝑝 > 1, then zero.",
+    "For these 𝑝, 𝑓′(𝑥) = 𝑝sgn(𝑥)|𝑥|𝑝−1 away from zero.",
+    "Its difference quotient at zero is 𝑝|ℎ|𝑝−2.",
+    "This tends to 2 for 𝑝 = 2, to 0 for 𝑝 > 2, and is unbounded for 1 < 𝑝 < 2 .",
+    "MATHEMATICS AA HL Solutions / 5.12 AHL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "First derivative exists for 𝑝 > 1 , with value 0. Second derivative exists for 𝑝 ≥ 2 : it is 2 if",
+    "accept": []
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-40",
+   "node": "m-5-12",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find every real 𝑎 for which 𝑓(𝑥) = |𝑥2 − 𝑎| is differentiable at every real 𝑥.",
+   "hints": [
+    "If 𝑎 ≤ 0 , the inner expression is nonnegative, so 𝑓 = 𝑥 2 − 𝑎, a polynomial."
+   ],
+   "solution": [
+    "If 𝑎 ≤ 0 , the inner expression is nonnegative, so 𝑓 = 𝑥 2 − 𝑎, a polynomial.",
+    "If 𝑎 > 0 , its zeros ±√𝑎 are simple.",
+    "For example, at √𝑎 the one-sided derivatives of the absolute-value function are −2√𝑎 and 2√𝑎, which differ.",
+    "Thus positive 𝑎 is excluded."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 ≤ 0.",
+    "accept": []
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-41",
+   "node": "m-5-12",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑓(𝑥) = |𝑥|, evaluate lim ℎ→0[𝑓(ℎ) − 𝑓(−ℎ)]/(2ℎ). Explain why this does not establish that 𝑓′(0) exists.",
+   "hints": [
+    "Evenness gives 𝑓(ℎ) = 𝑓(−ℎ), so the symmetric quotient is identically zero for ℎ ≠ 0."
+   ],
+   "solution": [
+    "Evenness gives 𝑓(ℎ) = 𝑓(−ℎ), so the symmetric quotient is identically zero for ℎ ≠ 0.",
+    "The derivative definition instead uses [𝑓(ℎ) − 𝑓(0)]/ℎ = |ℎ|/ℎ, with left and right limits −1 and 1.",
+    "A symmetric quotient is not suﬀicient to test differentiability."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "The symmetric quotient limit is 0, but 𝑓′(0)does not exist.",
+    "accept": []
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-42",
+   "node": "m-5-12",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑓(𝑥) = 𝑥2𝑒𝑥, find 𝑓(6)(0). Expla in a pattern in the repeated derivatives rather than expanding six full expressions.",
+   "hints": [
+    "After 𝑛 differentiations, the product rule gives 𝑓(𝑛)(𝑥) = 𝑒𝑥[𝑥2 + 2𝑛𝑥 + 𝑛(𝑛 − 1)]."
+   ],
+   "solution": [
+    "After 𝑛 differentiations, the product rule gives 𝑓(𝑛)(𝑥) = 𝑒𝑥[𝑥2 + 2𝑛𝑥 + 𝑛(𝑛 − 1)].",
+    "This follows by differentiating the bracket and adding it to itself; it holds initially for 𝑛 = 0.",
+    "At 𝑛 = 6, 𝑥 = 0, only the constant term remains, giving 6 ⋅ 5 = 30."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 30.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-43",
+   "node": "m-5-12",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑓(𝑥) =ln(1 + 2𝑥), 𝑥 > −1/2, find a formula for 𝑓(𝑛)(𝑥), 𝑛 ≥ 1, and hence find 𝑓(5)(0).",
+   "hints": [
+    "(1+2𝑥)𝑛 ; 𝑓(5)(0) = 768."
+   ],
+   "solution": [
+    "(1+2𝑥)𝑛 ; 𝑓(5)(0) = 768.",
+    "The first derivative is 2/(1 + 2𝑥).",
+    "Each further differentiation multiplies the coeﬀicient by the next negative integer and by 2, while increasing the denominator power by one.",
+    "This produces the stated formula.",
+    "For 𝑛 = 5, its value at zero is 4!",
+    "25 = 768."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓(𝑛)(𝑥) =(−1)𝑛−1 (𝑛−1)!2𝑛",
+    "accept": [
+     "𝑓(𝑛)(𝑥) =(-1)𝑛-1 (𝑛-1)!2𝑛"
+    ]
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-44",
+   "node": "m-5-12",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑓(𝑥) = 𝑥2 sin 𝑥, find 𝑓(7)(0).",
+   "hints": [
+    "In the repeated product rule, terms retaining 𝑥2 or 2𝑥 vanish at zero, and derivatives of 𝑥2 beyond order 2 vanish identically."
+   ],
+   "solution": [
+    "In the repeated product rule, terms retaining 𝑥2 or 2𝑥 vanish at zero, and derivatives of 𝑥2 beyond order 2 vanish identically.",
+    "The only surviving term differentiates 𝑥2 twice and sin 𝑥 five times.",
+    "Its value is (7 2) 2 cos 0 = 42."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 42.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-45",
+   "node": "m-5-12",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑝(𝑥) = (𝑥 − 𝑎)7𝑔(𝑥), where 𝑔 is a polynomial and 𝑔(𝑎) = 3. Find 𝑝(𝑟)(𝑎)for 0 ≤ 𝑟 ≤ 7 , where 𝑝(0)= 𝑝.",
+   "hints": [
+    "Every product-rule term before the seventh derivative still contains a positive power of 𝑥 − 𝑎, so it vanishes at 𝑎."
+   ],
+   "solution": [
+    "Every product-rule term before the seventh derivative still contains a positive power of 𝑥 − 𝑎, so it vanishes at 𝑎.",
+    "At the seventh derivative, the only nonzero term differentiates that factor seven times, leaving 7!𝑔(𝑎) = 5040 ⋅ 3 = 15120."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑝(𝑟)(𝑎) = 0 for 0 ≤ 𝑟 < 7 ; 𝑝(7)(𝑎) = 15120.",
+    "accept": []
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-46",
+   "node": "m-5-12",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A polynomial of degree at most 4 satisfies 𝑝(1) = 2, 𝑝′(1) = 3, 𝑝′′(1) = 0, 𝑝(3)(1) = 12, and 𝑝(4)(1) = 24. Find 𝑝(𝑥).",
+   "hints": [
+    "Write the polynomial as 𝐴(𝑥 − 1)4 + 𝐵(𝑥 − 1)3 + 𝐶(𝑥 − 1)2 + 𝐷(𝑥 − 1) + 𝐸."
+   ],
+   "solution": [
+    "Write the polynomial as 𝐴(𝑥 − 1)4 + 𝐵(𝑥 − 1)3 + 𝐶(𝑥 − 1)2 + 𝐷(𝑥 − 1) + 𝐸.",
+    "Evaluating successive derivatives at 1 gives 𝐸 = 2, 𝐷 = 3, 2𝐶 = 0, 6𝐵 = 12, 24𝐴 = 24.",
+    "Thus 𝐴 = 1, 𝐵 = 2, 𝐶 = 0 , giving the result."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑝(𝑥) = (𝑥 − 1)4 + 2(𝑥 − 1)3 + 3(𝑥 − 1) + 2.",
+    "accept": [
+     "𝑝(𝑥) = (𝑥 - 1)4 + 2(𝑥 - 1)3 + 3(𝑥 - 1) + 2."
+    ]
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-47",
+   "node": "m-5-12",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓(𝑥) = 𝑥3 for 𝑥 ≤ 1, and 𝑓(𝑥) = 𝑎𝑥2 + 𝑏𝑥 + 𝑐 for 𝑥 > 1. Choose 𝑎, 𝑏, 𝑐 so the function and its first two derivatives are continuous at 1. Does a third derivative exist there?",
+   "hints": [
+    "Matching values gives 𝑎 + 𝑏 + 𝑐 = 1."
+   ],
+   "solution": [
+    "Matching values gives 𝑎 + 𝑏 + 𝑐 = 1.",
+    "Matching first derivatives gives 2𝑎 + 𝑏 = 3, and second derivatives gives 2𝑎 = 6.",
+    "Thus 𝑎 = 3, 𝑏 = −3, 𝑐 = 1 .",
+    "The second derivative is 6𝑥 to the left and 6 to the right, so its one-sided derivatives are 6 and 0; a third derivative at 1 does not exist.",
+    "MATHEMATICS AA HL Solutions / 5.12 AHL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(𝑎, 𝑏, 𝑐) = (3, −3, 1); no third derivative exists at 1.",
+    "accept": [
+     "(𝑎, 𝑏, 𝑐) = (3, -3, 1); no third derivative exists at 1."
+    ]
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-48",
+   "node": "m-5-12",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Determine whether lim 𝑥→+∞ 𝑥2 1 + 𝑥2 sin 𝑥 exists. Support your answer using two explicit sequences of inputs. MATHEMATICS AA HL Questions / 5.12 AHL",
+   "hints": [
+    "Along 𝑥𝑛 = 𝜋/2 + 2𝑛𝜋, the sine is 1 and the expression tends to 1."
+   ],
+   "solution": [
+    "Along 𝑥𝑛 = 𝜋/2 + 2𝑛𝜋, the sine is 1 and the expression tends to 1.",
+    "Along 𝑦𝑛 = 3𝜋/2 + 2𝑛𝜋, the sine is −1 and the expression tends to −1.",
+    "Both sequences tend to infinity, so their unequal limiting outputs rule out a single limit."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "The limit does not exist.",
+    "accept": []
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-49",
+   "node": "m-5-12",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑓(𝑥) = 𝑒𝑥 cos 𝑥, verify that 𝑓(4)(𝑥) = −4𝑓(𝑥), then find 𝑓(20)(0).",
+   "hints": [
+    "Successive derivatives are 𝑒𝑥(cos 𝑥 − sin 𝑥), −2𝑒𝑥 sin 𝑥, −2𝑒𝑥(sin 𝑥 + cos 𝑥), and −4𝑒𝑥 cos 𝑥."
+   ],
+   "solution": [
+    "Successive derivatives are 𝑒𝑥(cos 𝑥 − sin 𝑥), −2𝑒𝑥 sin 𝑥, −2𝑒𝑥(sin 𝑥 + cos 𝑥), and −4𝑒𝑥 cos 𝑥.",
+    "Thus each block of four derivatives multiplies by −4.",
+    "Twenty derivatives give (−4)5𝑓(𝑥), and 𝑓(0) = 1, so the value is −1024."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓(4)= −4𝑓; 𝑓(20)(0) = −1024.",
+    "accept": [
+     "𝑓(4)= -4𝑓; 𝑓(20)(0) = -1024."
+    ]
+   },
+   "syllabus": "5.12"
+  },
+  {
+   "id": "m-5-12-50",
+   "node": "m-5-12",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A cubic polynomial 𝑝 satisfies 𝑝(0) = 7 and, for all real 𝑥 and nonzero ℎ, 𝑝(𝑥 + ℎ) − 𝑝(𝑥) ℎ = 6𝑥2 + 𝐴𝑥ℎ + 𝐵ℎ2 + 10𝑥 + 𝐶ℎ − 4. Find 𝐴, 𝐵, 𝐶 and 𝑝(𝑥). MATHEMATICS AA HL Questions / 5.13 AHL 5.13 AHL | Indeterminate limits 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 483",
+   "hints": [
+    "Write 𝑝 = 𝑎𝑥 3 + 𝑏𝑥2 + 𝑐𝑥 + 𝑑 ."
+   ],
+   "solution": [
+    "Write 𝑝 = 𝑎𝑥 3 + 𝑏𝑥2 + 𝑐𝑥 + 𝑑 .",
+    "Its quotient is 3𝑎𝑥2 + 3𝑎𝑥ℎ + 𝑎ℎ2 + 2𝑏𝑥 + 𝑏ℎ + 𝑐 .",
+    "Comparing the coeﬀicients of 𝑥2, 𝑥, 1 gives 𝑎 = 2, 𝑏 = 5, 𝑐 = −4 , while 𝑑 = 𝑝(0) = 7.",
+    "The other coeﬀicients are then 𝐴 = 3𝑎 = 6, 𝐵 = 𝑎 = 2, 𝐶 = 𝑏 = 5 .",
+    "MATHEMATICS AA HL Solutions / 5.13 AHL 5.13 AHL solutions | Indeterminate limits Question numbers link back to the practice section.",
+    "Answers are followed by the essential working."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(𝐴, 𝐵, 𝐶) = (6, 2, 5); 𝑝(𝑥) = 2𝑥3 + 5𝑥2 − 4𝑥 + 7.",
+    "accept": [
+     "(𝐴, 𝐵, 𝐶) = (6, 2, 5); 𝑝(𝑥) = 2𝑥3 + 5𝑥2 - 4𝑥 + 7."
+    ]
    },
    "syllabus": "5.12"
   },
@@ -51001,15 +59601,14 @@ window.CONTENT = {
    "node": "m-5-13",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Evaluate lim 𝑥→0 𝑒4𝑥 − 1 − 4𝑥 1 − cos(1𝑥). MATHEMATICS AA HL Questions / 5.14 AHL 5.14 AHL | Implicit differentiation and related rates 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 389",
+   "prompt": "Evaluate lim 𝑥→0 𝑒4𝑥 − 1 − 4𝑥 1 − cos(1𝑥). MATHEMATICS AA HL Questions / 5.13 AHL",
    "hints": [
     "The numerator starts with (4𝑥)2/2 and the denominator with (1𝑥)2/2."
    ],
    "solution": [
     "The numerator starts with (4𝑥)2/2 and the denominator with (1𝑥)2/2.",
     "Their ratio therefore tends to 16/1 = 16.",
-    "MATHEMATICS AA HL Solutions / 5.14 AHL 5.14 AHL solutions | Implicit differentiation and related rates Question numbers link back to the practice section.",
-    "Answers are followed by the essential working."
+    "MATHEMATICS AA HL Solutions / 5.13 AHL"
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -51017,6 +59616,715 @@ window.CONTENT = {
    "answer": {
     "value": 16.0,
     "tol": 0.005
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-21",
+   "node": "m-5-13",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate lim 𝑥→0 ln(1 + 3𝑥) sin(2𝑥).",
+   "hints": [
+    "The quotient has form 0/0."
+   ],
+   "solution": [
+    "The quotient has form 0/0.",
+    "One application of l'Hopital's rule gives [3/(1 + 3𝑥)]/[2 cos(2𝑥)], whose limit is 3/2."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 3.0,
+    "tol": 0.005,
+    "units": "/2."
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-22",
+   "node": "m-5-13",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate lim 𝑥→1 ln 𝑥 𝑥2 − 1.",
+   "hints": [
+    "Both numerator and denominator tend to zero."
+   ],
+   "solution": [
+    "Both numerator and denominator tend to zero.",
+    "Differentiating them gives (1/𝑥)/(2𝑥) = 1/(2𝑥2), which tends to 1/2."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005,
+    "units": "/2."
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-23",
+   "node": "m-5-13",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate lim 𝑥→0 √ 1 + 4𝑥 − 1 𝑥 .",
+   "hints": [
+    "Rationalize to get 4/( √ 1 + 4𝑥+1), whose limit is 2."
+   ],
+   "solution": [
+    "Rationalize to get 4/( √ 1 + 4𝑥+1), whose limit is 2.",
+    "Alternatively, l'Hopital's rule gives 2/ √ 1 + 4𝑥 → 2."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-24",
+   "node": "m-5-13",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate lim 𝑥→0 1 − cos(2𝑥) 𝑥sin(3𝑥).",
+   "hints": [
+    "Near zero, 1 − cos(2𝑥) = 2𝑥2 + 𝑂(𝑥4), while 𝑥sin(3𝑥) = 3𝑥2 + 𝑂(𝑥4)."
+   ],
+   "solution": [
+    "Near zero, 1 − cos(2𝑥) = 2𝑥2 + 𝑂(𝑥4), while 𝑥sin(3𝑥) = 3𝑥2 + 𝑂(𝑥4).",
+    "Divide by 𝑥2 and take the ratio of the limiting coeﬀicients to obtain 2/3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005,
+    "units": "/3."
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-25",
+   "node": "m-5-13",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate lim 𝑥→0 tan 𝑥 − sin 𝑥 𝑥3 .",
+   "hints": [
+    "Use tan 𝑥 −sin 𝑥 = sin 𝑥(1 −cos 𝑥)/cos 𝑥."
+   ],
+   "solution": [
+    "Use tan 𝑥 −sin 𝑥 = sin 𝑥(1 −cos 𝑥)/cos 𝑥.",
+    "The quotient becomes (sin 𝑥/𝑥) [(1 −cos 𝑥)/𝑥2]/ cos 𝑥, whose factors tend to 1, 1/2, 1, respectively."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005,
+    "units": "/2."
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-26",
+   "node": "m-5-13",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate lim 𝑥→0 𝑒𝑥 − 𝑒−𝑥 sin(3𝑥).",
+   "hints": [
+    "The form is 0/0."
+   ],
+   "solution": [
+    "The form is 0/0.",
+    "Differentiate numerator and denominator to obtain (𝑒𝑥 + 𝑒−𝑥)/[3 cos(3𝑥)].",
+    "Its limit is 2/3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005,
+    "units": "/3."
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-27",
+   "node": "m-5-13",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate lim 𝑥→+∞ (ln 𝑥)2 √𝑥 .",
+   "hints": [
+    "Both numerator and denominator grow without bound."
+   ],
+   "solution": [
+    "Both numerator and denominator grow without bound.",
+    "One application of l'Hopital's rule gives 4 ln 𝑥/√𝑥.",
+    "A second gives 8/√𝑥, which tends to zero."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 0.0,
+    "abs": 0.01
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-28",
+   "node": "m-5-13",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate lim 𝑥→0+ 𝑥ln 𝑥.",
+   "hints": [
+    "Rewrite the product as ln 𝑥/(1/𝑥), an infinite-over-infinite form."
+   ],
+   "solution": [
+    "Rewrite the product as ln 𝑥/(1/𝑥), an infinite-over-infinite form.",
+    "The derivative quotient is (1/𝑥)/(−1/𝑥2) = −𝑥, which tends to zero.",
+    "The original product approaches zero from below."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 0.0,
+    "abs": 0.01
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-29",
+   "node": "m-5-13",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate lim 𝑥→+∞ 𝑥(𝑒1/𝑥 − 1).",
+   "hints": [
+    "Put 𝑢 = 1/𝑥, so 𝑢 → 0+."
+   ],
+   "solution": [
+    "Put 𝑢 = 1/𝑥, so 𝑢 → 0+.",
+    "The expression becomes (𝑒𝑢 − 1)/𝑢.",
+    "This 0/0 limit equals lim 𝑢→0+ 𝑒𝑢 = 1 by l'Hopital's rule."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-30",
+   "node": "m-5-13",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate lim 𝑥→0 ln(1 + 𝑥) − 𝑥 𝑥2 .",
+   "hints": [
+    "After one differentiation the quotient is [1/(1 + 𝑥) − 1]/(2𝑥) = −1/[2(1 + 𝑥)]for nonzero 𝑥."
+   ],
+   "solution": [
+    "After one differentiation the quotient is [1/(1 + 𝑥) − 1]/(2𝑥) = −1/[2(1 + 𝑥)]for nonzero 𝑥.",
+    "Its limit is −1/2.",
+    "MATHEMATICS AA HL Solutions / 5.13 AHL"
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": -1.0,
+    "tol": 0.005,
+    "units": "/2."
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-31",
+   "node": "m-5-13",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate lim 𝑥→0 arctan 𝑥 − 𝑥 𝑥3 .",
+   "hints": [
+    "Apply l'Hopital's rule once: the quotient becomes [1/(1 + 𝑥2) − 1]/(3𝑥2) = −1/[3(1 + 𝑥2)]."
+   ],
+   "solution": [
+    "Apply l'Hopital's rule once: the quotient becomes [1/(1 + 𝑥2) − 1]/(3𝑥2) = −1/[3(1 + 𝑥2)].",
+    "This tends to −1/3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": -1.0,
+    "tol": 0.005,
+    "units": "/3."
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-32",
+   "node": "m-5-13",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate lim 𝑥→0 sin(2𝑥) sin 𝑥 − 2 𝑥2 .",
+   "hints": [
+    "For nonzero 𝑥 suﬀiciently close to zero, sin (2𝑥)/sin 𝑥 = 2 cos 𝑥."
+   ],
+   "solution": [
+    "For nonzero 𝑥 suﬀiciently close to zero, sin (2𝑥)/sin 𝑥 = 2 cos 𝑥.",
+    "The expression is therefore 2(cos 𝑥 − 1)/𝑥2, whose limit is 2(−1/2) = −1."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": -1.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-33",
+   "node": "m-5-13",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate lim 𝑥→+∞ [ln(2𝑥 + 1) −ln 𝑥]. MATHEMATICS AA HL Questions / 5.13 AHL",
+   "hints": [
+    "Although each logarithm diverges, their difference equals ln ((2𝑥 + 1)/𝑥) =ln(2 + 1/𝑥)."
+   ],
+   "solution": [
+    "Although each logarithm diverges, their difference equals ln ((2𝑥 + 1)/𝑥) =ln(2 + 1/𝑥).",
+    "Its argument tends to 2, so continuity of the logarithm gives ln 2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "ln 2.",
+    "accept": []
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-34",
+   "node": "m-5-13",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate lim 𝑥→0 cos 𝑥 − cos(3𝑥) 𝑥2 .",
+   "hints": [
+    "The constant terms cancel."
+   ],
+   "solution": [
+    "The constant terms cancel.",
+    "The quadratic terms are −𝑥2/2 and −9𝑥2/2, so their difference is 4𝑥2+𝑂(𝑥4).",
+    "Dividing by 𝑥2 gives limit 4."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 4.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-35",
+   "node": "m-5-13",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the real constant 𝑘 for which lim 𝑥→0 𝑒𝑘𝑥 − 1 sin(2𝑥)= 3.",
+   "hints": [
+    "One differentiation gives limiting ratio 𝑘𝑒𝑘𝑥/[2 cos(2𝑥)] → 𝑘/2."
+   ],
+   "solution": [
+    "One differentiation gives limiting ratio 𝑘𝑒𝑘𝑥/[2 cos(2𝑥)] → 𝑘/2.",
+    "Thus 𝑘/2 = 3 , so 𝑘 = 6 .",
+    "This also covers 𝑘 = 0, which would give limit zero and is not a solution."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑘 = 6.",
+    "accept": []
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-36",
+   "node": "m-5-13",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate lim 𝑥→+∞ 𝑥2 (𝑒1/𝑥 − 1 − 1 𝑥).",
+   "hints": [
+    "With 𝑢 = 1/𝑥 , the expression becomes (𝑒𝑢 − 1 − 𝑢)/𝑢2, where 𝑢 → 0 +."
+   ],
+   "solution": [
+    "With 𝑢 = 1/𝑥 , the expression becomes (𝑒𝑢 − 1 − 𝑢)/𝑢2, where 𝑢 → 0 +.",
+    "It has form 0/0.",
+    "Applying l'Hopital's rule twice gives 𝑒𝑢/2 → 1/2."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005,
+    "units": "/2."
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-37",
+   "node": "m-5-13",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate lim 𝑥→0 ln(1 + 𝑥) − 𝑥 + 𝑥2/2 sin3 𝑥 .",
+   "hints": [
+    "The numerator is 𝑥3/3 + 𝑂(𝑥4), from the logarithmic expansion."
+   ],
+   "solution": [
+    "The numerator is 𝑥3/3 + 𝑂(𝑥4), from the logarithmic expansion.",
+    "Also sin 3 𝑥 = 𝑥 3(sin 𝑥/𝑥)3, and the factor in brackets tends to 1.",
+    "Thus the leading cubic coeﬀicients have ratio 1/3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005,
+    "units": "/3."
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-38",
+   "node": "m-5-13",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate lim 𝑥→0 tan 𝑥 − 𝑥 𝑥 − sin 𝑥 .",
+   "hints": [
+    "Use tan 𝑥 = 𝑥 + 𝑥3/3 + 𝑂(𝑥5)and sin 𝑥 = 𝑥 − 𝑥3/6 + 𝑂(𝑥5)."
+   ],
+   "solution": [
+    "Use tan 𝑥 = 𝑥 + 𝑥3/3 + 𝑂(𝑥5)and sin 𝑥 = 𝑥 − 𝑥3/6 + 𝑂(𝑥5).",
+    "The first nonzero terms are 𝑥3/3 and 𝑥3/6, whose ratio is 2.",
+    "The tangent expansion can also be obtained by dividing the standard sine and cosine expansions."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-39",
+   "node": "m-5-13",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate lim 𝑥→0 1 − cos 𝑥 − 𝑥2/2 𝑥4 .",
+   "hints": [
+    "From cos 𝑥 = 1 − 𝑥2/2 + 𝑥4/24 + 𝑂(𝑥6), both the constant and quadratic terms cancel in the numerator, leaving −𝑥4/24 + 𝑂(𝑥6)."
+   ],
+   "solution": [
+    "From cos 𝑥 = 1 − 𝑥2/2 + 𝑥4/24 + 𝑂(𝑥6), both the constant and quadratic terms cancel in the numerator, leaving −𝑥4/24 + 𝑂(𝑥6).",
+    "Divide by 𝑥4."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": -1.0,
+    "tol": 0.005,
+    "units": "/24."
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-40",
+   "node": "m-5-13",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate lim 𝑥→0 𝑒𝑥2 − cos 𝑥 − 3 2 𝑥2 𝑥4 .",
+   "hints": [
+    "Expand 𝑒𝑥2 = 1 + 𝑥 2 + 𝑥4/2 + 𝑂(𝑥6)and cos 𝑥 = 1 − 𝑥 2/2 + 𝑥4/24 + 𝑂(𝑥6)."
+   ],
+   "solution": [
+    "Expand 𝑒𝑥2 = 1 + 𝑥 2 + 𝑥4/2 + 𝑂(𝑥6)and cos 𝑥 = 1 − 𝑥 2/2 + 𝑥4/24 + 𝑂(𝑥6).",
+    "Subtraction cancels the constant terms, and the prescribed 3𝑥2/2 cancels the quadratic term.",
+    "The remaining coeﬀicient is 1/2 − 1/24 = 11/24.",
+    "MATHEMATICS AA HL Solutions / 5.13 AHL"
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 11.0,
+    "tol": 0.005,
+    "units": "/24."
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-41",
+   "node": "m-5-13",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate lim 𝑥→0 sin 𝑥 − 𝑥cos 𝑥 𝑥3 .",
+   "hints": [
+    "After one application of l'Hopital's rule, the numerator derivative is 𝑥sin 𝑥 and the denominator deriva- tive is 3𝑥2."
+   ],
+   "solution": [
+    "After one application of l'Hopital's rule, the numerator derivative is 𝑥sin 𝑥 and the denominator deriva- tive is 3𝑥2.",
+    "Their ratio is sin 𝑥/(3𝑥), which tends to 1/3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005,
+    "units": "/3."
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-42",
+   "node": "m-5-13",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find real 𝑎, 𝑏 such that lim 𝑥→0 𝑒2𝑥 − 1 − 𝑎𝑥 − 𝑏𝑥2 𝑥3 is finite. Then evaluate the limit.",
+   "hints": [
+    "Expand 𝑒2𝑥 = 1 + 2𝑥 + 2𝑥 2 + 4𝑥3/3 + 𝑂(𝑥4)."
+   ],
+   "solution": [
+    "Expand 𝑒2𝑥 = 1 + 2𝑥 + 2𝑥 2 + 4𝑥3/3 + 𝑂(𝑥4).",
+    "After division by 𝑥3, any nonzero linear or quadratic coeﬀicient would produce an unbounded term.",
+    "Thus 𝑎 = 2, 𝑏 = 2.",
+    "The surviving cubic coeﬀicient gives limit 4/3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 2, 𝑏 = 2 ; limit 4/3.",
+    "accept": []
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-43",
+   "node": "m-5-13",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find the real 𝑎 for which lim 𝑥→0 ln(1 + 𝑎𝑥) −sin(2𝑥) 𝑥2 is finite, and calculate that limit.",
+   "hints": [
+    "The numerator expands as (𝑎 − 2)𝑥 − 𝑎2𝑥2/2 + 𝑂(𝑥3)."
+   ],
+   "solution": [
+    "The numerator expands as (𝑎 − 2)𝑥 − 𝑎2𝑥2/2 + 𝑂(𝑥3).",
+    "Finiteness after division by 𝑥2 requires 𝑎 = 2 .",
+    "The quadratic coeﬀicient is then −𝑎2/2 = −2 .",
+    "For this value the logarithm is defined throughout a neighbourhood of zero."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 2; limit −2.",
+    "accept": [
+     "𝑎 = 2; limit -2."
+    ]
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-44",
+   "node": "m-5-13",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate lim 𝑥→0 (1 + 𝑥)1/𝑥, using logarithms to justify the result.",
+   "hints": [
+    "For 𝑥 near zero with 𝑥 ≠ 0 , the base is positive."
+   ],
+   "solution": [
+    "For 𝑥 near zero with 𝑥 ≠ 0 , the base is positive.",
+    "Write 𝑦 = (1 + 𝑥)1/𝑥, so ln 𝑦 = ln(1 + 𝑥)/𝑥 → 1, by l'Hopital's rule.",
+    "Continuity of the exponential gives 𝑦 → 𝑒."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "𝑒.",
+    "accept": []
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-45",
+   "node": "m-5-13",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate lim 𝑥→0+ 𝑥𝑥.",
+   "hints": [
+    "Write 𝑥𝑥 = 𝑒𝑥 ln 𝑥."
+   ],
+   "solution": [
+    "Write 𝑥𝑥 = 𝑒𝑥 ln 𝑥.",
+    "The exponent tends to zero: 𝑥ln 𝑥 = ln 𝑥/(1/𝑥), whose l'Hopital derivative quotient is −𝑥 → 0.",
+    "Hence the original expression tends to 𝑒0 = 1."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-46",
+   "node": "m-5-13",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate lim 𝑥→+∞ (1 + 3 𝑥) 2𝑥 . MATHEMATICS AA HL Questions / 5.13 AHL",
+   "hints": [
+    "The logarithm is 2𝑥ln(1 + 3/𝑥) = 6 ln(1 + 𝑢)/𝑢, where 𝑢 = 3/𝑥 → 0 +."
+   ],
+   "solution": [
+    "The logarithm is 2𝑥ln(1 + 3/𝑥) = 6 ln(1 + 𝑢)/𝑢, where 𝑢 = 3/𝑥 → 0 +.",
+    "The ratio tends to 1, so the logarithm tends to 6.",
+    "Exponentiating gives 𝑒6."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑒6.",
+    "accept": []
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-47",
+   "node": "m-5-13",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate lim 𝑥→0 (1 + 𝑥)1/𝑥 − 𝑒 𝑥 .",
+   "hints": [
+    "Let 𝑦 = (1 + 𝑥)1/𝑥."
+   ],
+   "solution": [
+    "Let 𝑦 = (1 + 𝑥)1/𝑥.",
+    "Then ln 𝑦 = ln(1 + 𝑥)/𝑥 = 1 − 𝑥/2 + 𝑂(𝑥2).",
+    "Thus 𝑦 = 𝑒 exp(−𝑥/2 + 𝑂(𝑥2)) = 𝑒[1 − 𝑥/2 + 𝑂(𝑥2)].",
+    "Subtract 𝑒, divide by 𝑥, and take the limit."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "−𝑒/2.",
+    "accept": [
+     "-𝑒/2."
+    ]
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-48",
+   "node": "m-5-13",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate lim 𝑥→0 ( 1 𝑥 − 1 ln(1 + 𝑥)).",
+   "hints": [
+    "Combine the fractions: [ln(1+𝑥)−𝑥]/[𝑥ln(1+𝑥)]."
+   ],
+   "solution": [
+    "Combine the fractions: [ln(1+𝑥)−𝑥]/[𝑥ln(1+𝑥)].",
+    "The numerator is −𝑥2/2+𝑂(𝑥3)and the denominator is 𝑥2 + 𝑂(𝑥3).",
+    "Their ratio therefore tends to −1/2.",
+    "The logarithm is nonzero for suﬀiciently small nonzero 𝑥."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": -1.0,
+    "tol": 0.005,
+    "units": "/2."
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-49",
+   "node": "m-5-13",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate lim 𝑥→0 𝑒sin 𝑥 − 𝑒𝑥 𝑥3 .",
+   "hints": [
+    "Factor out 𝑒𝑥, leaving 𝑒𝑥[𝑒sin 𝑥−𝑥 − 1]/𝑥3."
+   ],
+   "solution": [
+    "Factor out 𝑒𝑥, leaving 𝑒𝑥[𝑒sin 𝑥−𝑥 − 1]/𝑥3.",
+    "Put 𝑢 = sin 𝑥 − 𝑥.",
+    "Then (𝑒𝑢 − 1)/𝑢 → 1, while 𝑢/𝑥3 → −1/6 and 𝑒𝑥 → 1.",
+    "Multiplying these limits gives −1/6.",
+    "MATHEMATICS AA HL Solutions / 5.13 AHL"
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": -1.0,
+    "tol": 0.005,
+    "units": "/6."
+   },
+   "syllabus": "5.13"
+  },
+  {
+   "id": "m-5-13-50",
+   "node": "m-5-13",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find all real 𝑎, 𝑏 for which lim 𝑥→0 ln(1 + 𝑥) −sin 𝑥 + 𝑎𝑥2 + 𝑏𝑥3 𝑥4 is finite, and evaluate that limit. MATHEMATICS AA HL Questions / 5.14 AHL 5.14 AHL | Implicit differentiation and related rates 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 490",
+   "hints": [
+    "Subtract the standard expansions to obtain ln (1 + 𝑥) −sin 𝑥 = −𝑥2/2 + 𝑥3/2 − 𝑥4/4 + 𝑂(𝑥5)."
+   ],
+   "solution": [
+    "Subtract the standard expansions to obtain ln (1 + 𝑥) −sin 𝑥 = −𝑥2/2 + 𝑥3/2 − 𝑥4/4 + 𝑂(𝑥5).",
+    "Finiteness after division by 𝑥4 forces the quadratic and cubic coeﬀicients to vanish, so 𝑎 = 1/2, 𝑏 = −1/2 .",
+    "The remaining fourth-order coeﬀicient is −1/4.",
+    "MATHEMATICS AA HL Solutions / 5.14 AHL 5.14 AHL solutions | Implicit differentiation and related rates Question numbers link back to the practice section.",
+    "Answers are followed by the essential working."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 1/2, 𝑏 = −1/2 ; limit −1/4.",
+    "accept": [
+     "𝑎 = 1/2, 𝑏 = -1/2 ; limit -1/4."
+    ]
    },
    "syllabus": "5.13"
   },
@@ -51468,7 +60776,7 @@ window.CONTENT = {
    "node": "m-5-14",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A cylinder is inscribed in a sphere of radius 6 cm. Its height ℎ cannot exceed 6 cm. Find its greatest possible volume, in cubic centimetres. MATHEMATICS AA HL Questions / 5.15 AHL 5.15 AHL | Further derivative and integral families 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 391",
+   "prompt": "A cylinder is inscribed in a sphere of radius 6 cm. Its height ℎ cannot exceed 6 cm. Find its greatest possible volume, in cubic centimetres. MATHEMATICS AA HL Questions / 5.14 AHL",
    "hints": [
     "The radius relation gives 𝑉 = 𝜋ℎ(36 − ℎ2/4)."
    ],
@@ -51476,8 +60784,7 @@ window.CONTENT = {
     "The radius relation gives 𝑉 = 𝜋ℎ(36 − ℎ2/4).",
     "On 0 ≤ ℎ ≤ 6 , 𝑉 ′ = 𝜋(36 − 3ℎ2/4) > 0.",
     "Hence the maximum occurs at the allowed endpoint ℎ = 6 and equals 162𝜋.",
-    "MATHEMATICS AA HL Solutions / 5.15 AHL 5.15 AHL solutions | Further derivative and integral families Question numbers link back to the practice section.",
-    "Answers are followed by the essential working."
+    "MATHEMATICS AA HL Solutions / 5.14 AHL"
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -51486,6 +60793,770 @@ window.CONTENT = {
     "value": 162.0,
     "tol": 0.005,
     "units": "𝜋"
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-21",
+   "node": "m-5-14",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "The curve 𝑥2 + 𝑥𝑦 + 𝑦2 = 7 passes through (1, 2). Find the gradient and equation of its tangent there.",
+   "hints": [
+    "5 , 𝑦 − 2 = − 4 5 (𝑥 − 1)."
+   ],
+   "solution": [
+    "5 , 𝑦 − 2 = − 4 5 (𝑥 − 1).",
+    "Differentiate to obtain 2𝑥 + 𝑦 + (𝑥 + 2𝑦)𝑦′ = 0.",
+    "Hence 𝑦′ = −(2𝑥 + 𝑦)/(𝑥 + 2𝑦), which equals −4/5 at the point.",
+    "Substitute this gradient into the point–gradient equation."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑚 = − 4",
+    "accept": [
+     "𝑚 = - 4"
+    ]
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-22",
+   "node": "m-5-14",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find 𝑑𝑦/𝑑𝑥at (1, 1)on 𝑒𝑥𝑦 + 𝑦 = 𝑒 + 1.",
+   "hints": [
+    "𝑒 + 1."
+   ],
+   "solution": [
+    "𝑒 + 1.",
+    "The chain and product rules give 𝑒𝑥𝑦(𝑦 + 𝑥𝑦′) + 𝑦′ = 0.",
+    "At (1, 1), this is 𝑒 + (𝑒 + 1)𝑦′ = 0, giving the stated result."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "− 𝑒",
+    "accept": [
+     "- 𝑒"
+    ]
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-23",
+   "node": "m-5-14",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "On 𝑥sin 𝑦 + 𝑦2 = 𝜋2/4, find the equation of the normal at (0, 𝜋/2).",
+   "hints": [
+    "Differentiation gives sin 𝑦 + (𝑥cos 𝑦 + 2𝑦)𝑦′ = 0."
+   ],
+   "solution": [
+    "Differentiation gives sin 𝑦 + (𝑥cos 𝑦 + 2𝑦)𝑦′ = 0.",
+    "Thus the tangent gradient at the point is −1/𝜋; the normal gradient is its negative reciprocal, 𝜋."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 − 𝜋/2 = 𝜋𝑥.",
+    "accept": [
+     "𝑦 - 𝜋/2 = 𝜋𝑥."
+    ]
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-24",
+   "node": "m-5-14",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "The point (3, 3)lies on 𝑥3 + 𝑦3 = 6𝑥𝑦. Find the tangent and its intercepts with the coordinate axes.",
+   "hints": [
+    "Differentiate: 3𝑥2 + 3𝑦2𝑦′ = 6𝑦 + 6𝑥𝑦′."
+   ],
+   "solution": [
+    "Differentiate: 3𝑥2 + 3𝑦2𝑦′ = 6𝑦 + 6𝑥𝑦′.",
+    "At (3, 3), 9𝑦′ = −9 , so the gradient is −1.",
+    "The tangent is 𝑦 − 3 = −(𝑥 − 3)."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑥 + 𝑦 = 6; intercepts (6, 0)and (0, 6).",
+    "accept": []
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-25",
+   "node": "m-5-14",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For ln(𝑥 + 𝑦) = 𝑥 − 𝑦, find the tangent at (1/2, 1/2). State the necessary restriction on 𝑥 + 𝑦.",
+   "hints": [
+    "2 , with 𝑥 + 𝑦 > 0."
+   ],
+   "solution": [
+    "2 , with 𝑥 + 𝑦 > 0.",
+    "The logarithm requires 𝑥 + 𝑦 > 0 .",
+    "Differentiating gives (1 + 𝑦′)/(𝑥 + 𝑦) = 1 − 𝑦′.",
+    "At the given point, 1 + 𝑦′ = 1 − 𝑦′, so 𝑦′ = 0."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = 1",
+    "accept": []
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-26",
+   "node": "m-5-14",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A point moves on 𝑥2/9 + 𝑦2/4 = 1. When it is at (9/5, 8/5), 𝑑𝑥/𝑑𝑡 = 3. Find 𝑑𝑦/𝑑𝑡.",
+   "hints": [
+    "2 ."
+   ],
+   "solution": [
+    "2 .",
+    "Differentiate with respect to time: (2𝑥/9) ̇ 𝑥 + (𝑦/2) ̇ 𝑦 = 0.",
+    "Hence ̇ 𝑦 = −4𝑥 ̇ 𝑥/(9𝑦) = −3/2.",
+    "The negative sign indicates decreasing 𝑦."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "− 3",
+    "accept": [
+     "- 3"
+    ]
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-27",
+   "node": "m-5-14",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A conical vessel has water-surface radius 𝑟 = ℎ/2, where ℎ is the water depth in cm. Water enters at 3𝜋cm3 s−1. Find 𝑑ℎ/𝑑𝑡when ℎ = 2.",
+   "hints": [
+    "Using 𝑉 = 𝜋𝑟 2ℎ/3, substitute 𝑟 = ℎ/2 first: 𝑉 = 𝜋ℎ 3/12."
+   ],
+   "solution": [
+    "Using 𝑉 = 𝜋𝑟 2ℎ/3, substitute 𝑟 = ℎ/2 first: 𝑉 = 𝜋ℎ 3/12.",
+    "Thus ̇𝑉 = (𝜋ℎ2/4)̇ℎ.",
+    "At ℎ = 2, 3𝜋 = 𝜋 ̇ℎ."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 3.0,
+    "tol": 0.005,
+    "units": "cm s-1."
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-28",
+   "node": "m-5-14",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A 13 m ladder rests against a vertical wall. Its foot is 5 m from the wall and moves away at 2 m s−1. Find the velocity of its top.",
+   "hints": [
+    "6 m s−1 vertically; it moves downward."
+   ],
+   "solution": [
+    "6 m s−1 vertically; it moves downward.",
+    "Let 𝑥 and 𝑦 be the horizontal and vertical distances.",
+    "Then 𝑥2 + 𝑦2 = 169, so 𝑦 = 12 at the instant.",
+    "Differentiating gives 𝑥 ̇ 𝑥 + 𝑦 ̇ 𝑦 = 0, hence ̇ 𝑦 = −5(2)/12 = −5/6."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "− 5",
+    "accept": [
+     "- 5"
+    ]
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-29",
+   "node": "m-5-14",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "An observer moves directly away from the foot of a 20 m tower at 4 m s−1. Find the rate of change of the angle of elevation when the observer is 20 m from the tower.",
+   "hints": [
+    "10 rad s−1."
+   ],
+   "solution": [
+    "10 rad s−1.",
+    "With horizontal distance 𝑥 and angle 𝜃, tan 𝜃 = 20/𝑥 .",
+    "Differentiate: sec 2 𝜃 ̇𝜃 = −20 ̇ 𝑥/𝑥2.",
+    "At 𝑥 = 20, 𝜃 = 𝜋/4, so 2 ̇𝜃 = −1/5."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "− 1",
+    "accept": [
+     "- 1"
+    ]
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-30",
+   "node": "m-5-14",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A cylinder has radius 2 cm and height 5 cm. At that instant its radius increases at 0.1 cm s−1, while its height decreases at 0.2 cm s−1. Find its volume rate.",
+   "hints": [
+    "5 cm3 s−1."
+   ],
+   "solution": [
+    "5 cm3 s−1.",
+    "From 𝑉 = 𝜋𝑟 2ℎ, ̇𝑉 = 𝜋(2𝑟ℎ ̇ 𝑟 + 𝑟2 ̇ℎ).",
+    "Substitution gives 𝜋[2(2)(5)(1/10) + 4(−1/5)] = 6𝜋/5.",
+    "MATHEMATICS AA HL Solutions / 5.14 AHL"
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 6.0,
+    "tol": 0.005,
+    "units": "𝜋"
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-31",
+   "node": "m-5-14",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A 2 m person walks away from a 6 m lamp at 3 m s−1. Find the rate at which the shadow length increases and the speed of its tip.",
+   "hints": [
+    "2 m s−1; tip: 9 2 m s−1."
+   ],
+   "solution": [
+    "2 m s−1; tip: 9 2 m s−1.",
+    "Let 𝑥 be the person's distance from the lamp and 𝑠 the shadow length.",
+    "Similar triangles give 6/(𝑥+𝑠) = 2/𝑠, hence 𝑠 = 𝑥/2.",
+    "Therefore ̇ 𝑠 = ̇ 𝑥/2 = 3/2, while the tip has coordinate 𝑥+𝑠 and speed 3+3/2 = 9/2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Shadow: 3",
+    "accept": []
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-32",
+   "node": "m-5-14",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A gas satisfies 𝑃 𝑉 = 240 , with 𝑃 in kPa and 𝑉 in litres. When 𝑃 = 30 , pressure falls at 3 kPa s−1. Find the volume and its rate of change.",
+   "hints": [
+    "5 L s−1."
+   ],
+   "solution": [
+    "5 L s−1.",
+    "First 𝑉 = 240/30 = 8 .",
+    "Differentiating the product gives 𝑉 ̇𝑃 + 𝑃 ̇𝑉 = 0 .",
+    "Thus 8(−3) + 30̇𝑉 = 0 , so ̇𝑉 = 4/5 ."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑉 = 8 L, ̇𝑉 = 4",
+    "accept": []
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-33",
+   "node": "m-5-14",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find all points on 𝑥2 + 𝑥𝑦 + 𝑦2 = 3 having (a) a horizontal tangent and (b) a vertical tangent.",
+   "hints": [
+    "Implicit differentiation gives 𝑦′ = −(2𝑥 + 𝑦)/(𝑥 + 2𝑦)."
+   ],
+   "solution": [
+    "Implicit differentiation gives 𝑦′ = −(2𝑥 + 𝑦)/(𝑥 + 2𝑦).",
+    "For a horizontal tangent, 𝑦 = −2𝑥; substitution gives 3𝑥2 = 3 .",
+    "For a vertical tangent, 𝑥 = −2𝑦 ; substitution gives 3𝑦2 = 3 .",
+    "In each case the other expression in the derivative is nonzero, so the tangents are regular."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(a) (1, −2), (−1, 2); (b) (−2, 1), (2, −1).",
+    "accept": [
+     "(a) (1, -2), (-1, 2); (b) (-2, 1), (2, -1)."
+    ]
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-34",
+   "node": "m-5-14",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A point moves on the upper semicircle 𝑥2 + 𝑦2 = 4 with constant 𝑑𝑥/𝑑𝑡 = 3. At ( √ 3, 1), find 𝑑𝑦/𝑑𝑡 and 𝑑2𝑦/𝑑𝑡2. MATHEMATICS AA HL Questions / 5.14 AHL",
+   "hints": [
+    "√ 3, ̈ 𝑦 = −36 ."
+   ],
+   "solution": [
+    "√ 3, ̈ 𝑦 = −36 .",
+    "From 𝑥 ̇ 𝑥 + 𝑦 ̇ 𝑦 = 0, ̇ 𝑦 = −3 √ 3.",
+    "Differentiate again: ̇ 𝑥2 + 𝑥 ̈ 𝑥 + ̇ 𝑦2 + 𝑦 ̈ 𝑦 = 0.",
+    "Since ̈ 𝑥 = 0, 9 + 27 + ̈ 𝑦 = 0."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "̇ 𝑦 = −3",
+    "accept": [
+     "̇ 𝑦 = -3"
+    ]
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-35",
+   "node": "m-5-14",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A rectangle has perimeter 40 cm. Its sides are 6 cm and 14 cm when its area increases at 12 cm2 s−1. Find the rate of change of its diagonal.",
+   "hints": [
+    "58 cm s−1."
+   ],
+   "solution": [
+    "58 cm s−1.",
+    "Let 𝑥 + 𝑦 = 20 , so ̇ 𝑦 = − ̇ 𝑥.",
+    "Since 𝐴 = 𝑥𝑦 , ̇𝐴 = (𝑦 − 𝑥) ̇ 𝑥 = 8 ̇ 𝑥, giving ̇ 𝑥 = 3/2.",
+    "For 𝑑2 = 𝑥 2 + 𝑦2, 𝑑 ̇𝑑 = (𝑥 − 𝑦) ̇ 𝑥 = −12.",
+    "As 𝑑 = √ 232 = 2 √ 58, the required rate follows."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "− 6√",
+    "accept": [
+     "- 6√"
+    ]
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-36",
+   "node": "m-5-14",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "On 𝑥2 + 𝑥𝑦 + 𝑦2 = 7, find 𝑦′ and 𝑦′′at (1, 2). Determine whether the nearby curve lies above or below its tangent.",
+   "hints": [
+    "5 , 𝑦′′ = − 42 125 ; below its tangent locally."
+   ],
+   "solution": [
+    "5 , 𝑦′′ = − 42 125 ; below its tangent locally.",
+    "The first derivative relation is 2𝑥 + 𝑦 + (𝑥 + 2𝑦)𝑦′ = 0.",
+    "Differentiating again yields 2 + 2𝑦′ + 2(𝑦′)2 + (𝑥 + 2𝑦)𝑦′′ = 0.",
+    "At the point, 𝑦′ = −4/5, giving 5𝑦′′ = −42/25.",
+    "The negative second derivative implies local concavity down."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦′ = − 4",
+    "accept": [
+     "𝑦′ = - 4"
+    ]
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-37",
+   "node": "m-5-14",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑥3 + 𝑦3 = 3𝑥𝑦, find the tangent at (3/2, 3/2)and the value of 𝑑2𝑦/𝑑𝑥2 there.",
+   "hints": [
+    "3 ."
+   ],
+   "solution": [
+    "3 .",
+    "Differentiate to obtain 3𝑥2 + 3𝑦2𝑦′ − 3𝑦 − 3𝑥𝑦′ = 0.",
+    "At the point this gives 𝑦′ = −1.",
+    "Differentiate again: 6𝑥 + 6𝑦(𝑦′)2 − 6𝑦′ + (3𝑦2 − 3𝑥)𝑦′′ = 0.",
+    "Substitution gives 24 + (9/4)𝑦′′ = 0."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑥 + 𝑦 = 3, 𝑦′′ = − 32",
+    "accept": [
+     "𝑥 + 𝑦 = 3, 𝑦′′ = - 32"
+    ]
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-38",
+   "node": "m-5-14",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "The branch of 𝑥2𝑦 +𝑦3 = 10 through (1, 2)is locally a function of 𝑥. Find its first and second derivatives at that point.",
+   "hints": [
+    "13 , 𝑦′′ = − 660 2197 ."
+   ],
+   "solution": [
+    "13 , 𝑦′′ = − 660 2197 .",
+    "First 2𝑥𝑦 + (𝑥2 + 3𝑦2)𝑦′ = 0, so 𝑦′ = −4/13.",
+    "A second differentiation gives 2𝑦 + 4𝑥𝑦′ + 6𝑦(𝑦′)2 + (𝑥2 + 3𝑦2)𝑦′′ = 0.",
+    "The non- 𝑦′′terms sum to 660/169, and the coeﬀicient of 𝑦′′is 13."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦′ = − 4",
+    "accept": [
+     "𝑦′ = - 4"
+    ]
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-39",
+   "node": "m-5-14",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "The curve 𝑥2 + 𝑘𝑥𝑦 + 𝑦2 = 𝑐 has a horizontal tangent at (2, 1). Find 𝑘, 𝑐 and the second derivative there.",
+   "hints": [
+    "3 ."
+   ],
+   "solution": [
+    "3 .",
+    "The first derivative equation is 2𝑥 + 𝑘𝑦 + (𝑘𝑥 + 2𝑦)𝑦′ = 0.",
+    "Horizontal tangency gives 4 + 𝑘 = 0 , hence 𝑘 = −4 .",
+    "Substitution in the curve gives 𝑐 = −3 .",
+    "Differentiating again and setting 𝑦′ = 0 gives 2 + (𝑘𝑥 + 2𝑦)𝑦′′ = 0; the coeﬀicient is −6.",
+    "MATHEMATICS AA HL Solutions / 5.14 AHL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑘 = −4, 𝑐 = −3, 𝑦′′ = 1",
+    "accept": [
+     "𝑘 = -4, 𝑐 = -3, 𝑦′′ = 1"
+    ]
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-40",
+   "node": "m-5-14",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For the branch ln 𝑦+𝑥𝑦 = 𝑥2 through (1, 1), find 𝑦′and 𝑦′′there. Use 𝑦(1+ℎ) ≈ 𝑦(1)+ℎ𝑦′(1)+ℎ2𝑦′′(1)/2 to estimate 𝑦(1.02).",
+   "hints": [
+    "2 , 𝑦′′ = 5 8 , 𝑦(1.02) ≈ 1.010125."
+   ],
+   "solution": [
+    "2 , 𝑦′′ = 5 8 , 𝑦(1.02) ≈ 1.010125.",
+    "Differentiating gives (1/𝑦 + 𝑥)𝑦′ + 𝑦 = 2𝑥, hence 2𝑦′ + 1 = 2.",
+    "A second differentiation yields (1/𝑦 + 𝑥)𝑦′′ − (𝑦′)2/𝑦2 + 2𝑦′ = 2 .",
+    "Thus 2𝑦′′ − 1/4 + 1 = 2 , giving 5/8.",
+    "Insert ℎ = 0.02 into the supplied quadratic formula."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦′ = 1",
+    "accept": []
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-41",
+   "node": "m-5-14",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Water in a conical tank has radius equal to its depth ℎ. The volume decreases at rate 𝜋 √ ℎ cubic units per second. Find 𝑑ℎ/𝑑𝑡and 𝑑2ℎ/𝑑𝑡2 when ℎ = 4.",
+   "hints": [
+    "8 , ̈ℎ = − 3 512 ."
+   ],
+   "solution": [
+    "8 , ̈ℎ = − 3 512 .",
+    "Since 𝑉 = 𝜋ℎ 3/3, 𝜋ℎ2 ̇ℎ = −𝜋 √ ℎ, so ̇ℎ = −ℎ−3/2.",
+    "Differentiate with respect to time: ̈ℎ = (3/2)ℎ−5/2 ̇ℎ = −(3/2)ℎ−4.",
+    "At ℎ = 4, this is −3/512."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "̇ℎ = − 1",
+    "accept": [
+     "̇ℎ = - 1"
+    ]
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-42",
+   "node": "m-5-14",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A sphere expands with 𝑑𝑟/𝑑𝑡 = 2/𝑟. Find its surface-area rate, volume rate and second time derivative of volume when 𝑟 = 3.",
+   "hints": [
+    "3 ."
+   ],
+   "solution": [
+    "3 .",
+    "From 𝐴 = 4𝜋𝑟2, ̇𝐴 = 8𝜋𝑟(2/𝑟) = 16𝜋.",
+    "From 𝑉 = 4𝜋𝑟 3/3, ̇𝑉 = 4𝜋𝑟 2(2/𝑟) = 8𝜋𝑟.",
+    "Thus ̈𝑉 = 8𝜋 ̇ 𝑟 = 16𝜋/𝑟."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "̇𝐴 = 16𝜋, ̇𝑉 = 24𝜋, ̈𝑉 = 16𝜋",
+    "accept": []
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-43",
+   "node": "m-5-14",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A 10 m ladder has its foot 6 m from a wall. At this instant the foot moves away at 2 m s−1 and accelerates at 1/2 m s−2. Find the vertical velocity and acceleration of the top.",
+   "hints": [
+    "2 m s−1, ̈ 𝑦 = − 37 32 m s−2."
+   ],
+   "solution": [
+    "2 m s−1, ̈ 𝑦 = − 37 32 m s−2.",
+    "At the instant, 𝑦 = 8.",
+    "From 𝑥 ̇ 𝑥+𝑦 ̇ 𝑦 = 0, ̇ 𝑦 = −12/8 = −3/2.",
+    "Differentiate again to get ̇ 𝑥2+𝑥 ̈ 𝑥+ ̇ 𝑦2+𝑦 ̈ 𝑦 = 0.",
+    "Thus 4 + 3 + 9/4 + 8 ̈ 𝑦 = 0, giving the acceleration."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "̇ 𝑦 = −3",
+    "accept": [
+     "̇ 𝑦 = -3"
+    ]
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-44",
+   "node": "m-5-14",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Two vehicles are on perpendicular roads meeting at 𝑂. At an instant their distances from 𝑂 are 40 m and 30 m. The first moves away at a constant 5 m s−1, the second towards 𝑂 at a constant 2 m s−1. Find the first two time derivatives of their separation.",
+   "hints": [
+    "5 m s−1, ̈𝐷 = 529 1250 m s−2."
+   ],
+   "solution": [
+    "5 m s−1, ̈𝐷 = 529 1250 m s−2.",
+    "With 𝐷2 = 𝑥2 + 𝑦2, 𝐷 = 50 and 𝐷 ̇𝐷 = 𝑥 ̇ 𝑥 + 𝑦 ̇ 𝑦 = 200 − 60, so ̇𝐷 = 14/5.",
+    "Constant vehicle velocities give ̇𝐷2 + 𝐷 ̈𝐷 = ̇ 𝑥2 + ̇ 𝑦2 = 29.",
+    "Hence ̈𝐷 = [29 − 196/25]/50 = 529/1250."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "̇𝐷 = 14",
+    "accept": []
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-45",
+   "node": "m-5-14",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A deforming cylinder has constant volume 100𝜋cm3. Its radius increases at a constant 1/5 cm s−1. When the radius is 2 cm, find its height, height rate and height acceleration.",
+   "hints": [
+    "2 cm s−2."
+   ],
+   "solution": [
+    "2 cm s−2.",
+    "The volume equation gives ℎ = 100𝑟−2.",
+    "Therefore ̇ℎ = −200𝑟−3 ̇ 𝑟.",
+    "Since ̇ 𝑟is constant, ̈ℎ = 600𝑟−4( ̇ 𝑟)2.",
+    "Substitute 𝑟 = 2 and ̇ 𝑟 = 1/5."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "ℎ = 25 cm, ̇ℎ = −5 cm s−1, ̈ℎ = 3",
+    "accept": [
+     "ℎ = 25 cm, ̇ℎ = -5 cm s-1, ̈ℎ = 3"
+    ]
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-46",
+   "node": "m-5-14",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find both tangents to 𝑥2 + 𝑥𝑦 + 𝑦2 = 3 that are parallel to 𝑦 = 𝑥. Then find the perpendicular distance between them. MATHEMATICS AA HL Questions / 5.14 AHL",
+   "hints": [
+    "√ 3; distance 2 √ 6."
+   ],
+   "solution": [
+    "√ 3; distance 2 √ 6.",
+    "Setting −(2𝑥+𝑦)/(𝑥+2𝑦) = 1 gives 𝑥+𝑦 = 0.",
+    "The curve then gives 𝑥2 = 3, so the points are ( √ 3, − √ 3) and (− √ 3, √ 3).",
+    "Their tangents have constants ∓2 √ 3.",
+    "For parallel lines 𝑦 − 𝑥 = 𝑐 , perpendicular separation is |Δ𝑐|/ √ 2 = 4 √ 3/ √ 2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = 𝑥 ± 2",
+    "accept": []
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-47",
+   "node": "m-5-14",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A right circular cone is inscribed in a sphere of radius 𝑅. Its height ℎ satisfies 0 < ℎ ≤ 𝐻 , where 0 < 𝐻 ≤ 2𝑅 . The base radius obeys 𝑟2 = 2𝑅ℎ − ℎ2. Find the height giving the greatest volume and give the maximum volume as a piecewise expression in 𝐻.",
+   "hints": [
+    "3𝐻 2(2𝑅 − 𝐻)if 𝐻 ≤ 4𝑅/3 , and 32𝜋𝑅3 81 otherwise."
+   ],
+   "solution": [
+    "3𝐻 2(2𝑅 − 𝐻)if 𝐻 ≤ 4𝑅/3 , and 32𝜋𝑅3 81 otherwise.",
+    "Using the radius relation, 𝑉 = (𝜋/3)ℎ2(2𝑅 − ℎ), so 𝑉 ′ = (𝜋/3)ℎ(4𝑅 − 3ℎ).",
+    "Volume increases up to 4𝑅/3 and decreases afterwards.",
+    "If the restriction ends earlier, its endpoint is optimal.",
+    "Substituting ℎ = 4𝑅/3 gives 32𝜋𝑅3/81."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "ℎ = min(𝐻, 4𝑅/3). Maximum 𝜋",
+    "accept": []
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-48",
+   "node": "m-5-14",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A rectangle in the first quadrant has vertices (0, 0), (𝑥, 0), (0, 𝑦), (𝑥, 𝑦), where 𝑥2/16 + 𝑦2/9 = 1 . Find its greatest area (a) without further restriction and (b) when 𝑥 ≥ 3.",
+   "hints": [
+    "√ 2, 3/ √ 2); (b) 9 √ 7/4, at (3, 3 √ 7/4)."
+   ],
+   "solution": [
+    "√ 2, 3/ √ 2); (b) 9 √ 7/4, at (3, 3 √ 7/4).",
+    "Write 𝑦 = (3/4) √ 16 − 𝑥2, so 𝐴 = (3/4)𝑥 √ 16 − 𝑥2.",
+    "Its derivative is (3/4)(16 − 2𝑥2)/ √ 16 − 𝑥2.",
+    "It changes from positive to negative at 𝑥 = 2 √ 2.",
+    "On [3, 4] the derivative is negative, so the constrained maximum occurs at 𝑥 = 3.",
+    "MATHEMATICS AA HL Solutions / 5.14 AHL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(a) 6, at (𝑥, 𝑦) = (2",
+    "accept": []
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-49",
+   "node": "m-5-14",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A 10 m long trough has triangular cross-section: the water-surface width is twice its depth ℎ. Water enters at (4 − ℎ)m3 m in−1. Find the depth rate and acceleration when ℎ = 1 m.",
+   "hints": [
+    "20 m min−1, ̈ℎ = − 3 100 m min−2."
+   ],
+   "solution": [
+    "20 m min−1, ̈ℎ = − 3 100 m min−2.",
+    "The cross-sectional area is ℎ2, so 𝑉 = 10ℎ 2.",
+    "Consequently 20ℎ ̇ℎ = 4 − ℎ , giving ̇ℎ = (4 − ℎ)/(20ℎ).",
+    "Differentiation gives ̈ℎ = − ̇ℎ/(5ℎ2).",
+    "At ℎ = 1, the two values follow."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "̇ℎ = 3",
+    "accept": []
+   },
+   "syllabus": "5.14"
+  },
+  {
+   "id": "m-5-14-50",
+   "node": "m-5-14",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Two points have coordinates 𝑃 = (𝑡, 𝑡2)and 𝑄 = (2𝑡, 1), for 𝑡 ≥ 0. Find the time and distance of closest approach. Find the second time derivative of their separation at that time. MATHEMATICS AA HL Questions / 5.15 AHL 5.15 AHL | Further derivative and integral families 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 496",
+   "hints": [
+    "√ 2, 𝐷 = √ 3/2, 𝐷′′ = 4/ √ 3."
+   ],
+   "solution": [
+    "√ 2, 𝐷 = √ 3/2, 𝐷′′ = 4/ √ 3.",
+    "The squared separation is 𝐷2 = 𝑡2 + (𝑡2 − 1)2 = 𝑡4 − 𝑡2 + 1.",
+    "Its derivative is 2𝑡(2𝑡2 − 1), negative on (0, 1/ √ 2)and positive afterwards.",
+    "Hence the minimum occurs at 𝑡 = 1/ √ 2, where 𝐷2 = 3/4.",
+    "Twice differentiating gives 2(𝐷′)2 + 2𝐷𝐷′′ = 12𝑡2 − 2.",
+    "At the minimum 𝐷′ = 0, so √ 3𝐷′′ = 4."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑡 = 1/",
+    "accept": []
    },
    "syllabus": "5.14"
   },
@@ -51927,21 +61998,758 @@ window.CONTENT = {
    "node": "m-5-15",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For 𝑥 > 1, 𝑓 ′(𝑥) = 1/(𝑥2 − 1)and 𝑓(2) = 0. Find 𝑓(3)exactly. MATHEMATICS AA HL Questions / 5.16 AHL 5.16 AHL | Substitution and integration by parts 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 394",
+   "prompt": "For 𝑥 > 1, 𝑓 ′(𝑥) = 1/(𝑥2 − 1)and 𝑓(2) = 0. Find 𝑓(3)exactly. MATHEMATICS AA HL Questions / 5.15 AHL",
    "hints": [
     "2 ) 2 Partial fractions give an antiderivative 1 2 ln((𝑥−1)/(𝑥+1))."
    ],
    "solution": [
     "2 ) 2 Partial fractions give an antiderivative 1 2 ln((𝑥−1)/(𝑥+1)).",
     "Therefore 𝑓(3)−𝑓(2) =1 2 ln[(2/4)/(1/3)] = 1 2 ln(3/2).",
-    "MATHEMATICS AA HL Solutions / 5.16 AHL 5.16 AHL solutions | Substitution and integration by parts Question numbers link back to the practice section.",
-    "Answers are followed by the essential working."
+    "MATHEMATICS AA HL Solutions / 5.15 AHL"
    ],
    "misconceptions": [],
    "format": "short",
    "skill": "calculation",
    "answer": {
     "text": "ln (3",
+    "accept": []
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-21",
+   "node": "m-5-15",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑓(𝑥) =arctan(2𝑥 − 1) +arcsin(𝑥/2), find 𝑓′(0).",
+   "hints": [
+    "2 ."
+   ],
+   "solution": [
+    "2 .",
+    "Differentiate each term: 𝑓′(𝑥) = 2/[1 + (2𝑥 − 1)2] + 1/[2√1 − 𝑥2/4].",
+    "At zero these terms are 1 and 1/2, respectively."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 3.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-22",
+   "node": "m-5-15",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the tangent to 𝑦 = log3(𝑥2 + 1)at 𝑥 = 1.",
+   "hints": [
+    "Change base: 𝑦 = ln(𝑥2 + 1)/ln 3."
+   ],
+   "solution": [
+    "Change base: 𝑦 = ln(𝑥2 + 1)/ln 3.",
+    "Hence 𝑦′ = 2𝑥/[(𝑥2 + 1)ln 3], which is 1/ln 3 at 𝑥 = 1 .",
+    "The point on the curve is (1,log3 2)."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 − log3 2 = (𝑥 − 1)/ln 3.",
+    "accept": [
+     "𝑦 - log3 2 = (𝑥 - 1)/ln 3."
+    ]
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-23",
+   "node": "m-5-15",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Let 𝑓(𝑥) = 2 sin 𝑥. Find 𝑓′(𝜋/6)exactly.",
+   "hints": [
+    "6 2 ln 2."
+   ],
+   "solution": [
+    "6 2 ln 2.",
+    "Use 𝑑(𝑎𝑢)/𝑑𝑥 = 𝑎𝑢 ln(𝑎)𝑢′.",
+    "Thus 𝑓′ = 2 sin 𝑥 ln 2 cos 𝑥.",
+    "At 𝜋/6, the factors are √ 2, ln 2, and √ 3/2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "√",
+    "accept": []
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-24",
+   "node": "m-5-15",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the equation of the tangent to 𝑦 = sec2 𝑥 at 𝑥 = 𝜋/4.",
+   "hints": [
+    "The derivative is 2 sec 𝑥(sec 𝑥tan 𝑥) = 2 sec2 𝑥tan 𝑥."
+   ],
+   "solution": [
+    "The derivative is 2 sec 𝑥(sec 𝑥tan 𝑥) = 2 sec2 𝑥tan 𝑥.",
+    "At 𝜋/4, the function value is 2 and its gradient is 4."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 − 2 = 4(𝑥 − 𝜋/4).",
+    "accept": [
+     "𝑦 - 2 = 4(𝑥 - 𝜋/4)."
+    ]
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-25",
+   "node": "m-5-15",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate ∫ 𝜋/4 0 tan 𝑥sec2 𝑥 𝑑𝑥exactly.",
+   "hints": [
+    "2 ."
+   ],
+   "solution": [
+    "2 .",
+    "Put 𝑢 = tan 𝑥, so 𝑑𝑢 = sec2 𝑥 𝑑𝑥.",
+    "The limits become 0 and 1, giving ∫ 1 0 𝑢 𝑑𝑢 = [𝑢2/2]1 0 = 1/2."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-26",
+   "node": "m-5-15",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find ∫[2 csc2(2𝑥) − 3 sec2(3𝑥)] 𝑑𝑥.",
+   "hints": [
+    "Since 𝑑[cot(2𝑥)]/𝑑𝑥 = −2 csc2(2𝑥)and 𝑑[tan(3𝑥)]/𝑑𝑥 = 3 sec2(3𝑥), the required signs are negative for both terms."
+   ],
+   "solution": [
+    "Since 𝑑[cot(2𝑥)]/𝑑𝑥 = −2 csc2(2𝑥)and 𝑑[tan(3𝑥)]/𝑑𝑥 = 3 sec2(3𝑥), the required signs are negative for both terms."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "− cot(2𝑥) −tan(3𝑥) + 𝐶.",
+    "accept": [
+     "- cot(2𝑥) -tan(3𝑥) + 𝐶."
+    ]
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-27",
+   "node": "m-5-15",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate ∫ 3/4 0 𝑑𝑥√ 9 − 4𝑥2 exactly.",
+   "hints": [
+    "Put 𝑢 = 2𝑥/3 ."
+   ],
+   "solution": [
+    "Put 𝑢 = 2𝑥/3 .",
+    "Then 𝑑𝑥 = (3/2)𝑑𝑢 and the denominator is 3 √ 1 − 𝑢2.",
+    "The integral becomes 1 2 [arcsin 𝑢]1/2 0 = 𝜋/12."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝜋/12.",
+    "accept": []
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-28",
+   "node": "m-5-15",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate ∫ 3/2 0 𝑑𝑥 4𝑥2 + 9 exactly.",
+   "hints": [
+    "An antiderivative is 1 6 arctan(2𝑥/3), as may be checked by differentiation."
+   ],
+   "solution": [
+    "An antiderivative is 1 6 arctan(2𝑥/3), as may be checked by differentiation.",
+    "At the bounds, the inverse- tangent arguments are 1 and 0, so the value is 1 6 (𝜋/4) = 𝜋/24."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝜋/24.",
+    "accept": []
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-29",
+   "node": "m-5-15",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑥 > 2, find ∫ 5𝑥 + 1 (𝑥 + 1)(𝑥 − 2)𝑑𝑥.",
+   "hints": [
+    "3 ln(𝑥 + 1) +11 3 ln(𝑥 − 2) + 𝐶."
+   ],
+   "solution": [
+    "3 ln(𝑥 + 1) +11 3 ln(𝑥 − 2) + 𝐶.",
+    "Write the integrand as 𝐴/(𝑥 + 1) + 𝐵/(𝑥 − 2).",
+    "Comparing numerators gives 𝐴 + 𝐵 = 5 and −2𝐴 + 𝐵 = 1, so 𝐴 = 4/3, 𝐵 = 11/3.",
+    "Integrate each reciprocal; the domain makes both logarithm arguments positive."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 4.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-30",
+   "node": "m-5-15",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find ∫ 𝑥 + 1 𝑥2 + 4 𝑑𝑥.",
+   "hints": [
+    "2 ln(𝑥2 + 4) +1 2 arctan(𝑥/2) + 𝐶."
+   ],
+   "solution": [
+    "2 ln(𝑥2 + 4) +1 2 arctan(𝑥/2) + 𝐶.",
+    "Split the numerator into 𝑥 and 1.",
+    "The first term integrates by the substitution 𝑢 = 𝑥 2 + 4.",
+    "For the second, use ∫𝑑𝑥/(𝑥2 + 𝑎2) = 𝑎−1 arctan(𝑥/𝑎) + 𝐶with 𝑎 = 2.",
+    "MATHEMATICS AA HL Solutions / 5.15 AHL"
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-31",
+   "node": "m-5-15",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 0 < 𝑥 < 1 , let 𝑓(𝑥) =arccos(1 − 2𝑥2). Find a simplified expression for 𝑓′(𝑥), and evaluate it at 𝑥 = 1/2.",
+   "hints": [
+    "√ 1 − 𝑥2, 𝑓′(1/2) = 4/ √ 3."
+   ],
+   "solution": [
+    "√ 1 − 𝑥2, 𝑓′(1/2) = 4/ √ 3.",
+    "The chain rule gives 𝑓′ = 4𝑥/√1 − (1 − 2𝑥2)2.",
+    "Since 𝑥 > 0, the denominator simplifies to 2𝑥 √ 1 − 𝑥2.",
+    "Cancelling 2𝑥 gives the formula and stated value."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓′(𝑥) = 2/",
+    "accept": []
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-32",
+   "node": "m-5-15",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑥 < 0, let 𝑓(𝑥) =arctan(1/𝑥). Find 𝑓′(𝑥), then determine the constant value of 𝑓(𝑥) +arctan 𝑥.",
+   "hints": [
+    "The chain rule gives 𝑓′ = (−1/𝑥2)/(1 + 1/𝑥2) = −1/(1 + 𝑥2)."
+   ],
+   "solution": [
+    "The chain rule gives 𝑓′ = (−1/𝑥2)/(1 + 1/𝑥2) = −1/(1 + 𝑥2).",
+    "Adding the derivative of arctan 𝑥 gives zero.",
+    "At 𝑥 = −1, the sum is −𝜋/4 − 𝜋/4 = −𝜋/2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓′(𝑥) = −1/(1 + 𝑥2); the constant is −𝜋/2.",
+    "accept": [
+     "𝑓′(𝑥) = -1/(1 + 𝑥2); the constant is -𝜋/2."
+    ]
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-33",
+   "node": "m-5-15",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "On an interval where the integrand is defined, find ∫ sec 𝑥tan 𝑥 sec 𝑥 + 2 𝑑𝑥. MATHEMATICS AA HL Questions / 5.15 AHL",
+   "hints": [
+    "Choose 𝑢 = sec 𝑥 + 2."
+   ],
+   "solution": [
+    "Choose 𝑢 = sec 𝑥 + 2.",
+    "Then 𝑑𝑢 = sec 𝑥tan 𝑥 𝑑𝑥, so the integral is ∫𝑑𝑢/𝑢 =ln |𝑢| + 𝐶."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "ln | sec 𝑥 + 2| + 𝐶.",
+    "accept": []
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-34",
+   "node": "m-5-15",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate ∫ 1 0 3𝑥2 + 2𝑥 + 1 𝑥2 + 1 𝑑𝑥 exactly.",
+   "hints": [
+    "Polynomial division gives 3 + (2𝑥 − 2)/(𝑥2 + 1)."
+   ],
+   "solution": [
+    "Polynomial division gives 3 + (2𝑥 − 2)/(𝑥2 + 1).",
+    "An antiderivative is 3𝑥 + ln(𝑥2 + 1) − 2 arctan 𝑥.",
+    "Evaluating between 0 and 1 gives the result."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 3.0,
+    "tol": 0.005,
+    "units": "+ ln 2 - 𝜋/2."
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-35",
+   "node": "m-5-15",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑥 > 0, 𝑥 ≠ 1, let 𝑓(𝑥) =log𝑥 16. Find 𝑓′(𝑥)and the tangent at 𝑥 = 2.",
+   "hints": [
+    "𝑥(ln 𝑥)2 ; 𝑦 − 4 = − 2 ln 2(𝑥 − 2)."
+   ],
+   "solution": [
+    "𝑥(ln 𝑥)2 ; 𝑦 − 4 = − 2 ln 2(𝑥 − 2).",
+    "Write 𝑓 = ln 16/ln 𝑥 and differentiate the reciprocal.",
+    "At 𝑥 = 2 , 𝑓 = 4 and 𝑓′ = −4 ln 2/[2(ln 2)2] = −2/ln 2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓′(𝑥) = − ln 16",
+    "accept": [
+     "𝑓′(𝑥) = - ln 16"
+    ]
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-36",
+   "node": "m-5-15",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate ∫ 3 2 𝑥2 + 1 (𝑥 − 1)(𝑥 + 2)𝑑𝑥 exactly.",
+   "hints": [
+    "3 ln 2 − 5 3 ln(5/4)."
+   ],
+   "solution": [
+    "3 ln 2 − 5 3 ln(5/4).",
+    "Divide first: the integrand is 1 + (−𝑥 + 3)/[(𝑥 − 1)(𝑥 + 2)].",
+    "The remaining fraction is 2/[3(𝑥 − 1)] − 5/[3(𝑥 + 2)], obtained by matching its numerator.",
+    "Integrating gives 𝑥 + (2/3)ln(𝑥 − 1) − (5/3)ln(𝑥 + 2), evaluated from 2 to 3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005,
+    "units": "+ 2"
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-37",
+   "node": "m-5-15",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate ∫ 𝜋/4 0 (tan2 𝑥 + sec 𝑥tan 𝑥) 𝑑𝑥exactly.",
+   "hints": [
+    "2 − 𝜋/4."
+   ],
+   "solution": [
+    "2 − 𝜋/4.",
+    "Use tan 2 𝑥 = sec2 𝑥 − 1.",
+    "An antiderivative is tan 𝑥 − 𝑥 +sec 𝑥.",
+    "Its upper value is 1 − 𝜋/4 + √ 2, and its lower value is 1."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "√",
+    "accept": []
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-38",
+   "node": "m-5-15",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate ∫ 1 0 2𝑥 + 3 𝑥2 + 2𝑥 + 5 𝑑𝑥 exactly.",
+   "hints": [
+    "8 − 1 2 arctan(1/2)."
+   ],
+   "solution": [
+    "8 − 1 2 arctan(1/2).",
+    "Split 2𝑥 + 3 = (2𝑥 + 2) + 1.",
+    "The first term integrates to ln (𝑥2 + 2𝑥 + 5).",
+    "Complete the square in the second: (𝑥 + 1)2 + 4, giving antiderivative 1 2 arctan((𝑥 + 1)/2).",
+    "Evaluation yields the stated expression."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "ln(8/5) +𝜋",
+    "accept": []
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-39",
+   "node": "m-5-15",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓(𝑥) =arcsin(2𝑥 √ 1 − 𝑥2), for 0 ≤ 𝑥 ≤ 1. Express 𝑓 in terms of arcsin 𝑥 on either side of 𝑥 = 1/ √ 2. Find 𝑓′ on the two open intervals and decide whether 𝑓 is differentiable at their junction.",
+   "hints": [
+    "√ 2, and 𝑓 = 𝜋−2 arcsin 𝑥 for 𝑥 ≥ 1/ √ 2."
+   ],
+   "solution": [
+    "√ 2, and 𝑓 = 𝜋−2 arcsin 𝑥 for 𝑥 ≥ 1/ √ 2.",
+    "Derivatives are ±2/ √ 1 − 𝑥2, respectively; not differentiable at the junction.",
+    "Put 𝜃 = arcsin 𝑥 ∈ [0, 𝜋/2].",
+    "The input is sin 2𝜃.",
+    "The principal inverse sine returns 2𝜃 when 2𝜃 ≤ 𝜋/2, and 𝜋 − 2𝜃 afterwards.",
+    "Differentiating gives the two formulas."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓 = 2 arcsin 𝑥 for 𝑥 ≤ 1/",
+    "accept": []
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-40",
+   "node": "m-5-15",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓(𝑥) =arctan((𝑥 − 1)/(𝑥 + 1)), 𝑥 ≠ −1. Show that 𝑓′(𝑥) = 1/(1 + 𝑥2). Determine 𝑓(𝑥) −arctan 𝑥 separately for 𝑥 > −1 and 𝑥 < −1.",
+   "hints": [
+    "For 𝑢 = (𝑥 − 1)/(𝑥 + 1), 𝑢′ = 2/(𝑥 + 1)2."
+   ],
+   "solution": [
+    "For 𝑢 = (𝑥 − 1)/(𝑥 + 1), 𝑢′ = 2/(𝑥 + 1)2.",
+    "Thus 𝑢′/(1 + 𝑢2) = 1/(1 + 𝑥2).",
+    "The difference from arctan 𝑥 is constant on each domain interval.",
+    "At 𝑥 = 0 it is −𝜋/4.",
+    "As 𝑥 → −∞ , the difference tends to 𝜋/4 − (−𝜋/2) = 3𝜋/4."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓′ = 1/(1 + 𝑥2). The constants are −𝜋/4 for 𝑥 > −1 and 3𝜋/4 for 𝑥 < −1.",
+    "accept": [
+     "𝑓′ = 1/(1 + 𝑥2). The constants are -𝜋/4 for 𝑥 > -1 and 3𝜋/4 for 𝑥 < -1."
+    ]
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-41",
+   "node": "m-5-15",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Using 𝑢 = √𝑥 + 1, evaluate ∫ 1 0 𝑑𝑥 (𝑥 + 2)√𝑥 + 1 exactly.",
+   "hints": [
+    "√ 2 − 𝜋/2."
+   ],
+   "solution": [
+    "√ 2 − 𝜋/2.",
+    "The substitution gives 𝑥 = 𝑢2−1, 𝑑𝑥 = 2𝑢 𝑑𝑢, and 𝑥+2 = 𝑢2+1.",
+    "The integral becomes 2∫ √ 2 1 𝑑𝑢/(1+𝑢2), with antiderivative 2 arctan 𝑢."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005,
+    "units": "arctan"
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-42",
+   "node": "m-5-15",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For constants 𝑎 > 1, 𝑏 > 1, let 𝑓(𝑥) = 𝑎𝑥/𝑏𝑥2 , for all real 𝑥. Find the unique stationary point and prove it gives the global maximum. Give the maximum value.",
+   "hints": [
+    "2 ln 𝑏; maximum 𝑒(ln 𝑎)2 /(4 ln 𝑏)."
+   ],
+   "solution": [
+    "2 ln 𝑏; maximum 𝑒(ln 𝑎)2 /(4 ln 𝑏).",
+    "Logarithmic differentiation gives 𝑓′/𝑓 = ln 𝑎 − 2𝑥ln 𝑏, positive before the stated 𝑥 and negative after it.",
+    "Alternatively, ln 𝑓 = − ln 𝑏 [𝑥 − ln 𝑎/(2 ln 𝑏)]2 + (ln 𝑎)2/(4 ln 𝑏).",
+    "The negative squared term proves the maximum is global."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "𝑥 = ln 𝑎",
+    "accept": []
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-43",
+   "node": "m-5-15",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑥 > 0, a function satisfies 𝑓′(𝑥) = 1/[𝑥(𝑥 + 1)]and 𝑓(1) = 0. Find 𝑓(𝑥), its range, and 𝑓−1(𝑦)with its domain.",
+   "hints": [
+    "𝑥+1 ; range (−∞,ln 2); 𝑓−1(𝑦) = 𝑒𝑦/(2 − 𝑒𝑦), for 𝑦 < ln 2."
+   ],
+   "solution": [
+    "𝑥+1 ; range (−∞,ln 2); 𝑓−1(𝑦) = 𝑒𝑦/(2 − 𝑒𝑦), for 𝑦 < ln 2.",
+    "Partial fractions give 1/[𝑥(𝑥 + 1)] = 1/𝑥 − 1/(𝑥 + 1).",
+    "Integrating and using 𝑓(1) = 0 gives the formula.",
+    "Its derivative is positive; its limits as 𝑥 → 0 + and 𝑥 → ∞ are −∞ and ln 2.",
+    "Solving 𝑒𝑦 = 2𝑥/(𝑥 + 1) gives the inverse and the denominator condition."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓(𝑥) =ln 2𝑥",
+    "accept": []
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-44",
+   "node": "m-5-15",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑥 > 1, let 𝑓(𝑥) =arccos(1/𝑥). Find 𝑓′(𝑥). Determine, to three significant figures, the 𝑥-coordinate where the tangent passes through the origin.",
+   "hints": [
+    "√ 𝑥2 − 1]; 𝑥 ≈ 1.53."
+   ],
+   "solution": [
+    "√ 𝑥2 − 1]; 𝑥 ≈ 1.53.",
+    "The chain rule gives 𝑓′ = (1/𝑥2)/√1 − 1/𝑥2 = 1/[𝑥 √ 𝑥2 − 1].",
+    "A tangent at 𝑥 = 𝑎 passes through the origin when 𝑓(𝑎) = 𝑎𝑓′(𝑎).",
+    "Put 𝜃 = arccos(1/𝑎), so 𝑎 = sec 𝜃.",
+    "The equation becomes 𝜃 tan 𝜃 = 1 , with 0 < 𝜃 < 𝜋/2 .",
+    "Its left side increases strictly from 0 to infinity, giving one root; numerical solution gives 𝜃 ≈ 0.860334 and 𝑎 ≈ 1.53331."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓′(𝑥) = 1/[𝑥",
+    "accept": []
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-45",
+   "node": "m-5-15",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝐹 (𝑥) = 𝑎ln(𝑥2 + 1) + 𝑏arctan 𝑥. Given that 𝐹 ′(𝑥) = (3𝑥 + 2)/(𝑥2 + 1), find 𝑎, 𝑏, then the global minimum of 𝐹 . MATHEMATICS AA HL Questions / 5.15 AHL",
+   "hints": [
+    "2 ln(13/9) − 2 arctan(2/3), at 𝑥 = −2/3."
+   ],
+   "solution": [
+    "2 ln(13/9) − 2 arctan(2/3), at 𝑥 = −2/3.",
+    "Differentiation gives 𝐹 ′ = (2𝑎𝑥 + 𝑏)/(𝑥2 + 1), so coeﬀicient matching gives 𝑎 = 3/2, 𝑏 = 2 .",
+    "Since the denominator is positive, the derivative changes from negative to positive at −2/3.",
+    "Thus this is a global minimum, whose value follows by substitution and the oddness of arctan."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 3/2, 𝑏 = 2. Minimum 3",
+    "accept": []
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-46",
+   "node": "m-5-15",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑥 ≠ 1, −2, let 𝑓(𝑥) = (𝑥 + 𝑎)/[(𝑥 − 1)(𝑥 + 2)]. Find 𝑎 for which 𝑓 has a continuous extension 𝑔 at 𝑥 = 1. For this value, find 𝑔(1)and ∫ 3 0 𝑔(𝑥) 𝑑𝑥.",
+   "hints": [
+    "3 0 𝑔(𝑥) 𝑑𝑥 =ln(5/2)."
+   ],
+   "solution": [
+    "3 0 𝑔(𝑥) 𝑑𝑥 =ln(5/2).",
+    "The factor 𝑥 − 1 must cancel, requiring 1 + 𝑎 = 0 .",
+    "Then 𝑓(𝑥) = 1/(𝑥 + 2)off the missing point, so continuity gives 𝑔(1) = 1/3.",
+    "The extended function is 1/(𝑥 + 2)on [0, 3]; integrate to obtain [ln(𝑥 + 2)]3 0 = ln(5/2)."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = −1, 𝑔(1) = 1/3, ∫",
+    "accept": [
+     "𝑎 = -1, 𝑔(1) = 1/3, ∫"
+    ]
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-47",
+   "node": "m-5-15",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For fixed 𝑎 > 1 , consider 𝐹 (𝑥) =log𝑎 𝑥 + log𝑥 𝑎, where 𝑥 > 0 , 𝑥 ≠ 1 . Find all stationary points and classify them. Give the range on each domain interval.",
+   "hints": [
+    "(−∞, −2], respectively."
+   ],
+   "solution": [
+    "(−∞, −2], respectively.",
+    "Put 𝑡 = ln 𝑥/ln 𝑎; then 𝐹 = 𝑡 + 1/𝑡 and 𝑑𝑡/𝑑𝑥 > 0.",
+    "The derivative with respect to 𝑡 is 1 − 1/𝑡2, zero at 𝑡 = ±1.",
+    "On 𝑡 > 0 it changes from negative to positive; on 𝑡 < 0, from positive to negative.",
+    "The limits at 0 and at the unbounded ends give the stated ranges.",
+    "MATHEMATICS AA HL Solutions / 5.15 AHL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "At 𝑥 = 𝑎: minimum 2 on (1, ∞). At 𝑥 = 1/𝑎: maximum −2 on (0, 1). Ranges: [2, ∞)and",
+    "accept": [
+     "At 𝑥 = 𝑎: minimum 2 on (1, ∞). At 𝑥 = 1/𝑎: maximum -2 on (0, 1). Ranges: [2, ∞)and"
+    ]
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-48",
+   "node": "m-5-15",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For real 𝑘, define 𝐼(𝑘) = ∫ 1 0 𝑑𝑥 (𝑥 + 𝑘)2 + 1. Find 𝐼(𝑘)and determine its greatest possible value.",
+   "hints": [
+    "Integrating gives the stated inverse-tangent difference."
+   ],
+   "solution": [
+    "Integrating gives the stated inverse-tangent difference.",
+    "Differentiate it: 𝐼′(𝑘) = 1/[1 + (𝑘 + 1)2] − 1/(1 + 𝑘2).",
+    "Its sign is the sign of −2𝑘 − 1.",
+    "Therefore 𝐼 increases up to −1/2 and decreases afterwards.",
+    "Substitute and use oddness of arctan."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝐼(𝑘) =arctan(𝑘 + 1) −arctan 𝑘; maximum 2 arctan(1/2)at 𝑘 = −1/2.",
+    "accept": [
+     "𝐼(𝑘) =arctan(𝑘 + 1) -arctan 𝑘; maximum 2 arctan(1/2)at 𝑘 = -1/2."
+    ]
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-49",
+   "node": "m-5-15",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓(𝑥) =arccos((1 − 𝑥2)/(1 + 𝑥2)). Express 𝑓 using arctan |𝑥|, decide whether it is differentiable at zero, and evaluate ∫ 1 0 𝑓(𝑥) 𝑑𝑥.",
+   "hints": [
+    "For 𝜃 = arctan |𝑥| ∈ [0, 𝜋/2), cos 2𝜃 = (1 − 𝑥2)/(1 + 𝑥2), and 2𝜃 is in the principal range of arccos."
+   ],
+   "solution": [
+    "For 𝜃 = arctan |𝑥| ∈ [0, 𝜋/2), cos 2𝜃 = (1 − 𝑥2)/(1 + 𝑥2), and 2𝜃 is in the principal range of arccos.",
+    "The one-sided derivatives at zero are −2 and 2.",
+    "On [0, 1], integrate 2 arctan 𝑥 by parts to get 2𝑥arctan 𝑥 − ln(1 + 𝑥2); evaluate at the endpoints."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓(𝑥) = 2 arctan |𝑥|; not differentiable at zero; integral 𝜋/2 − ln 2.",
+    "accept": [
+     "𝑓(𝑥) = 2 arctan |𝑥|; not differentiable at zero; integral 𝜋/2 - ln 2."
+    ]
+   },
+   "syllabus": "5.15"
+  },
+  {
+   "id": "m-5-15-50",
+   "node": "m-5-15",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑎 > 0, let 𝐽 (𝑎) = ∫ 1 0 𝑑𝑥 (𝑥 + 𝑎)(𝑥 + 𝑎 + 1). Find 𝐽 (𝑎), then determine 𝑎 if 𝐽 (𝑎) =ln(9/8). Evaluate lim𝑎→∞ 𝑎2𝐽 (𝑎). MATHEMATICS AA HL Questions / 5.16 AHL 5.16 AHL | Substitution and integration by parts 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 503",
+   "hints": [
+    "𝑎(𝑎+2); 𝑎 = 2; limit 1."
+   ],
+   "solution": [
+    "𝑎(𝑎+2); 𝑎 = 2; limit 1.",
+    "Partial fractions give 1/(𝑥 + 𝑎) − 1/(𝑥 + 𝑎 + 1).",
+    "Evaluating its antiderivative gives the logarithm stated.",
+    "Exponentiating the given equation yields 8(𝑎 + 1)2 = 9𝑎(𝑎 + 2), or (𝑎 − 2)(𝑎 + 4) = 0; positivity selects 2.",
+    "Also 𝐽 (𝑎) =ln(1 + 1/[𝑎(𝑎 + 2)]).",
+    "Using ln (1 + 𝑢)/𝑢 → 1, the limit is lim 𝑎/(𝑎 + 2) = 1."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝐽 (𝑎) =ln (𝑎+1)2",
     "accept": []
    },
    "syllabus": "5.15"
@@ -52387,15 +63195,14 @@ window.CONTENT = {
    "node": "m-5-16",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Evaluate ∫ 𝜋 0 𝑒3𝑥 sin 𝑥 𝑑𝑥 exactly. MATHEMATICS AA HL Questions / 5.17 AHL 5.17 AHL | Areas with respect to y and solid volumes 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 397",
+   "prompt": "Evaluate ∫ 𝜋 0 𝑒3𝑥 sin 𝑥 𝑑𝑥 exactly. MATHEMATICS AA HL Questions / 5.16 AHL",
    "hints": [
     "10 + 𝑒3𝜋 10 Writing 𝐼 = ∫ 𝑒3𝑥 sin 𝑥 𝑑𝑥, two integrations by parts give (10)𝐼 = 𝑒3𝑥(3 sin 𝑥 − cos 𝑥)."
    ],
    "solution": [
     "10 + 𝑒3𝜋 10 Writing 𝐼 = ∫ 𝑒3𝑥 sin 𝑥 𝑑𝑥, two integrations by parts give (10)𝐼 = 𝑒3𝑥(3 sin 𝑥 − cos 𝑥).",
     "Thus evaluate 𝑒3𝑥(3 sin 𝑥 − cos 𝑥)/10 at 0, 𝜋 to obtain 1 10 + 𝑒3𝜋 10 .",
-    "MATHEMATICS AA HL Solutions / 5.17 AHL 5.17 AHL solutions | Areas with respect to y and solid vol- umes Question numbers link back to the practice section.",
-    "Answers are followed by the essential working."
+    "MATHEMATICS AA HL Solutions / 5.16 AHL"
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -52403,6 +63210,747 @@ window.CONTENT = {
    "answer": {
     "value": 1.0,
     "tol": 0.005
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-21",
+   "node": "m-5-16",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate ∫ 𝑒 1 𝑥ln 𝑥 𝑑𝑥exactly.",
+   "hints": [
+    "Choose 𝑢 = ln 𝑥, 𝑑𝑣 = 𝑥 𝑑𝑥."
+   ],
+   "solution": [
+    "Choose 𝑢 = ln 𝑥, 𝑑𝑣 = 𝑥 𝑑𝑥.",
+    "Then ∫𝑥ln 𝑥 𝑑𝑥 = (𝑥2/2)ln 𝑥 − 𝑥2/4 + 𝐶.",
+    "Its values at 𝑒 and 1 are 𝑒2/4 and −1/4."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(𝑒2 + 1)/4.",
+    "accept": []
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-22",
+   "node": "m-5-16",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate ∫ 𝜋/4 0 𝑥cos(2𝑥) 𝑑𝑥exactly.",
+   "hints": [
+    "Integration by parts with 𝑢 = 𝑥 , 𝑑𝑣 = cos(2𝑥)𝑑𝑥gives 𝑥sin(2𝑥)/2 +cos(2𝑥)/4."
+   ],
+   "solution": [
+    "Integration by parts with 𝑢 = 𝑥 , 𝑑𝑣 = cos(2𝑥)𝑑𝑥gives 𝑥sin(2𝑥)/2 +cos(2𝑥)/4.",
+    "Evaluate at 𝜋/4 and zero to obtain 𝜋/8 − 1/4."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝜋/8 − 1/4.",
+    "accept": [
+     "𝜋/8 - 1/4."
+    ]
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-23",
+   "node": "m-5-16",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate ∫ √ 3 0 𝑥arctan 𝑥 𝑑𝑥exactly.",
+   "hints": [
+    "√ 3/2."
+   ],
+   "solution": [
+    "√ 3/2.",
+    "Take 𝑢 = arctan 𝑥, 𝑑𝑣 = 𝑥 𝑑𝑥.",
+    "The result is (𝑥2/2)arctan 𝑥 − 1 2 ∫𝑥2/(1 + 𝑥2)𝑑𝑥.",
+    "Since 𝑥2/(1 + 𝑥2) = 1 − 1/(1 + 𝑥2), an antiderivative is (𝑥2 + 1)arctan 𝑥/2 − 𝑥/2.",
+    "Evaluate at the bounds."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005,
+    "units": "𝜋/3 -"
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-24",
+   "node": "m-5-16",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find ∫ 𝑥 (1 + 𝑥2)3 𝑑𝑥.",
+   "hints": [
+    "Put 𝑢 = 1 + 𝑥2, giving 𝑑𝑢 = 2𝑥 𝑑𝑥."
+   ],
+   "solution": [
+    "Put 𝑢 = 1 + 𝑥2, giving 𝑑𝑢 = 2𝑥 𝑑𝑥.",
+    "The integral becomes 1 2 ∫𝑢−3𝑑𝑢 = − 1 4 𝑢−2 + 𝐶."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": -1.0,
+    "tol": 0.005,
+    "units": "/[4(1 + 𝑥2)2] + 𝐶 ."
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-25",
+   "node": "m-5-16",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate ∫ ln 2 0 𝑒2𝑥 1 + 𝑒𝑥 𝑑𝑥 exactly.",
+   "hints": [
+    "Put 𝑢 = 𝑒 𝑥, so 𝑑𝑥 = 𝑑𝑢/𝑢 and the limits are 1 and 2."
+   ],
+   "solution": [
+    "Put 𝑢 = 𝑒 𝑥, so 𝑑𝑥 = 𝑑𝑢/𝑢 and the limits are 1 and 2.",
+    "The integral becomes ∫ 2 1 𝑢/(1 + 𝑢)𝑑𝑢 = ∫ 2 1 [1 − 1/(1 + 𝑢)]𝑑𝑢.",
+    "Evaluate [𝑢 − ln(1 + 𝑢)]2 1."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005,
+    "units": "- ln(3/2)."
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-26",
+   "node": "m-5-16",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate ∫ 1 0 𝑥√1 + 𝑥2 𝑑𝑥 exactly.",
+   "hints": [
+    "√ 2 − 1)/3."
+   ],
+   "solution": [
+    "√ 2 − 1)/3.",
+    "Let 𝑢 = 1 + 𝑥2, so 𝑥 𝑑𝑥 = 𝑑𝑢/2 and the limits are 1 and 2.",
+    "The integral is 1 2 ∫ 2 1 𝑢1/2𝑑𝑢 = [𝑢3/2/3]2 1."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(2",
+    "accept": []
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-27",
+   "node": "m-5-16",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate ∫ 1 0 𝑥3√1 + 𝑥2 𝑑𝑥 using 𝑢 = 1 + 𝑥2.",
+   "hints": [
+    "√ 2)/15."
+   ],
+   "solution": [
+    "√ 2)/15.",
+    "Write 𝑥3𝑑𝑥 = 𝑥 2(𝑥𝑑𝑥) = (𝑢 − 1)𝑑𝑢/2.",
+    "Thus the integral is 1 2 ∫ 2 1 (𝑢3/2 − 𝑢1/2)𝑑𝑢 = [𝑢5/2/5 − 𝑢3/2/3]2 1, which simplifies to the stated value."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005,
+    "units": "(1 +"
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-28",
+   "node": "m-5-16",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate ∫ 1 0 𝑥ln(1 + 𝑥2) 𝑑𝑥exactly.",
+   "hints": [
+    "Put 𝑢 = 1 + 𝑥2."
+   ],
+   "solution": [
+    "Put 𝑢 = 1 + 𝑥2.",
+    "The integral becomes 1 2 ∫ 2 1 ln 𝑢 𝑑𝑢.",
+    "By parts, ∫ln 𝑢 𝑑𝑢 = 𝑢ln 𝑢 − 𝑢.",
+    "Evaluation gives 1 2 [(2 ln 2 − 2) − (−1)]."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "ln 2 − 1/2.",
+    "accept": [
+     "ln 2 - 1/2."
+    ]
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-29",
+   "node": "m-5-16",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate ∫ 𝑒 1 (ln 𝑥)2 𝑥 𝑑𝑥, and find an antiderivative for 𝑥 > 0.",
+   "hints": [
+    "Set 𝑢 = ln 𝑥, so 𝑑𝑢 = 𝑑𝑥/𝑥."
+   ],
+   "solution": [
+    "Set 𝑢 = ln 𝑥, so 𝑑𝑢 = 𝑑𝑥/𝑥.",
+    "The indefinite integral is 𝑢3/3 + 𝐶; the definite limits are 0 and 1, giving 1/3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Integral 1/3; antiderivative (ln 𝑥)3/3 + 𝐶.",
+    "accept": []
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-30",
+   "node": "m-5-16",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate ∫ 1 0 𝑥2 cos 𝑥 𝑑𝑥exactly.",
+   "hints": [
+    "By parts, the integral is [𝑥2 sin 𝑥]1 0 − 2∫ 1 0 𝑥sin 𝑥 𝑑𝑥."
+   ],
+   "solution": [
+    "By parts, the integral is [𝑥2 sin 𝑥]1 0 − 2∫ 1 0 𝑥sin 𝑥 𝑑𝑥.",
+    "A second integration by parts gives ∫ 1 0 𝑥sin 𝑥 𝑑𝑥 = − cos 1 + sin 1.",
+    "Substitution gives the result.",
+    "MATHEMATICS AA HL Solutions / 5.16 AHL"
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005,
+    "units": "cos 1 - sin 1."
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-31",
+   "node": "m-5-16",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate ∫ 𝜋/2 0 𝑥sin2 𝑥 𝑑𝑥exactly.",
+   "hints": [
+    "Use sin 2 𝑥 = (1 −cos 2𝑥)/2."
+   ],
+   "solution": [
+    "Use sin 2 𝑥 = (1 −cos 2𝑥)/2.",
+    "The integral is 1 2 ∫ 𝜋/2 0 𝑥 𝑑𝑥 −1 2 ∫ 𝜋/2 0 𝑥cos 2𝑥 𝑑𝑥.",
+    "The first term is 𝜋2/16.",
+    "By parts, the latter integral equals [𝑥sin 2𝑥/2 +cos 2𝑥/4]𝜋/2 0 = −1/2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝜋2/16 + 1/4.",
+    "accept": []
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-32",
+   "node": "m-5-16",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Using 𝑥 = sin 𝜃, evaluate ∫ 1/2 0 𝑥2 √ 1 − 𝑥2 𝑑𝑥 exactly. MATHEMATICS AA HL Questions / 5.16 AHL",
+   "hints": [
+    "√ 3/8."
+   ],
+   "solution": [
+    "√ 3/8.",
+    "The transformed limits are 0 and 𝜋/6.",
+    "Since 𝑑𝑥 = cos 𝜃 𝑑𝜃 and the positive square root is cos 𝜃, the integral is ∫ 𝜋/6 0 sin2 𝜃 𝑑𝜃 = [𝜃/2 − sin 2𝜃/4]𝜋/6 0 ."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝜋/12 −",
+    "accept": [
+     "𝜋/12 -"
+    ]
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-33",
+   "node": "m-5-16",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑥 > 0, use 𝑢 = √𝑥 to find ∫ 𝑑𝑥√𝑥(1 + 𝑥).",
+   "hints": [
+    "With 𝑥 = 𝑢2, 𝑑𝑥 = 2𝑢 𝑑𝑢."
+   ],
+   "solution": [
+    "With 𝑥 = 𝑢2, 𝑑𝑥 = 2𝑢 𝑑𝑢.",
+    "The integral becomes 2∫𝑑𝑢/(1 + 𝑢2) = 2 arctan 𝑢 + 𝐶."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005,
+    "units": "arctan √𝑥 + 𝐶."
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-34",
+   "node": "m-5-16",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate ∫ 4 1 ln 𝑥√𝑥 𝑑𝑥 exactly.",
+   "hints": [
+    "Use parts with 𝑢 = ln 𝑥, 𝑑𝑣 = 𝑥 −1/2𝑑𝑥, so 𝑣 = 2 √𝑥."
+   ],
+   "solution": [
+    "Use parts with 𝑢 = ln 𝑥, 𝑑𝑣 = 𝑥 −1/2𝑑𝑥, so 𝑣 = 2 √𝑥.",
+    "An antiderivative is 2√𝑥ln 𝑥 − 4√𝑥.",
+    "Its upper value is 8 ln 2 − 8, and its lower value is −4."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 8.0,
+    "tol": 0.005,
+    "units": "ln 2 - 4."
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-35",
+   "node": "m-5-16",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Evaluate ∫ 1 0 𝑥3𝑒−𝑥2 𝑑𝑥 exactly.",
+   "hints": [
+    "Let 𝑢 = 𝑥 2; then 𝑥3𝑑𝑥 = 𝑢 𝑑𝑢/2."
+   ],
+   "solution": [
+    "Let 𝑢 = 𝑥 2; then 𝑥3𝑑𝑥 = 𝑢 𝑑𝑢/2.",
+    "By parts, ∫𝑢𝑒−𝑢𝑑𝑢 = −(𝑢 + 1)𝑒−𝑢.",
+    "Thus the required value is 1 2 [−(𝑢 + 1)𝑒−𝑢]1 0 = 1/2 − 1/𝑒."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005,
+    "units": "/2 - 1/𝑒."
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-36",
+   "node": "m-5-16",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate ∫ 𝑒 1 𝑥(ln 𝑥)2 𝑑𝑥 exactly.",
+   "hints": [
+    "Parts gives 𝐼 = [𝑥 2(ln 𝑥)2/2]𝑒 1 −∫ 𝑒 1 𝑥ln 𝑥 𝑑𝑥."
+   ],
+   "solution": [
+    "Parts gives 𝐼 = [𝑥 2(ln 𝑥)2/2]𝑒 1 −∫ 𝑒 1 𝑥ln 𝑥 𝑑𝑥.",
+    "For the remaining integral, parts gives [𝑥2 ln 𝑥/2−𝑥2/4]𝑒 1 = (𝑒2 + 1)/4.",
+    "Hence 𝐼 = 𝑒 2/2 − (𝑒2 + 1)/4."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(𝑒2 − 1)/4.",
+    "accept": [
+     "(𝑒2 - 1)/4."
+    ]
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-37",
+   "node": "m-5-16",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate ∫ 𝜋/2 0 𝑥2 sin 𝑥 𝑑𝑥exactly.",
+   "hints": [
+    "Parts gives [−𝑥2 cos 𝑥]𝜋/2 0 +2 ∫ 𝜋/2 0 𝑥cos 𝑥 𝑑𝑥."
+   ],
+   "solution": [
+    "Parts gives [−𝑥2 cos 𝑥]𝜋/2 0 +2 ∫ 𝜋/2 0 𝑥cos 𝑥 𝑑𝑥.",
+    "The boundary term vanishes.",
+    "The remaining antiderivative is 𝑥sin 𝑥 + cos 𝑥, whose change is 𝜋/2 − 1.",
+    "Multiply by 2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝜋 − 2.",
+    "accept": [
+     "𝜋 - 2."
+    ]
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-38",
+   "node": "m-5-16",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Use integration by parts twice to evaluate ∫ 𝜋/2 0 𝑒𝑥 cos(2𝑥) 𝑑𝑥.",
+   "hints": [
+    "For indefinite integrals write 𝐼 = ∫𝑒𝑥 cos 2𝑥 𝑑𝑥, 𝐽 = ∫𝑒𝑥 sin 2𝑥 𝑑𝑥."
+   ],
+   "solution": [
+    "For indefinite integrals write 𝐼 = ∫𝑒𝑥 cos 2𝑥 𝑑𝑥, 𝐽 = ∫𝑒𝑥 sin 2𝑥 𝑑𝑥.",
+    "Parts gives 𝐼 = 𝑒 𝑥 cos 2𝑥 + 2𝐽 and 𝐽 = 𝑒 𝑥 sin 2𝑥 − 2𝐼.",
+    "Hence 5𝐼 = 𝑒 𝑥(cos 2𝑥 + 2 sin 2𝑥).",
+    "Evaluate this antiderivative at 0 and 𝜋/2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "−(𝑒𝜋/2 + 1)/5.",
+    "accept": [
+     "-(𝑒𝜋/2 + 1)/5."
+    ]
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-39",
+   "node": "m-5-16",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate ∫ 1 0 𝑥2 ln(1 + 𝑥) 𝑑𝑥exactly.",
+   "hints": [
+    "3 ln 2 − 5 18 ."
+   ],
+   "solution": [
+    "3 ln 2 − 5 18 .",
+    "Parts gives ln 2/3 − 1 3 ∫ 1 0 𝑥3/(1 + 𝑥)𝑑𝑥.",
+    "Divide: 𝑥3/(1 + 𝑥) = 𝑥2 − 𝑥 + 1 − 1/(1 + 𝑥).",
+    "Its integral over [0, 1] is 5/6 − ln 2.",
+    "Substitute this into the expression."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-40",
+   "node": "m-5-16",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For real 𝑎, find 𝐽 (𝑎) = ∫ 𝑒 1 𝑥𝑎 ln 𝑥 𝑑𝑥. Give separate expressions for 𝑎 = −1 and 𝑎 ≠ −1.",
+   "hints": [
+    "(𝑎 + 1)2 for 𝑎 ≠ −1."
+   ],
+   "solution": [
+    "(𝑎 + 1)2 for 𝑎 ≠ −1.",
+    "If 𝑎 ≠ −1, integrate by parts with 𝑢 = ln 𝑥 and 𝑣 = 𝑥 𝑎+1/(𝑎+1).",
+    "An antiderivative is 𝑥𝑎+1 ln 𝑥/(𝑎+1)− 𝑥𝑎+1/(𝑎 + 1)2.",
+    "Evaluation gives the stated quotient.",
+    "If 𝑎 = −1, set 𝑢 = ln 𝑥 to obtain ∫ 1 0 𝑢 𝑑𝑢 = 1/2.",
+    "MATHEMATICS AA HL Solutions / 5.16 AHL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝐽 (−1) = 1/2; 𝐽 (𝑎) =𝑎𝑒𝑎+1 + 1",
+    "accept": [
+     "𝐽 (-1) = 1/2; 𝐽 (𝑎) =𝑎𝑒𝑎+1 + 1"
+    ]
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-41",
+   "node": "m-5-16",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Using 𝑢 = 𝑥2, evaluate ∫ √𝜋 0 𝑥5 sin(𝑥2) 𝑑𝑥exactly.",
+   "hints": [
+    "Since 𝑥5𝑑𝑥 = 𝑢 2𝑑𝑢/2, the integral is 1 2 ∫ 𝜋 0 𝑢2 sin 𝑢 𝑑𝑢."
+   ],
+   "solution": [
+    "Since 𝑥5𝑑𝑥 = 𝑢 2𝑑𝑢/2, the integral is 1 2 ∫ 𝜋 0 𝑢2 sin 𝑢 𝑑𝑢.",
+    "Integrating by parts twice yields antiderivative −𝑢2 cos 𝑢 + 2𝑢sin 𝑢 + 2 cos 𝑢.",
+    "Its change is 𝜋2 − 4; divide by 2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝜋2/2 − 2.",
+    "accept": [
+     "𝜋2/2 - 2."
+    ]
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-42",
+   "node": "m-5-16",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For integers 𝑛 ≥ 0, let 𝐼𝑛 = ∫ 1 0 𝑥𝑛𝑒−𝑥 𝑑𝑥. Derive a relation between 𝐼𝑛 and 𝐼𝑛−1, for 𝑛 ≥ 1, and use it to find 𝐼3.",
+   "hints": [
+    "Parts with 𝑢 = 𝑥𝑛, 𝑑𝑣 = 𝑒 −𝑥𝑑𝑥 gives boundary term [−𝑥𝑛𝑒−𝑥]1 0 = −𝑒−1 and remaining integral 𝑛𝐼𝑛−1."
+   ],
+   "solution": [
+    "Parts with 𝑢 = 𝑥𝑛, 𝑑𝑣 = 𝑒 −𝑥𝑑𝑥 gives boundary term [−𝑥𝑛𝑒−𝑥]1 0 = −𝑒−1 and remaining integral 𝑛𝐼𝑛−1.",
+    "Thus 𝐼1 = 1 − 2/𝑒, 𝐼2 = 2 − 5/𝑒, and 𝐼3 = 3𝐼2 − 1/𝑒 = 6 − 16/𝑒."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝐼𝑛 = 𝑛𝐼𝑛−1 − 𝑒−1, 𝐼0 = 1 − 𝑒−1, 𝐼3 = 6 − 16/𝑒.",
+    "accept": [
+     "𝐼𝑛 = 𝑛𝐼𝑛-1 - 𝑒-1, 𝐼0 = 1 - 𝑒-1, 𝐼3 = 6 - 16/𝑒."
+    ]
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-43",
+   "node": "m-5-16",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝐽𝑛 = ∫ 𝜋/2 0 sin𝑛 𝑥 𝑑𝑥. For 𝑛 ≥ 2 , integrate sin 𝑛−1 𝑥sin 𝑥 by parts to derive a relation with 𝐽𝑛−2. Hence find 𝐽5.",
+   "hints": [
+    "𝑛 𝐽𝑛−2; 𝐽5 = 8/15."
+   ],
+   "solution": [
+    "𝑛 𝐽𝑛−2; 𝐽5 = 8/15.",
+    "Take 𝑢 = sin𝑛−1 𝑥, 𝑑𝑣 = sin 𝑥𝑑𝑥.",
+    "The boundary term vanishes, and 𝐽𝑛 = (𝑛 − 1)∫sin𝑛−2 𝑥cos2 𝑥 𝑑𝑥 = (𝑛 − 1)(𝐽𝑛−2 − 𝐽𝑛).",
+    "Rearranging gives the recurrence.",
+    "Since 𝐽1 = 1, 𝐽3 = 2/3 and 𝐽5 = (4/5)(2/3) = 8/15."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝐽𝑛 = 𝑛−1",
+    "accept": [
+     "𝐽𝑛 = 𝑛-1"
+    ]
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-44",
+   "node": "m-5-16",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Using 𝑥 = 2 sin 𝜃, evaluate ∫ √ 3 0 √ 4 − 𝑥2 𝑥 + 2 𝑑𝑥 exactly. MATHEMATICS AA HL Questions / 5.16 AHL",
+   "hints": [
+    "The limits become 0 and 𝜋/3, and the transformed integrand is 2 cos2 𝜃/(1 +sin 𝜃)."
+   ],
+   "solution": [
+    "The limits become 0 and 𝜋/3, and the transformed integrand is 2 cos2 𝜃/(1 +sin 𝜃).",
+    "Factor cos 2 𝜃 = (1 −sin 𝜃)(1 +sin 𝜃), giving 2(1 −sin 𝜃).",
+    "Integrate to 2𝜃 + 2 cos 𝜃, then evaluate."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005,
+    "units": "𝜋/3 - 1."
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-45",
+   "node": "m-5-16",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For real 𝑎, define 𝐹 (𝑎) =∫ 1 0 (𝑥 − 𝑎)2𝑒𝑥 𝑑𝑥. Evaluate 𝐹 (𝑎)and determine its minimum value.",
+   "hints": [
+    "Expand the square and calculate the three moments by parts: ∫ 1 0 𝑒𝑥𝑑𝑥 = 𝑒 − 1 , ∫ 1 0 𝑥𝑒𝑥𝑑𝑥 = 1 , and ∫ 1 0 𝑥2𝑒𝑥𝑑𝑥 = 𝑒−2."
+   ],
+   "solution": [
+    "Expand the square and calculate the three moments by parts: ∫ 1 0 𝑒𝑥𝑑𝑥 = 𝑒 − 1 , ∫ 1 0 𝑥𝑒𝑥𝑑𝑥 = 1 , and ∫ 1 0 𝑥2𝑒𝑥𝑑𝑥 = 𝑒−2.",
+    "Substitute to obta in the quadratic in 𝑎.",
+    "Its leading coeﬀicient is positive; completing the square or differentiating gives the stated minimum."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝐹 (𝑎) = 𝑒 − 2 − 2𝑎 + (𝑒 − 1)𝑎2; minimum 𝑒 − 2 − 1/(𝑒 − 1), at 𝑎 = 1/(𝑒 − 1).",
+    "accept": [
+     "𝐹 (𝑎) = 𝑒 - 2 - 2𝑎 + (𝑒 - 1)𝑎2; minimum 𝑒 - 2 - 1/(𝑒 - 1), at 𝑎 = 1/(𝑒 - 1)."
+    ]
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-46",
+   "node": "m-5-16",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A continuous random variable has density 𝑓(𝑥) = 𝑐𝑥ln 𝑥 for 1 ≤ 𝑥 ≤ 𝑒 , and zero otherwise. Find 𝑐, 𝑃 (𝑋 ≤√𝑒), and 𝐸(𝑋).",
+   "hints": [
+    "By parts, ∫𝑥ln 𝑥𝑑𝑥 = 𝑥2 ln 𝑥/2 − 𝑥2/4."
+   ],
+   "solution": [
+    "By parts, ∫𝑥ln 𝑥𝑑𝑥 = 𝑥2 ln 𝑥/2 − 𝑥2/4.",
+    "Its change from 1 to 𝑒 is (𝑒2 + 1)/4, giving 𝑐.",
+    "Its change from 1 to √𝑒 is 1/4, giving the probability.",
+    "Also ∫𝑥2 ln 𝑥𝑑𝑥 = 𝑥3 ln 𝑥/3 − 𝑥3/9; its change is (2𝑒3 + 1)/9.",
+    "Multiply by 𝑐."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑐 = 4/(𝑒2 + 1), 𝑃 (𝑋 ≤√𝑒) = 1/(𝑒2 + 1), 𝐸(𝑋) = 4(2𝑒3 + 1)/[9(𝑒2 + 1)].",
+    "accept": []
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-47",
+   "node": "m-5-16",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate ∫ 2 1 ln(1 + 𝑥) 𝑥2 𝑑𝑥 exactly.",
+   "hints": [
+    "2 ln(4/3)."
+   ],
+   "solution": [
+    "2 ln(4/3).",
+    "Use parts with 𝑢 = ln(1 + 𝑥), 𝑑𝑣 = 𝑥 −2𝑑𝑥, so 𝑣 = −1/𝑥 .",
+    "The integral becomes [− ln(1 + 𝑥)/𝑥]2 1 + ∫ 2 1 𝑑𝑥/[𝑥(𝑥 + 1)].",
+    "The boundary term is ln 2 − 1 2 ln 3, and partial fractions give the remaining value ln(4/3).",
+    "Combining logs gives the answer."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 3.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-48",
+   "node": "m-5-16",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A twice continuously differentiable function satisfies 𝑓(1) = 5, 𝑓′(1) = 3, and ∫ 1 0 𝑓(𝑥)𝑑𝑥 = 4. Find ∫ 1 0 𝑥2𝑓′′(𝑥)𝑑𝑥.",
+   "hints": [
+    "Integrate by parts twice: ∫ 1 0 𝑥2𝑓′′𝑑𝑥 = [𝑥2𝑓′]1 0 − 2∫ 1 0 𝑥𝑓′𝑑𝑥, and ∫ 1 0 𝑥𝑓′𝑑𝑥 = [𝑥𝑓]1 0 − ∫ 1 0 𝑓𝑑𝑥 = 5 − 4 = 1."
+   ],
+   "solution": [
+    "Integrate by parts twice: ∫ 1 0 𝑥2𝑓′′𝑑𝑥 = [𝑥2𝑓′]1 0 − 2∫ 1 0 𝑥𝑓′𝑑𝑥, and ∫ 1 0 𝑥𝑓′𝑑𝑥 = [𝑥𝑓]1 0 − ∫ 1 0 𝑓𝑑𝑥 = 5 − 4 = 1.",
+    "Therefore the required value is 3 − 2(1) = 1."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-49",
+   "node": "m-5-16",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Evaluate ∫ 1 0 𝑥(1 − 𝑥)ln(1 + 𝑥)𝑑𝑥exactly.",
+   "hints": [
+    "Split the integral into 𝐽1 − 𝐽 2, where 𝐽𝑛 = ∫ 1 0 𝑥𝑛 ln(1 + 𝑥)𝑑𝑥."
+   ],
+   "solution": [
+    "Split the integral into 𝐽1 − 𝐽 2, where 𝐽𝑛 = ∫ 1 0 𝑥𝑛 ln(1 + 𝑥)𝑑𝑥.",
+    "Parts gives 𝐽𝑛 = ln 2/(𝑛 + 1) − 1 𝑛+1 ∫ 1 0 𝑥𝑛+1/(1 + 𝑥)𝑑𝑥.",
+    "Polynomial division yields 𝐽1 = 1/4 and 𝐽2 = (2/3)ln 2 − 5/18.",
+    "Subtrac- t.",
+    "MATHEMATICS AA HL Solutions / 5.16 AHL"
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 19.0,
+    "tol": 0.005,
+    "units": "/36 - (2/3)ln 2."
+   },
+   "syllabus": "5.16"
+  },
+  {
+   "id": "m-5-16-50",
+   "node": "m-5-16",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find an exact expression for 𝐹 (𝑎) =∫ 𝑎 0 𝑥ln(1 + 𝑥)𝑑𝑥, where 𝑎 > 0. Show that 𝐹 (𝑎) = 1 has only one positive solution, and determine it to four decimal places. MATHEMATICS AA HL Questions / 5.17 AHL 5.17 AHL | Areas with respect to y and solid volumes 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 510",
+   "hints": [
+    "2 ln(1 + 𝑎) −𝑎2 4 + 𝑎 2 ; 𝑎 ≈ 1.6601."
+   ],
+   "solution": [
+    "2 ln(1 + 𝑎) −𝑎2 4 + 𝑎 2 ; 𝑎 ≈ 1.6601.",
+    "By parts, an antiderivative is 𝑥2 ln(1 + 𝑥)/2 −1 2 ∫𝑥2/(1 + 𝑥)𝑑𝑥.",
+    "Use 𝑥2/(1 + 𝑥) = 𝑥 − 1 + 1/(1 + 𝑥) and evaluate at 0 and 𝑎.",
+    "Since 𝐹 ′(𝑎) = 𝑎ln(1 + 𝑎) > 0, 𝐹 is strictly increasing from 0 to infinity, so one solution exists.",
+    "Numerical solution of the exact expression gives 𝑎 ≈ 1.66007717.",
+    "MATHEMATICS AA HL Solutions / 5.17 AHL 5.17 AHL solutions | Areas with respect to y and solid vol- umes Question numbers link back to the practice section."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝐹 (𝑎) =𝑎2 −1",
+    "accept": [
+     "𝐹 (𝑎) =𝑎2 -1"
+    ]
    },
    "syllabus": "5.16"
   },
@@ -52854,7 +64402,7 @@ window.CONTENT = {
    "node": "m-5-17",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The region 0 ≤ 𝑥 ≤ 1 , 0 ≤ 𝑦 ≤ 𝑥 4 gives volumes 𝑉𝑥, 𝑉𝑦 when rotated about the 𝑥- and 𝑦-axes, respectively. Find 𝑉𝑥/𝑉𝑦. MATHEMATICS AA HL Questions / 5.18 AHL 5.18 AHL | First-order differential equations 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 400",
+   "prompt": "The region 0 ≤ 𝑥 ≤ 1 , 0 ≤ 𝑦 ≤ 𝑥 4 gives volumes 𝑉𝑥, 𝑉𝑦 when rotated about the 𝑥- and 𝑦-axes, respectively. Find 𝑉𝑥/𝑉𝑦. MATHEMATICS AA HL Questions / 5.17 AHL",
    "hints": [
     "3 About the 𝑥-axis, 𝑉𝑥 = 𝜋 ∫ 1 0 𝑥8 𝑑𝑥 = 𝜋/9."
    ],
@@ -52862,8 +64410,7 @@ window.CONTENT = {
     "3 About the 𝑥-axis, 𝑉𝑥 = 𝜋 ∫ 1 0 𝑥8 𝑑𝑥 = 𝜋/9.",
     "About the 𝑦-axis the radii are 1 and 𝑦1/4, so 𝑉𝑦 = 𝜋 ∫ 1 0 (1 − 𝑦2/4) 𝑑𝑦 = 2𝜋/6.",
     "Their ratio is 1 3 .",
-    "MATHEMATICS AA HL Solutions / 5.18 AHL 5.18 AHL solutions | First-order differential equations Question numbers link back to the practice section.",
-    "Answers are followed by the essential working."
+    "MATHEMATICS AA HL Solutions / 5.17 AHL"
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -52871,6 +64418,721 @@ window.CONTENT = {
    "answer": {
     "value": 1.0,
     "tol": 0.005
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-21",
+   "node": "m-5-17",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the area enclosed by 𝑥 = 𝑦2 and 𝑥 = 2𝑦 + 3.",
+   "hints": [
+    "The intersections satisfy 𝑦2 = 2𝑦 + 3 , so 𝑦 = −1, 3 ."
+   ],
+   "solution": [
+    "The intersections satisfy 𝑦2 = 2𝑦 + 3 , so 𝑦 = −1, 3 .",
+    "The line is the right boundary.",
+    "Thus 𝐴 = ∫ 3 −1(2𝑦 + 3 − 𝑦2)𝑑𝑦 = [𝑦2 + 3𝑦 − 𝑦3/3]3 −1 = 32/3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 32.0,
+    "tol": 0.005,
+    "units": "/3."
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-22",
+   "node": "m-5-17",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the area between 𝑥 = 1 and 𝑥 = 𝑒𝑦, for 0 ≤ 𝑦 ≤ ln 2.",
+   "hints": [
+    "The width of a horizontal strip is 𝑒𝑦 − 1."
+   ],
+   "solution": [
+    "The width of a horizontal strip is 𝑒𝑦 − 1.",
+    "Integrating gives 𝐴 = [𝑒𝑦 − 𝑦]ln 2 0 = (2 −ln 2) − 1."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005,
+    "units": "- ln 2."
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-23",
+   "node": "m-5-17",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the area enclosed by 𝑥 = 𝑦3 and 𝑥 = 𝑦 in the first quadrant.",
+   "hints": [
+    "In the first quadrant the curves meet at 𝑦 = 0, 1."
+   ],
+   "solution": [
+    "In the first quadrant the curves meet at 𝑦 = 0, 1.",
+    "For 0 < 𝑦 < 1 , the right boundary is 𝑥 = 𝑦.",
+    "Therefore 𝐴 = ∫ 1 0 (𝑦 − 𝑦3)𝑑𝑦 = 1/2 − 1/4 = 1/4."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005,
+    "units": "/4."
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-24",
+   "node": "m-5-17",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Use integration with respect to 𝑦 to find the area in the first quadrant inside 𝑥2/9 + 𝑦2/4 = 1 . You may use 𝑦 = 2 sin 𝜃.",
+   "hints": [
+    "The positive boundary is 𝑥 = 3√1 − 𝑦2/4."
+   ],
+   "solution": [
+    "The positive boundary is 𝑥 = 3√1 − 𝑦2/4.",
+    "Thus 𝐴 = 3 ∫ 2 0 √1 − 𝑦2/4𝑑𝑦.",
+    "Under the supplied substitu- tion this becomes 6∫ 𝜋/2 0 cos2 𝜃𝑑𝜃 = 6(𝜋/4) = 3𝜋/2."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 3.0,
+    "tol": 0.005,
+    "units": "𝜋/2."
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-25",
+   "node": "m-5-17",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "The region 0 ≤ 𝑥 ≤ ln 2, 0 ≤ 𝑦 ≤ 𝑒 𝑥 is rotated about the 𝑥-axis. Find the volume.",
+   "hints": [
+    "The disc radius is 𝑒𝑥, so 𝑉 = 𝜋 ∫ ln 2 0 𝑒2𝑥𝑑𝑥 = (𝜋/2)[𝑒2𝑥]ln 2 0 = 3𝜋/2."
+   ],
+   "solution": [
+    "The disc radius is 𝑒𝑥, so 𝑉 = 𝜋 ∫ ln 2 0 𝑒2𝑥𝑑𝑥 = (𝜋/2)[𝑒2𝑥]ln 2 0 = 3𝜋/2."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 3.0,
+    "tol": 0.005,
+    "units": "𝜋/2."
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-26",
+   "node": "m-5-17",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "The region 0 ≤ 𝑦 ≤ 2 , 1 ≤ 𝑥 ≤ √𝑦 + 1 is rotated about the 𝑦-axis. Find its volume.",
+   "hints": [
+    "Each washer has outer radius √𝑦 + 1 and inner radius 1."
+   ],
+   "solution": [
+    "Each washer has outer radius √𝑦 + 1 and inner radius 1.",
+    "Its area is 𝜋[(𝑦 + 1) − 1] = 𝜋𝑦.",
+    "Hence 𝑉 = 𝜋 ∫ 2 0 𝑦 𝑑𝑦 = 2𝜋."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005,
+    "units": "𝜋."
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-27",
+   "node": "m-5-17",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "The triangle 0 ≤ 𝑦 ≤ 2 , 0 ≤ 𝑥 ≤ 3(1 − 𝑦/2) is rotated about the 𝑦-axis. Calculate its volume using integration.",
+   "hints": [
+    "The disc radius at height 𝑦 is 3(1 − 𝑦/2)."
+   ],
+   "solution": [
+    "The disc radius at height 𝑦 is 3(1 − 𝑦/2).",
+    "Therefore 𝑉 = 9𝜋 ∫ 2 0 (1 − 𝑦/2)2𝑑𝑦 = 9𝜋[2/3] = 6𝜋."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 6.0,
+    "tol": 0.005,
+    "units": "𝜋."
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-28",
+   "node": "m-5-17",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "The region below 𝑦 = sin 𝑥 and above the 𝑥-axis, for 0 ≤ 𝑥 ≤ 𝜋 , is rotated about the 𝑥-axis. Find its volume.",
+   "hints": [
+    "Use discs: 𝑉 = 𝜋 ∫ 𝜋 0 sin2 𝑥 𝑑𝑥."
+   ],
+   "solution": [
+    "Use discs: 𝑉 = 𝜋 ∫ 𝜋 0 sin2 𝑥 𝑑𝑥.",
+    "Replacing sin 2 𝑥 by (1 −cos 2𝑥)/2 gives integral 𝜋/2, hence volume 𝜋2/2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝜋2/2.",
+    "accept": []
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-29",
+   "node": "m-5-17",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "The region 1 ≤ 𝑥 ≤ 2, 1/𝑥 ≤ 𝑦 ≤ 1 is rotated about the 𝑥-axis. Find its volume.",
+   "hints": [
+    "The washer area is 𝜋(1 − 𝑥−2)."
+   ],
+   "solution": [
+    "The washer area is 𝜋(1 − 𝑥−2).",
+    "Consequently 𝑉 = 𝜋[𝑥 + 𝑥 −1]2 1 = 𝜋[(2 + 1/2) − 2] = 𝜋/2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝜋/2.",
+    "accept": []
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-30",
+   "node": "m-5-17",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "The region 0 ≤ 𝑦 ≤ ln 3, 𝑒𝑦 ≤ 𝑥 ≤ 3 is rotated about the 𝑦-axis. Find its volume.",
+   "hints": [
+    "The squared radii are 9 and 𝑒2𝑦."
+   ],
+   "solution": [
+    "The squared radii are 9 and 𝑒2𝑦.",
+    "Hence 𝑉 = 𝜋 ∫ ln 3 0 (9 − 𝑒2𝑦)𝑑𝑦 = 𝜋[9𝑦 − 𝑒2𝑦/2]ln 3 0 , giving the result.",
+    "MATHEMATICS AA HL Solutions / 5.17 AHL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝜋(9 ln 3 − 4).",
+    "accept": [
+     "𝜋(9 ln 3 - 4)."
+    ]
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-31",
+   "node": "m-5-17",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "The region 0 ≤ 𝑦 ≤ 1 , 1 + 𝑦2 ≤ 𝑥 ≤ 2 is rotated about the 𝑦-axis. Find its volume.",
+   "hints": [
+    "Use outer radius 2 and inner radius 1 + 𝑦2."
+   ],
+   "solution": [
+    "Use outer radius 2 and inner radius 1 + 𝑦2.",
+    "Then 𝑉 = 𝜋 ∫ 1 0 [4 − (1 + 𝑦2)2]𝑑𝑦 = 𝜋 ∫ 1 0 (3 − 2𝑦2 − 𝑦4)𝑑𝑦 = 𝜋(3 − 2/3 − 1/5)."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 32.0,
+    "tol": 0.005,
+    "units": "𝜋/15."
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-32",
+   "node": "m-5-17",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "The region −1 ≤ 𝑥 ≤ 1, 0 ≤ 𝑦 ≤ √ 4 − 𝑥2 is rotated about the 𝑥-axis. Find the volume.",
+   "hints": [
+    "The squared radius is 4 − 𝑥2."
+   ],
+   "solution": [
+    "The squared radius is 4 − 𝑥2.",
+    "Thus 𝑉 = 𝜋 ∫ 1 −1(4 − 𝑥2)𝑑𝑥 = 𝜋[4𝑥 − 𝑥3/3]1 −1 = 22𝜋/3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 22.0,
+    "tol": 0.005,
+    "units": "𝜋/3."
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-33",
+   "node": "m-5-17",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "The region under 𝑦 = 1/√𝑥, above the 𝑥-axis and between 𝑥 = 1 and 𝑥 = 𝑏 > 1 , is rotated about the 𝑥-axis. If its volume is 2𝜋, find 𝑏.",
+   "hints": [
+    "The volume is 𝜋∫ 𝑏 1 (1/√𝑥)2𝑑𝑥 = 𝜋 ln 𝑏."
+   ],
+   "solution": [
+    "The volume is 𝜋∫ 𝑏 1 (1/√𝑥)2𝑑𝑥 = 𝜋 ln 𝑏.",
+    "Equate this to 2𝜋, giving ln 𝑏 = 2 and 𝑏 = 𝑒2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑏 = 𝑒2.",
+    "accept": []
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-34",
+   "node": "m-5-17",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A plane region in the first quadrant is stretched by a factor 2 horizontally and 3 vertically. By what factors do the volumes of revolution about the 𝑥- and 𝑦-axes change?",
+   "hints": [
+    "For rotation about 𝑥, every disc or washer area scales by 32, while its thickness scales by 2, giving 2 ⋅ 32 = 18."
+   ],
+   "solution": [
+    "For rotation about 𝑥, every disc or washer area scales by 32, while its thickness scales by 2, giving 2 ⋅ 32 = 18.",
+    "About 𝑦, squared radii scale by 22 and thicknesses by 3, giving 3 ⋅ 22 = 12."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "About 𝑥: factor 18. About 𝑦: factor 12.",
+    "accept": []
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-35",
+   "node": "m-5-17",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For the region 0 ≤ 𝑥 ≤ 1, 𝑥2 ≤ 𝑦 ≤ 1 , find its area and its volume when rotated about the 𝑦-axis. MATHEMATICS AA HL Questions / 5.17 AHL",
+   "hints": [
+    "The area is ∫ 1 0 (1 − 𝑥2)𝑑𝑥 = 2/3."
+   ],
+   "solution": [
+    "The area is ∫ 1 0 (1 − 𝑥2)𝑑𝑥 = 2/3.",
+    "For a horizontal slice, 0 ≤ 𝑥 ≤ √𝑦 with 0 ≤ 𝑦 ≤ 1 .",
+    "The rotated slice is a disc of area 𝜋𝑦, so 𝑉 = 𝜋 ∫ 1 0 𝑦 𝑑𝑦 = 𝜋/2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Area 2/3; volume 𝜋/2.",
+    "accept": []
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-36",
+   "node": "m-5-17",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "The region enclosed by 𝑦 = 𝑥 2 and 𝑦 = 2 − 𝑥 2 is rotated separately about the coordinate axes. Find both volumes 𝑉𝑥, 𝑉𝑦 and their ratio.",
+   "hints": [
+    "The curves meet at 𝑥 = ±1 ."
+   ],
+   "solution": [
+    "The curves meet at 𝑥 = ±1 .",
+    "About 𝑥, washers give 𝑉𝑥 = 𝜋 ∫ 1 −1[(2 − 𝑥2)2 − 𝑥4]𝑑𝑥 = 16𝜋/3.",
+    "About 𝑦, the region crosses the axis.",
+    "The disc radius is √𝑦 for 0 ≤ 𝑦 ≤ 1 , and √2 − 𝑦 for 1 ≤ 𝑦 ≤ 2 .",
+    "Thus 𝑉𝑦 = 𝜋[∫ 1 0 𝑦 𝑑𝑦 +∫ 2 1 (2 − 𝑦)𝑑𝑦] = 𝜋."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑉𝑥 = 16𝜋/3, 𝑉 𝑦 = 𝜋, 𝑉 𝑥/𝑉𝑦 = 16/3.",
+    "accept": []
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-37",
+   "node": "m-5-17",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "The region 0 ≤ 𝑥 ≤ 2 , 𝑥 − 1 ≤ 𝑦 ≤ 1 is rotated about the 𝑥-axis. Find the volume, explaining where discs rather than washers are needed.",
+   "hints": [
+    "For 0 ≤ 𝑥 ≤ 1 , the vertical interval crosses zero and its largest distance from the axis is 1, so it produces a full unit disc."
+   ],
+   "solution": [
+    "For 0 ≤ 𝑥 ≤ 1 , the vertical interval crosses zero and its largest distance from the axis is 1, so it produces a full unit disc.",
+    "For 1 ≤ 𝑥 ≤ 2 , it produces a washer with radii 1 and 𝑥 − 1.",
+    "Therefore 𝑉 = 𝜋 ∫ 1 0 1 𝑑𝑥 + 𝜋∫ 2 1 [1 − (𝑥 − 1)2]𝑑𝑥 = 𝜋(1 + 2/3)."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 5.0,
+    "tol": 0.005,
+    "units": "𝜋/3."
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-38",
+   "node": "m-5-17",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find the area enclosed by 𝑥 = 𝑦2 − 1 and 𝑥 = 1 − 𝑦2, and the volume generated by rotating this entire region about the 𝑦-axis.",
+   "hints": [
+    "The curves meet at 𝑦 = ±1 ."
+   ],
+   "solution": [
+    "The curves meet at 𝑦 = ±1 .",
+    "Horizontal width is 2(1 − 𝑦2), giving area 8/3.",
+    "Each horizontal segment crosses the rotation axis and produces one disc of radius 1 − 𝑦 2.",
+    "Thus 𝑉 = 𝜋 ∫ 1 −1(1 − 𝑦2)2𝑑𝑦 = 2𝜋(1 − 2/3 + 1/5) = 16𝜋/15."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Area 8/3; volume 16𝜋/15.",
+    "accept": []
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-39",
+   "node": "m-5-17",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "The region enclosed by 𝑥 = 𝑦 2 and 𝑥 = 𝑦 + 2 is rotated about the 𝑦-axis. Find its area and volume, retaining both positive and negative 𝑦-values.",
+   "hints": [
+    "Intersections satisfy 𝑦2 = 𝑦+2, so 𝑦 = −1, 2."
+   ],
+   "solution": [
+    "Intersections satisfy 𝑦2 = 𝑦+2, so 𝑦 = −1, 2.",
+    "The right boundary is 𝑦+2, and both radii are nonnegative.",
+    "Thus 𝐴 = ∫ 2 −1(𝑦 +2−𝑦2)𝑑𝑦 = 9/2.",
+    "Also 𝑉 = 𝜋 ∫ 2 −1[(𝑦 +2)2 −𝑦4]𝑑𝑦 = 𝜋[𝑦3/3+2𝑦2 +4𝑦 −𝑦5/5]2 −1 = 72𝜋/5.",
+    "MATHEMATICS AA HL Solutions / 5.17 AHL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Area 9/2; volume 72𝜋/5.",
+    "accept": []
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-40",
+   "node": "m-5-17",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find the area between 𝑦 = 𝑥2 and 𝑦 = √𝑥 in the first quadrant. Calculate the volumes formed about each coordinate axis, and explain why they are equal.",
+   "hints": [
+    "The intersections are 0 and 1."
+   ],
+   "solution": [
+    "The intersections are 0 and 1.",
+    "Area is ∫ 1 0 (√𝑥 − 𝑥2)𝑑𝑥 = 2/3 − 1/3.",
+    "About 𝑥, 𝑉𝑥 = 𝜋 ∫ 1 0 (𝑥 − 𝑥4)𝑑𝑥 = 3𝜋/10.",
+    "Rewriting the same boundaries as 𝑥 = 𝑦 2 and 𝑥 = √𝑦 gives the identical integral for 𝑉𝑦.",
+    "Reflection in 𝑦 = 𝑥 leaves the region unchanged."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Area 1/3; 𝑉𝑥 = 𝑉 𝑦 = 3𝜋/10.",
+    "accept": []
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-41",
+   "node": "m-5-17",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "The first-quadrant part of 𝑥2/𝑎2 + 𝑦2/𝑏2 ≤ 1, with 𝑎, 𝑏 > 0, generates volume 12𝜋about the 𝑥-axis and 8𝜋 about the 𝑦-axis. Find 𝑎, 𝑏.",
+   "hints": [
+    "About 𝑥, 𝑉𝑥 = 𝜋 ∫ 𝑎 0 𝑏2(1 − 𝑥2/𝑎2)𝑑𝑥 = 2𝜋𝑎𝑏2/3."
+   ],
+   "solution": [
+    "About 𝑥, 𝑉𝑥 = 𝜋 ∫ 𝑎 0 𝑏2(1 − 𝑥2/𝑎2)𝑑𝑥 = 2𝜋𝑎𝑏2/3.",
+    "Similarly 𝑉𝑦 = 2𝜋𝑎2𝑏/3.",
+    "Thus 𝑎𝑏2 = 18, 𝑎2𝑏 = 12, so 𝑏/𝑎 = 3/2.",
+    "Substitute 𝑏 = 3𝑎/2 to get 𝑎3 = 8, giving the positive values."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 2, 𝑏 = 3 .",
+    "accept": []
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-42",
+   "node": "m-5-17",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "The region in the first quadrant is bounded by the 𝑦-axis, 𝑦 = 𝑒 −𝑥2 , and 𝑦 = 𝑥/2. Find their positive intersection coordinate and the volume generated about the 𝑥-axis, both to four decimal places.",
+   "hints": [
+    "Solve 𝑒−𝑎2 = 𝑎/2 numerically to get 𝑎 ≈ 0.8960502208."
+   ],
+   "solution": [
+    "Solve 𝑒−𝑎2 = 𝑎/2 numerically to get 𝑎 ≈ 0.8960502208.",
+    "The exponential is the outer radius on [0, 𝑎], so 𝑉 = 𝜋 ∫ 𝑎 0 (𝑒−2𝑥2 − 𝑥2/4)𝑑𝑥.",
+    "Numerical integration gives 1.636405930.",
+    "The intersection is unique because the exponential decreases and the line increases for 𝑥 > 0."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Intersection 𝑥 ≈ 0.8961; volume ≈ 1.6364.",
+    "accept": []
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-43",
+   "node": "m-5-17",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑎 be the smallest positive solution of ln (1 + 𝑦2) = 𝑦/2. The region between 𝑥 = ln(1 + 𝑦2)and 𝑥 = 𝑦/2, for 0 ≤ 𝑦 ≤ 𝑎 , is rotated about the 𝑦-axis. Find 𝑎, the area, and the volume to five decimal places.",
+   "hints": [
+    "The first positive intersection is 𝑎 ≈ 0.5800558890, found numerically in (0.5, 1)."
+   ],
+   "solution": [
+    "The first positive intersection is 𝑎 ≈ 0.5800558890, found numerically in (0.5, 1).",
+    "On this interval from zero the line lies to the right.",
+    "Thus 𝐴 = ∫ 𝑎 0 [𝑦/2 −ln(1 + 𝑦2)]𝑑𝑦, and 𝑉 = 𝜋 ∫ 𝑎 0 [𝑦2/4 − {ln(1 + 𝑦2)}2]𝑑𝑦.",
+    "Numerical evaluation gives 0.0247443432 and 0.0178454471, respectively."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 ≈ 0.58006, area 0.02474, volume 0.01785.",
+    "accept": []
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-44",
+   "node": "m-5-17",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A vessel is formed by rotating 0 ≤ 𝑦 ≤ 2 , 0 ≤ 𝑥 ≤ √1 + 𝑦2 about the 𝑦-axis. Find its total capacity. Determine the water depth when it is half full, to four decimal places.",
+   "hints": [
+    "Up to depth ℎ, the volume is 𝑉 (ℎ) = 𝜋∫ ℎ 0 (1 + 𝑦2)𝑑𝑦 = 𝜋(ℎ + ℎ3/3)."
+   ],
+   "solution": [
+    "Up to depth ℎ, the volume is 𝑉 (ℎ) = 𝜋∫ ℎ 0 (1 + 𝑦2)𝑑𝑦 = 𝜋(ℎ + ℎ3/3).",
+    "At ℎ = 2 , this is 14𝜋/3.",
+    "Half full therefore requires ℎ3 + 3ℎ = 7 .",
+    "Its derivative is positive, so there is one positive root; numerical solution gives ℎ ≈ 1.406287580."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Capacity 14𝜋/3; depth 1.4063.",
+    "accept": []
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-45",
+   "node": "m-5-17",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "The region 0 ≤ 𝑥 ≤ 𝑎, 0 ≤ 𝑦 ≤ 𝑒 −𝑥, with 𝑎 > 0, is rotated about each coordinate axis. Derive formulas for the two volumes using discs or washers. Find the positive value of 𝑎 for which the volumes agree, to four decimal places.",
+   "hints": [
+    "The 𝑥-axis formula follows by squaring 𝑒−𝑥."
+   ],
+   "solution": [
+    "The 𝑥-axis formula follows by squaring 𝑒−𝑥.",
+    "About 𝑦, horizontal discs have radius 𝑎 for 0 ≤ 𝑦 ≤ 𝑒 −𝑎 and radius − ln 𝑦 for 𝑒−𝑎 ≤ 𝑦 ≤ 1 .",
+    "Hence 𝑉𝑦 = 𝜋𝑎2𝑒−𝑎 + 𝜋 ∫ 1 𝑒−𝑎 (ln 𝑦)2𝑑𝑦.",
+    "Parts twice gives the stated expression.",
+    "Numerically solving the equality gives 𝑎 ≈ 0.8316304890.",
+    "Uniqueness follows because the derivative of (𝑉𝑥 − 𝑉𝑦)/𝜋is 𝑒−𝑎(𝑒−𝑎 − 2𝑎), which changes sign once; the difference starts at zero and tends to −3/2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑉𝑥 = 𝜋(1 − 𝑒−2𝑎)/2, 𝑉𝑦 = 2𝜋[1 − (𝑎 + 1)𝑒−𝑎]; 𝑎 ≈ 0.8316.",
+    "accept": [
+     "𝑉𝑥 = 𝜋(1 - 𝑒-2𝑎)/2, 𝑉𝑦 = 2𝜋[1 - (𝑎 + 1)𝑒-𝑎]; 𝑎 ≈ 0.8316."
+    ]
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-46",
+   "node": "m-5-17",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "The region enclosed by 𝑥 = |𝑦| and 𝑥 = 2 − 𝑦2 is rotated about the 𝑦-axis. Find its area and volume.",
+   "hints": [
+    "The intersections have 𝑦 = ±1 ."
+   ],
+   "solution": [
+    "The intersections have 𝑦 = ±1 .",
+    "Use symmetry: 𝐴 = 2 ∫ 1 0 (2 − 𝑦2 − 𝑦)𝑑𝑦 = 7/3.",
+    "The outer radius is 2 − 𝑦2, inner radius |𝑦|.",
+    "Thus 𝑉 = 2𝜋 ∫ 1 0 [(2 − 𝑦2)2 − 𝑦2]𝑑𝑦 = 2𝜋(4 − 5/3 + 1/5) = 76𝜋/15."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Area 7/3; volume 76𝜋/15.",
+    "accept": []
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-47",
+   "node": "m-5-17",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "The region under 𝑦 = 𝑥(2 − 𝑥)and above the 𝑥-axis, for 0 ≤ 𝑥 ≤ 2 , is rotated separately about both axes. Find 𝑉𝑥 and 𝑉𝑦. MATHEMATICS AA HL Questions / 5.17 AHL",
+   "hints": [
+    "About 𝑥, integrate 𝜋∫ 2 0 𝑥2(2 − 𝑥)2𝑑𝑥 = 16𝜋/15."
+   ],
+   "solution": [
+    "About 𝑥, integrate 𝜋∫ 2 0 𝑥2(2 − 𝑥)2𝑑𝑥 = 16𝜋/15.",
+    "For rotation about 𝑦, solve 𝑦 = 1 − (𝑥 − 1)2: the two radii are 1±√1 − 𝑦, for 0 ≤ 𝑦 ≤ 1 .",
+    "Their squared difference is 4√1 − 𝑦, so 𝑉𝑦 = 4𝜋 ∫ 1 0 √1 − 𝑦𝑑𝑦 = 8𝜋/3.",
+    "MATHEMATICS AA HL Solutions / 5.17 AHL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑉𝑥 = 16𝜋/15, 𝑉 𝑦 = 8𝜋/3.",
+    "accept": []
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-48",
+   "node": "m-5-17",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Consider all points between 𝑦 = sin 𝑥 and 𝑦 = cos 𝑥, for 0 ≤ 𝑥 ≤ 𝜋/2 . Find their total area and the volume generated about the 𝑥-axis.",
+   "hints": [
+    "√ 2 − 2; volume 𝜋."
+   ],
+   "solution": [
+    "√ 2 − 2; volume 𝜋.",
+    "The curves cross at 𝜋/4.",
+    "Symmetry gives 𝐴 = 2 ∫ 𝜋/4 0 (cos 𝑥 − sin 𝑥)𝑑𝑥 = 2 √ 2 − 2.",
+    "The squared-radius difference changes sign there, so 𝑉 = 2𝜋 ∫ 𝜋/4 0 (cos2 𝑥 − sin2 𝑥)𝑑𝑥 = 2𝜋∫ 𝜋/4 0 cos 2𝑥 𝑑𝑥 = 𝜋."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Area 2",
+    "accept": []
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-49",
+   "node": "m-5-17",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "The entire region −2 ≤ 𝑥 ≤ 1, 0 ≤ 𝑦 ≤ 𝑥 2 is rotated about the 𝑦-axis. Find the volume of the resulting solid. Explain why adding the volumes of the positive- and negative- 𝑥 parts gives an incorrect result.",
+   "hints": [
+    "The rotated negative- 𝑥 part already contains the rotated positive part."
+   ],
+   "solution": [
+    "The rotated negative- 𝑥 part already contains the rotated positive part.",
+    "For 0 ≤ 𝑦 ≤ 4 , the resulting washer has outer radius 2 and inner radius √𝑦.",
+    "Hence 𝑉 = 𝜋 ∫ 4 0 (4 − 𝑦)𝑑𝑦 = 8𝜋.",
+    "The positive part contributes only points already in these washers."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "8𝜋; the rotations overlap, so adding them double-counts part of the solid.",
+    "accept": []
+   },
+   "syllabus": "5.17"
+  },
+  {
+   "id": "m-5-17-50",
+   "node": "m-5-17",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Let 𝑓 be continuously differentiable and strictly increasing on [0, 𝑎], with 𝑓(0) = 0. The region 0 ≤ 𝑥 ≤ 𝑎, 0 ≤ 𝑦 ≤ 𝑓(𝑥) is rotated about the 𝑦-axis. Use horizontal washers, then 𝑦 = 𝑓(𝑥)and integration by parts, to show 𝑉 = 2𝜋 ∫ 𝑎 0 𝑥𝑓(𝑥)𝑑𝑥. Apply the identity to 𝑓(𝑥) =ln(1 + 𝑥), 𝑎 = 1. MATHEMATICS AA HL Questions / 5.18 AHL 5.18 AHL | First-order differential equations 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 517",
+   "hints": [
+    "𝑎 0 𝑥𝑓(𝑥)𝑑𝑥; in the stated example, 𝑉 = 𝜋/2 ."
+   ],
+   "solution": [
+    "𝑎 0 𝑥𝑓(𝑥)𝑑𝑥; in the stated example, 𝑉 = 𝜋/2 .",
+    "A horizontal washer has radii 𝑎 and 𝑓−1(𝑦), so 𝑉 = 𝜋𝑎 2𝑓(𝑎)−𝜋∫ 𝑓(𝑎) 0 [𝑓−1(𝑦)]2𝑑𝑦.",
+    "Substitute 𝑦 = 𝑓(𝑥)to get ∫ 𝑎 0 𝑥2𝑓′(𝑥)𝑑𝑥 = 𝑎2𝑓(𝑎) − 2∫ 𝑎 0 𝑥𝑓(𝑥)𝑑𝑥by parts.",
+    "Cancellation proves the identity.",
+    "For the example, parts and division give ∫ 1 0 𝑥ln(1 + 𝑥)𝑑𝑥 = 1/4, so 𝑉 = 𝜋/2 .",
+    "MATHEMATICS AA HL Solutions / 5.18 AHL 5.18 AHL solutions | First-order differential equations Question numbers link back to the practice section."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑉 = 2𝜋 ∫",
+    "accept": []
    },
    "syllabus": "5.17"
   },
@@ -53322,7 +65584,7 @@ window.CONTENT = {
    "node": "m-5-18",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For 𝑥 > 0, 𝑦′ + (3/𝑥)𝑦 = 𝑥2 and 𝑦(1) = 0. Find 𝑦(2). MATHEMATICS AA HL Questions / 5.19 AHL 5.19 AHL | Maclaurin expansions 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 403",
+   "prompt": "For 𝑥 > 0, 𝑦′ + (3/𝑥)𝑦 = 𝑥2 and 𝑦(1) = 0. Find 𝑦(2). MATHEMATICS AA HL Questions / 5.18 AHL",
    "hints": [
     "16 The integrating factor is 𝑥3, giving (𝑥3𝑦)′ = 𝑥 5."
    ],
@@ -53330,8 +65592,7 @@ window.CONTENT = {
     "16 The integrating factor is 𝑥3, giving (𝑥3𝑦)′ = 𝑥 5.",
     "Integrate and impose 𝑦(1) = 0 to obtain 𝑦 = (𝑥6 − 1)/[(6)𝑥3].",
     "At 2, this is 21 16 .",
-    "MATHEMATICS AA HL Solutions / 5.19 AHL 5.19 AHL solutions | Maclaurin expansions Question numbers link back to the practice section.",
-    "Answers are followed by the essential working."
+    "MATHEMATICS AA HL Solutions / 5.18 AHL"
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -53339,6 +65600,773 @@ window.CONTENT = {
    "answer": {
     "value": 21.0,
     "tol": 0.005
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-21",
+   "node": "m-5-18",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Solve 𝑦′ = 2𝑥(1+𝑦2), 𝑦(0) = 0. State the largest interval containing zero on which this solution remains finite.",
+   "hints": [
+    "Separate: 𝑑𝑦/(1 + 𝑦2) = 2𝑥 𝑑𝑥, so arctan 𝑦 = 𝑥2 + 𝐶 ."
+   ],
+   "solution": [
+    "Separate: 𝑑𝑦/(1 + 𝑦2) = 2𝑥 𝑑𝑥, so arctan 𝑦 = 𝑥2 + 𝐶 .",
+    "The initial condition gives 𝐶 = 0 , and inversion gives 𝑦 = tan(𝑥2).",
+    "The first poles occur when 𝑥2 = 𝜋/2, giving the stated interval."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = tan(𝑥2), for −√𝜋/2 < 𝑥 < √𝜋/2.",
+    "accept": [
+     "𝑦 = tan(𝑥2), for -√𝜋/2 < 𝑥 < √𝜋/2."
+    ]
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-22",
+   "node": "m-5-18",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Solve 𝑑𝑦/𝑑𝑥 = 𝑥/𝑦, given 𝑦(0) = 2, and find 𝑦( √ 5).",
+   "hints": [
+    "√ 𝑥2 + 4; 𝑦( √ 5) = 3."
+   ],
+   "solution": [
+    "√ 𝑥2 + 4; 𝑦( √ 5) = 3.",
+    "Separate to get 𝑦 𝑑𝑦 = 𝑥 𝑑𝑥, hence 𝑦2 = 𝑥 2 + 𝐶 .",
+    "The condition gives 𝐶 = 4 .",
+    "The positive branch is required by 𝑦(0) = 2 and stays nonzero for every real 𝑥."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "𝑦 =",
+    "accept": []
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-23",
+   "node": "m-5-18",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑥 > −1, solve 𝑦′ = (1 + 𝑦)/(1 + 𝑥), with 𝑦(0) = 2.",
+   "hints": [
+    "Separation gives ln |1 + 𝑦| = ln(1 + 𝑥) + 𝐶, hence 1 + 𝑦 = 𝐴(1 + 𝑥)."
+   ],
+   "solution": [
+    "Separation gives ln |1 + 𝑦| = ln(1 + 𝑥) + 𝐶, hence 1 + 𝑦 = 𝐴(1 + 𝑥).",
+    "The initial condition gives 𝐴 = 3, yielding the stated line.",
+    "Its 1 + 𝑦 is positive throughout the specified interval."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = 3𝑥 + 2.",
+    "accept": []
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-24",
+   "node": "m-5-18",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Solve 𝑦′ + 2𝑦 = 6, with 𝑦(0) = 1. Find lim 𝑥→∞ 𝑦(𝑥).",
+   "hints": [
+    "The integrating factor is 𝑒2𝑥, so (𝑒2𝑥𝑦)′ = 6𝑒2𝑥."
+   ],
+   "solution": [
+    "The integrating factor is 𝑒2𝑥, so (𝑒2𝑥𝑦)′ = 6𝑒2𝑥.",
+    "Integrating gives 𝑦 = 3 + 𝐶𝑒 −2𝑥; the initial condition gives 𝐶 = −2 .",
+    "The exponential tends to zero."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = 3 − 2𝑒−2𝑥; limit 3.",
+    "accept": [
+     "𝑦 = 3 - 2𝑒-2𝑥; limit 3."
+    ]
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-25",
+   "node": "m-5-18",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Solve 𝑦′ − 𝑦 = 𝑒2𝑥, with 𝑦(0) = 0, and find 𝑦(ln 2).",
+   "hints": [
+    "Multiply by integrating factor 𝑒−𝑥: (𝑒−𝑥𝑦)′ = 𝑒𝑥."
+   ],
+   "solution": [
+    "Multiply by integrating factor 𝑒−𝑥: (𝑒−𝑥𝑦)′ = 𝑒𝑥.",
+    "Thus 𝑒−𝑥𝑦 = 𝑒 𝑥 + 𝐶 , or 𝑦 = 𝑒 2𝑥 + 𝐶𝑒𝑥.",
+    "At zero, 𝐶 = −1 , and substitution of ln 2 gives 4 − 2 = 2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = 𝑒2𝑥 − 𝑒𝑥; 𝑦(ln 2) = 2.",
+    "accept": [
+     "𝑦 = 𝑒2𝑥 - 𝑒𝑥; 𝑦(ln 2) = 2."
+    ]
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-26",
+   "node": "m-5-18",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑥 > 0, solve 𝑦′ + 𝑦/𝑥 = sin 𝑥/𝑥, given 𝑦(𝜋) = 0. Find 𝑦(𝜋/2).",
+   "hints": [
+    "The integrating factor is 𝑥."
+   ],
+   "solution": [
+    "The integrating factor is 𝑥.",
+    "Thus (𝑥𝑦)′ =sin 𝑥, so 𝑥𝑦 = − cos 𝑥 + 𝐶 .",
+    "At 𝑥 = 𝜋 , 0 = 1 + 𝐶 , giving 𝐶 = −1 ."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = (−cos 𝑥 − 1)/𝑥; 𝑦(𝜋/2) = −2/𝜋.",
+    "accept": [
+     "𝑦 = (-cos 𝑥 - 1)/𝑥; 𝑦(𝜋/2) = -2/𝜋."
+    ]
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-27",
+   "node": "m-5-18",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑥 > 0, solve 𝑦′ = 1 + 𝑦/𝑥, 𝑦(1) = 2, using 𝑦 = 𝑣𝑥.",
+   "hints": [
+    "With 𝑦 = 𝑣𝑥 , 𝑦′ = 𝑣 + 𝑥𝑣′."
+   ],
+   "solution": [
+    "With 𝑦 = 𝑣𝑥 , 𝑦′ = 𝑣 + 𝑥𝑣′.",
+    "The equation becomes 𝑥𝑣′ = 1, hence 𝑣 = ln 𝑥 + 𝐶.",
+    "At 𝑥 = 1 , 𝑣 = 2 , so 𝐶 = 2 ."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = 𝑥(ln 𝑥 + 2).",
+    "accept": []
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-28",
+   "node": "m-5-18",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑥 > 0, solve 𝑦′ = 𝑦/𝑥 + 𝑥/𝑦, 𝑦(1) = 2, using 𝑦 = 𝑣𝑥. State the interval containing 1 on which the solution satisfies the equation.",
+   "hints": [
+    "√ 4 + 2 ln 𝑥, for 𝑥 > 𝑒−2."
+   ],
+   "solution": [
+    "√ 4 + 2 ln 𝑥, for 𝑥 > 𝑒−2.",
+    "The substitution gives 𝑥𝑣′ = 1/𝑣, so 𝑣 𝑑𝑣 = 𝑑𝑥/𝑥.",
+    "Hence 𝑣2 = 2 ln 𝑥 + 𝐶.",
+    "The condition gives 𝐶 = 4 and selects the positive branch.",
+    "The radicand must be strictly positive because the original equation contains 1/𝑦; thus 𝑥 > 𝑒−2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "𝑦 = 𝑥",
+    "accept": []
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-29",
+   "node": "m-5-18",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Use Euler's method with step ℎ = 0.2 to estimate 𝑦(0.6)for 𝑦′ = 𝑥 + 𝑦, 𝑦(0) = 1. Give every successive 𝑦-value.",
+   "hints": [
+    "Apply 𝑦𝑛+1 = 𝑦 𝑛 + 0.2(𝑥𝑛 + 𝑦𝑛), updating both coordinates."
+   ],
+   "solution": [
+    "Apply 𝑦𝑛+1 = 𝑦 𝑛 + 0.2(𝑥𝑛 + 𝑦𝑛), updating both coordinates.",
+    "Thus 𝑦1 = 1 + 0.2(1) = 1.2; 𝑦2 = 1.2 + 0.2(0.2 + 1.2) = 1.48; 𝑦3 = 1.48 + 0.2(0.4 + 1.48) = 1.856."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦1 = 1.2, 𝑦 2 = 1.48, 𝑦 3 = 1.856.",
+    "accept": []
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-30",
+   "node": "m-5-18",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A body cools according to 𝑑𝑇 /𝑑𝑡 = −𝑘(𝑇 − 20). Its temperature falls from 80 to 50 in 10 minutes. Find 𝑘, its temperature after 20 minutes, and the time when it first reaches 25.",
+   "hints": [
+    "Separation gives 𝑇 = 20 + 60𝑒 −𝑘𝑡."
+   ],
+   "solution": [
+    "Separation gives 𝑇 = 20 + 60𝑒 −𝑘𝑡.",
+    "At 𝑡 = 10 , 30 = 60𝑒−10𝑘, hence 𝑘 = ln 2/10.",
+    "At 20 minutes the excess temperature is 60/4 = 15.",
+    "For 𝑇 = 25, solve 5 = 60𝑒−𝑘𝑡, giving 𝑡 = ln 12/𝑘.",
+    "MATHEMATICS AA HL Solutions / 5.18 AHL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑘 = ln 2/10; 𝑇 (20) = 35; time 10 ln 12/ln 2 minutes.",
+    "accept": []
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-31",
+   "node": "m-5-18",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A well-mixed 100 L tank initially contains 100 g of salt. Solution containing 3 g L−1 enters at 2 L min−1; mixture leaves at the same rate. Form and solve the equation for salt mass 𝑆(𝑡). When does 𝑆 = 200 g?",
+   "hints": [
+    "The salt inflow is 3 ⋅ 2 = 6 g/min, and outflow is 2(𝑆/100) = 𝑆/50."
+   ],
+   "solution": [
+    "The salt inflow is 3 ⋅ 2 = 6 g/min, and outflow is 2(𝑆/100) = 𝑆/50.",
+    "Solving the linear equation gives 𝑆 = 300 + 𝐶𝑒−𝑡/50; 𝑆(0) = 100 gives 𝐶 = −200.",
+    "Set 200 = 300 − 200𝑒−𝑡/50 to obta in the time."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑆′ = 6 − 𝑆/50, 𝑆 = 300 − 200𝑒−𝑡/50; time 50 ln 2 minutes.",
+    "accept": [
+     "𝑆′ = 6 - 𝑆/50, 𝑆 = 300 - 200𝑒-𝑡/50; time 50 ln 2 minutes."
+    ]
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-32",
+   "node": "m-5-18",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A population satisfies 𝑃 ′ = 0.1𝑃 (1−𝑃 /200), with 𝑃 (0) = 20. Find the limiting population, the greatest growth rate, and the time at which that rate occurs.",
+   "hints": [
+    "Separation gives 𝑃 = 200/(1+9𝑒−0.1𝑡)."
+   ],
+   "solution": [
+    "Separation gives 𝑃 = 200/(1+9𝑒−0.1𝑡).",
+    "The rate as a function of 𝑃 is a downward quadratic, maximized at 𝑃 = 100, where it equals 5.",
+    "The solution reaches 100 when 9𝑒−0.1𝑡 = 1, giving 𝑡 = 10 ln 9."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Limiting population 200; maximum rate 5; time 10 ln 9.",
+    "accept": []
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-33",
+   "node": "m-5-18",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Solve 𝑦′ = (𝑥 − 1)𝑦2, 𝑦(0) = 1. State the largest interval containing zero on which the solution is finite.",
+   "hints": [
+    "√ 3, 1 + √ 3)."
+   ],
+   "solution": [
+    "√ 3, 1 + √ 3).",
+    "Separation gives −1/𝑦 = 𝑥 2/2 − 𝑥 + 𝐶 .",
+    "At zero, 𝐶 = −1 , producing the expression stated.",
+    "The denominator vanishes at 𝑥 = 1 ± √ 3, so the connected interval through zero ends at these points."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = 1/(1 + 𝑥 − 𝑥2/2); interval (1 −",
+    "accept": [
+     "𝑦 = 1/(1 + 𝑥 - 𝑥2/2); interval (1 -"
+    ]
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-34",
+   "node": "m-5-18",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Solve 𝑦′ + 2𝑥 1 + 𝑥2 𝑦 = 2𝑥 1 + 𝑥2 , with 𝑦(0) = 3. MATHEMATICS AA HL Questions / 5.18 AHL",
+   "hints": [
+    "The integrating factor is 𝑒∫2𝑥/(1+𝑥2 )𝑑𝑥 = 1 + 𝑥 2."
+   ],
+   "solution": [
+    "The integrating factor is 𝑒∫2𝑥/(1+𝑥2 )𝑑𝑥 = 1 + 𝑥 2.",
+    "Multiplication gives [(1 + 𝑥2)𝑦]′ = 2𝑥.",
+    "Integrating yields (1 + 𝑥2)𝑦 = 𝑥2 + 𝐶; the initial condition gives 𝐶 = 3 ."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = 1 + 2/(1 + 𝑥2).",
+    "accept": []
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-35",
+   "node": "m-5-18",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Solve 𝑦′ = 𝑦(1 − 𝑦), 𝑦(0) = 2. State its largest interval containing zero, and describe its behaviour for 𝑥 ≥ 0.",
+   "hints": [
+    "Partial fractions in 𝑑𝑦/[𝑦(1 − 𝑦)] = 𝑑𝑥give the logistic form 𝑦 = 1/(1 + 𝐶𝑒−𝑥)."
+   ],
+   "solution": [
+    "Partial fractions in 𝑑𝑦/[𝑦(1 − 𝑦)] = 𝑑𝑥give the logistic form 𝑦 = 1/(1 + 𝐶𝑒−𝑥).",
+    "The condition gives 𝐶 = −1/2.",
+    "The denominator vanishes at − ln 2.",
+    "For nonnegative 𝑥, 𝑦 > 1, so 𝑦′ < 0, and the limit is 1."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = 2/(2 − 𝑒−𝑥), for 𝑥 > − ln 2; it decreases to 1 from above.",
+    "accept": [
+     "𝑦 = 2/(2 - 𝑒-𝑥), for 𝑥 > - ln 2; it decreases to 1 from above."
+    ]
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-36",
+   "node": "m-5-18",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Use 𝑣 = 1/𝑦 to solve 𝑦′ + 𝑦 = 𝑥𝑦2, with 𝑦(0) = 1. State the maximal interval containing zero.",
+   "hints": [
+    "Divide by 𝑦2: 𝑦′/𝑦2 + 1/𝑦 = 𝑥."
+   ],
+   "solution": [
+    "Divide by 𝑦2: 𝑦′/𝑦2 + 1/𝑦 = 𝑥.",
+    "Since 𝑣′ = −𝑦′/𝑦2, this becomes 𝑣′ − 𝑣 = −𝑥.",
+    "The integrating factor is 𝑒−𝑥, giving (𝑣𝑒−𝑥)′ = −𝑥𝑒−𝑥.",
+    "Integrate to get 𝑣 = 𝑥 + 1 + 𝐶𝑒𝑥.",
+    "As 𝑣(0) = 1, 𝐶 = 0 .",
+    "Invert and exclude the pole at −1."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = 1/(1 + 𝑥), for 𝑥 > −1.",
+    "accept": [
+     "𝑦 = 1/(1 + 𝑥), for 𝑥 > -1."
+    ]
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-37",
+   "node": "m-5-18",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑥 > 0, solve 𝑦′ = (𝑥 + 𝑦)/(𝑥 − 𝑦), with 𝑦(1) = 0, in implicit form using 𝑦 = 𝑣𝑥. Find the first point reached as 𝑥 increases where this branch has a vertical tangent.",
+   "hints": [
+    "2 ln(𝑥2 + 𝑦2) = 0; tangent point (𝑒𝜋/4/ √ 2, 𝑒𝜋/4/ √ 2)."
+   ],
+   "solution": [
+    "2 ln(𝑥2 + 𝑦2) = 0; tangent point (𝑒𝜋/4/ √ 2, 𝑒𝜋/4/ √ 2).",
+    "The substitution gives 𝑥𝑣′ = (1 + 𝑣2)/(1 − 𝑣).",
+    "Integrate (1 − 𝑣)𝑑𝑣/(1 + 𝑣2) = 𝑑𝑥/𝑥to obtain arctan 𝑣 − 1 2 ln(1 + 𝑣2) =ln 𝑥 + 𝐶.",
+    "The initial condition gives 𝐶 = 0 ; combine logarithms for the implicit form.",
+    "On the branch 𝑣 increases from 0 to 1.",
+    "At 𝑣 = 1, the original denominator vanishes, and ln 𝑥 = 𝜋/4 − 1 2 ln 2, giving the point."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "arctan(𝑦/𝑥) −1",
+    "accept": [
+     "arctan(𝑦/𝑥) -1"
+    ]
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-38",
+   "node": "m-5-18",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Solve 𝑦′ + 2𝑥𝑦 = 4𝑥3, with 𝑦(0) = 1. Find and classify all stationary points of the solution.",
+   "hints": [
+    ". Local maximum (0, 1); minima (±√ln(3/2), 2 ln(3/2))."
+   ],
+   "solution": [
+    ".",
+    "Local maximum (0, 1); minima (±√ln(3/2), 2 ln(3/2)).",
+    "The integrating factor is 𝑒𝑥2 .",
+    "Since ∫4𝑥3𝑒𝑥2 𝑑𝑥 = 2𝑒𝑥2 (𝑥2 − 1) + 𝐶, the solution is 2𝑥2 − 2 + 𝐶𝑒 −𝑥2 , with 𝐶 = 3 .",
+    "Differentiate to obtain 𝑦′ = 2𝑥(2 − 3𝑒−𝑥2 ).",
+    "It vanishes at 0 and ±√ln(3/2)."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = 2𝑥2 − 2 + 3𝑒−𝑥2",
+    "accept": [
+     "𝑦 = 2𝑥2 - 2 + 3𝑒-𝑥2"
+    ]
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-39",
+   "node": "m-5-18",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑥 > 1 , solve 𝑦′ + 2𝑦/(𝑥 − 1) = 𝑥 − 1, with 𝑦(2) = 1. Find the minimum value of the solution on this interval.",
+   "hints": [
+    "√ 3/2 at 𝑥 = 1 + 31/4."
+   ],
+   "solution": [
+    "√ 3/2 at 𝑥 = 1 + 31/4.",
+    "The integrating factor is (𝑥 − 1)2, so [(𝑥 − 1)2𝑦]′ = (𝑥 − 1)3.",
+    "Integrate and use 𝑦(2) = 1 to obta in the formula.",
+    "Set 𝑧 = 𝑥 − 1 > 0 ; then 𝑑𝑦/𝑑𝑧 = 𝑧/2 − 3/(2𝑧3), which changes from negative to positive at 𝑧4 = 3.",
+    "Substitution gives √ 3/2.",
+    "MATHEMATICS AA HL Solutions / 5.18 AHL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = (𝑥 − 1)2/4 + 3/[4(𝑥 − 1)2]; minimum",
+    "accept": [
+     "𝑦 = (𝑥 - 1)2/4 + 3/[4(𝑥 - 1)2]; minimum"
+    ]
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-40",
+   "node": "m-5-18",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A tank initially contains 100 L of pure water. Brine containing 2 g L−1 enters at 3 L/min, and well- mixed liquid leaves at 1 L/min. Find the salt mass 𝑆(𝑡)and the first time its concentration reaches 1 g L−1.",
+   "hints": [
+    "The volume is 100 + 2𝑡, so 𝑆′ + 𝑆/(100 + 2𝑡) = 6."
+   ],
+   "solution": [
+    "The volume is 100 + 2𝑡, so 𝑆′ + 𝑆/(100 + 2𝑡) = 6.",
+    "The integrating factor is √100 + 2𝑡.",
+    "Integration gives 𝑆√100 + 2𝑡 = 2(100 + 2𝑡)3/2 + 𝐶.",
+    "Since 𝑆(0) = 0, 𝐶 = −2000.",
+    "Dividing by volume gives concentration 2 − 2000/(100 + 2𝑡)3/2.",
+    "Set this equal to 1 and solve."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑆 = 2(100 + 2𝑡) − 2000/√100 + 2𝑡; time 50(22/3 − 1)minutes.",
+    "accept": [
+     "𝑆 = 2(100 + 2𝑡) - 2000/√100 + 2𝑡; time 50(22/3 - 1)minutes."
+    ]
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-41",
+   "node": "m-5-18",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A population follows 𝑃 ′ = 𝑘𝑃 (1 − 𝑃 /𝐾), where 𝑘 > 0 , 𝐾 > 50 . Measurements give 𝑃 (0) = 20, 𝑃 (1) = 100/3, and 𝑃 (2) = 50. Determine 𝐾, 𝑘, and 𝑃 (3).",
+   "hints": [
+    "Separation gives 𝐾/𝑃 (𝑡)−1 = 𝐴𝑒−𝑘𝑡."
+   ],
+   "solution": [
+    "Separation gives 𝐾/𝑃 (𝑡)−1 = 𝐴𝑒−𝑘𝑡.",
+    "Consequently (3𝐾/100−1)2 = (𝐾/20−1)(𝐾/50−1).",
+    "Simplifying gives 𝐾(𝐾 − 100) = 0; the constraint selects 𝐾 = 100 .",
+    "Then 𝐴 = 4 , and the observation at 1 gives 2 = 4𝑒−𝑘, hence 𝑘 = ln 2.",
+    "At 3, 𝑃 = 100/(1 + 4/8) = 200/3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝐾 = 100, 𝑘 = ln 2, 𝑃 (3) = 200/3.",
+    "accept": []
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-42",
+   "node": "m-5-18",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "The temperature satisfies 𝑇 ′ = −(𝑇 − 20 − 𝑡)/5, with 𝑇 (0) = 80, for 𝑡 ≥ 0. Find 𝑇 (𝑡), the time of its minimum, and that minimum temperature.",
+   "hints": [
+    "The linear equation is 𝑇 ′ + 𝑇 /5 = 4 + 𝑡/5."
+   ],
+   "solution": [
+    "The linear equation is 𝑇 ′ + 𝑇 /5 = 4 + 𝑡/5.",
+    "An integrating factor or a linear particular solution gives 𝑇 = 𝑡 + 15 + 𝐶𝑒−𝑡/5; the condition gives 𝐶 = 65.",
+    "Then 𝑇 ′ = 1 − 13𝑒−𝑡/5, which changes from negative to positive at 5 ln 13.",
+    "Substitute 𝑒−𝑡/5 = 1/13 to obta in the minimum."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑇 = 𝑡 + 15 + 65𝑒−𝑡/5; minimum at 𝑡 = 5 ln 13, with 𝑇 = 20 + 5 ln 13.",
+    "accept": [
+     "𝑇 = 𝑡 + 15 + 65𝑒-𝑡/5; minimum at 𝑡 = 5 ln 13, with 𝑇 = 20 + 5 ln 13."
+    ]
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-43",
+   "node": "m-5-18",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A population satisfies 𝑃 ′ = 0.02𝑃 (100 − 𝑃 ) − 32, 𝑃 (0) = 50. Find the two equilibrium populations, solve for 𝑃 (𝑡), and find when it first reaches 70.",
+   "hints": [
+    "Factor the rate as (1/50)(𝑃 − 20)(80 − 𝑃 )."
+   ],
+   "solution": [
+    "Factor the rate as (1/50)(𝑃 − 20)(80 − 𝑃 ).",
+    "The equilibrium values are the roots.",
+    "Separation and partial fractions give ln [(𝑃 − 20)/(80 − 𝑃 )] = (6/5)𝑡 + 𝐶on the branch 20 < 𝑃 < 80 .",
+    "The condition gives 𝐶 = 0 ; solving for 𝑃 yields the formula.",
+    "At 70, the ratio is 50/10 = 5, giving the time."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Equilibria 20 and 80; 𝑃 = (20 + 80𝑒6𝑡/5)/(1 + 𝑒6𝑡/5); time (5/6)ln 5.",
+    "accept": []
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-44",
+   "node": "m-5-18",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑦′ = 1 − 𝑦 2, 𝑦(0) = 0, estimate 𝑦(0.6)using Euler steps of 0.2 and 0.1. Compare both with the exact value from 𝑦 = (𝑒2𝑥 − 1)/(𝑒2𝑥 + 1). Expla in the direction of the errors. Give values to six decimal places.",
+   "hints": [
+    "Use 𝑦𝑛+1 = 𝑦 𝑛 + ℎ(1 − 𝑦2 𝑛)."
+   ],
+   "solution": [
+    "Use 𝑦𝑛+1 = 𝑦 𝑛 + ℎ(1 − 𝑦2 𝑛).",
+    "For ℎ = 0.2 , the values are 0.2, 0.392, 0.5612672.",
+    "Six updates with ℎ = 0.1 give 0.5491868708.",
+    "The exact formula gives 0.5370495670.",
+    "Along the exact solution for 𝑥 > 0, 𝑦′′ = −2𝑦(1 − 𝑦2) < 0 , so forward tangent steps lie above the curve; the smaller step reduces the overestimate."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "ℎ = 0.2 ∶ 0.561267; ℎ = 0.1 ∶ 0.549187; exact 0.537050. Both overestimate.",
+    "accept": []
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-45",
+   "node": "m-5-18",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑥 > 0, solve 𝑦′ = 𝑦/𝑥 − (𝑦/𝑥)3, 𝑦(1) = 1, using 𝑦 = 𝑣𝑥. State the interval containing 1 and find the minimum of the solution on it.",
+   "hints": [
+    "√ 1 + 2 ln 𝑥, for 𝑥 > 𝑒−1/2; minimum 1 at 𝑥 = 1."
+   ],
+   "solution": [
+    "√ 1 + 2 ln 𝑥, for 𝑥 > 𝑒−1/2; minimum 1 at 𝑥 = 1.",
+    "The substitution gives 𝑥𝑣′ = −𝑣 3.",
+    "Separate: 𝑣−3𝑑𝑣 = −𝑑𝑥/𝑥, hence 𝑣−2 = 2 ln 𝑥 + 𝐶.",
+    "The condition gives 𝐶 = 1 , and the positive branch is required.",
+    "Differentiation gives 𝑦′ = 2 ln 𝑥/(1+2 ln 𝑥)3/2, negative below 1 and positive above it.",
+    "The radicand gives the domain."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "𝑦 = 𝑥/",
+    "accept": []
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-46",
+   "node": "m-5-18",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Use 𝑢 = 𝑦2 to solve 𝑦′ + 𝑦/𝑥 = 𝑥/𝑦, for 𝑥 > 0, with 𝑦(1) = 1. Find the least possible value of 𝑦.",
+   "hints": [
+    "Multiply by 2𝑦: 𝑢′ + 2𝑢/𝑥 = 2𝑥 ."
+   ],
+   "solution": [
+    "Multiply by 2𝑦: 𝑢′ + 2𝑢/𝑥 = 2𝑥 .",
+    "The integrating factor is 𝑥2, giving (𝑥2𝑢)′ = 2𝑥3.",
+    "Hence 𝑢 = 𝑥2/2 + 𝐶/𝑥2, and 𝑢(1) = 1 gives 𝐶 = 1/2 .",
+    "Choose the positive square root.",
+    "Since 𝑥2 + 𝑥−2 ≥ 2, with equality only at 1, the minimum is 1."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = √(𝑥2 + 𝑥−2)/2; minimum 1 at 𝑥 = 1.",
+    "accept": [
+     "𝑦 = √(𝑥2 + 𝑥-2)/2; minimum 1 at 𝑥 = 1."
+    ]
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-47",
+   "node": "m-5-18",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Solve 𝑦′ = (1 − 𝑦)2, 𝑦(0) = 0, for 𝑥 ≥ 0. Find when 𝑦 = 0.99, decide whether 𝑦 = 1 is reached in finite time, and evaluate ∫ 𝑇 0 [1 − 𝑦(𝑥)]𝑑𝑥. MATHEMATICS AA HL Questions / 5.18 AHL",
+   "hints": [
+    "Separation gives 1/(1 − 𝑦) = 𝑥 + 𝐶."
+   ],
+   "solution": [
+    "Separation gives 1/(1 − 𝑦) = 𝑥 + 𝐶.",
+    "Since 𝑦(0) = 0, 𝐶 = 1 .",
+    "Thus 1 − 𝑦 = 1/(1 + 𝑥) > 0 for every finite nonnegative 𝑥.",
+    "Solve 𝑥/(1 + 𝑥) = 99/100 to get 99.",
+    "Integrating 1/(1 + 𝑥)from 0 to 𝑇 gives the final expression.",
+    "MATHEMATICS AA HL Solutions / 5.18 AHL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = 𝑥/(1 + 𝑥); 𝑦 = 0.99 at 𝑥 = 99; 1 is never reached at finite 𝑥; integral ln (1 + 𝑇 ).",
+    "accept": []
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-48",
+   "node": "m-5-18",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A quantity satisfies 𝑦′ + 𝑦/2 = 4 for 0 ≤ 𝑡 ≤ 2 , and 𝑦′ + 𝑦/2 = 0 for 𝑡 > 2. It is continuous at 𝑡 = 2 and 𝑦(0) = 0. Find 𝑦(𝑡), its maximum, and when it first falls to half that maximum.",
+   "hints": [
+    "half-maximum on the falling branch at 2 + 2 ln 2."
+   ],
+   "solution": [
+    "half-maximum on the falling branch at 2 + 2 ln 2.",
+    "Solving the first linear equation gives 𝑦 = 8 + 𝐶𝑒 −𝑡/2, with 𝐶 = −8 .",
+    "Use its value at 2 as the initial condition for the homogeneous decay equation.",
+    "The first expression increases and the second decreases, so the switch gives the maximum.",
+    "Set the later exponential factor to 1/2 for the stated time."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = 8(1 − 𝑒−𝑡/2)for 0 ≤ 𝑡 ≤ 2 ; 𝑦 = 8(1 − 𝑒−1)𝑒−(𝑡−2)/2 afterwards. Maximum 8(1 − 𝑒−1)at 2;",
+    "accept": [
+     "𝑦 = 8(1 - 𝑒-𝑡/2)for 0 ≤ 𝑡 ≤ 2 ; 𝑦 = 8(1 - 𝑒-1)𝑒-(𝑡-2)/2 afterwards. Maximum 8(1 - 𝑒-1)at 2;"
+    ]
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-49",
+   "node": "m-5-18",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Solve 𝑦′ + 𝑦 = sin 𝑥, 𝑦(0) = 0. Find the first local maximum for 𝑥 > 0 , giving its coordinates to four decimal places.",
+   "hints": [
+    "The integrating factor is 𝑒𝑥."
+   ],
+   "solution": [
+    "The integrating factor is 𝑒𝑥.",
+    "Integrating 𝑒𝑥 sin 𝑥 by parts twice gives 𝑒𝑥(sin 𝑥−cos 𝑥)/2, so the condition gives the solution.",
+    "Its derivative is (cos 𝑥 + sin 𝑥 − 𝑒−𝑥)/2.",
+    "The first positive zero is 𝑥 ≈ 2.284102297, found numerically, where the derivative changes from positive to negative.",
+    "Substitution gives 𝑦 ≈ 0.7562027924."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = (sin 𝑥 − cos 𝑥 + 𝑒−𝑥)/2; first maximum (2.2841, 0.7562).",
+    "accept": [
+     "𝑦 = (sin 𝑥 - cos 𝑥 + 𝑒-𝑥)/2; first maximum (2.2841, 0.7562)."
+    ]
+   },
+   "syllabus": "5.18"
+  },
+  {
+   "id": "m-5-18-50",
+   "node": "m-5-18",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Solve 𝑦′ = (1 + 𝑦2)/(1 + 𝑥2), 𝑦(0) = 1. State the maximal interval containing zero, evaluate lim 𝑥→1−(1 − 𝑥)𝑦, and find the area under the solution from 𝑥 = 0 to 𝑥 = 1/2. MATHEMATICS AA HL Questions / 5.19 AHL 5.19 AHL | Maclaurin expansions 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 524",
+   "hints": [
+    "Separation gives arctan 𝑦 = arctan 𝑥 + 𝜋/4 on the branch through zero."
+   ],
+   "solution": [
+    "Separation gives arctan 𝑦 = arctan 𝑥 + 𝜋/4 on the branch through zero.",
+    "The tangent addition formula gives 𝑦 = (1 + 𝑥)/(1 − 𝑥); its pole at 1 ends the interval, which extends indefinitely to the left.",
+    "Multipli- cation by 1 − 𝑥gives limit 2.",
+    "Finally 𝑦 = −1 + 2/(1 − 𝑥), so the area is [−𝑥 − 2 ln(1 − 𝑥)]1/2 0 = 2 ln 2 − 1/2.",
+    "MATHEMATICS AA HL Solutions / 5.19 AHL 5.19 AHL solutions | Maclaurin expansions Question numbers link back to the practice section.",
+    "Answers are followed by the essential working."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = (1 + 𝑥)/(1 − 𝑥), for 𝑥 < 1; limit 2; area 2 ln 2 − 1/2.",
+    "accept": [
+     "𝑦 = (1 + 𝑥)/(1 - 𝑥), for 𝑥 < 1; limit 2; area 2 ln 2 - 1/2."
+    ]
    },
    "syllabus": "5.18"
   },
@@ -53788,7 +66816,7 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The function 𝑦 satisfies 𝑦′ = 2 + 3𝑥𝑦and 𝑦(0) = 4. Find the coeﬀicient of 𝑥6 in its Maclaurin expansion. MATHEMATICS AA HL Solutions / 1.1 SL 1.1",
+   "prompt": "The function 𝑦 satisfies 𝑦′ = 2 + 3𝑥𝑦and 𝑦(0) = 4. Find the coeﬀicient of 𝑥6 in its Maclaurin expansion. MATHEMATICS AA HL Questions / 5.19 AHL",
    "hints": [
     "4 Write 𝑦 = ∑ 𝑎𝑛𝑥𝑛."
    ],
@@ -53796,9 +66824,7 @@ window.CONTENT = {
     "4 Write 𝑦 = ∑ 𝑎𝑛𝑥𝑛.",
     "The equation gives 𝑎0 = 4, 𝑎1 = 2 and (𝑛 + 1)𝑎𝑛+1 = 3𝑎𝑛−1 for 𝑛 ≥ 1.",
     "The needed chain is 𝑎0 = 4, 𝑎2 = 6, 𝑎4 = 9 2 , 𝑎6 = 9 4 , so the requested coeﬀicient is 9 4 .",
-    "MATHEMATICS AA HL Sources Sources and construction notes Verified source trail [S1] IB Documents, Mathematics Analysis and Approaches subject-guide index.",
-    "The requested website identified the current-course guide collection.",
-    "Its AA index lists the 2021 guide and a version labelled “Update Nov2024” ."
+    "MATHEMATICS AA HL Solutions / 5.19 AHL"
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -53806,6 +66832,750 @@ window.CONTENT = {
    "answer": {
     "value": 9.0,
     "tol": 0.005
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-21",
+   "node": "m-5-19",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the Maclaurin polynomial of degree 3 for 𝑒𝑥 cos(2𝑥).",
+   "hints": [
+    "2 𝑥2 − 11 6 𝑥3."
+   ],
+   "solution": [
+    "2 𝑥2 − 11 6 𝑥3.",
+    "Use 𝑒𝑥 = 1 + 𝑥 + 𝑥2/2 + 𝑥3/6 + ⋯ and cos 2𝑥 = 1 − 2𝑥2 + ⋯.",
+    "Multiplication gives quadratic coeﬀicient 1/2 − 2 = −3/2 and cubic coeﬀicient 1/6 − 2 = −11/6."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005,
+    "units": "+ 𝑥 - 3"
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-22",
+   "node": "m-5-19",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Expand ln [(1 + 𝑥)/(1 − 𝑥)]through the term in 𝑥5. State the open interval where both standard logarithmic series used are valid.",
+   "hints": [
+    "3 𝑥3 + 2 5 𝑥5 + 𝑂(𝑥7); −1 < 𝑥 < 1."
+   ],
+   "solution": [
+    "3 𝑥3 + 2 5 𝑥5 + 𝑂(𝑥7); −1 < 𝑥 < 1.",
+    "Write the logarithm as ln (1 + 𝑥) −ln(1 − 𝑥).",
+    "Their even-power terms cancel and odd-power terms double, giving the result.",
+    "Both input series require |𝑥| < 1."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005,
+    "units": "𝑥 + 2"
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-23",
+   "node": "m-5-19",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the Maclaurin polynomial of degree 3 for (1 + 2𝑥)−1/2. Use it to estimate 1/ √ 1.04.",
+   "hints": [
+    "2 𝑥2 − 5 2 𝑥3; estimate 0.98058."
+   ],
+   "solution": [
+    "2 𝑥2 − 5 2 𝑥3; estimate 0.98058.",
+    "Use the binomial coeﬀicients for exponent −1/2: 1 − 𝑢/2 + 3𝑢2/8 − 5𝑢3/16 + ⋯, with 𝑢 = 2𝑥 .",
+    "For 1.04 = 1 + 2(0.02), substitute 𝑥 = 0.02, obtaining 1 − 0.02 + 0.0006 − 0.00002."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005,
+    "units": "- 𝑥 + 3"
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-24",
+   "node": "m-5-19",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Expand sin (𝑥 + 𝑥2)through degree 4.",
+   "hints": [
+    "Substitute 𝑢 = 𝑥 + 𝑥2 into sin 𝑢 = 𝑢 − 𝑢3/6 + ⋯."
+   ],
+   "solution": [
+    "Substitute 𝑢 = 𝑥 + 𝑥2 into sin 𝑢 = 𝑢 − 𝑢3/6 + ⋯.",
+    "Up to degree 4, 𝑢3 = 𝑥3 + 3𝑥4 + 𝑂(𝑥5).",
+    "Subtraction gives the stated coeﬀicients."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑥 + 𝑥2 − 𝑥3/6 − 𝑥4/2 + 𝑂(𝑥5).",
+    "accept": [
+     "𝑥 + 𝑥2 - 𝑥3/6 - 𝑥4/2 + 𝑂(𝑥5)."
+    ]
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-25",
+   "node": "m-5-19",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For 𝑥 ≠ 0, let 𝑓(𝑥) =ln(1 + 𝑥)/𝑥. Choose 𝑓(0)to make it continuous. Find its Maclaurin polynomial of degree 3 and 𝑓′′(0).",
+   "hints": [
+    "Divide ln (1 + 𝑥) = 𝑥 − 𝑥2/2 + 𝑥3/3 − 𝑥4/4 + ⋯ by 𝑥."
+   ],
+   "solution": [
+    "Divide ln (1 + 𝑥) = 𝑥 − 𝑥2/2 + 𝑥3/3 − 𝑥4/4 + ⋯ by 𝑥.",
+    "The constant term gives the continuous value at zero.",
+    "The coeﬀicient of 𝑥2 is 𝑓′′(0)/2!, giving 2/3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑓(0) = 1; 𝑃3 = 1 − 𝑥/2 + 𝑥2/3 − 𝑥3/4; 𝑓′′(0) = 2/3.",
+    "accept": [
+     "𝑓(0) = 1; 𝑃3 = 1 - 𝑥/2 + 𝑥2/3 - 𝑥3/4; 𝑓′′(0) = 2/3."
+    ]
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-26",
+   "node": "m-5-19",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the Maclaurin polynomial of degree 3 for (𝑒𝑥 − 1)/(1 + 𝑥).",
+   "hints": [
+    "Multiply 𝑥 + 𝑥2/2 + 𝑥 3/6 + ⋯ by (1 + 𝑥)−1 = 1 − 𝑥 + 𝑥 2 − 𝑥3 + ⋯ ."
+   ],
+   "solution": [
+    "Multiply 𝑥 + 𝑥2/2 + 𝑥 3/6 + ⋯ by (1 + 𝑥)−1 = 1 − 𝑥 + 𝑥 2 − 𝑥3 + ⋯ .",
+    "The quadratic coeﬀicient is −1 + 1/2 = −1/2; the cubic coeﬀicient is 1 − 1/2 + 1/6 = 2/3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑥 − 𝑥2/2 + 2𝑥3/3.",
+    "accept": [
+     "𝑥 - 𝑥2/2 + 2𝑥3/3."
+    ]
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-27",
+   "node": "m-5-19",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Use 𝑑(arcsin 𝑥)/𝑑𝑥 = (1 − 𝑥2)−1/2 and arcsin 0 = 0 to obta in the first three nonzero Maclaurin terms of arcsin 𝑥.",
+   "hints": [
+    "The binomial series gives (1 − 𝑥2)−1/2 = 1 + 𝑥2/2 + 3𝑥4/8 + ⋯."
+   ],
+   "solution": [
+    "The binomial series gives (1 − 𝑥2)−1/2 = 1 + 𝑥2/2 + 3𝑥4/8 + ⋯.",
+    "Integrate term by term and use the zero initial value: 𝑥 + 𝑥3/6 + 3𝑥5/40 + ⋯."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑥 + 𝑥3/6 + 3𝑥5/40.",
+    "accept": []
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-28",
+   "node": "m-5-19",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the first two nonzero Maclaurin terms of arctan (𝑥2), and hence its sixth derivative at zero.",
+   "hints": [
+    "In arctan 𝑢 = 𝑢 − 𝑢3/3 + 𝑢5/5 − ⋯, substitute 𝑢 = 𝑥2."
+   ],
+   "solution": [
+    "In arctan 𝑢 = 𝑢 − 𝑢3/3 + 𝑢5/5 − ⋯, substitute 𝑢 = 𝑥2.",
+    "The coeﬀicient of 𝑥6 is −1/3, equal to 𝑓(6)(0)/6!.",
+    "Therefore 𝑓(6)(0) = −720/3 = −240."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑥2 − 𝑥6/3; sixth derivative −240.",
+    "accept": [
+     "𝑥2 - 𝑥6/3; sixth derivative -240."
+    ]
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-29",
+   "node": "m-5-19",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "By writing sec 𝑥 = 1 + 𝑎𝑥2 + 𝑏𝑥4 + 𝑂(𝑥6)and multiplying by cos 𝑥, find 𝑎, 𝑏.",
+   "hints": [
+    "Multiply by 1 − 𝑥2/2 + 𝑥4/24 + 𝑂(𝑥6)."
+   ],
+   "solution": [
+    "Multiply by 1 − 𝑥2/2 + 𝑥4/24 + 𝑂(𝑥6).",
+    "As the product is 1, the coeﬀicient equations are 𝑎 − 1/2 = 0 and 𝑏 − 𝑎/2 + 1/24 = 0.",
+    "They give 𝑎 = 1/2, 𝑏 = 1/4 − 1/24 = 5/24."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 1/2, 𝑏 = 5/24 .",
+    "accept": []
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-30",
+   "node": "m-5-19",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Use tan 𝑥cos 𝑥 = sin 𝑥 to find the Maclaurin polynomial of degree 5 for tan 𝑥.",
+   "hints": [
+    "Write tan 𝑥 = 𝑥 + 𝑎𝑥3 + 𝑏𝑥5 + 𝑂(𝑥7)."
+   ],
+   "solution": [
+    "Write tan 𝑥 = 𝑥 + 𝑎𝑥3 + 𝑏𝑥5 + 𝑂(𝑥7).",
+    "Multiplication by 1 − 𝑥2/2 + 𝑥4/24 + ⋯ must equal 𝑥 − 𝑥3/6 + 𝑥5/120 + ⋯.",
+    "Thus 𝑎 − 1/2 = −1/6, so 𝑎 = 1/3; then 𝑏 − 𝑎/2 + 1/24 = 1/120, giving 𝑏 = 2/15.",
+    "MATHEMATICS AA HL Solutions / 5.19 AHL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑥 + 𝑥3/3 + 2𝑥5/15.",
+    "accept": []
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-31",
+   "node": "m-5-19",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A smooth function has 𝑓(0) = 2, 𝑓′(0) = −1, 𝑓′′(0) = 6, and 𝑓′′′(0) = 12. Find its cubic Maclaurin polynomial and the resulting estimate of 𝑓(0.1).",
+   "hints": [
+    "The coeﬀicient of 𝑥𝑛 is 𝑓(𝑛)(0)/𝑛!."
+   ],
+   "solution": [
+    "The coeﬀicient of 𝑥𝑛 is 𝑓(𝑛)(0)/𝑛!.",
+    "Thus the quadratic and cubic coeﬀicients are 6/2 = 3 and 12/6 = 2.",
+    "Evaluating at 0.1 gives 2 − 0.1 + 0.03 + 0.002 = 1.932."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑃3(𝑥) = 2 − 𝑥 + 3𝑥2 + 2𝑥3; estimate 1.932.",
+    "accept": [
+     "𝑃3(𝑥) = 2 - 𝑥 + 3𝑥2 + 2𝑥3; estimate 1.932."
+    ]
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-32",
+   "node": "m-5-19",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Find the Maclaurin expansion of sin 2 𝑥 through degree 6, using a double-angle identity.",
+   "hints": [
+    "Use sin 2 𝑥 = (1 −cos 2𝑥)/2."
+   ],
+   "solution": [
+    "Use sin 2 𝑥 = (1 −cos 2𝑥)/2.",
+    "The cosine series is 1 − 2𝑥2 + (2/3)𝑥4 − (4/45)𝑥6 + ⋯.",
+    "Subtract from 1 and divide by 2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑥2 − 𝑥4/3 + 2𝑥6/45 + 𝑂(𝑥8).",
+    "accept": [
+     "𝑥2 - 𝑥4/3 + 2𝑥6/45 + 𝑂(𝑥8)."
+    ]
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-33",
+   "node": "m-5-19",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Let 𝐹 (𝑥) =∫ 𝑥 0 𝑒−𝑡2 𝑑𝑡. Find its Maclaurin polynomial of degree 7.",
+   "hints": [
+    "Expand the integrand as 1 − 𝑡2 + 𝑡4/2 − 𝑡6/6 + 𝑂(𝑡8)."
+   ],
+   "solution": [
+    "Expand the integrand as 1 − 𝑡2 + 𝑡4/2 − 𝑡6/6 + 𝑂(𝑡8).",
+    "Integrating from zero gives 𝑥 − 𝑥3/3 + 𝑥5/10 − 𝑥7/42 + 𝑂(𝑥9); the lower endpoint contributes no constant."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑥 − 𝑥3/3 + 𝑥5/10 − 𝑥7/42.",
+    "accept": [
+     "𝑥 - 𝑥3/3 + 𝑥5/10 - 𝑥7/42."
+    ]
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-34",
+   "node": "m-5-19",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Use a Maclaurin expansion to evaluate lim 𝑥→0 ln(1 + 𝑥) − 𝑥 + 𝑥2/2 𝑥3 . MATHEMATICS AA HL Questions / 5.19 AHL",
+   "hints": [
+    "The logarithmic series gives ln (1 + 𝑥) − 𝑥 + 𝑥2/2 = 𝑥 3/3 + 𝑂(𝑥4)."
+   ],
+   "solution": [
+    "The logarithmic series gives ln (1 + 𝑥) − 𝑥 + 𝑥2/2 = 𝑥 3/3 + 𝑂(𝑥4).",
+    "Divide by 𝑥3; the expression is 1/3 + 𝑂(𝑥), which tends to 1/3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.0,
+    "tol": 0.005,
+    "units": "/3."
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-35",
+   "node": "m-5-19",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "The function 𝑦 satisfies 𝑦′ = 1 + 𝑥 + 𝑦 , 𝑦(0) = 0. Obtain its Maclaurin polynomial of degree 4 by matching coeﬀicients.",
+   "hints": [
+    "Write 𝑦 = 𝑎 1𝑥 + 𝑎2𝑥2 + 𝑎3𝑥3 + 𝑎4𝑥4 + ⋯."
+   ],
+   "solution": [
+    "Write 𝑦 = 𝑎 1𝑥 + 𝑎2𝑥2 + 𝑎3𝑥3 + 𝑎4𝑥4 + ⋯.",
+    "Comparing constant through cubic terms gives 𝑎1 = 1 , 2𝑎2 = 1 + 𝑎1 = 2, 3𝑎3 = 𝑎2 = 1, and 4𝑎4 = 𝑎3 = 1/3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑥 + 𝑥2 + 𝑥3/3 + 𝑥4/12.",
+    "accept": []
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-36",
+   "node": "m-5-19",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find the Maclaurin expansion of 𝑒sin 𝑥 through degree 5. Hence determine its third and fifth derivatives at zero.",
+   "hints": [
+    "Substitute 𝑢 = 𝑥 − 𝑥3/6 + 𝑥5/120 + 𝑂(𝑥7)into 𝑒𝑢 = 1 + 𝑢 + 𝑢2/2 + 𝑢3/6 + 𝑢4/24 + 𝑢5/120 + ⋯."
+   ],
+   "solution": [
+    "Substitute 𝑢 = 𝑥 − 𝑥3/6 + 𝑥5/120 + 𝑂(𝑥7)into 𝑒𝑢 = 1 + 𝑢 + 𝑢2/2 + 𝑢3/6 + 𝑢4/24 + 𝑢5/120 + ⋯.",
+    "The cubic contributions −1/6 + 1/6 cancel.",
+    "The quartic coeﬀicient is −1/6 + 1/24 = −1/8; the quintic coeﬀicient is 1/120 − 1/12 + 1/120 = −1/15.",
+    "Multiply coeﬀicients by the respective factorials."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "1 + 𝑥 + 𝑥2/2 − 𝑥4/8 − 𝑥5/15 + 𝑂(𝑥6); third derivative 0, fifth derivative −8.",
+    "accept": [
+     "1 + 𝑥 + 𝑥2/2 - 𝑥4/8 - 𝑥5/15 + 𝑂(𝑥6); third derivative 0, fifth derivative -8."
+    ]
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-37",
+   "node": "m-5-19",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find the Maclaurin polynomial of degree 6 for ln (cos 𝑥). Use it to evaluate lim 𝑥→0[ln(cos 𝑥) + 𝑥2/2 + 𝑥4/12]/𝑥6.",
+   "hints": [
+    "Put 𝑢 = cos 𝑥 − 1 = −𝑥2/2 + 𝑥4/24 − 𝑥6/720 + ⋯ into ln (1 + 𝑢) = 𝑢 − 𝑢2/2 + 𝑢3/3 + ⋯."
+   ],
+   "solution": [
+    "Put 𝑢 = cos 𝑥 − 1 = −𝑥2/2 + 𝑥4/24 − 𝑥6/720 + ⋯ into ln (1 + 𝑢) = 𝑢 − 𝑢2/2 + 𝑢3/3 + ⋯.",
+    "The quartic coeﬀicient is 1/24 − 1/8 = −1/12 .",
+    "The sextic coeﬀicient is −1/720 + 1/48 − 1/24 = −1/45.",
+    "The prescribed cancellations leave that coeﬀicient as the limit."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "−𝑥2/2 − 𝑥4/12 − 𝑥6/45; limit −1/45.",
+    "accept": [
+     "-𝑥2/2 - 𝑥4/12 - 𝑥6/45; limit -1/45."
+    ]
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-38",
+   "node": "m-5-19",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Expand [ln(1 + 𝑥)]2 through degree 5. Find its fourth and fifth derivatives at zero.",
+   "hints": [
+    "Square 𝑥 − 𝑥2/2 + 𝑥3/3 − 𝑥4/4 + ⋯."
+   ],
+   "solution": [
+    "Square 𝑥 − 𝑥2/2 + 𝑥3/3 − 𝑥4/4 + ⋯.",
+    "Degree 4 has coeﬀicient 2/3 + 1/4 = 11/12.",
+    "Degree 5 has coeﬀicient −1/2 − 1/3 = −5/6.",
+    "Multiplication by 4!",
+    "= 24 and 5!",
+    "= 120 gives 22 and −100."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑥2 − 𝑥3 + 11𝑥4/12 − 5𝑥5/6 + 𝑂(𝑥6); derivatives 22 and −100.",
+    "accept": [
+     "𝑥2 - 𝑥3 + 11𝑥4/12 - 5𝑥5/6 + 𝑂(𝑥6); derivatives 22 and -100."
+    ]
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-39",
+   "node": "m-5-19",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find the Maclaurin polynomial of degree 4 for √ 1 + 𝑥 + 𝑥2. Use it to determine the fourth derivative at zero.",
+   "hints": [
+    "Use (1 + 𝑢)1/2 = 1 + 𝑢/2 − 𝑢 2/8 + 𝑢 3/16 − 5𝑢4/128 + ⋯, with 𝑢 = 𝑥 + 𝑥 2."
+   ],
+   "solution": [
+    "Use (1 + 𝑢)1/2 = 1 + 𝑢/2 − 𝑢 2/8 + 𝑢 3/16 − 5𝑢4/128 + ⋯, with 𝑢 = 𝑥 + 𝑥 2.",
+    "Through degree 4, 𝑢2 = 𝑥 2 + 2𝑥3 + 𝑥4, 𝑢3 = 𝑥 3 + 3𝑥4 + ⋯, and 𝑢4 = 𝑥 4 + ⋯.",
+    "Collect terms.",
+    "The fourth derivative is 24(3/128) = 9/16.",
+    "MATHEMATICS AA HL Solutions / 5.19 AHL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "1 + 𝑥/2 + 3𝑥2/8 − 3𝑥3/16 + 3𝑥4/128; fourth derivative 9/16.",
+    "accept": [
+     "1 + 𝑥/2 + 3𝑥2/8 - 3𝑥3/16 + 3𝑥4/128; fourth derivative 9/16."
+    ]
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-40",
+   "node": "m-5-19",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑥 ≠ 0, let 𝑔(𝑥) = 𝑥2/(𝑒𝑥 − 1 − 𝑥), extended continuously to zero. Find its Maclaurin polynomial of degree 3.",
+   "hints": [
+    "Divide the denominator by 𝑥2: 1/2 + 𝑥/6 + 𝑥2/24 + 𝑥3/120 + ⋯."
+   ],
+   "solution": [
+    "Divide the denominator by 𝑥2: 1/2 + 𝑥/6 + 𝑥2/24 + 𝑥3/120 + ⋯.",
+    "Write 𝑔 = 𝐴 + 𝐵𝑥 + 𝐶𝑥2 + 𝐷𝑥3 + ⋯ and set the product equal to 1.",
+    "Successive equations give 𝐴 = 2, 𝐵 = −2/3, 𝐶 = 1/18, and 𝐷 = 1/270.",
+    "The constant also supplies the continuous value."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 2.0,
+    "tol": 0.005,
+    "units": "- 2𝑥/3 + 𝑥2/18 + 𝑥3/270."
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-41",
+   "node": "m-5-19",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "The coeﬀicient of 𝑥 in 𝑒𝑎𝑥(1 + 𝑏𝑥)is zero, and the coeﬀicient of 𝑥2 is −2. Find all real pairs (𝑎, 𝑏)and the corresponding coeﬀicient of 𝑥3.",
+   "hints": [
+    "The linear coeﬀicient is 𝑎 + 𝑏, so 𝑏 = −𝑎."
+   ],
+   "solution": [
+    "The linear coeﬀicient is 𝑎 + 𝑏, so 𝑏 = −𝑎.",
+    "The quadratic coeﬀicient is 𝑎2/2 + 𝑎𝑏 = −𝑎2/2; equating to −2 gives 𝑎 = ±2.",
+    "The cubic coeﬀicient is 𝑎3/6 + 𝑎2𝑏/2 = −𝑎3/3, giving the two stated values."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(𝑎, 𝑏) = (2, −2)gives −8/3; (−2, 2)gives 8/3.",
+    "accept": [
+     "(𝑎, 𝑏) = (2, -2)gives -8/3; (-2, 2)gives 8/3."
+    ]
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-42",
+   "node": "m-5-19",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "The continuously extended function 𝑓(𝑥) =sin(𝑎𝑥)/[𝑥(1 + 𝑏𝑥2)]has constant term 2 and coeﬀicient of 𝑥2 equal to −5. Find 𝑎, 𝑏, then its coeﬀicient of 𝑥4.",
+   "hints": [
+    "Expand sin (𝑎𝑥)/𝑥 = 𝑎 − 𝑎3𝑥2/6 + 𝑎5𝑥4/120 + ⋯, then multiply by 1 − 𝑏𝑥2 + 𝑏2𝑥4 + ⋯."
+   ],
+   "solution": [
+    "Expand sin (𝑎𝑥)/𝑥 = 𝑎 − 𝑎3𝑥2/6 + 𝑎5𝑥4/120 + ⋯, then multiply by 1 − 𝑏𝑥2 + 𝑏2𝑥4 + ⋯.",
+    "The constant gives 𝑎 = 2 ; the quadratic coeﬀicient gives −4/3 − 2𝑏 = −5 , so 𝑏 = 11/6 .",
+    "The quartic coeﬀicient is 𝑎5/120 + 𝑎3𝑏/6 + 𝑎𝑏2 = 4/15 + 22/9 + 121/18 = 283/30."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 2, 𝑏 = 11/6 ; coeﬀicient 283/30.",
+    "accept": []
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-43",
+   "node": "m-5-19",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Choose constants 𝑎, 𝑏, 𝑐so that 𝐹 (𝑥) = 𝑒𝑥 +𝑎 sin 𝑥+𝑏 cos 𝑥+𝑐 has zero coeﬀicients of 1, 𝑥, 𝑥2. Determine the first nonzero term and lim 𝑥→0 𝐹 (𝑥)/𝑥3.",
+   "hints": [
+    "Coeﬀicient matching gives 1 + 𝑏 + 𝑐 = 0 , 1 + 𝑎 = 0 , and 1/2 − 𝑏/2 = 0."
+   ],
+   "solution": [
+    "Coeﬀicient matching gives 1 + 𝑏 + 𝑐 = 0 , 1 + 𝑎 = 0 , and 1/2 − 𝑏/2 = 0.",
+    "Thus 𝑎 = −1, 𝑏 = 1, 𝑐 = −2 .",
+    "The cubic coeﬀicient is 1/6 − 𝑎/6 = 1/3, which is nonzero and supplies the limit."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = −1, 𝑏 = 1, 𝑐 = −2; first nonzero term 𝑥3/3; limit 1/3.",
+    "accept": [
+     "𝑎 = -1, 𝑏 = 1, 𝑐 = -2; first nonzero term 𝑥3/3; limit 1/3."
+    ]
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-44",
+   "node": "m-5-19",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Choose 𝑎, 𝑏so that 𝑅(𝑥) = (1+𝑎𝑥)/(1+𝑏𝑥)agrees with 𝑒𝑥 through degree 2. Find lim 𝑥→0[𝑒𝑥 −𝑅(𝑥)]/𝑥3, and state which expression is larger for suﬀiciently small positive 𝑥.",
+   "hints": [
+    "Expand 𝑅 = 1+(𝑎−𝑏)𝑥+(𝑏2 −𝑎𝑏)𝑥2 +(−𝑏3 +𝑎𝑏2)𝑥3 +⋯."
+   ],
+   "solution": [
+    "Expand 𝑅 = 1+(𝑎−𝑏)𝑥+(𝑏2 −𝑎𝑏)𝑥2 +(−𝑏3 +𝑎𝑏2)𝑥3 +⋯.",
+    "Matching gives 𝑎−𝑏 = 1 and −𝑏(𝑎−𝑏) = 1/2, so 𝑏 = −1/2, 𝑎 = 1/2.",
+    "Its cubic coeﬀicient is 𝑏2(𝑎−𝑏) = 1/4; subtracting from the exponential coeﬀicient 1/6 gives −1/12."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 1/2, 𝑏 = −1/2; limit −1/12; 𝑅(𝑥) > 𝑒𝑥 for suﬀiciently small positive 𝑥.",
+    "accept": [
+     "𝑎 = 1/2, 𝑏 = -1/2; limit -1/12; 𝑅(𝑥) > 𝑒𝑥 for suﬀiciently small positive 𝑥."
+    ]
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-45",
+   "node": "m-5-19",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Approximate 𝐼 = ∫ 1/5 0 ln(1 + 𝑥2)𝑑𝑥by retaining terms through 𝑥6 in the integrand. You may use: for 0 ≤ 𝑢 ≤ 1/25 , the error after 𝑢 − 𝑢2/2 + 𝑢3/3 is nonpositive and has magnitude at most 𝑢4/4. Give the approximation and a bound on its error.",
+   "hints": [
+    "1.42223 × 10−8."
+   ],
+   "solution": [
+    "1.42223 × 10−8.",
+    "Substitute 𝑢 = 𝑥 2: integrate 𝑥2 − 𝑥4/2 + 𝑥6/3 to obtain [𝑥3/3 − 𝑥5/10 + 𝑥7/21]1/5 0 = 8647/3281250.",
+    "The supplied signed remainder shows this exceeds the true value.",
+    "Its integrated magnitude is at most ∫ 1/5 0 𝑥8/4 𝑑𝑥 = 1/(36 ⋅ 59)."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Approximation 8647/3281250 ≈ 0.00263527619, an overestimate; error at most 1/(36 ⋅ 59) ≈",
+    "accept": []
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-46",
+   "node": "m-5-19",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "The function satisfies 𝑦′ = 1 + 𝑦2, 𝑦(0) = 1. Without solving the equation exactly, find its Maclaurin polynomial of degree 4. MATHEMATICS AA HL Questions / 5.19 AHL",
+   "hints": [
+    "Write 𝑦 = 1 + 𝑎𝑥 + 𝑏𝑥2 + 𝑐𝑥3 + 𝑑𝑥4 + ⋯."
+   ],
+   "solution": [
+    "Write 𝑦 = 1 + 𝑎𝑥 + 𝑏𝑥2 + 𝑐𝑥3 + 𝑑𝑥4 + ⋯.",
+    "Matching coeﬀicients in 𝑦′ = 1 + 𝑦2 gives 𝑎 = 2, 2𝑏 = 2𝑎 = 4, 3𝑐 = 𝑎2 + 2𝑏 = 8, and 4𝑑 = 2𝑐 + 2𝑎𝑏 = 16/3 + 8 = 40/3.",
+    "Thus 𝑑 = 10/3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "1 + 2𝑥 + 2𝑥2 + 8𝑥3/3 + 10𝑥4/3.",
+    "accept": []
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-47",
+   "node": "m-5-19",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For 𝑦′ = 𝑥 + 𝑦2, 𝑦(0) = 0, find the Maclaurin polynomial of degree 8. Show which powers have nonzero coeﬀicients.",
+   "hints": [
+    "Writing 𝑦 = ∑ 𝑎𝑛𝑥𝑛 gives 𝑎0 = 𝑎1 = 0, 2𝑎2 = 1, and for subsequent powers (𝑛 + 1)𝑎𝑛+1 = ∑ 𝑛 𝑗=0 𝑎𝑗𝑎𝑛−𝑗."
+   ],
+   "solution": [
+    "Writing 𝑦 = ∑ 𝑎𝑛𝑥𝑛 gives 𝑎0 = 𝑎1 = 0, 2𝑎2 = 1, and for subsequent powers (𝑛 + 1)𝑎𝑛+1 = ∑ 𝑛 𝑗=0 𝑎𝑗𝑎𝑛−𝑗.",
+    "The first nonzero square term is 𝑎2 2𝑥4 = 𝑥4/4, giving 𝑎5 = 1/20.",
+    "The next is 2𝑎2𝑎5𝑥7 = 𝑥7/20, giving 𝑎8 = 1/160.",
+    "All intervening sums vanish.",
+    "MATHEMATICS AA HL Solutions / 5.19 AHL"
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑥2/2 + 𝑥5/20 + 𝑥8/160; only degrees 2, 5 and 8 are nonzero through degree 8.",
+    "accept": []
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-48",
+   "node": "m-5-19",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "The branch of 𝑦𝑒𝑦 = 𝑥 through (0, 0)has a Maclaurin expansion. Find it through degree 4, and use it to estimate 𝑦 when 𝑥 = 0.05.",
+   "hints": [
+    "Write 𝑦 = 𝑎𝑥 + 𝑏𝑥2 + 𝑐𝑥3 + 𝑑𝑥4 + ⋯ and use 𝑦𝑒𝑦 = 𝑦 + 𝑦2 + 𝑦3/2 + 𝑦4/6 + ⋯."
+   ],
+   "solution": [
+    "Write 𝑦 = 𝑎𝑥 + 𝑏𝑥2 + 𝑐𝑥3 + 𝑑𝑥4 + ⋯ and use 𝑦𝑒𝑦 = 𝑦 + 𝑦2 + 𝑦3/2 + 𝑦4/6 + ⋯.",
+    "Matching with 𝑥 gives 𝑎 = 1, 𝑏 + 1 = 0, 𝑐 + 2𝑏 + 1/2 = 0, and 𝑑 + 2𝑐 + 𝑏2 + 3𝑏/2 + 1/6 = 0.",
+    "Hence 𝑏 = −1, 𝑐 = 3/2, 𝑑 = −8/3.",
+    "Substitute 𝑥 = 1/20."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑦 = 𝑥 − 𝑥2 + 3𝑥3/2 − 8𝑥4/3 + 𝑂(𝑥5); estimate 0.0476708333.",
+    "accept": [
+     "𝑦 = 𝑥 - 𝑥2 + 3𝑥3/2 - 8𝑥4/3 + 𝑂(𝑥5); estimate 0.0476708333."
+    ]
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-49",
+   "node": "m-5-19",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "The function 𝑓(𝑥) = 𝑥 + 𝑥3 has an inverse 𝑔 near zero. Find the Maclaurin polynomial of degree 5 for 𝑔, by substituting into 𝑔(𝑦) + 𝑔(𝑦)3 = 𝑦. Find 𝑔(5)(0).",
+   "hints": [
+    "The inverse is odd because 𝑓 is odd and strictly increasing."
+   ],
+   "solution": [
+    "The inverse is odd because 𝑓 is odd and strictly increasing.",
+    "Write 𝑔 = 𝑦 + 𝑎𝑦 3 + 𝑏𝑦5 + 𝑂(𝑦7).",
+    "Then 𝑔3 = 𝑦3 + 3𝑎𝑦5 + 𝑂(𝑦7).",
+    "Matching in 𝑔 + 𝑔 3 = 𝑦 gives 𝑎 + 1 = 0 and 𝑏 + 3𝑎 = 0, hence 𝑎 = −1, 𝑏 = 3 .",
+    "The fifth derivative is 5!",
+    "⋅ 3 = 360."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑔(𝑦) = 𝑦 − 𝑦3 + 3𝑦5 + 𝑂(𝑦7); 𝑔(5)(0) = 360.",
+    "accept": [
+     "𝑔(𝑦) = 𝑦 - 𝑦3 + 3𝑦5 + 𝑂(𝑦7); 𝑔(5)(0) = 360."
+    ]
+   },
+   "syllabus": "5.19"
+  },
+  {
+   "id": "m-5-19-50",
+   "node": "m-5-19",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Find 𝑎, 𝑏 so that 𝑅(𝑥) = (𝑥 + 𝑎𝑥3)/(1 + 𝑏𝑥2) agrees with arctan 𝑥 through degree 5. Determine lim𝑥→0[arctan 𝑥 − 𝑅(𝑥)]/𝑥7. MATHEMATICS AA HL Solutions / 1.1 SL 1.1",
+   "hints": [
+    "Expand 𝑅 = 𝑥+(𝑎−𝑏)𝑥3+(𝑏2−𝑎𝑏)𝑥5+(−𝑏3+𝑎𝑏2)𝑥7+⋯."
+   ],
+   "solution": [
+    "Expand 𝑅 = 𝑥+(𝑎−𝑏)𝑥3+(𝑏2−𝑎𝑏)𝑥5+(−𝑏3+𝑎𝑏2)𝑥7+⋯.",
+    "Matching arctan 𝑥 = 𝑥−𝑥3/3+𝑥5/5−𝑥7/7+⋯ gives 𝑎 − 𝑏 = −1/3, and 𝑏2 − 𝑎𝑏 = 𝑏/3 = 1/5.",
+    "Hence 𝑏 = 3/5, 𝑎 = 4/15.",
+    "The degree-7 coeﬀicient of 𝑅 is 𝑏2(𝑎 − 𝑏) = −3/25.",
+    "The difference coeﬀicient is −1/7 + 3/25 = −4/175.",
+    "MATHEMATICS AA HL Sources Sources and construction notes Verified source trail [S1] IB Documents, Mathematics Analysis and Approaches subject-guide index."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑎 = 4/15, 𝑏 = 3/5; limit −4/175.",
+    "accept": [
+     "𝑎 = 4/15, 𝑏 = 3/5; limit -4/175."
+    ]
    },
    "syllabus": "5.19"
   },

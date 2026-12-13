@@ -19,7 +19,7 @@ CONTENT = ROOT / "content"
 TMP = Path("/tmp/qbank")
 
 PDFS = {
-    "math": Path("/Users/ian/Desktop/Homework/Capstone/IB_Math_AA_HL_Catalogue_and_1660_Questions.pdf"),
+    "math": Path("/Users/ian/Desktop/Homework/Capstone/IB_Math_AA_HL_Catalogue_and_2230_Questions.pdf"),
     "physics": Path("/Users/ian/Desktop/Homework/Capstone/IB_Physics_HL_Catalogue_and_480_Questions.pdf"),
     "chemistry": Path("/Users/ian/Desktop/Homework/Capstone/IB_Chemistry_HL_Catalogue_and_440_Questions.pdf"),
 }
@@ -108,16 +108,16 @@ def strip_page_noise(text: str) -> str:
         flags=re.I,
     )
     text = re.sub(r"(?m)^(CHEMISTRY|PHYSICS|MATHEMATICS) HL (Questions|Solutions).*$", "", text)
-    text = re.sub(r"(?m)^Easy / 01-06\s*$", "", text)
-    text = re.sub(r"(?m)^Medium / 07-14\s*$", "", text)
-    text = re.sub(r"(?m)^Hard / 15-20\s*$", "", text)
+    text = re.sub(r"(?m)^(Easy|Medium|Hard) / \d+-\d+\s*$", "", text)
     return text
 
 
 def difficulty_from_num(n: int) -> int:
+    # 01-06 easy, 07-14 medium, 15-20 hard.
+    # Calculus continues with 21-35 medium and 36-50 hard.
     if n <= 6:
         return 1
-    if n <= 14:
+    if n <= 14 or 21 <= n <= 35:
         return 2
     return 3
 
@@ -709,14 +709,16 @@ def remap_legacy_questions() -> dict[str, list[dict]]:
         # Only keep legacy curated items whose ids don't look like catalogue imports.
         for q in data:
             node = q.get("node")
-            if node not in LEGACY_NODE_MAP:
-                continue
-            q = dict(q)
-            q["node"] = LEGACY_NODE_MAP[node]
-            # Avoid colliding with imported m-5-1-01 style ids.
-            if re.fullmatch(r"[mpc]-[a-z0-9]+-\d{2}", q["id"]) or q["id"].count("-") <= 2:
-                q["id"] = "legacy-" + q["id"]
-            out[subject].append(q)
+            qid = q.get("id") or ""
+            if node in LEGACY_NODE_MAP:
+                q = dict(q)
+                q["node"] = LEGACY_NODE_MAP[node]
+                # Avoid colliding with imported m-5-1-01 style ids.
+                if re.fullmatch(r"[mpc]-[a-z0-9]+-\d{2}", q["id"]) or q["id"].count("-") <= 2:
+                    q["id"] = "legacy-" + q["id"]
+                out[subject].append(q)
+            elif qid.startswith("legacy-"):
+                out[subject].append(q)
     return out
 
 
