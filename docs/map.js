@@ -129,7 +129,7 @@
       var rel = D.relation(l);
       (groups[rel] = groups[rel] || []).push(l);
     });
-    var order = ["Builds on", "Uses ideas from", "Leads to", "Applied in", "Similar to"];
+    var order = ["Builds on", "Leads to"];
     var conn = h("div.np-conn", h("h3", "Connections"));
     order.forEach(function (rel) {
       if (!groups[rel]) return;
@@ -216,7 +216,11 @@
     var zoomIn = h("button.map-zoom", { type: "button", "aria-label": "Zoom in" }, "+");
     var zoomOut = h("button.map-zoom", { type: "button", "aria-label": "Zoom out" }, "−");
     var zoomFit = h("button.map-zoom", { type: "button", "aria-label": "Fit map to screen" }, "⤢");
-    var stageEl = h("div.map-stage", svgEl, h("div.map-zooms", zoomIn, zoomOut, zoomFit),
+    var backBtn = h("button.map-nav", { type: "button", "aria-label": "Back to the previous topic", disabled: true }, "←");
+    var fwdBtn = h("button.map-nav", { type: "button", "aria-label": "Forward to the next topic", disabled: true }, "→");
+    var stageEl = h("div.map-stage", svgEl,
+      h("div.map-navs", backBtn, fwdBtn),
+      h("div.map-zooms", zoomIn, zoomOut, zoomFit),
       h("p.map-hint", "Drag or scroll to move · pinch or Ctrl + scroll to zoom · Tab and arrow keys to navigate"));
     var side = h("aside.map-panel", { hidden: true, "aria-label": "Topic details" });
     var closeBtn = h("button.np-close", { type: "button", "aria-label": "Close topic details" }, "✕");
@@ -363,9 +367,10 @@
       if (!label) return;
       var spans = label.querySelectorAll("tspan");
       var n = spans.length || 1;
-      var anchor = side === "left" ? "end" : side === "right" ? "start" : "middle";
-      var x = side === "left" ? -(R + 10) : side === "right" ? (R + 10) : 0;
-      var y = side === "below" ? (R + 20) : (5 - (n - 1) * 8);
+      var anchor = "middle", x = 0, y = R + 18;
+      if (side === "above") y = -(R + 8) - (n - 1) * 15;
+      else if (side === "right") { anchor = "start"; x = R + 10; y = 5 - (n - 1) * 8; }
+      else if (side === "left") { anchor = "end"; x = -(R + 10); y = 5 - (n - 1) * 8; }
       label.setAttribute("text-anchor", anchor);
       label.setAttribute("y", y);
       for (var i = 0; i < spans.length; i++) {
@@ -374,64 +379,62 @@
       }
     }
 
-    function slotHeight(id) {
-      return 24 + wrapLabel(D.node(id).title).length * 16;
+    // How far a name sticks out from its topic, so the next row can clear it.
+    function labelReach(id) {
+      return R + 10 + (wrapLabel(D.node(id).title).length - 1) * 15;
     }
 
-    // Two columns, labels facing out, one row each, so names cannot stack.
+    // What this topic builds on sits above it. Where it leads sits below.
+    // mindDir records which way the one solid arrow should point.
+    var mindDir = {};
     function layoutMind(id) {
       var hx = home[id].x, hy = home[id].y;
-      var seen = {}, others = [];
+      var seen = {};
       D.links(id).forEach(function (l) {
-        if (seen[l.other] || !inMap[l.other] || !nodeEls[l.other]) return;
+        if (!inMap[l.other] || !nodeEls[l.other]) return;
         if (nodeEls[l.other].classList.contains("filtered")) return;
-        seen[l.other] = true;
-        others.push(l.other);
+        if (!seen[l.other] || l.dir === "in") seen[l.other] = l.dir === "in" ? "in" : "out";
       });
+      mindDir = seen;
       nodes.forEach(function (n) {
         if (n.id !== id) placeNode(n.id, home[n.id].x, home[n.id].y);
         orientLabel(nodeEls[n.id], "below");
       });
-      var left = [], right = [];
-      others.forEach(function (oid) {
-        (home[oid].x < hx ? left : right).push(oid);
-      });
-      function sortByHome(arr) {
-        arr.sort(function (a, b) { return home[a].y - home[b].y || (a < b ? -1 : 1); });
+      var above = [], below = [];
+      Object.keys(seen).forEach(function (oid) { (seen[oid] === "in" ? above : below).push(oid); });
+      function byHome(a, b) {
+        var sa = D.node(a).subject, sb = D.node(b).subject;
+        if (sa !== sb) return sa < sb ? -1 : 1;
+        return home[a].y - home[b].y || (a < b ? -1 : 1);
       }
-      sortByHome(left);
-      sortByHome(right);
-      function takeClosest(arr) {
-        var best = 0;
-        arr.forEach(function (oid, i) {
-          if (Math.abs(home[oid].x - hx) < Math.abs(home[arr[best]].x - hx)) best = i;
-        });
-        return arr.splice(best, 1)[0];
-      }
-      while (left.length > right.length + 1) right.push(takeClosest(left));
-      while (right.length > left.length + 1) left.push(takeClosest(right));
-      sortByHome(left);
-      sortByHome(right);
-      function column(arr, x, side) {
+      above.sort(byHome);
+      below.sort(byHome);
+      function placeBand(arr, which) {
         if (!arr.length) return;
-        var gap = 14;
-        var heights = arr.map(slotHeight);
-        var total = 0;
-        heights.forEach(function (h) { total += h; });
-        total += gap * (arr.length - 1);
-        var y = hy - total / 2;
-        arr.forEach(function (oid, i) {
-          placeNode(oid, x, y + heights[i] / 2);
-          orientLabel(nodeEls[oid], side);
-          y += heights[i] + gap;
+        var cols = arr.length <= 5 ? arr.length : 4;
+        var colW = 150, hubGap = 124;
+        var rows = [];
+        for (var i = 0; i < arr.length; i += cols) rows.push(arr.slice(i, i + cols));
+        var y = which === "above" ? hy - hubGap : hy + hubGap;
+        rows.forEach(function (row, ri) {
+          if (ri > 0) {
+            var prev = 0;
+            rows[ri - 1].forEach(function (oid) { prev = Math.max(prev, labelReach(oid)); });
+            y += (which === "above" ? -1 : 1) * (prev + R + 28);
+          }
+          var n = row.length, stagger = ri % 2 ? 46 : 0;
+          row.forEach(function (oid, k) {
+            placeNode(oid, hx + (k - (n - 1) / 2) * colW + stagger, y);
+            orientLabel(nodeEls[oid], which === "above" ? "above" : "below");
+          });
         });
       }
-      var spread = 300;
-      column(left, hx - spread, "left");
-      column(right, hx + spread, "right");
+      placeBand(above, "above");
+      placeBand(below, "below");
       placeNode(id, hx, hy);
-      orientLabel(nodeEls[id], "below");
-      mindIds = [id].concat(left, right);
+      // Keep the selected name off the arrows. Beside it when both sides are full.
+      orientLabel(nodeEls[id], above.length && below.length ? "right" : below.length ? "above" : "below");
+      mindIds = [id].concat(above, below);
       svgEl.classList.add("is-mind");
     }
 
@@ -444,21 +447,26 @@
       svgEl.classList.remove("is-mind");
     }
 
-    function fitMind() {
-      if (!mindIds || !mindIds.length) return;
+    function mindBox() {
+      if (!mindIds || !mindIds.length) return null;
       var x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
       mindIds.forEach(function (id) {
         var p = pos[id];
         x0 = Math.min(x0, p.x); y0 = Math.min(y0, p.y);
         x1 = Math.max(x1, p.x); y1 = Math.max(y1, p.y);
       });
-      // Room for the names, which sit outside the columns.
-      x0 -= 210; x1 += 210; y0 -= 56; y1 += 72;
+      // Room for names above the top row, below the bottom row, and beside the hub.
+      return { x0: x0 - 160, y0: y0 - 78, x1: x1 + 170, y1: y1 + 78 };
+    }
+
+    function fitMind() {
+      var b = mindBox();
+      if (!b) return;
       var w = svgEl.clientWidth || 800, hgt = svgEl.clientHeight || 600, margin = 28;
-      view.k = Math.min((w - margin * 2) / (x1 - x0), (hgt - margin * 2) / (y1 - y0));
+      view.k = Math.min((w - margin * 2) / (b.x1 - b.x0), (hgt - margin * 2) / (b.y1 - b.y0));
       view.k = Math.max(0.45, Math.min(1.35, view.k));
-      view.x = w / 2 - view.k * (x0 + x1) / 2;
-      view.y = hgt / 2 - view.k * (y0 + y1) / 2;
+      view.x = w / 2 - view.k * (b.x0 + b.x1) / 2;
+      view.y = hgt / 2 - view.k * (b.y0 + b.y1) / 2;
       apply();
     }
 
@@ -507,17 +515,26 @@
         var show = on && !filtered;
         p.classList.toggle("shown", show);
         p.classList.toggle("hot", show);
-        if (p.__e.type !== "similarity") {
-          if (show) p.setAttribute("marker-end", "url(#arrow-hot-" + sid + ")");
-          else p.removeAttribute("marker-end");
-        }
+        if (show) p.setAttribute("marker-end", "url(#arrow-hot-" + sid + ")");
+        else p.removeAttribute("marker-end");
         if (show) visible.push(p);
         else p.setAttribute("d", edgeD(p.__e, p.__e.from, 0));
       });
       if (!selected || !visible.length) return;
-      // The mind map already separates each link, so a straight spoke is enough.
+      // Above and below already separate the two directions, so each link is one solid arrow.
       if (svgEl.classList.contains("is-mind")) {
-        visible.forEach(function (p) { p.setAttribute("d", edgeD(p.__e, selected, 0)); });
+        visible.forEach(function (p) {
+          var e = p.__e;
+          var other = e.from === selected ? e.to : e.from;
+          var incoming = e.to === selected;
+          var want = mindDir[other];
+          if ((incoming && want !== "in") || (!incoming && want !== "out")) {
+            p.classList.remove("shown", "hot");
+            p.removeAttribute("marker-end");
+            return;
+          }
+          p.setAttribute("d", edgeD(e, selected, 0));
+        });
         return;
       }
       var ranked = visible.map(function (p) {
@@ -569,12 +586,26 @@
       paintEdges();
     }
 
+    // Topics opened from this map, so Back and Forward can retrace them.
+    var trail = [], trailAt = 0, trailOpen = false;
+    function paintNav() {
+      backBtn.disabled = !trailOpen;
+      fwdBtn.disabled = trailOpen ? trailAt >= trail.length - 1 : !trail.length;
+    }
     function select(id, o) {
       o = o || {};
       if (!inMap[id]) {
         location.hash = "#/map/" + D.node(id).subject + "?node=" + id;
         return;
       }
+      if (!o.fromTrail) {
+        if (!trailOpen) { trail = [id]; trailAt = 0; }
+        else {
+          trail = trail.slice(0, trailAt + 1);
+          if (trail[trailAt] !== id) { trail.push(id); trailAt++; }
+        }
+      }
+      trailOpen = true;
       if (!savedView) savedView = { x: view.x, y: view.y, k: view.k };
       selected = id;
       layoutMind(id);
@@ -586,11 +617,14 @@
       if (o.center !== false) fitMind();
       if (o.focusPanel) side.querySelector(".np-title").focus();
       history.replaceState(null, "", "#/map/" + sid + "?node=" + id);
+      paintNav();
     }
 
-    function deselect() {
+    function deselect(o) {
+      o = o || {};
       var was = selected;
       selected = null;
+      trailOpen = false;
       restoreHome();
       paintFocus();
       side.hidden = true;
@@ -601,8 +635,23 @@
         savedView = null;
         apply();
       }
-      if (was && nodeEls[was]) nodeEls[was].focus({ preventScroll: true });
+      paintNav();
+      if (!o.fromTrail && was && nodeEls[was]) nodeEls[was].focus({ preventScroll: true });
     }
+    function goBack() {
+      if (!trailOpen) return;
+      if (trailAt > 0) { trailAt--; select(trail[trailAt], { fromTrail: true }); }
+      else deselect({ fromTrail: true });
+    }
+    function goForward() {
+      if (trailAt >= trail.length - 1 && trailOpen) return;
+      if (!trail.length) return;
+      if (!trailOpen) trailOpen = true;
+      else trailAt++;
+      select(trail[trailAt], { fromTrail: true });
+    }
+    backBtn.addEventListener("click", goBack);
+    fwdBtn.addEventListener("click", goForward);
     closeBtn.addEventListener("click", deselect);
 
     /* --------------------------------------------------- pan & zoom */
@@ -633,7 +682,21 @@
       var k = view.k.toFixed(3);
       if (k !== kSet) { kSet = k; svgEl.style.setProperty("--k", k); }
     }
+    // Keep a selected topic's mind map on screen. Pan only when it is too
+    // big to fit, and then only as far as its own edges.
+    function clampMind() {
+      var b = mindBox();
+      if (!b) return;
+      var w = svgEl.clientWidth || 800, hgt = svgEl.clientHeight || 600;
+      var bw = (b.x1 - b.x0) * view.k, bh = (b.y1 - b.y0) * view.k;
+      if (bw <= w) view.x = w / 2 - view.k * (b.x0 + b.x1) / 2;
+      else view.x = Math.max(w - b.x1 * view.k, Math.min(-b.x0 * view.k, view.x));
+      if (bh <= hgt) view.y = hgt / 2 - view.k * (b.y0 + b.y1) / 2;
+      else view.y = Math.max(hgt - b.y1 * view.k, Math.min(-b.y0 * view.k, view.y));
+    }
+
     function apply() {
+      if (selected && mindIds) clampMind();
       vp.setAttribute("transform", "translate(" + view.x.toFixed(1) + "," + view.y.toFixed(1) + ") scale(" + view.k.toFixed(4) + ")");
       if (!kTimer) {
         if (Date.now() - kAt > 150) setK();
@@ -653,6 +716,14 @@
 
     function zoomAt(f, cx, cy) {
       var k = Math.max(0.25, Math.min(3, view.k * f));
+      if (selected && mindIds) {
+        var b = mindBox();
+        if (b) {
+          var w = svgEl.clientWidth || 800, hgt = svgEl.clientHeight || 600;
+          var fitK = Math.min(w / (b.x1 - b.x0), hgt / (b.y1 - b.y0));
+          if (k < fitK) k = fitK;
+        }
+      }
       f = k / view.k;
       view.x = cx - (cx - view.x) * f;
       view.y = cy - (cy - view.y) * f;
@@ -851,11 +922,17 @@
   }
 
   function legend(sid) {
-    function sample(cls, arrow) {
-      var s = svg("svg", { width: 36, height: 10, "aria-hidden": "true" });
-      var p = svg("path", { d: "M2,5 L30,5", class: "edge " + cls + " shown" });
-      s.appendChild(p);
-      if (arrow) s.appendChild(svg("path", { d: "M28,1 L35,5 L28,9 z", class: "arrow-n" }));
+    function flowSample(outward) {
+      var s = svg("svg", { width: 16, height: 28, "aria-hidden": "true" });
+      s.appendChild(svg("path", {
+        d: outward ? "M8,11 L8,22" : "M8,6 L8,17",
+        class: "edge shown"
+      }));
+      s.appendChild(svg("path", {
+        d: outward ? "M4,18 L8,25 L12,18 z" : "M4,13 L8,20 L12,13 z",
+        class: "arrow-n"
+      }));
+      s.appendChild(svg("circle", { cx: 8, cy: outward ? 6 : 23, r: 3.2, fill: "currentColor" }));
       return s;
     }
     function sideSample(sides) {
@@ -870,24 +947,23 @@
       h("summary", "How to read the map"),
       h("div.legend-grid",
         h("div", h("h4", "Connections"), h("ul",
-          h("li", sample("e-prerequisite", true), " Prerequisite: learn this first"),
-          h("li", sample("e-application", true), " Application: used in"),
-          h("li", sample("e-similarity", false), " Similar idea"),
+          h("li", flowSample(false), " Builds on: above, arrow in"),
+          h("li", flowSample(true), " Leads to: below, arrow out"),
           h("li", "Select a topic to see its connections"))),
         h("div", h("h4", "Difficulty"), h("ul",
           h("li", h("span.diff-sample", sideSample(0)), " Circle: foundation"),
           h("li", h("span.diff-sample", sideSample(3)), " Triangle: standard"),
           h("li", h("span.diff-sample", sideSample(4)), " Square: demanding"),
           h("li", h("span.diff-sample", sideSample(5)), " Pentagon: hardest"))),
-        h("div", h("h4", "Subjects"), h("ul", colors,
-          h("li", h("span.hollow-sample"), " Hollow center: lesson not written yet"))),
+        h("div", h("h4", "Subjects"), h("ul", colors)),
         h("div", h("h4", "Your progress"), h("ul",
           S.STAGES.slice(1).map(function (st, i) {
             return h("li.legend-stage",
               U.stageMeter({ index: i + 1, key: st.key, label: st.label, blurb: st.blurb }, { compact: true }),
               h("span", h("strong", st.label + ": "), st.blurb));
           }),
-          h("li", h("span.done-badge", "✓"), " Lesson finished"),
+          h("li", h("span.done-sample"), " Green: you finished the lesson"),
+          h("li", h("span.dot-sample"), " Dot: lesson not written yet"),
           h("li", h("span.badge.badge-next", "NEXT"), " Connected to a finished lesson")))
       )
     );

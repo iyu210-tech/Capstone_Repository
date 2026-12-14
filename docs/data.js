@@ -26,16 +26,9 @@
     links[e.to].push({ other: e.from, type: e.type, dir: "in", cross: cross, note: e.note || "" });
   });
 
-  var RELATION = {
-    "prerequisite:in": "Builds on",
-    "prerequisite:out": "Leads to",
-    "application:in": "Uses ideas from",
-    "application:out": "Applied in",
-    "similarity:in": "Similar to",
-    "similarity:out": "Similar to"
-  };
-
-  function relation(link) { return RELATION[link.type + ":" + link.dir]; }
+  // One direction is enough to read the map: ideas flow in (builds on)
+  // or out (leads to). The note on each link still says how they connect.
+  function relation(link) { return link.dir === "in" ? "Builds on" : "Leads to"; }
 
   /* ------------------------------------------------------------ search */
   var STOP = ("a an the is are do does did why how what when which of for to in on and or my i it " +
