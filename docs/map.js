@@ -347,6 +347,121 @@
       nodeEls[n.id] = g;
     });
 
+    // Syllabus positions. A selected topic's neighbours are moved into a mind
+    // map and put back here when it closes.
+    var home = {};
+    nodes.forEach(function (n) { home[n.id] = { x: pos[n.id].x, y: pos[n.id].y }; });
+    var mindIds = null, savedView = null;
+
+    function placeNode(id, x, y) {
+      pos[id] = { x: x, y: y };
+      nodeEls[id].setAttribute("transform", "translate(" + x.toFixed(1) + "," + y.toFixed(1) + ")");
+    }
+
+    function orientLabel(el, side) {
+      var label = el.querySelector(".mlabel");
+      if (!label) return;
+      var spans = label.querySelectorAll("tspan");
+      var n = spans.length || 1;
+      var anchor = side === "left" ? "end" : side === "right" ? "start" : "middle";
+      var x = side === "left" ? -(R + 10) : side === "right" ? (R + 10) : 0;
+      var y = side === "below" ? (R + 20) : (5 - (n - 1) * 8);
+      label.setAttribute("text-anchor", anchor);
+      label.setAttribute("y", y);
+      for (var i = 0; i < spans.length; i++) {
+        spans[i].setAttribute("x", x);
+        spans[i].setAttribute("dy", i ? "1.15em" : "0");
+      }
+    }
+
+    function slotHeight(id) {
+      return 24 + wrapLabel(D.node(id).title).length * 16;
+    }
+
+    // Two columns, labels facing out, one row each, so names cannot stack.
+    function layoutMind(id) {
+      var hx = home[id].x, hy = home[id].y;
+      var seen = {}, others = [];
+      D.links(id).forEach(function (l) {
+        if (seen[l.other] || !inMap[l.other] || !nodeEls[l.other]) return;
+        if (nodeEls[l.other].classList.contains("filtered")) return;
+        seen[l.other] = true;
+        others.push(l.other);
+      });
+      nodes.forEach(function (n) {
+        if (n.id !== id) placeNode(n.id, home[n.id].x, home[n.id].y);
+        orientLabel(nodeEls[n.id], "below");
+      });
+      var left = [], right = [];
+      others.forEach(function (oid) {
+        (home[oid].x < hx ? left : right).push(oid);
+      });
+      function sortByHome(arr) {
+        arr.sort(function (a, b) { return home[a].y - home[b].y || (a < b ? -1 : 1); });
+      }
+      sortByHome(left);
+      sortByHome(right);
+      function takeClosest(arr) {
+        var best = 0;
+        arr.forEach(function (oid, i) {
+          if (Math.abs(home[oid].x - hx) < Math.abs(home[arr[best]].x - hx)) best = i;
+        });
+        return arr.splice(best, 1)[0];
+      }
+      while (left.length > right.length + 1) right.push(takeClosest(left));
+      while (right.length > left.length + 1) left.push(takeClosest(right));
+      sortByHome(left);
+      sortByHome(right);
+      function column(arr, x, side) {
+        if (!arr.length) return;
+        var gap = 14;
+        var heights = arr.map(slotHeight);
+        var total = 0;
+        heights.forEach(function (h) { total += h; });
+        total += gap * (arr.length - 1);
+        var y = hy - total / 2;
+        arr.forEach(function (oid, i) {
+          placeNode(oid, x, y + heights[i] / 2);
+          orientLabel(nodeEls[oid], side);
+          y += heights[i] + gap;
+        });
+      }
+      var spread = 300;
+      column(left, hx - spread, "left");
+      column(right, hx + spread, "right");
+      placeNode(id, hx, hy);
+      orientLabel(nodeEls[id], "below");
+      mindIds = [id].concat(left, right);
+      svgEl.classList.add("is-mind");
+    }
+
+    function restoreHome() {
+      nodes.forEach(function (n) {
+        placeNode(n.id, home[n.id].x, home[n.id].y);
+        orientLabel(nodeEls[n.id], "below");
+      });
+      mindIds = null;
+      svgEl.classList.remove("is-mind");
+    }
+
+    function fitMind() {
+      if (!mindIds || !mindIds.length) return;
+      var x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+      mindIds.forEach(function (id) {
+        var p = pos[id];
+        x0 = Math.min(x0, p.x); y0 = Math.min(y0, p.y);
+        x1 = Math.max(x1, p.x); y1 = Math.max(y1, p.y);
+      });
+      // Room for the names, which sit outside the columns.
+      x0 -= 210; x1 += 210; y0 -= 56; y1 += 72;
+      var w = svgEl.clientWidth || 800, hgt = svgEl.clientHeight || 600, margin = 28;
+      view.k = Math.min((w - margin * 2) / (x1 - x0), (hgt - margin * 2) / (y1 - y0));
+      view.k = Math.max(0.45, Math.min(1.35, view.k));
+      view.x = w / 2 - view.k * (x0 + x1) / 2;
+      view.y = hgt / 2 - view.k * (y0 + y1) / 2;
+      apply();
+    }
+
     /* --------------------------------------------- highlight & filter */
     function themeOk(n) {
       if (!filters.theme) return true;
@@ -375,6 +490,7 @@
       countEl.textContent = (filters.q || filters.theme)
         ? shown + " of " + nodes.length + " topics"
         : U.plural(nodes.length, "topic");
+      if (selected) layoutMind(selected);
       paintEdges();
       if (viewMode === "list") paintList();
     }
@@ -399,6 +515,11 @@
         else p.setAttribute("d", edgeD(p.__e, p.__e.from, 0));
       });
       if (!selected || !visible.length) return;
+      // The mind map already separates each link, so a straight spoke is enough.
+      if (svgEl.classList.contains("is-mind")) {
+        visible.forEach(function (p) { p.setAttribute("d", edgeD(p.__e, selected, 0)); });
+        return;
+      }
       var ranked = visible.map(function (p) {
         var other = p.__e.from === selected ? p.__e.to : p.__e.from;
         var a = pos[selected], b = pos[other];
@@ -436,8 +557,10 @@
       }
       nodes.forEach(function (n) {
         var el = nodeEls[n.id];
-        el.classList.toggle("away", !!selected && !near[n.id]);
-        el.classList.toggle("near", !!selected && near[n.id] && n.id !== selected);
+        // Coerce to real booleans. toggle(token, undefined) flips the class,
+        // and `&&` returns undefined when a topic is not a neighbour.
+        el.classList.toggle("away", !!(selected && !near[n.id]));
+        el.classList.toggle("near", !!(selected && near[n.id] && n.id !== selected));
         el.classList.toggle("is-selected", n.id === selected);
         el.classList.remove("dim");
       });
@@ -452,13 +575,15 @@
         location.hash = "#/map/" + D.node(id).subject + "?node=" + id;
         return;
       }
+      if (!savedView) savedView = { x: view.x, y: view.y, k: view.k };
       selected = id;
+      layoutMind(id);
       paintFocus();
       side.innerHTML = "";
       side.append(closeBtn, panel(D.node(id), function (other) { select(other, { focusPanel: true }); }));
       side.hidden = false;
       body.classList.add("has-panel");
-      if (o.center !== false) centerOn(id);
+      if (o.center !== false) fitMind();
       if (o.focusPanel) side.querySelector(".np-title").focus();
       history.replaceState(null, "", "#/map/" + sid + "?node=" + id);
     }
@@ -466,10 +591,16 @@
     function deselect() {
       var was = selected;
       selected = null;
+      restoreHome();
       paintFocus();
       side.hidden = true;
       body.classList.remove("has-panel");
       history.replaceState(null, "", "#/map/" + sid);
+      if (savedView) {
+        view.x = savedView.x; view.y = savedView.y; view.k = savedView.k;
+        savedView = null;
+        apply();
+      }
       if (was && nodeEls[was]) nodeEls[was].focus({ preventScroll: true });
     }
     closeBtn.addEventListener("click", deselect);
@@ -512,6 +643,7 @@
     }
 
     function fit() {
+      if (selected && mindIds) { fitMind(); return; }
       var b = bounds(), w = svgEl.clientWidth || 800, hgt = svgEl.clientHeight || 600;
       view.k = Math.min(w / (b.x1 - b.x0), hgt / (b.y1 - b.y0));
       view.x = w / 2 - view.k * (b.x0 + b.x1) / 2;
@@ -624,6 +756,7 @@
       var p = pos[id], best = null, bestScore = Infinity;
       nodes.forEach(function (n) {
         if (n.id === id || nodeEls[n.id].classList.contains("filtered")) return;
+        if (nodeEls[n.id].classList.contains("away")) return;
         var q = pos[n.id], dx = q.x - p.x, dy = q.y - p.y;
         var along = dir === "ArrowRight" ? dx : dir === "ArrowLeft" ? -dx : dir === "ArrowDown" ? dy : -dy;
         var across = dir === "ArrowRight" || dir === "ArrowLeft" ? Math.abs(dy) : Math.abs(dx);
@@ -650,9 +783,11 @@
     // Centre a topic when the keyboard moves focus to it. A mouse or finger
     // press focuses it too (a finger only after it lifts); centring then
     // would move it out from under the click, which selects and centres it.
+    // Hidden topics stay where they are, so tabbing does not jump off a mind map.
     gNodes.addEventListener("focusin", function (e) {
       var g = e.target.closest(".mnode");
-      if (g && keyboardFocus(g)) centerOn(g.dataset.id);
+      if (!g || !keyboardFocus(g) || g.classList.contains("away")) return;
+      centerOn(g.dataset.id);
     });
     function keyboardFocus(el) {
       try { return el.matches(":focus-visible"); } catch (err) { return true; }
@@ -680,7 +815,7 @@
       viewBtn.textContent = m === "list" ? "Show as map" : "Show as list";
       viewBtn.setAttribute("aria-label", m === "list" ? "Switch to map view" : "Switch to list view");
       if (m === "list") paintList();
-      else requestAnimationFrame(function () { fit(); if (selected) centerOn(selected); });
+      else requestAnimationFrame(function () { fit(); });
     }
     viewBtn.addEventListener("click", function () { setMode(viewMode === "list" ? "map" : "list", true); });
 

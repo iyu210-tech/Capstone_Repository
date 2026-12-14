@@ -878,6 +878,12 @@ textarea { width: 100%; resize: vertical; }
 .map-svg.far .mnode:not(.near):not(.is-selected):not(:focus):not(:hover) .mlabel { opacity: 0; }
 .map-svg.far .mnode.near .mlabel, .map-svg.far .mnode.is-selected .mlabel,
 .map-svg.far .mnode:focus .mlabel, .map-svg.far .mnode:hover .mlabel { font-size: calc(11px / var(--k, 1)); }
+.map-svg.is-mind .mnode .mlabel,
+.map-svg.far.is-mind .mnode.near .mlabel,
+.map-svg.far.is-mind .mnode.is-selected .mlabel,
+.map-svg.far.is-mind .mnode:focus .mlabel,
+.map-svg.far.is-mind .mnode:hover .mlabel { font-size: 13px; opacity: 1; }
+.map-svg.is-mind .mnode .mcode { opacity: 0; }
 @media (prefers-reduced-motion: no-preference) {
   .mnode.is-next .halo { animation: march 1.2s linear infinite; }
   .mnode.celebrate .shape { animation: pop .9s ease-in-out 3; transform-box: fill-box; transform-origin: center; }
