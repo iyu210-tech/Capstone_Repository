@@ -111,26 +111,25 @@
     return !why || /not the best match for the stem/i.test(why);
   }
 
-  // What a mark is for, without the working. Shown before the explanation
-  // so a retry is still worth attempting.
+  // What this check actually scores. There is no box for working, so the
+  // guide cannot award method marks. Shown before the explanation so a
+  // retry is still worth attempting.
   function markingPoints(q) {
-    var steps = (q.solution || []).length;
     var out = [];
     if (q.format === "mcq") {
       out.push("1 mark, all or nothing, for the option that answers the stem.");
-      out.push("A close option is still no mark. No working is required.");
+      out.push("A close option is still no mark. No working is entered.");
     } else if (q.format === "short") {
       out.push("1 mark for the term, symbol, or short phrase.");
       out.push("Case does not matter. The wrong unit, charge, or state symbol is no mark.");
     } else {
-      var method = Math.max(1, steps > 1 ? Math.min(steps, 4) - 1 : 1);
-      var units = q.answer && q.answer.units ? " (" + q.answer.units + ")" : "";
-      out.push("About " + (method + 1) + " marks: " + method + " for method and 1 for the final value" + units + ".");
-      out.push("A correct setup with an arithmetic slip can still earn the method marks. The answer mark needs the value inside the allowed tolerance.");
-      out.push("The right number from a wrong method does not earn the method marks.");
-    }
-    if (q.skill === "multi-step") {
-      out.push("Each mark has to follow from the line before it. A later number that ignores an earlier result does not score.");
+      var units = q.answer && q.answer.units ? " The unit beside the box is " + q.answer.units + "." : "";
+      out.push("This check scores the final number only. There is no place to enter working, so a correct method on its own does not score.");
+      out.push("The number has to fall inside the allowed tolerance." + units);
+      out.push("A right method with an arithmetic slip is marked wrong when the final number is outside that range.");
+      if (q.skill === "multi-step") {
+        out.push("Several steps may be needed. Only the final number is checked.");
+      }
     }
     out.push("Hints are allowed, and recorded. A correct answer after a hint counts for less than an unaided one.");
     out.push("The explanation comes after this guide. You can retry first.");
@@ -166,7 +165,7 @@
     var started = Date.now();
     var hintsUsed = 0, recorded = false, solved = false, revealed = false, guideShown = false;
     var hintBank = (opts.assist
-      ? ["Name what the question is asking before you reach for a formula. The marking guide says which move earns the mark."]
+      ? ["Name what the question is asking before you reach for a formula. The marking guide says what this check scores."]
       : []).concat(q.hints || []);
 
     var root = h("article.quiz", { "aria-labelledby": id + "-p", "data-q": q.id });

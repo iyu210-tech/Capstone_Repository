@@ -9,6 +9,24 @@
   var TARGET_MIN = 8, MAX_MIN = 10, MAX_Q = 8;
 
   /* ----------------------------------------------------- session build */
+  // One question from each topic in turn, so the counts differ by at most one
+  // whenever every topic still has questions left.
+  function pickEven(ids, n) {
+    var buckets = ids.map(function (id) {
+      return shuffle(D.questionsFor(id).slice());
+    }).filter(function (list) { return list.length; });
+    var picked = [];
+    while (picked.length < n) {
+      var live = buckets.filter(function (list) { return list.length; });
+      if (!live.length) break;
+      shuffle(live).some(function (list) {
+        picked.push(list.shift());
+        return picked.length >= n;
+      });
+    }
+    return picked;
+  }
+
   // Interleave so consecutive questions come from different topics where
   // possible: switching methods is part of what is being practiced.
   function interleave(qs) {
@@ -414,14 +432,14 @@
       var err = h("p.bank-err", { role: "alert", hidden: true });
 
       function clampCount(max) {
-        countVal = Math.max(1, Math.min(countVal, Math.max(1, max || 1)));
+        if (max > 0) countVal = Math.max(1, Math.min(countVal, max));
         countReadout.textContent = String(countVal);
       }
 
       function updateMeta() {
         var pool = poolForTopics(selectedIds());
         var max = pool.length;
-        clampCount(max || 1);
+        clampCount(max);
         avail.textContent = max
           ? U.plural(max, "question") + " available across " + U.plural(selectedIds().length, "topic")
           : "Pick a topic that has questions.";
@@ -445,7 +463,7 @@
           err.textContent = "Pick a topic that has questions.";
           return;
         }
-        var items = interleave(shuffle(pool).slice(0, n)).map(function (q) {
+        var items = interleave(pickEven(selectedIds(), n)).map(function (q) {
           return { q: q, kind: "bank" };
         });
         runSession(stage, items, {
