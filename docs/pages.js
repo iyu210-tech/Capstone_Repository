@@ -8,9 +8,8 @@
 
   function slimeLegend() {
     return h("ul.slime-legend",
-      h("li", h("i.swatch.swatch-slimed"), " Slimed", h("span.slime-plain", "Done")),
-      h("li", h("i.swatch.swatch-working"), " Sliming", h("span.slime-plain", "Practicing")),
-      h("li", h("i.swatch.swatch-idle"), " To be slimed", h("span.slime-plain", "Not started")));
+      h("li", h("i.swatch.swatch-slimed"), " Done"),
+      h("li", h("i.swatch.swatch-working"), " Started"));
   }
 
   function slimeCounts() {
@@ -29,50 +28,27 @@
     var pct = c.total ? Math.round(100 * c.slimed / c.total) : 0;
     var wSlimed = c.total ? (100 * c.slimed / c.total) : 0;
     var wWorking = c.total ? (100 * c.working / c.total) : 0;
-    var wIdle = c.total ? (100 * c.idle / c.total) : 0;
-    var onAccount = S.ledger() === "account";
-    var whose = onAccount ? "On your account" : "On this browser";
     var shift = null;
-    if (onAccount && !S.hasWork() && S.guestHasWork()) {
-      shift = h("p.slime-shift", "This account has no slime yet. ",
-        h("a", { href: "#/profile" }, "This browser still does."));
+    if (S.ledger() === "account" && !S.hasWork() && S.guestHasWork()) {
+      shift = h("p.slime-shift", "Nothing on this account. ",
+        h("a", { href: "#/profile" }, "Browser copy"));
     }
     var fresh = c.slimed === 0 && c.working === 0;
-    if (fresh) {
-      return h("section.panel.slime-progress.is-fresh",
-        h("div.slime-progress-head",
-          h("h2", "All subjects"),
-          h("p.slime-pct", h("b", "Start"), " with one topic")),
-        h("p.slime-whose", whose),
-        shift,
-        h("p.slime-welcome", "Nothing is slimed yet, and that is a normal place to begin. Finish one topic and this bar starts to fill. Opening a lesson counts as practicing, not as done."),
-        h("div.slime-bar.slime-bar-fresh", {
-          role: "img",
-          "aria-label": "Not started. The bar fills as you finish topics. Slimed means done, sliming means practicing, to be slimed means not started."
-        }, h("span.seg-fresh", { style: "width:100%" })),
-        slimeLegend(),
-        h("p.slime-go", h("a.btn", { href: "#/map/all" }, "Pick a first topic")));
-    }
-    var headline = c.slimed
-      ? h("p.slime-pct", h("b", pct + "%"), " slimed")
-      : h("p.slime-pct", h("b", String(c.working)), " practicing");
     return h("section.panel.slime-progress",
       h("div.slime-progress-head",
-        h("h2", "All Subjects"),
-        headline),
-      h("p.slime-whose", whose),
-      shift,
+        h("h2", "All subjects"),
+        h("p.slime-pct", h("b", pct + "%"), " done")),
       h("div.slime-bar", {
         role: "img",
         "aria-label":
-          U.plural(c.slimed, "topic") + " done (slimed), " +
-          U.plural(c.working, "topic") + " practicing (sliming), " +
+          U.plural(c.slimed, "topic") + " done, " +
+          U.plural(c.working, "topic") + " started, " +
           U.plural(c.idle, "topic") + " not started."
       },
         wSlimed ? h("span.seg-slimed", { style: "width:" + wSlimed + "%" }) : null,
-        wWorking ? h("span.seg-working", { style: "width:" + wWorking + "%" }) : null,
-        wIdle ? h("span.seg-idle", { style: "width:" + wIdle + "%" }) : null),
-      slimeLegend());
+        wWorking ? h("span.seg-working", { style: "width:" + wWorking + "%" }) : null),
+      fresh ? null : slimeLegend(),
+      shift);
   }
 
   function streakPanel() {
@@ -216,8 +192,7 @@
   views.progress = function (view) {
     document.title = "Progress · SlimeIB";
     view.appendChild(h("header.page-head",
-      h("h1", { tabindex: "-1" }, "Progress"),
-      h("p.lede", "The bar on the home page is the only progress bar. This page is what the stages mean, and when your reviews are due.")));
+      h("h1", { tabindex: "-1" }, "Progress")));
 
     view.appendChild(h("section.panel",
       h("h2", "The four stages"),
@@ -256,19 +231,17 @@
         catch (e) { U.toast(e.message || "Could not read that file."); }
       });
     });
+    var onAccount = S.ledger() === "account";
     reset.addEventListener("click", function () {
-      if (confirm("Delete all progress saved in this browser? This cannot be undone. Export first if you might want it back.")) {
+      var where = onAccount ? "this account" : "this browser";
+      if (confirm("Delete all progress on " + where + "? This cannot be undone.")) {
         S.reset(); U.toast("Progress reset."); Slime.route();
       }
     });
-    var onAccount = S.ledger() === "account";
     view.appendChild(h("section.panel",
-      h("h2", "Your data"),
-      h("p", onAccount
-        ? "This page is the account's slime. Signing out puts this browser's slime back, which is why the bar moves. Export keeps a file either way."
-        : "This page is the slime saved in this browser. Sign in and the account keeps its own."),
+      h("h2", "Backup"),
       h("div.actions", exp, imp, reset, file,
-        onAccount ? h("a.btn", { href: "#/profile" }, "Open your lanyard") : null)));
+        onAccount ? h("a.btn", { href: "#/profile" }, "Lanyard") : null)));
     return {};
   };
 

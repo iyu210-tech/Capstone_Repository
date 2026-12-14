@@ -156,7 +156,7 @@
         h("li", h("b", String(right)), " correct unaided"),
         h("li", h("b", String(helped)), " correct with hints"),
         h("li", h("b", String(missed)), " to revisit")),
-      missed ? h("p", "Missed ones are in your ", h("a", { href: "#/mistakes" }, "Mistake Notebook"), ".") :
+      missed ? h("p", "Missed ones are in ", h("a", { href: "#/mistakes" }, "Mistakes"), ".") :
         results.length ? h("p", "Nice work.") : null,
       h("div.actions",
         h("a.btn.primary", { href: opts.homeHref || "#/questions" }, opts.homeLabel || "Back"),
@@ -485,12 +485,10 @@
   }
 
   views.mistakes = function (view) {
-    document.title = "Mistake Notebook · SlimeIB";
+    document.title = "Mistakes · SlimeIB";
     var f = { category: "", subject: "", resolved: false };
     view.appendChild(h("header.page-head",
-      h("h1", { tabindex: "-1" }, "Mistake Notebook"),
-      h("p.lede", "Every question you got wrong, plus a short set drawn from them. ",
-        h("a", { href: "#/prompt" }, "Write a prompt for more practice."))));
+      h("h1", { tabindex: "-1" }, "Mistakes")));
 
     var repairHost = h("div.repair-mount");
     var assessHost = h("div.assess-mount");
@@ -502,14 +500,13 @@
       if (!open.length || !pool.length) {
         card.append(
           h("h2", "Today's five"),
-          h("p", "Miss a question and it joins a set of five for the day. A miss on one steers the next toward the same idea. Nothing is waiting yet."));
+          h("p", "Nothing yet."));
       } else {
         var n = Math.min(5, pool.length);
         card.append(
           h("h2", "Today's five"),
-          h("p", "Up to five questions from what you missed, fixed for today. Inside the set, a miss pulls the next question toward the same topic, and a clean answer moves on. Each one has an extra hint."),
-          h("p.daily-sum", h("b", U.plural(n, "question")), " ready · ", U.plural(open.length, "open mistake")),
-          buttonTo("Start today's five", function () {
+          h("p.daily-sum", h("b", U.plural(n, "question"))),
+          buttonTo("Start", function () {
             runAdaptive(repairHost, pool, adaptiveOpts());
           }, "primary big"));
       }
@@ -523,8 +520,8 @@
     }
     function paintAssess() {
       assessHost.innerHTML = "";
-      var title = h("input.assess-title", { type: "text", maxlength: "80", placeholder: "Name, e.g. Kinetics formative", "aria-label": "Assessment name" });
-      var box = h("textarea.assess-text", { rows: "6", placeholder: "Paste a formative, a class test, or the questions you missed.", "aria-label": "Assessment text" });
+      var title = h("input.assess-title", { type: "text", maxlength: "80", placeholder: "Name", "aria-label": "Assessment name" });
+      var box = h("textarea.assess-text", { rows: "6", placeholder: "Paste the questions.", "aria-label": "Assessment text" });
       var file = h("input", { type: "file", accept: ".txt,.md,.csv,text/plain", hidden: true });
       var err = h("p.bank-err", { role: "alert", hidden: true });
       function go(text, name) {
@@ -532,7 +529,7 @@
         var pack = S.saveAssessment(text, name || title.value);
         if (!pack.questions.length) {
           err.hidden = false;
-          err.textContent = "Nothing in that text matched a topic. Include a syllabus code, such as S1.1 or 5.19, or the topic's name.";
+          err.textContent = "Nothing matched. Include a syllabus code or a topic name.";
           return;
         }
         startTargeted(assessHost, pack.questions);
@@ -542,13 +539,13 @@
         if (!f) return;
         if (f.size > 200000) {
           err.hidden = false;
-          err.textContent = "That file is too long to read here. Paste the questions instead.";
+          err.textContent = "File is too long. Paste the questions instead.";
           return;
         }
         f.text().then(function (t) {
           if (!t || t.indexOf("\u0000") !== -1) {
             err.hidden = false;
-            err.textContent = "That file isn't plain text. Paste the questions into the box.";
+            err.textContent = "Not a text file. Paste the questions instead.";
             return;
           }
           if (!title.value) title.value = f.name.replace(/\.[^.]+$/, "").slice(0, 80);
@@ -558,8 +555,8 @@
       });
       var past = (S.get().assessments || []).slice(0, 5);
       assessHost.appendChild(h("section.panel",
-        h("h2", "From a school assessment"),
-        h("p", "Paste a formative or upload a text file. Topics are matched from syllabus codes and names, then you get a short set that prefers questions you have already missed."),
+        h("h2", "Assessment"),
+        h("p", "Paste questions or upload a text file."),
         title,
         box,
         h("div.actions",
@@ -610,7 +607,7 @@
       var cat = h("select", { "aria-label": "What went wrong?" }, h("option", { value: "" }, "What went wrong?"),
         S.MISTAKE_TYPES.map(function (t) { return h("option", { value: t.key, selected: m.category === t.key ? true : null }, t.label); }));
       cat.addEventListener("change", function () { S.setMistake(m.q, { category: cat.value || null }); paintSummary(); });
-      var note = h("textarea", { rows: 2, placeholder: "Note to self (optional), e.g. 'remember the 4s electrons go first'", "aria-label": "Note" });
+      var note = h("textarea", { rows: 2, placeholder: "Note", "aria-label": "Note" });
       note.value = m.note || "";
       note.addEventListener("change", function () { S.setMistake(m.q, { note: note.value }); });
 
@@ -623,7 +620,7 @@
       var simBtn = sim ? buttonTo("Similar question", function () {
         slot.innerHTML = "";
         var quiz = Slime.quiz.render(sim, { onAttempt: function () { paintSummary(); } });
-        slot.append(h("p.muted.small", "A different question on the same topic:"), quiz);
+        slot.append(h("p.muted.small", "Same topic."), quiz);
         quiz.focusFirst();
       }) : null;
 

@@ -347,7 +347,7 @@
         row.appendChild(b);
       });
       mistakeBox.append(
-        h("p", h("b", "Saved to your "), h("a", { href: "#/mistakes" }, "Mistake Notebook"), h("b", ".")),
+        h("p", h("b", "Saved to "), h("a", { href: "#/mistakes" }, "Mistakes"), h("b", ".")),
         row
       );
     }

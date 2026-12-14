@@ -73,10 +73,16 @@
     else if (name === "profile") current = V.profile(view);
     else current = V.missing(view, location.hash);
 
+    var navKey = name === "friend" ? "friends" : name;
     document.querySelectorAll("[data-nav]").forEach(function (a) {
-      var on = a.dataset.nav === name || (a.dataset.nav === "home" && (!p[0] || name === "home"));
+      var on = a.dataset.nav === navKey || (a.dataset.nav === "home" && (!p[0] || name === "home"));
       if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
+    var moreBtn = document.querySelector(".nav-more-btn");
+    if (moreBtn) {
+      if (navKey === "prompt" || navKey === "progress" || navKey === "friends") moreBtn.setAttribute("aria-current", "page");
+      else moreBtn.removeAttribute("aria-current");
+    }
     var brand = document.querySelector(".brand");
     if (brand) {
       if (!p[0] || name === "home") brand.setAttribute("aria-current", "page");

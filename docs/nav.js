@@ -10,17 +10,40 @@
   "use strict";
 
   var btn = document.getElementById("mnav-account");
-  if (!btn) return;
+  if (btn) {
+    // The header button is the one auth.js owns; clicking it here keeps a single
+    // implementation rather than a second copy of the sign-in logic.
+    btn.addEventListener("click", function () {
+      var slot = document.getElementById("account");
+      if (slot && slot.dataset.signed === "in") {
+        location.hash = "#/profile";
+        return;
+      }
+      var b = document.querySelector("#account button");
+      if (b) b.click();
+    });
+  }
 
-  // The header button is the one auth.js owns; clicking it here keeps a single
-  // implementation rather than a second copy of the sign-in logic.
-  btn.addEventListener("click", function () {
-    var slot = document.getElementById("account");
-    if (slot && slot.dataset.signed === "in") {
-      location.hash = "#/profile";
-      return;
+  var moreBtn = document.querySelector(".nav-more-btn");
+  var moreMenu = document.getElementById("nav-more-menu");
+  if (moreBtn && moreMenu) {
+    function closeMore() {
+      moreMenu.hidden = true;
+      moreBtn.setAttribute("aria-expanded", "false");
     }
-    var b = document.querySelector("#account button");
-    if (b) b.click();
-  });
+    moreBtn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var open = moreMenu.hidden;
+      moreMenu.hidden = !open;
+      moreBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    document.addEventListener("click", function (e) {
+      if (moreMenu.hidden || moreMenu.contains(e.target) || moreBtn.contains(e.target)) return;
+      closeMore();
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") closeMore();
+    });
+    window.addEventListener("hashchange", closeMore);
+  }
 }());

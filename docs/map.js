@@ -244,8 +244,8 @@
     if (sid === "all") D.subjects.forEach(function (s) { addTheme(s.id, s.short, s.id); });
     else D.subject(sid).clusters.forEach(function (c) { addTheme(c.id, c.name, sid); });
     var organize = h("p.map-organize", sid === "all"
-      ? "Each subject is a row. Columns are syllabus themes, and topics run down a column in syllabus order. Zoomed out, nodes show syllabus codes."
-      : "Each column is a syllabus theme. Topics run down the column in syllabus order. Choose a theme to read the names.");
+      ? "Each row is a subject. Topics run down a column in syllabus order."
+      : "Topics run down each column in syllabus order.");
     host.append(toolbar, organize, themeBar, countEl, body, listHost, legend(sid));
 
     /* clusters: one box per syllabus theme */
@@ -273,8 +273,13 @@
       var x1 = a.x + ux * pad, y1 = a.y + uy * pad, x2 = b.x - ux * pad, y2 = b.y - uy * pad;
       var cross = D.node(e.from).subject !== D.node(e.to).subject;
       var dpath = "M" + x1 + "," + y1;
-      if (cross) {
-        var bend = 0.12 * d, mx = (x1 + x2) / 2 - uy * bend, my = (y1 + y2) / 2 + ux * bend;
+      // Neighbours in a column stay straight. Longer links bow so they read across the map.
+      if (d > 140) {
+        var seed = 0, key = e.from + ">" + e.to;
+        for (var bi = 0; bi < key.length; bi++) seed = (seed + key.charCodeAt(bi) * (bi + 3)) % 97;
+        var mag = (0.1 + (seed % 5) * 0.035) * (seed % 2 ? 1 : -1);
+        var bend = mag * d;
+        var mx = (x1 + x2) / 2 - uy * bend, my = (y1 + y2) / 2 + ux * bend;
         dpath += "Q" + mx + "," + my + " " + x2 + "," + y2;
       } else dpath += "L" + x2 + "," + y2;
       var p = svg("path", { d: dpath, class: "edge e-" + e.type + (cross ? " is-cross" : "") });
@@ -367,16 +372,18 @@
       if (viewMode === "list") paintList();
     }
 
-    // Edges stay hidden until a node is selected, so the map stays readable.
+    // Every link is drawn. Selecting a topic keeps only that topic's links.
     function paintEdges() {
       edgeEls.forEach(function (p) {
         var on = !!selected && (p.__e.from === selected || p.__e.to === selected);
         var filtered = nodeEls[p.__e.from].classList.contains("filtered") ||
           nodeEls[p.__e.to].classList.contains("filtered");
-        p.classList.toggle("shown", on && !filtered);
+        p.classList.toggle("shown", !selected && !filtered);
         p.classList.toggle("hot", on && !filtered);
         if (p.__e.type !== "similarity") {
-          p.setAttribute("marker-end", "url(#arrow-" + (on ? "hot" : "n") + "-" + sid + ")");
+          if (on && !filtered) p.setAttribute("marker-end", "url(#arrow-hot-" + sid + ")");
+          else if (!selected && !filtered) p.setAttribute("marker-end", "url(#arrow-n-" + sid + ")");
+          else p.removeAttribute("marker-end");
         }
       });
     }
@@ -660,8 +667,7 @@
         h("div", h("h4", "Connections"), h("ul",
           h("li", sample("e-prerequisite", true), " Prerequisite: learn this first"),
           h("li", sample("e-application", true), " Application: used in"),
-          h("li", sample("e-similarity", false), " Similar idea"),
-          h("li", "Select a topic to see its connections"))),
+          h("li", sample("e-similarity", false), " Similar idea"))),
         h("div", h("h4", "Difficulty"), h("ul",
           h("li", h("span.diff-sample", sideSample(0)), " Circle: foundation"),
           h("li", h("span.diff-sample", sideSample(3)), " Triangle: standard"),

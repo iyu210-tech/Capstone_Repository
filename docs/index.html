@@ -57,12 +57,17 @@
 
     <nav class="main-nav" aria-label="Main">
       <a data-nav="map" href="#/map">Maps</a>
-      <a data-nav="practice" href="#/practice">Daily Practice</a>
+      <a data-nav="practice" href="#/practice">Practice</a>
       <a data-nav="questions" href="#/questions">Questions</a>
       <a data-nav="mistakes" href="#/mistakes">Mistakes</a>
-      <a data-nav="prompt" href="#/prompt">Prompt</a>
-      <a data-nav="progress" href="#/progress">Progress</a>
-      <a data-nav="friends" href="#/friends">Friends</a>
+      <div class="nav-more">
+        <button type="button" class="nav-more-btn" aria-expanded="false" aria-haspopup="true" aria-controls="nav-more-menu">Other</button>
+        <div id="nav-more-menu" class="nav-more-menu" hidden>
+          <a data-nav="prompt" href="#/prompt">Prompting</a>
+          <a data-nav="progress" href="#/progress">Progress</a>
+          <a data-nav="friends" href="#/friends">Friends</a>
+        </div>
+      </div>
     </nav>
 
     <div class="head-actions">

@@ -59,15 +59,15 @@
   }
 
   views.prompt = function (view) {
-    document.title = "Practice prompt · SlimeIB";
+    document.title = "Prompting · SlimeIB";
     var picked = issueIds();
     var count = 10;
     var diffId = "mixed";
     var filter = "";
 
     view.appendChild(h("header.page-head",
-      h("h1", { tabindex: "-1" }, "Practice prompt"),
-      h("p.lede", "Tick the topics you are stuck on. This writes a prompt you can paste into a chatbot, asking for original questions at the length and difficulty you choose.")));
+      h("h1", { tabindex: "-1" }, "Prompting"),
+      h("p.lede", "Pick topics, then copy the prompt.")));
 
     var search = h("input.bank-search", {
       type: "search", placeholder: "Filter topics…", "aria-label": "Filter topics"
