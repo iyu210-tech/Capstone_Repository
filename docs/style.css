@@ -835,8 +835,8 @@ textarea { width: 100%; resize: vertical; }
 .edge.shown { opacity: .42; }
 .edge.is-cross.shown { opacity: .7; }
 .map-legend .edge.shown { opacity: 1; }
-.edge.hot { stroke: var(--ink); stroke-width: 2.6; opacity: 1; }
-.edge.e-similarity.hot { stroke-width: 3.2; }
+.edge.hot { stroke: var(--ink); stroke-width: 1.5; opacity: .92; }
+.edge.e-similarity.hot { stroke-width: 2.2; }
 .edge.flow { opacity: 1; }
 .arrow-n { fill: var(--edge); }
 .arrow-hot { fill: var(--ink); }

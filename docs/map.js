@@ -266,23 +266,30 @@
     });
 
     /* edges */
-    var edgeEls = edges.map(function (e) {
+    // A link runs from its stored start to its stored end, so the arrow still
+    // points the right way. lane bends it slightly to the left of the direction
+    // away from the selected topic, and only by a fixed amount, so long links
+    // stay almost straight instead of weaving across the map.
+    function edgeD(e, hubId, lane) {
       var a = pos[e.from], b = pos[e.to];
-      var dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 1;
-      var ux = dx / d, uy = dy / d, pad = R + 7;
+      var dx = b.x - a.x, dy = b.y - a.y, dist = Math.hypot(dx, dy) || 1;
+      var ux = dx / dist, uy = dy / dist, pad = R + 7;
       var x1 = a.x + ux * pad, y1 = a.y + uy * pad, x2 = b.x - ux * pad, y2 = b.y - uy * pad;
+      var dpath = "M" + x1.toFixed(1) + "," + y1.toFixed(1);
+      if (lane && dist > 48) {
+        var hub = pos[hubId] || a;
+        var other = (e.from === hubId ? b : a);
+        var ax = other.x - hub.x, ay = other.y - hub.y, ad = Math.hypot(ax, ay) || 1;
+        var bend = lane * 12;
+        var mx = (x1 + x2) / 2 - (ay / ad) * bend;
+        var my = (y1 + y2) / 2 + (ax / ad) * bend;
+        dpath += "Q" + mx.toFixed(1) + "," + my.toFixed(1) + " " + x2.toFixed(1) + "," + y2.toFixed(1);
+      } else dpath += "L" + x2.toFixed(1) + "," + y2.toFixed(1);
+      return dpath;
+    }
+    var edgeEls = edges.map(function (e) {
       var cross = D.node(e.from).subject !== D.node(e.to).subject;
-      var dpath = "M" + x1 + "," + y1;
-      // Neighbours in a column stay straight. Longer links bow so they read across the map.
-      if (d > 140) {
-        var seed = 0, key = e.from + ">" + e.to;
-        for (var bi = 0; bi < key.length; bi++) seed = (seed + key.charCodeAt(bi) * (bi + 3)) % 97;
-        var mag = (0.1 + (seed % 5) * 0.035) * (seed % 2 ? 1 : -1);
-        var bend = mag * d;
-        var mx = (x1 + x2) / 2 - uy * bend, my = (y1 + y2) / 2 + ux * bend;
-        dpath += "Q" + mx + "," + my + " " + x2 + "," + y2;
-      } else dpath += "L" + x2 + "," + y2;
-      var p = svg("path", { d: dpath, class: "edge e-" + e.type + (cross ? " is-cross" : "") });
+      var p = svg("path", { d: edgeD(e, e.from, 0), class: "edge e-" + e.type + (cross ? " is-cross" : "") });
       if (e.type !== "similarity") p.setAttribute("marker-end", "url(#arrow-n-" + sid + ")");
       p.__e = e;
       gEdges.appendChild(p);
@@ -373,18 +380,49 @@
     }
 
     // Edges stay hidden until a topic is selected, then only that topic's links show.
+    // Links that leave in almost the same direction take neighbouring lanes so
+    // they do not draw on top of each other. Everything else stays straight.
     function paintEdges() {
+      var visible = [];
       edgeEls.forEach(function (p) {
         var on = !!selected && (p.__e.from === selected || p.__e.to === selected);
         var filtered = nodeEls[p.__e.from].classList.contains("filtered") ||
           nodeEls[p.__e.to].classList.contains("filtered");
-        var visible = on && !filtered;
-        p.classList.toggle("shown", visible);
-        p.classList.toggle("hot", visible);
+        var show = on && !filtered;
+        p.classList.toggle("shown", show);
+        p.classList.toggle("hot", show);
         if (p.__e.type !== "similarity") {
-          if (visible) p.setAttribute("marker-end", "url(#arrow-hot-" + sid + ")");
+          if (show) p.setAttribute("marker-end", "url(#arrow-hot-" + sid + ")");
           else p.removeAttribute("marker-end");
         }
+        if (show) visible.push(p);
+        else p.setAttribute("d", edgeD(p.__e, p.__e.from, 0));
+      });
+      if (!selected || !visible.length) return;
+      var ranked = visible.map(function (p) {
+        var other = p.__e.from === selected ? p.__e.to : p.__e.from;
+        var a = pos[selected], b = pos[other];
+        return { p: p, other: other, ang: Math.atan2(b.y - a.y, b.x - a.x) };
+      }).sort(function (a, b) { return a.ang - b.ang; });
+      // Push apart only the links that leave at nearly the same angle.
+      // A link with daylight around it stays straight.
+      var lane = ranked.map(function () { return 0; });
+      for (var pass = 0; pass < 8; pass++) {
+        for (var i = 0; i < ranked.length; i++) {
+          for (var j = i + 1; j < ranked.length; j++) {
+            var gap = ranked[j].ang - ranked[i].ang;
+            if (gap > 0.45) break;
+            var need = 1.25 * (1 - gap / 0.45);
+            if (lane[j] - lane[i] < need) {
+              var push = (need - (lane[j] - lane[i])) / 2;
+              lane[i] -= push;
+              lane[j] += push;
+            }
+          }
+        }
+      }
+      ranked.forEach(function (r, i) {
+        r.p.setAttribute("d", edgeD(r.p.__e, selected, lane[i]));
       });
     }
 
