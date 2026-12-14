@@ -372,17 +372,17 @@
       if (viewMode === "list") paintList();
     }
 
-    // Every link is drawn. Selecting a topic keeps only that topic's links.
+    // Edges stay hidden until a topic is selected, then only that topic's links show.
     function paintEdges() {
       edgeEls.forEach(function (p) {
         var on = !!selected && (p.__e.from === selected || p.__e.to === selected);
         var filtered = nodeEls[p.__e.from].classList.contains("filtered") ||
           nodeEls[p.__e.to].classList.contains("filtered");
-        p.classList.toggle("shown", !selected && !filtered);
-        p.classList.toggle("hot", on && !filtered);
+        var visible = on && !filtered;
+        p.classList.toggle("shown", visible);
+        p.classList.toggle("hot", visible);
         if (p.__e.type !== "similarity") {
-          if (on && !filtered) p.setAttribute("marker-end", "url(#arrow-hot-" + sid + ")");
-          else if (!selected && !filtered) p.setAttribute("marker-end", "url(#arrow-n-" + sid + ")");
+          if (visible) p.setAttribute("marker-end", "url(#arrow-hot-" + sid + ")");
           else p.removeAttribute("marker-end");
         }
       });
@@ -667,7 +667,8 @@
         h("div", h("h4", "Connections"), h("ul",
           h("li", sample("e-prerequisite", true), " Prerequisite: learn this first"),
           h("li", sample("e-application", true), " Application: used in"),
-          h("li", sample("e-similarity", false), " Similar idea"))),
+          h("li", sample("e-similarity", false), " Similar idea"),
+          h("li", "Select a topic to see its connections"))),
         h("div", h("h4", "Difficulty"), h("ul",
           h("li", h("span.diff-sample", sideSample(0)), " Circle: foundation"),
           h("li", h("span.diff-sample", sideSample(3)), " Triangle: standard"),
