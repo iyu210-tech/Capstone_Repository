@@ -35,13 +35,12 @@
     lines.push("Rules:");
     lines.push("- Write new questions. Do not copy past-paper wording, markschemes, or pages from sites that republish them.");
     lines.push("- The links are background for which ideas matter. Do not quote them.");
-    lines.push("- Match the JSON shape already used in this project. Each object has: id, node, difficulty (1, 2, or 3), minutes, prompt, hints (at least one), solution (an array of steps), misconceptions (an array, possibly empty), format (\"mcq\", \"numeric\", or \"short\"), skill (\"concept\", \"calculation\", \"interpretation\", or \"multi-step\"), and syllabus.");
-    lines.push("- Multiple choice has exactly one correct choice. Every wrong choice has a \"why\" that says what is wrong with that option, not a generic sentence.");
-    lines.push("- Numeric answers have value, tol or abs, and units when the quantity has units.");
-    lines.push("- Short answers have text, plus accept for reasonable equivalents.");
+    lines.push("- Number the questions 1 to " + count + " and list them all first, with no hints, answers or solutions next to them.");
+    lines.push("- After the last question, add a separate section headed \"Answers\" with the answer and a short worked solution for each question, numbered to match.");
+    lines.push("- Multiple choice has exactly one correct choice. In the answers, say what is wrong with each other choice, not a generic sentence.");
+    lines.push("- Give numeric answers with units when the quantity has units.");
     lines.push("- Spread the questions across the topics. If there is more than one topic, do not put every question on the first one.");
-    lines.push("- Invent ids from the node id plus \"-x\" and a two-digit number, such as \"" + nodes[0].id + "-x01\". Do not reuse an id.");
-    lines.push("- Output one JSON array and nothing else.");
+    lines.push("- Use plain text, not JSON or code.");
     lines.push("");
     lines.push("Topics:");
     nodes.forEach(function (n) {

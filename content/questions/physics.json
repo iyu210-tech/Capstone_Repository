@@ -4010,8 +4010,7 @@
       "For successive turning points on opposite sides, with amplitudes 𝑎 and 𝑏, energy gives 1 2 𝑘(𝑎2−𝑏2) = 𝑓𝑘(𝑎+𝑏), so 𝑏 = 𝑎−2𝑓𝑘/𝑘 = 𝑎−0.0400 m.",
       "The first turning point is −0.0620 m, where the spring force 6.20 N exceeds maximum static friction and the block restarts.",
       "The next is +0.0220 m, where 2.20 N < 2.50 N, so static friction holds it.",
-      "The dissipated energy is 1 2 (100)(0.1022 − 0.02202) = 0.496 J, also equal to 2.00[(0.102 + 0.0620) + (0.0620 + 0.0220)].",
-      "A.4 solutions | Rigid body mechanics Question numbers link back to the practice section."
+      "The dissipated energy is 1 2 (100)(0.1022 − 0.02202) = 0.496 J, also equal to 2.00[(0.102 + 0.0620) + (0.0620 + 0.0220)]."
     ],
     "misconceptions": [],
     "format": "short",
@@ -7173,9 +7172,7 @@
     ],
     "solution": [
       "Radiated power scales with area, 𝑃 ∝ 𝑅 2, while thermal capacity scales with mass, 𝑚𝑐 ∝ 𝑅 3.",
-      "The temperature-fall rate is 𝑃 /(𝑚𝑐) ∝ 1/𝑅, so doubling radius halves this rate.",
-      "B.2 solutions | Greenhouse effect Question numbers link back to the practice section.",
-      "Each answer is followed by the essential physical reasoning and working."
+      "The temperature-fall rate is 𝑃 /(𝑚𝑐) ∝ 1/𝑅, so doubling radius halves this rate."
     ],
     "misconceptions": [],
     "format": "mcq",
@@ -7696,9 +7693,7 @@
     "solution": [
       "The absolute uncertainty in 1 − 𝛼 is 0.020.",
       "Thus Δ𝑇 /𝑇 = 1 4 [0.020 + 0.020/0.700 + 0.030/0.900] = 0.020476 ….",
-      "The percentage uncertainty is 2.05%.",
-      "B.3 solutions | Gas laws Question numbers link back to the practice section.",
-      "Each answer is followed by the essential physical reasoning and working."
+      "The percentage uncertainty is 2.05%."
     ],
     "misconceptions": [],
     "format": "numeric",
@@ -8202,9 +8197,7 @@
     ],
     "solution": [
       "First Δ𝑣/𝑣 = Δ𝑑/𝑑 + Δ𝑡/𝑡 = 3.00%.",
-      "The inverse square in 𝑚 ∝ 𝑇 𝑣 −2 contributes twice this amount: Δ𝑚/𝑚 = 1.00% + 2(3.00%) = 7.00%.",
-      "B.4 solutions | Thermodynamics Question numbers link back to the practice section.",
-      "Each answer is followed by the essential physical reasoning and working."
+      "The inverse square in 𝑚 ∝ 𝑇 𝑣 −2 contributes twice this amount: Δ𝑚/𝑚 = 1.00% + 2(3.00%) = 7.00%."
     ],
     "misconceptions": [],
     "format": "numeric",
@@ -8700,9 +8693,7 @@
     "solution": [
       "The first engine passes fraction 400/600 = 2/3 of its input onward.",
       "The second passes fraction 300/400 = 3/4 of that to the cold reservoir.",
-      "Thus the total rejected fraction is (2/3)(3/4) = 1/2 and the combined eﬀiciency is 1 − 1/2 = 50.0%.",
-      "B.5 solutions | Current and circuits Question numbers link back to the practice section.",
-      "Each answer is followed by the essential physical reasoning and working."
+      "Thus the total rejected fraction is (2/3)(3/4) = 1/2 and the combined eﬀiciency is 1 − 1/2 = 50.0%."
     ],
     "misconceptions": [],
     "format": "mcq",
@@ -9223,9 +9214,7 @@
       "Constant volume makes the area halve, so the wire resistance becomes 4𝑅.",
       "Initially 𝑃1 = [ℰ/(2𝑅)]2𝑅 = ℰ2/(4𝑅).",
       "Finally 𝑃2 = [ℰ/(5𝑅)]2(4𝑅) = 4ℰ2/(25𝑅).",
-      "Their ratio is 𝑃2/𝑃1 = 16/25.",
-      "C.1 solutions | Simple harmonic motion Question numbers link back to the practice section.",
-      "Each answer is followed by the essential physical reasoning and working."
+      "Their ratio is 𝑃2/𝑃1 = 16/25."
     ],
     "misconceptions": [],
     "format": "mcq",
@@ -9742,9 +9731,7 @@
     ],
     "solution": [
       "sin 𝜙 = 1/2 gives 𝜙 = 𝜋/6 or 5𝜋/6.",
-      "Negative velocity requires cos 𝜙 < 0, selecting 𝜙 = 5𝜋/6.",
-      "C.2 solutions | Wave model Question numbers link back to the practice section.",
-      "Each answer is followed by the essential physical reasoning and working."
+      "Negative velocity requires cos 𝜙 < 0, selecting 𝜙 = 5𝜋/6."
     ],
     "misconceptions": [],
     "format": "mcq",
@@ -10280,9 +10267,7 @@
     "solution": [
       "Opposite equilibrium crossings are separated by half a period, so 𝑇 = 0.300 s.",
       "Four crests span three wavelengths, giving 𝜆 = 1.80/3 = 0.600 m.",
-      "Thus 𝑣 = 𝜆/𝑇 = 2.00 m s−1.",
-      "C.3 solutions | Wave phenomena Question numbers link back to the practice section.",
-      "Each answer is followed by the essential physical reasoning and working."
+      "Thus 𝑣 = 𝜆/𝑇 = 2.00 m s−1."
     ],
     "misconceptions": [],
     "format": "numeric",
@@ -10798,9 +10783,7 @@
     ],
     "solution": [
       "The first measurement gives 𝑑 = 2(500 nm)/sin 30.0∘ = 2000 nm.",
-      "The second gives 𝜆2 = 𝑑 sin 18.0∘ = 618 nm.",
-      "C.4 solutions | Standing waves and resonance Question numbers link back to the practice section.",
-      "Each answer is followed by the essential physical reasoning and working."
+      "The second gives 𝜆2 = 𝑑 sin 18.0∘ = 618 nm."
     ],
     "misconceptions": [],
     "format": "numeric",
@@ -11321,9 +11304,7 @@
     "solution": [
       "The original frequency is 𝑓 = 3(340)/(4 × 0.850) = 300 Hz.",
       "The new length must be 𝐿′ = 5(360)/(4 × 300) = 1.50 m.",
-      "The increase is 1.50 − 0.850 = 0.650 m.",
-      "C.5 solutions | Doppler effect Question numbers link back to the practice section.",
-      "Each answer is followed by the essential physical reasoning and working."
+      "The increase is 1.50 − 0.850 = 0.650 m."
     ],
     "misconceptions": [],
     "format": "numeric",
@@ -11859,9 +11840,7 @@
     "solution": [
       "The emitted period is 𝑇 = 1/800 s.",
       "The detected wavelength is 352/880 = 0.400 m, while sound travels 352/800 = 0.440 m in one emitted period.",
-      "Their difference, 0.0400 m, is the source displacement.",
-      "D.1 solutions | Gravitational fields Question numbers link back to the practice section.",
-      "Each answer is followed by the essential physical reasoning and working."
+      "Their difference, 0.0400 m, is the source displacement."
     ],
     "misconceptions": [],
     "format": "numeric",
@@ -12387,9 +12366,7 @@
     ],
     "solution": [
       "For circular motion, 𝐾 = 𝐺𝑀 𝑚/(2𝑟) and 𝐸 = −𝐺𝑀 𝑚/(2𝑟).",
-      "Both scale as 1/𝑟, so doubling the radius halves each value; the total energy becomes less negative.",
-      "D.2 solutions | Electric and magnetic fields Question numbers link back to the practice section.",
-      "Each answer is followed by the essential physical reasoning and working."
+      "Both scale as 1/𝑟, so doubling the radius halves each value; the total energy becomes less negative."
     ],
     "misconceptions": [],
     "format": "mcq",
@@ -12940,9 +12917,7 @@
     ],
     "solution": [
       "Balance the field magnitudes: 2/𝑥2 = 8/(0.600−𝑥)2, so 𝑥 = 0.200 m from the smaller charge.",
-      "Potentials add: 𝑉 = 𝑘 𝑒[2.00 × 10−9/0.200 + 8.00 × 10−9/0.400] = 270 V.",
-      "D.3 solutions | Motion in electromagnetic fields Question numbers link back to the practice section.",
-      "Each answer is followed by the essential physical reasoning and working."
+      "Potentials add: 𝑉 = 𝑘 𝑒[2.00 × 10−9/0.200 + 8.00 × 10−9/0.400] = 270 V."
     ],
     "misconceptions": [],
     "format": "numeric",
@@ -13488,9 +13463,7 @@
     "solution": [
       "The third wire is attracted towards each outer wire.",
       "Setting the force magnitudes per unit length equal gives 4.00/𝑥 = 9.00/(0.500 − 𝑥)after common factors cancel.",
-      "Therefore 𝑥 = 0.500(4.00)/(4.00 + 9.00) = 0.154 m.",
-      "D.4 solutions | Induction Question numbers link back to the practice section.",
-      "Each answer is followed by the essential physical reasoning and working."
+      "Therefore 𝑥 = 0.500(4.00)/(4.00 + 9.00) = 0.154 m."
     ],
     "misconceptions": [],
     "format": "numeric",
@@ -14013,9 +13986,7 @@
     ],
     "solution": [
       "Rightward motion removes inward flux and adds outward flux, so the signed flux-change rates add.",
-      "Thus |𝜀| = 𝑁 𝐿𝑣(𝐵left + 𝐵right) = 40(0.100)(0.600)(0.200 + 0.300) = 1.20 V.",
-      "E.1 solutions | Structure of the atom Question numbers link back to the practice section.",
-      "Each answer is followed by the essential physical reasoning and working."
+      "Thus |𝜀| = 𝑁 𝐿𝑣(𝐵left + 𝐵right) = 40(0.100)(0.600)(0.200 + 0.300) = 1.20 V."
     ],
     "misconceptions": [],
     "format": "numeric",
@@ -14530,9 +14501,7 @@
     "solution": [
       "The 420 nmline requires R, and the 450 and 590 nmlines require S.",
       "T would produce a detectable 620 nmline, which is absent.",
-      "The shared 510 nmline is already supplied by R.",
-      "E.2 solutions | Quantum physics Question numbers link back to the practice section.",
-      "Each answer is followed by the essential physical reasoning and working."
+      "The shared 510 nmline is already supplied by R."
     ],
     "misconceptions": [],
     "format": "mcq",
@@ -15077,9 +15046,7 @@
     "solution": [
       "The photon has energy 4.97250 eV, so 𝐾max = 2.97250 eV.",
       "Hence 𝜆𝑒 = ℎ/√2𝑚𝑒𝐾 = 7.12227 × 10−10 m.",
-      "Substituting into 𝜃 = arcsin(𝜆𝑒/𝑎) gives 0.0356 rad.",
-      "E.3 solutions | Radioactive decay Question numbers link back to the practice section.",
-      "Each answer is followed by the essential physical reasoning and working."
+      "Substituting into 𝜃 = arcsin(𝜆𝑒/𝑎) gives 0.0356 rad."
     ],
     "misconceptions": [],
     "format": "numeric",
@@ -15618,9 +15585,7 @@
     "solution": [
       "The released energy is 𝑄 = 0.00600 × 931.5 = 5.589 MeV.",
       "Momentum conservation gives equal opposite momenta; since 𝐾 = 𝑝 2/(2𝑚), 𝐾𝛼/𝐾𝐷 = 206/4.",
-      "Therefore 𝐾𝛼 = [206/(206 + 4)]𝑄 = 5.48 MeV.",
-      "E.4 solutions | Fission Question numbers link back to the practice section.",
-      "Each answer is followed by the essential physical reasoning and working."
+      "Therefore 𝐾𝛼 = [206/(206 + 4)]𝑄 = 5.48 MeV."
     ],
     "misconceptions": [],
     "format": "numeric",
@@ -16163,9 +16128,7 @@
     "solution": [
       "The initial residual power is 0.0300(1.00×109) = 3.00×107 W.",
       "Four halvings reduce it to 1.875×106 W.",
-      "Using 𝑃 = ̇ 𝑚𝑐𝑝Δ𝑇 gives ̇ 𝑚 = 1.875 × 106/(4200 × 20.0) = 22.3 kg s−1.",
-      "E.5 solutions | Fusion and stars Question numbers link back to the practice section.",
-      "Each answer is followed by the essential physical reasoning and working."
+      "Using 𝑃 = ̇ 𝑚𝑐𝑝Δ𝑇 gives ̇ 𝑚 = 1.875 × 106/(4200 × 20.0) = 22.3 kg s−1."
     ],
     "misconceptions": [],
     "format": "numeric",
@@ -16715,7 +16678,6 @@
       "Combining the distance and radiation laws gives 𝑅 ∝ 𝑝 −1𝑏1/2𝑇−2.",
       "Maximum fractional contributions therefore add as Δ𝑅/𝑅 ≃ Δ𝑝/𝑝 + 1 2 Δ𝑏/𝑏 + 2Δ𝑇 /𝑇.",
       "The percentage is 5.00 + 2.00 + 4.00 = 11.0%.",
-      "PHYSICS HL Sources Sources and construction notes Verified source trail [S1] IB Documents, Physics subject-guide collection.",
       "The requested website lists both the 2025 guide and a version labelled “Update Nov2024” .",
       "The catalogue uses the current A–E structure, not the earlier 2016 syllabus."
     ],

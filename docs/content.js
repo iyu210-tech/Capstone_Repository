@@ -14683,9 +14683,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Two phosphate ions contribute −6, so each of the three metal ions has charge 2+.",
-    "A 2+ ion has two fewer electrons than protons, hence 𝑍 = 26 + 2 = 28.",
-    "S2.2 solutions | The covalent model Question numbers link back to the practice section.",
-    "Each answer is followed by the essential chemical reasoning and working."
+    "A 2+ ion has two fewer electrons than protons, hence 𝑍 = 26 + 2 = 28."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -15241,9 +15239,7 @@ window.CONTENT = {
    "solution": [
     "The hypothetical ring would release 3(120) = 360 kJ mol−1.",
     "Benzene releases 152 kJ mol−1 less on reaching the same product, so it starts that much lower in energy.",
-    "The stabilization is 360 − 208 = 152 kJ mol−1.",
-    "S2.3 solutions | The metallic model Question numbers link back to the practice section.",
-    "Each answer is followed by the essential chemical reasoning and working."
+    "The stabilization is 360 − 208 = 152 kJ mol−1."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -15804,9 +15800,7 @@ window.CONTENT = {
    ],
    "solution": [
     "B is correct: electronic conduction explains the metal’s behaviour in both phases without bulk ionic migration.",
-    "Mobile ions in molten X can be discharged at electrodes, explaining the chemical changes.",
-    "S2.4 solutions | From models to materials Question numbers link back to the practice section.",
-    "Each answer is followed by the essential chemical reasoning and working."
+    "Mobile ions in molten X can be discharged at electrodes, explaining the chemical changes."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -16367,9 +16361,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Restore the eliminated atoms: repeat +2 H2 O gives C8 H16 O6.",
-    "Subtract the diol C4 H10 O2 to obtain C4 H6 O4.",
-    "S3.1 solutions | The periodic table: Classification of elements Question numbers link back to the practice section.",
-    "Each answer is followed by the essential chemical reasoning and working."
+    "Subtract the diol C4 H10 O2 to obtain C4 H6 O4."
    ],
    "misconceptions": [],
    "format": "short",
@@ -16920,9 +16912,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The ion has 18+5 = 23 electrons.",
-    "The neutral atom has three more, so its atomic number is 23+3 = 26, identifying iron.",
-    "S3.2 solutions | Functional groups: Classification of organic compounds Question numbers link back to the practice section.",
-    "Each answer is followed by the essential chemical reasoning and working."
+    "The neutral atom has three more, so its atomic number is 23+3 = 26, identifying iron."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -17453,9 +17443,7 @@ window.CONTENT = {
    "solution": [
     "A is correct: the carbonyl band and absence of broad O–H absorption support an ester.",
     "The 4.12 quartet and 1.25 triplet identify an O– CH2 CH3 group, while the 2.05 singlet is an acyl methyl.",
-    "Together these give CH3 COOCH2 CH3.",
-    "R1.1 solutions | Measuring enthalpy changes Question numbers link back to the practice section.",
-    "Each answer is followed by the essential chemical reasoning and working."
+    "Together these give CH3 COOCH2 CH3."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -18009,9 +17997,7 @@ window.CONTENT = {
    "solution": [
     "The liquid and cup absorb [100(4.18) + 45.0](3.00) = 1389 J.",
     "Thus 𝑛(NaOH) = 1389/44500; multiply by 40.00 for its mass, then divide by 1.60 and multiply by 100.",
-    "The result is 78.0 %.",
-    "R1.2 solutions | Energy cycles in reactions Question numbers link back to the practice section.",
-    "Each answer is followed by the essential chemical reasoning and working."
+    "The result is 78.0 %."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -18552,9 +18538,7 @@ window.CONTENT = {
    "solution": [
     "Let methane’s amount be 𝑥 mol, so hydrogen’s is 0.100 − 𝑥.",
     "Then 890𝑥 + 286(0.100 − 𝑥) = 60.0; solve for 𝑥 and calculate 100𝑥/0.100.",
-    "The result is 52.0 %.",
-    "R1.3 solutions | Energy from fuels Question numbers link back to the practice section.",
-    "Each answer is followed by the essential chemical reasoning and working."
+    "The result is 52.0 %."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -19093,9 +19077,7 @@ window.CONTENT = {
    "solution": [
     "Divide lifecycle emissions by useful output, not total chemical energy.",
     "H gives 6.00/[120(0.500)] = 0.100 kg MJ−1; E gives 2.00/[27.0(0.400)] = 0.185 kg MJ−1.",
-    "H is lower.",
-    "R1.4 solutions | Entropy and spontaneity Question numbers link back to the practice section.",
-    "Each answer is followed by the essential chemical reasoning and working."
+    "H is lower."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -19644,10 +19626,7 @@ window.CONTENT = {
    "solution": [
     "Adding the reactions multiplies their equilibrium constants: 𝐾 = 4.00(0.500) = 2.00 .",
     "Then Δ𝐺 = 𝑅𝑇 ln(𝑄/𝐾) = 8.31(300)ln(10.0/2.00)in J mol−1.",
-    "The result is 4.01 kJ mol−1.",
-    "R2.1 solutions | How much?",
-    "The amount of chemical change Question numbers link back to the practice section.",
-    "Each answer is followed by the essential chemical reasoning and working."
+    "The result is 4.01 kJ mol−1."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -20176,10 +20155,7 @@ window.CONTENT = {
    "solution": [
     "There are 0.100 molFe and 0.0750 molcopper ions, so 0.0750 molCu forms and 0.0250 molFe remains.",
     "Total solid mass is 0.0750(63.55) + 0.0250(55.85).",
-    "The result is 6.16 g.",
-    "R2.2 solutions | How fast?",
-    "The rate of chemical change Question numbers link back to the practice section.",
-    "Each answer is followed by the essential chemical reasoning and working."
+    "The result is 6.16 g."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -20740,10 +20716,7 @@ window.CONTENT = {
    "solution": [
     "Divide the two Arrhenius expressions: 𝑘cat/𝑘original = (𝐴cat/𝐴original) exp[(𝐸original − 𝐸cat)/(𝑅𝑇 )].",
     "Sub- stitute 0.0100 exp[20000/(8.31 × 298)].",
-    "The result is 32.2.",
-    "R2.3 solutions | How far?",
-    "The extent of chemical change Question numbers link back to the practice section.",
-    "Each answer is followed by the essential chemical reasoning and working."
+    "The result is 32.2."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -21302,9 +21275,7 @@ window.CONTENT = {
     "Calculate 𝐾 = exp[4000/(8.31 × 350)].",
     "The conserved total concentration is 1.20, and [B] = 𝐾[ A], so [B] = 1.20𝐾/(1 + 𝐾) .",
     "Initially 𝑄 = 3.00 < 𝐾 , consistent with net formation of B.",
-    "The result is 0.958 mol dm−3.",
-    "R3.1 solutions | Proton transfer reactions Question numbers link back to the practice section.",
-    "Each answer is followed by the essential chemical reasoning and working."
+    "The result is 0.958 mol dm−3."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -21840,9 +21811,7 @@ window.CONTENT = {
    "solution": [
     "The salt concentration is 0.00250/0.0500 = 0.0500 mol dm−3.",
     "Its 𝐾b = 10−14/(1.60 × 10−5) = 6.25 × 10−10.",
-    "Then [OH−] ≈ √𝐾b𝑐 = 5.59 × 10−6, so pOH = 5.25 and pH = 8.75.",
-    "R3.2 solutions | Electron transfer reactions Question numbers link back to the practice section.",
-    "Each answer is followed by the essential chemical reasoning and working."
+    "Then [OH−] ≈ √𝐾b𝑐 = 5.59 × 10−6, so pOH = 5.25 and pH = 8.75."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -22378,9 +22347,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Cell potential is not multiplied when an equation is scaled.",
-    "The new equation transfers six electrons, so Δ𝐺∘ = −6(96500)(0.450) = −260550 J mol −1 = −261 kJ mol −1.",
-    "R3.3 solutions | Electron sharing reactions Question numbers link back to the practice section.",
-    "Each answer is followed by the essential chemical reasoning and working."
+    "The new equation transfers six electrons, so Δ𝐺∘ = −6(96500)(0.450) = −260550 J mol −1 = −261 kJ mol −1."
    ],
    "misconceptions": [],
    "format": "short",
@@ -22898,9 +22865,7 @@ window.CONTENT = {
    "solution": [
     "Hydrogen abstraction breaks C–H and forms H–Cl, giving 439 − 431 = +8 kJ mol −1.",
     "The next step breaks Cl–Cl and forms C–Cl, giving 243 − 351 = −108 kJ mol −1.",
-    "Summing gives −100 kJ mol −1 per net substitution.",
-    "R3.4 solutions | Electron-pair sharing reactions Question numbers link back to the practice section.",
-    "Each answer is followed by the essential chemical reasoning and working."
+    "Summing gives −100 kJ mol −1 per net substitution."
    ],
    "misconceptions": [],
    "format": "short",
@@ -23428,7 +23393,6 @@ window.CONTENT = {
     "Resistance to mild oxidation indicates a tertiary alcohol, here 2-methylpropan-2-ol.",
     "Its alkene precursor is 2-methylpropene.",
     "HBr addition gives 2-bromo-2-methylpropane, which forms a tertiary carbocation in 𝑆N1 hydrolysis, matching the second observation.",
-    "CHEMISTRY HL Sources Sources and construction notes Verified source trail [C1] IB Documents, Chemistry subject-guide collection.",
     "The requested website lists the first-assessment-2025 guide and a version labelled “Update Mar2024” .",
     "This catalogue follows that course’s Structure and Reactivity organization."
    ],
@@ -24125,8 +24089,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Express the second number as 0.6 × 107.",
-    "The coeﬀicient becomes 8.2 − 0.6 = 7.6, giving 7.6 × 107.",
-    "MATHEMATICS AA HL Solutions / 1.1 SL"
+    "The coeﬀicient becomes 8.2 − 0.6 = 7.6, giving 7.6 × 107."
    ],
    "misconceptions": [],
    "format": "short",
@@ -24398,7 +24361,6 @@ window.CONTENT = {
     "The subtraction gives 0.3 × 1011.",
     "After dividing and multiplying, the coeﬀicient is 0.1 and the exponent is 8.",
     "The normalized result is 1 × 107.",
-    "MATHEMATICS AA HL Solutions / 1.2 SL 1.2 SL solutions | Arithmetic patterns Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -24619,8 +24581,7 @@ window.CONTENT = {
    ],
    "solution": [
     "𝑑 = (39 − (14))/(7 − 2) = 5, and 𝑢1 = 14 − (2 − 1)(5) = 9.",
-    "Thus 𝑆10 = 10 2 [2(9) + 9(5)] = 315.",
-    "MATHEMATICS AA HL Solutions / 1.2 SL"
+    "Thus 𝑆10 = 10 2 [2(9) + 9(5)] = 315."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -24847,7 +24808,6 @@ window.CONTENT = {
     "The three terms are 20 − 𝑑, 20 + 2𝑑, 20 + 11𝑑.",
     "Thus (20 + 2𝑑)2 = (20 − 𝑑)(20 + 11𝑑), which reduces to 15𝑑2 − 120𝑑 = 0.",
     "Rejecting 𝑑 = 0 gives 𝑑 = 8 ; all three terms are then positive.",
-    "MATHEMATICS AA HL Solutions / 1.3 SL 1.3 SL solutions | Geometric patterns Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -24999,8 +24959,7 @@ window.CONTENT = {
    ],
    "solution": [
     "𝑟3 = 𝑢5/𝑢2 = 8, so the real ratio is 2.",
-    "Then 𝑢1 = 12/(2) = 6 and 𝑆6 = 6[1 − (2)6]/[1 − (2)] = 378.",
-    "MATHEMATICS AA HL Solutions / 1.3 SL"
+    "Then 𝑢1 = 12/(2) = 6 and 𝑆6 = 6[1 − (2)6]/[1 − (2)] = 378."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -25156,8 +25115,7 @@ window.CONTENT = {
    ],
    "solution": [
     "𝑆𝑛 = 5(4𝑛 − 1)/(4 − 1) = 105.",
-    "Rearranging gives 4𝑛 = 64, hence 𝑛 = 3.",
-    "MATHEMATICS AA HL Solutions / 1.3 SL"
+    "Rearranging gives 4𝑛 = 64, hence 𝑛 = 3."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -25300,7 +25258,6 @@ window.CONTENT = {
     "2 ) The next 3 terms are 𝑟3 times the first 3, so 𝑆6 = 𝑆 3(1 + 𝑟3).",
     "Thus 𝑟3 = 1 8 and 𝑟 = 1 2 .",
     "Using 𝑆3 = 𝑢1[1 − 𝑟3]/(1 − 𝑟)gives 𝑢1 = 16.",
-    "MATHEMATICS AA HL Solutions / 1.4 SL 1.4 SL solutions | Growth of money and depreciation Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -25455,8 +25412,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The rate per period is 24 5 /(100⋅4) =3 250 , and there are 8 periods.",
-    "The balance is 3000(1+3 250 )8 = 3300.39 after rounding.",
-    "MATHEMATICS AA HL Solutions / 1.4 SL"
+    "The balance is 3000(1+3 250 )8 = 3300.39 after rounding."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -25610,8 +25566,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Nominal growth multiplies the balance by (1 + 4/100)6, while prices multiply by (1 + 5/100)6.",
-    "Divide the two factors: 12000 (1+4/100 1+5/100 ) 6 ≈ 11330.",
-    "MATHEMATICS AA HL Solutions / 1.4 SL"
+    "Divide the two factors: 12000 (1+4/100 1+5/100 ) 6 ≈ 11330."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -25747,7 +25702,6 @@ window.CONTENT = {
    "solution": [
     "If the payment is 𝑅, its discounted values sum to 𝑅 ∑ 18 𝑗=1(126 125 )−𝑗 = 9000.",
     "The geometric sum gives 𝑅 = 9000 1 125 1−(126 125 )−18 ≈ 538.86.",
-    "MATHEMATICS AA HL Solutions / 1.5 SL 1.5 SL solutions | Integer powers and logarithm notation Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -25967,8 +25921,7 @@ window.CONTENT = {
    ],
    "solution": [
     "𝑥2 The numerical factor is 52/25 = 1.",
-    "The exponent of 𝑥 is 3(2) − (8) = −2, giving 1 𝑥2 .",
-    "MATHEMATICS AA HL Solutions / 1.5 SL"
+    "The exponent of 𝑥 is 3(2) − (8) = −2, giving 1 𝑥2 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -26192,7 +26145,6 @@ window.CONTENT = {
     "Undo the outer logarithm first: ln 𝑥 = 10.",
     "Undoing the inner logarithm then gives 𝑥 = 𝑒10.",
     "This value makes both logarithms defined.",
-    "MATHEMATICS AA HL Solutions / 1.6 SL 1.6 SL solutions | Direct algebraic reasoning Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -26347,8 +26299,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The combined numerator is (𝑥 + (4)) − (𝑥 + (1)) = 3.",
-    "Hence 𝑐 = 3, with the stated exclusions ensuring nonzero denominators.",
-    "MATHEMATICS AA HL Solutions / 1.6 SL"
+    "Hence 𝑐 = 3, with the stated exclusions ensuring nonzero denominators."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -26508,8 +26459,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Multiply out: 𝑥2 − 5𝑥 + 5𝑥 − 25 = 𝑥 2 − 25.",
-    "The middle terms cancel, so the matching expression is 𝑥2 − 25.",
-    "MATHEMATICS AA HL Solutions / 1.6 SL"
+    "The middle terms cancel, so the matching expression is 𝑥2 − 25."
    ],
    "misconceptions": [],
    "format": "short",
@@ -26656,7 +26606,6 @@ window.CONTENT = {
    "solution": [
     "Multiplication by the nonzero denominator gives 𝑥2 + 𝑎𝑥 + 𝑏 ≡ (𝑥 + (−2))(𝑥 + (7)) = 𝑥2 + (5)𝑥 + (−14).",
     "Comparing coeﬀicients gives (𝑎, 𝑏) = (5, −14).",
-    "MATHEMATICS AA HL Solutions / 1.7 SL 1.7 SL solutions | Rational powers and logarithmic equations Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -26817,8 +26766,7 @@ window.CONTENT = {
    "solution": [
     "The domain is 𝑥 > 3.",
     "Combining logarithms gives 𝑥2 − 9 = 2 4 = 16, so 𝑥 = ±5.",
-    "Only 𝑥 = 5 is in the domain.",
-    "MATHEMATICS AA HL Solutions / 1.7 SL"
+    "Only 𝑥 = 5 is in the domain."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -26979,8 +26927,7 @@ window.CONTENT = {
    "solution": [
     "Let 𝑢 = 5𝑥 > 0.",
     "Then 𝑢2 − 6𝑢 + 5 = (𝑢 − 1)(𝑢 − 5) = 0.",
-    "Hence 5𝑥 = 1 or 5, giving 𝑥 = 0 or 1.",
-    "MATHEMATICS AA HL Solutions / 1.7 SL"
+    "Hence 5𝑥 = 1 or 5, giving 𝑥 = 0 or 1."
    ],
    "misconceptions": [],
    "format": "short",
@@ -27119,7 +27066,6 @@ window.CONTENT = {
     "Let 𝑢 = log4 𝑥, with 𝑢 > 4 .",
     "The equation becomes 𝑢(𝑢 − 4) = 5; the root in the domain is 𝑢 = 5 .",
     "Therefore 𝑥 = 45 = 1024.",
-    "MATHEMATICS AA HL Solutions / 1.8 SL 1.8 SL solutions | Infinite geometric sums Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -27273,8 +27219,7 @@ window.CONTENT = {
    ],
    "solution": [
     "4 𝑆∞ = 𝑎/(1 − 𝑟)gives 16 = 12/(1 − 𝑟).",
-    "Hence 𝑟 = 1 − 12/16 = 1 4 , which satisfies |𝑟| < 1.",
-    "MATHEMATICS AA HL Solutions / 1.8 SL"
+    "Hence 𝑟 = 1 − 12/16 = 1 4 , which satisfies |𝑟| < 1."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -27432,8 +27377,7 @@ window.CONTENT = {
    ],
    "solution": [
     "3300 The non-recurring part is 3 100 .",
-    "The recurring part is a geometric series with first term 3 2500 and ratio 1 100 , so the total is 3 100 + 3 2500 1− 1 100 = 103 3300 .",
-    "MATHEMATICS AA HL Solutions / 1.8 SL"
+    "The recurring part is a geometric series with first term 3 2500 and ratio 1 100 , so the total is 3 100 + 3 2500 1− 1 100 = 103 3300 ."
    ],
    "misconceptions": [],
    "format": "short",
@@ -27572,7 +27516,6 @@ window.CONTENT = {
     "The omitted tail is 𝐸𝑛 = 5(1 4 )𝑛/[1 − 1 4 ].",
     "It decreases with 𝑛.",
     "Here 𝐸4 = 5 192 ≥ 1 100 but 𝐸5 = 5 768 < 1 100 , so the smallest 𝑛 is 5.",
-    "MATHEMATICS AA HL Solutions / 1.9 SL 1.9 SL solutions | Binomial coefficients Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -27796,8 +27739,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The required term is (5 2)43(−2𝑥)2.",
-    "Its coeﬀicient is 2560.",
-    "MATHEMATICS AA HL Solutions / 1.9 SL"
+    "Its coeﬀicient is 2560."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -28021,7 +27963,6 @@ window.CONTENT = {
    "solution": [
     "Pair terms whose degrees add to 3.",
     "Their contributions are (−4) + (36) + (−36), giving the required coeﬀicient −4.",
-    "MATHEMATICS AA HL Solutions / 1.10 AHL 1.10 AHL solutions | Counting and generalized expansions Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -28179,8 +28120,7 @@ window.CONTENT = {
    ],
    "solution": [
     "There are 7 first-digit choices, then 7, 6, 5, 4 choices for the remaining positions.",
-    "The count is 7⋅7⋅6⋅5⋅4 = 5880.",
-    "MATHEMATICS AA HL Solutions / 1.10 AHL"
+    "The count is 7⋅7⋅6⋅5⋅4 = 5880."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -28335,8 +28275,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Factor out 4− 3 2 , leaving (1 + (1 2 )𝑥)− 3 2 .",
-    "The standard condition is |(1 2 )𝑥| < 1, or |𝑥| < 2.",
-    "MATHEMATICS AA HL Solutions / 1.10 AHL"
+    "The standard condition is |(1 2 )𝑥| < 1, or |𝑥| < 2."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -28481,7 +28420,6 @@ window.CONTENT = {
    "solution": [
     "2 Use [𝑥𝑗](1 + (2)𝑥)− 3 2 = (− 3 2 𝑗 )(2)𝑗.",
     "Pairing degrees that sum to 3 gives the contributions (−3) + (15) + (−35 2 ); their sum is − 11 2 .",
-    "MATHEMATICS AA HL Solutions / 1.11 AHL 1.11 AHL solutions | Partial fractions Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -28649,8 +28587,7 @@ window.CONTENT = {
    "solution": [
     "Equating numerators gives 5𝑥 − 8 = 𝐴(𝑥 − 3) + 𝐵(2𝑥 + 1).",
     "Compare coeﬀicients: 1𝐴 + 2𝐵 = 5 and (−3)𝐴 + (1)𝐵 = −8.",
-    "Solving gives (𝐴, 𝐵) = (3, 1).",
-    "MATHEMATICS AA HL Solutions / 1.11 AHL"
+    "Solving gives (𝐴, 𝐵) = (3, 1)."
    ],
    "misconceptions": [],
    "format": "short",
@@ -28797,8 +28734,7 @@ window.CONTENT = {
    "solution": [
     "Put 𝐴 = 𝐵 = 𝑇 .",
     "The numerator becomes 𝑇 [2𝑥 − (−2)].",
-    "Comparing constants gives −(−2)𝑇 = 4, so 𝑇 = 2 and 𝑘 = 2𝑇 = 4 .",
-    "MATHEMATICS AA HL Solutions / 1.11 AHL"
+    "Comparing constants gives −(−2)𝑇 = 4, so 𝑇 = 2 and 𝑘 = 2𝑇 = 4 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -28965,7 +28901,6 @@ window.CONTENT = {
     "At zero, 𝑞/(10) =6 5 , so 𝑞 = 12.",
     "Writing 𝐴 = 2𝐵 makes the numerator (3)𝐵𝑥 − (12)𝐵.",
     "The constant term gives 𝐵 = −1, so 𝑝 = (3)𝐵 = −3.",
-    "MATHEMATICS AA HL Solutions / 1.12 AHL 1.12 AHL solutions | Cartesian complex numbers Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -29133,8 +29068,7 @@ window.CONTENT = {
    "solution": [
     "5 − 𝑖 5 Multiply by the conjugate 1 − 2𝑖.",
     "The numerator becomes 18 − 𝑖and the denominator becomes 5.",
-    "Thus the quotient is 18 5 − 𝑖 5 .",
-    "MATHEMATICS AA HL Solutions / 1.12 AHL"
+    "Thus the quotient is 18 5 − 𝑖 5 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -29275,8 +29209,7 @@ window.CONTENT = {
    "solution": [
     "6 ) The modulus is √( √ 3)2 + (−1)2 = 2.",
     "The signs of the coordinates select the principal angle − 𝜋 6 .",
-    "Hence the pair is (2, −𝜋 6 ).",
-    "MATHEMATICS AA HL Solutions / 1.12 AHL"
+    "Hence the pair is (2, −𝜋 6 )."
    ],
    "misconceptions": [],
    "format": "short",
@@ -29447,7 +29380,6 @@ window.CONTENT = {
     "Writing 𝑧 = 𝑢 + 𝑖𝑣 and squaring the first condition gives (𝑢 − (−6))2 = (𝑢 − (−2))2, hence 𝑢 = −4.",
     "The modulus condition gives 𝑣2 = 9; positivity selects 𝑣 = 3.",
     "Thus 𝑧 = −4 + 3𝑖.",
-    "MATHEMATICS AA HL Solutions / 1.13 AHL 1.13 AHL solutions | Polar and exponential complex forms Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -29632,8 +29564,7 @@ window.CONTENT = {
    ],
    "solution": [
     "2 ) Divide the moduli to obtain 2 and subtract the arguments to obtain 𝜋 2 .",
-    "Reducing modulo 2𝜋 gives principal argument 𝜋 2 , hence 2𝑒𝑖(𝜋 2 ).",
-    "MATHEMATICS AA HL Solutions / 1.13 AHL"
+    "Reducing modulo 2𝜋 gives principal argument 𝜋 2 , hence 2𝑒𝑖(𝜋 2 )."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -29769,8 +29700,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Reverse the transformation: 𝑧 = (1 2 + 𝑖 2 )𝑒−𝑖(−𝜋 2 )/(1 2 ).",
-    "This divides the modulus by 1 2 and rotates back by 𝜋 2 , giving 𝑧 = −1 + 𝑖.",
-    "MATHEMATICS AA HL Solutions / 1.13 AHL"
+    "This divides the modulus by 1 2 and rotates back by 𝜋 2 , giving 𝑧 = −1 + 𝑖."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -29912,7 +29842,6 @@ window.CONTENT = {
     "The polar number is 7 + 6𝑖.",
     "Expanding the left side gives 𝑎𝑏 − 1 + (𝑎 + 𝑏)𝑖, so 𝑎𝑏 = 8 and 𝑎 + 𝑏 = 6 .",
     "Thus 𝑎, 𝑏 are the roots of 𝑢2 − 6𝑢 + 8 = 0, namely 2, 4 in increasing order.",
-    "MATHEMATICS AA HL Solutions / 1.14 AHL 1.14 AHL solutions | Complex powers and polynomial roots Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -30070,8 +29999,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Each root has modulus |8|1/3 = 2.",
-    "Its argument is (0 + 2𝜋𝑘)/3, with 𝑘 = 0, … , 2; these give 3 distinct roots.",
-    "MATHEMATICS AA HL Solutions / 1.14 AHL"
+    "Its argument is (0 + 2𝜋𝑘)/3, with 𝑘 = 0, … , 2; these give 3 distinct roots."
    ],
    "misconceptions": [],
    "format": "short",
@@ -30229,8 +30157,7 @@ window.CONTENT = {
    "solution": [
     "The conjugate root is 3 − 2𝑖, and the pair’s product is 13.",
     "The product of all roots is −13, so the third root is −1.",
-    "Their sum is 2(3) + (−1) = 5.",
-    "MATHEMATICS AA HL Solutions / 1.14 AHL"
+    "Their sum is 2(3) + (−1) = 5."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -30368,7 +30295,6 @@ window.CONTENT = {
     "Division gives 𝑧6 = 1.",
     "Conversely, every sixth root of unity satisfies both original equations.",
     "There are six distinct such roots.",
-    "MATHEMATICS AA HL Solutions / 1.15 AHL 1.15 AHL solutions | Induction, contradiction and counterex- amples Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -30526,8 +30452,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Using the assumption, 22(𝑘+1)− 1 = 4(3𝑚 + 1) − 1 = 3(4𝑚 + 1).",
-    "Thus 𝐴 = 4 and 𝐵 = 1 , preserving divisibility by 3.",
-    "MATHEMATICS AA HL Solutions / 1.15 AHL"
+    "Thus 𝐴 = 4 and 𝐵 = 1 , preserving divisibility by 3."
    ],
    "misconceptions": [],
    "format": "short",
@@ -30690,8 +30615,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The cosine addition identity gives cos (𝑘𝜃)cos 𝜃 − sin(𝑘𝜃)sin 𝜃 = cos((𝑘 + 1)𝜃).",
-    "Together with the corresponding sine addition identity, this establishes the next power.",
-    "MATHEMATICS AA HL Solutions / 1.15 AHL"
+    "Together with the corresponding sine addition identity, this establishes the next power."
    ],
    "misconceptions": [],
    "format": "short",
@@ -30841,7 +30765,6 @@ window.CONTENT = {
     "Because 𝑁 > 1 , it has a prime factor.",
     "Division of 𝑁 by any listed 𝑝𝑖 leaves remainder 1, so none of them can be that factor.",
     "A prime outside the supposedly complete list contradicts completeness; 𝑁 itself need not be prime.",
-    "MATHEMATICS AA HL Solutions / 1.16 AHL 1.16 AHL solutions | Linear systems Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -31016,8 +30939,7 @@ window.CONTENT = {
    "solution": [
     "Eliminating 𝑥 from the second and third equations gives −3𝑦 − 𝑧 = −9 and 𝑦 − 2𝑧 = −4.",
     "Solving these gives 𝑦 = 2, 𝑧 = 3.",
-    "Substituting in the first equation gives 𝑥 = 1.",
-    "MATHEMATICS AA HL Solutions / 1.16 AHL"
+    "Substituting in the first equation gives 𝑥 = 1."
    ],
    "misconceptions": [],
    "format": "short",
@@ -31184,8 +31106,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The second and third equations are multiples of the first, including their constants.",
-    "Only one indepen- dent equation remains, so there are infinitely many solutions.",
-    "MATHEMATICS AA HL Solutions / 1.16 AHL"
+    "Only one indepen- dent equation remains, so there are infinitely many solutions."
    ],
    "misconceptions": [],
    "format": "short",
@@ -31335,7 +31256,6 @@ window.CONTENT = {
     "The third equation equals (1)times the first plus (2)times the second, so it adds no restriction.",
     "Put 𝑧 = 𝑡 and solve the first two equations: 𝑦 = 5𝑡 + 1, then 𝑥 = 3𝑡 + 3.",
     "Every real 𝑡 is allowed.",
-    "MATHEMATICS AA HL Solutions / 2.1 SL 2.1 SL solutions | Straight lines Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -31552,8 +31472,7 @@ window.CONTENT = {
    ],
    "solution": [
     "5 The perpendicular gradient is −1/5.",
-    "Write 𝑦 = −𝑥/5 + 𝑐 and use the point: 𝑐 = 5 + 4/5 = 29 5 .",
-    "MATHEMATICS AA HL Solutions / 2.1 SL"
+    "Write 𝑦 = −𝑥/5 + 𝑐 and use the point: 𝑐 = 5 + 4/5 = 29 5 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -31780,7 +31699,6 @@ window.CONTENT = {
     "The intercept lengths are 𝑐/4 and 𝑐.",
     "Thus 𝑐2/(2 × 4) =25 2 .",
     "Taking the positive root gives 𝑐 = 10.",
-    "MATHEMATICS AA HL Solutions / 2.2 SL 2.2 SL solutions | Function language Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -31932,8 +31850,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The product must be non-negative.",
-    "Its zeros are −2 and 4 and it is positive between them, so the domain is [−2, 4].",
-    "MATHEMATICS AA HL Solutions / 2.2 SL"
+    "Its zeros are −2 and 4 and it is positive between them, so the domain is [−2, 4]."
    ],
    "misconceptions": [],
    "format": "short",
@@ -32073,8 +31990,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The vertex 𝑥 = 3 lies in the domain, giving minimum 0.",
-    "The endpoint values are 4 and 9, so the maximum is 9.",
-    "MATHEMATICS AA HL Solutions / 2.2 SL"
+    "The endpoint values are 4 and 9, so the maximum is 9."
    ],
    "misconceptions": [],
    "format": "short",
@@ -32229,7 +32145,6 @@ window.CONTENT = {
    "solution": [
     "11 , 29 7 ) The function decreases throughout the domain.",
     "At 𝑥 = 8 it equals 45 11 ; as 𝑥 → 4 + it approaches 29 7 , which is excluded.",
-    "MATHEMATICS AA HL Solutions / 2.3 SL 2.3 SL solutions | Reading and representing graphs Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -32378,8 +32293,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The lines represent 𝑓(𝑥) = −2𝑥 + 5 and 𝑔(𝑥) = 1.",
-    "Thus (𝑓 + 𝑔)(𝑥) = −2𝑥 + 6; setting this to zero gives 𝑥 = 3.",
-    "MATHEMATICS AA HL Solutions / 2.3 SL"
+    "Thus (𝑓 + 𝑔)(𝑥) = −2𝑥 + 6; setting this to zero gives 𝑥 = 3."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -32533,8 +32447,7 @@ window.CONTENT = {
    ],
    "solution": [
     "A zero of 𝑓 − 𝑔 occurs where the two outputs agree.",
-    "The differences are 2 at 4 and 0 at 5.",
-    "MATHEMATICS AA HL Solutions / 2.3 SL"
+    "The differences are 2 at 4 and 0 at 5."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -32673,7 +32586,6 @@ window.CONTENT = {
    "solution": [
     "Check each segment, retaining endpoints but counting a shared vertex only once.",
     "The intersection inputs are 1, so there is 1 distinct point.",
-    "MATHEMATICS AA HL Solutions / 2.4 SL 2.4 SL solutions | Graph features and intersections Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -32831,8 +32743,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The denominator vanishes at 𝑥 = 1.",
-    "As |𝑥| → ∞, the fraction tends to zero and 𝑦 → 2.",
-    "MATHEMATICS AA HL Solutions / 2.4 SL"
+    "As |𝑥| → ∞, the fraction tends to zero and 𝑦 → 2."
    ],
    "misconceptions": [],
    "format": "short",
@@ -32986,8 +32897,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Use a graphing solver on 𝑒−𝑥 − 4𝑥 = 0 for 𝑥 > 0 .",
-    "It gives 𝑥 ≈ 0.2038884, so 𝑥 = 0.204 to 3 decimal places.",
-    "MATHEMATICS AA HL Solutions / 2.4 SL"
+    "It gives 𝑥 ≈ 0.2038884, so 𝑥 = 0.204 to 3 decimal places."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -33128,7 +33038,6 @@ window.CONTENT = {
     "Four distinct real roots require 𝑘 > 0 and both right sides positive.",
     "Thus √ 𝑘 < 4 , giving 0 < 𝑘 < 16 .",
     "The endpoints 𝑘 = 0 and 𝑘 = 16 give only two and three distinct intersections respectively.",
-    "MATHEMATICS AA HL Solutions / 2.5 SL 2.5 SL solutions | Composition and inversion Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -33346,8 +33255,7 @@ window.CONTENT = {
     "Substitute 𝑔(𝑥)into 𝑓: (𝑓 ∘ 𝑔)(𝑥) = (5𝑥 + 4)2 + 5 = 25𝑥2 + 40𝑥 + 21."
    ],
    "solution": [
-    "Substitute 𝑔(𝑥)into 𝑓: (𝑓 ∘ 𝑔)(𝑥) = (5𝑥 + 4)2 + 5 = 25𝑥2 + 40𝑥 + 21.",
-    "MATHEMATICS AA HL Solutions / 2.5 SL"
+    "Substitute 𝑔(𝑥)into 𝑓: (𝑓 ∘ 𝑔)(𝑥) = (5𝑥 + 4)2 + 5 = 25𝑥2 + 40𝑥 + 21."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -33576,7 +33484,6 @@ window.CONTENT = {
    "solution": [
     "𝑥2 + 7 The identity gives 𝑔(𝑥)2 − 4 = 𝑥 2 + 3, hence 𝑔(𝑥)2 = 𝑥 2 + 7.",
     "The condition 𝑔(𝑥) ≥ 0 selects 𝑔(𝑥) =√ 𝑥2 + 7.",
-    "MATHEMATICS AA HL Solutions / 2.6 SL 2.6 SL solutions | Quadratic representations Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -33811,8 +33718,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Half the coeﬀicient of 𝑥 is −5.",
-    "Adding and subtracting 25 gives (𝑥 − 5)2 + (1), so (ℎ, 𝑘) = (5, 1).",
-    "MATHEMATICS AA HL Solutions / 2.6 SL"
+    "Adding and subtracting 25 gives (𝑥 − 5)2 + (1), so (ℎ, 𝑘) = (5, 1)."
    ],
    "misconceptions": [],
    "format": "short",
@@ -34041,7 +33947,6 @@ window.CONTENT = {
     "The roots have sum 8, so their midpoint is 4.",
     "Their half-spacing is 5, giving roots −1 and 9.",
     "Their product is 𝑐 = −9.",
-    "MATHEMATICS AA HL Solutions / 2.7 SL 2.7 SL solutions | Quadratic equations and inequalities Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -34199,8 +34104,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The roots are −2 and 3.",
-    "The leading coeﬀicient is positive, so the quadratic is non-positive between and including its roots.",
-    "MATHEMATICS AA HL Solutions / 2.7 SL"
+    "The leading coeﬀicient is positive, so the quadratic is non-positive between and including its roots."
    ],
    "misconceptions": [],
    "format": "short",
@@ -34358,8 +34262,7 @@ window.CONTENT = {
    ],
    "solution": [
     "4 Two distinct real roots require Δ = 25 − 4(𝑘 + 4) > 0.",
-    "Rearranging gives 𝑘 < 9 4 .",
-    "MATHEMATICS AA HL Solutions / 2.7 SL"
+    "Rearranging gives 𝑘 < 9 4 ."
    ],
    "misconceptions": [],
    "format": "short",
@@ -34503,7 +34406,6 @@ window.CONTENT = {
     "The root sum is 8 > 0 .",
     "A positive product requires 𝑘 > 0 , forcing roots of the same positive sign.",
     "Distinct real roots require 64 − 4𝑘 > 0, hence 𝑘 < 16.",
-    "MATHEMATICS AA HL Solutions / 2.8 SL 2.8 SL solutions | Reciprocal and linear rational graphs Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -34656,8 +34558,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The reciprocal term can take every real nonzero value but cannot be zero.",
-    "Therefore 𝑓 takes every real value except 1.",
-    "MATHEMATICS AA HL Solutions / 2.8 SL"
+    "Therefore 𝑓 takes every real value except 1."
    ],
    "misconceptions": [],
    "format": "short",
@@ -34811,8 +34712,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Substitute the point: 9 = 4 + 𝑘/2.",
-    "Thus 𝑘 = 2(9 − 4) = 10.",
-    "MATHEMATICS AA HL Solutions / 2.8 SL"
+    "Thus 𝑘 = 2(9 − 4) = 10."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -34948,7 +34848,6 @@ window.CONTENT = {
    "solution": [
     "4 The horizontal asymptote is 𝑦 = 4 , so solve (4𝑥 + 3)/(𝑥 − 5) = 8.",
     "This gives 4𝑥 = 43, hence 𝑥 = 43 4 , which is not 5.",
-    "MATHEMATICS AA HL Solutions / 2.9 SL 2.9 SL solutions | Exponential and logarithmic models Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -35169,8 +35068,7 @@ window.CONTENT = {
    ],
    "solution": [
     "At 𝑥 = 0, 𝑎 = 5.",
-    "Thus 125 = 5𝑏2, giving 𝑏2 = 25 and, since 𝑏 > 0 , 𝑏 = 5 .",
-    "MATHEMATICS AA HL Solutions / 2.9 SL"
+    "Thus 125 = 5𝑏2, giving 𝑏2 = 25 and, since 𝑏 > 0 , 𝑏 = 5 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -35391,7 +35289,6 @@ window.CONTENT = {
    "solution": [
     "𝑓(1)gives 𝑏 = 5 , and 𝑓(𝑒)gives 𝑎 = 4.",
     "Then 4 ln 𝑥 + 5 = 21, so ln 𝑥 = 4 and 𝑥 = 𝑒4.",
-    "MATHEMATICS AA HL Solutions / 2.10 SL 2.10 SL solutions | Analytic and numerical equations Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -35546,8 +35443,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The domain excludes 𝑥 = 2.",
-    "Multiplying by 𝑥 − 2 gives 𝑥 − 2 = 3, so 𝑥 = 5, which is allowed.",
-    "MATHEMATICS AA HL Solutions / 2.10 SL"
+    "Multiplying by 𝑥 − 2 gives 𝑥 − 2 = 3, so 𝑥 = 5, which is allowed."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -35701,8 +35597,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Use a numerical solver on 𝑥+ln 𝑥−4 = 0 in the positive domain.",
-    "It returns 𝑥 ≈ 2.9262711, so 𝑥 = 2.926 to 3 decimal places.",
-    "MATHEMATICS AA HL Solutions / 2.10 SL"
+    "It returns 𝑥 ≈ 2.9262711, so 𝑥 = 2.926 to 3 decimal places."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -35841,7 +35736,6 @@ window.CONTENT = {
     "29 2 + 9 2 The right side must be non-negative, so 𝑥 ≥ 4 .",
     "Squaring gives 𝑥2 − 9𝑥 + 13 = 0, with roots 9 2 − √ 29 2 and √ 29 2 + 9 2 .",
     "Only √ 29 2 + 9 2 satisfies the sign restriction and the original equation.",
-    "MATHEMATICS AA HL Solutions / 2.11 SL 2.11 SL solutions | Basic graph transformations Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -36056,8 +35950,7 @@ window.CONTENT = {
    "solution": [
     "4 , −16) Match the old input: −4𝑥 = 11 gives 𝑥 = − 11 4 .",
     "The negative input scale reflects the graph in the 𝑦-axis.",
-    "The new output is −5(4) + 4 = −16.",
-    "MATHEMATICS AA HL Solutions / 2.11 SL"
+    "The new output is −5(4) + 4 = −16."
    ],
    "misconceptions": [],
    "format": "short",
@@ -36316,7 +36209,6 @@ window.CONTENT = {
    "solution": [
     "The outputs give 2𝑎 + 𝑏 = 11 and 5𝑎 + 𝑏 = 23.",
     "Subtraction gives 3𝑎 = 12, so 𝑎 = 4 and 𝑏 = 3 .",
-    "MATHEMATICS AA HL Solutions / 2.12 AHL 2.12 AHL solutions | Polynomial structure Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -36467,8 +36359,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Vieta gives 𝛼 + 𝛽 + 𝛾 = 0 and 𝛼𝛽 + 𝛽𝛾 + 𝛾𝛼 = −7 .",
-    "Use ∑ 𝛼2 = (∑ 𝛼)2 − 2 ∑ 𝛼𝛽 = 14.",
-    "MATHEMATICS AA HL Solutions / 2.12 AHL"
+    "Use ∑ 𝛼2 = (∑ 𝛼)2 − 2 ∑ 𝛼𝛽 = 14."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -36622,8 +36513,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The conjugate 4 − 5𝑖 is also a root.",
-    "The polynomial is (𝑥 − 6)((𝑥 − 4)2 + 25) = 𝑥3 − 14𝑥2 + 89𝑥 − 246, whose 𝑥-coeﬀicient is 89.",
-    "MATHEMATICS AA HL Solutions / 2.12 AHL"
+    "The polynomial is (𝑥 − 6)((𝑥 − 4)2 + 25) = 𝑥3 − 14𝑥2 + 89𝑥 − 246, whose 𝑥-coeﬀicient is 89."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -36768,7 +36658,6 @@ window.CONTENT = {
    "solution": [
     "60 Use 1 𝛼 + 1 𝛽 + 1 𝛾 = 𝛼𝛽 + 𝛽𝛾 + 𝛾𝛼 𝛼𝛽𝛾 .",
     "Vieta gives 47/(60) =47 60 .",
-    "MATHEMATICS AA HL Solutions / 2.13 AHL 2.13 AHL solutions | Further rational functions Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -36929,8 +36818,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Cancel 𝑥 − 1 to obtain 𝑦 = 𝑥 + 3 for 𝑥 ≠ 1.",
-    "The missing point is therefore (1, 4).",
-    "MATHEMATICS AA HL Solutions / 2.13 AHL"
+    "The missing point is therefore (1, 4)."
    ],
    "misconceptions": [],
    "format": "short",
@@ -37092,8 +36980,7 @@ window.CONTENT = {
    ],
    "solution": [
     "25 ] The denominator has minimum 25 at 𝑥 = 4, so the maximum output is 1 25 .",
-    "Outputs stay positive and approach zero as |𝑥| → ∞.",
-    "MATHEMATICS AA HL Solutions / 2.13 AHL"
+    "Outputs stay positive and approach zero as |𝑥| → ∞."
    ],
    "misconceptions": [],
    "format": "short",
@@ -37247,7 +37134,6 @@ window.CONTENT = {
     "Set 𝑦 = 𝑥 + 16/𝑥, giving 𝑥2 − 𝑦𝑥 + 16 = 0.",
     "Real inputs require 𝑦2 − 64 ≥ 0, hence |𝑦| ≥ 8.",
     "The roots are nonzero because their product is 16.",
-    "MATHEMATICS AA HL Solutions / 2.14 AHL 2.14 AHL solutions | Symmetry and restricted inverses Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -37461,8 +37347,7 @@ window.CONTENT = {
     "Since 25 = 1 + 4(6), applying periodicity four times gives 𝑓(25) = 𝑓(1) = 5."
    ],
    "solution": [
-    "Since 25 = 1 + 4(6), applying periodicity four times gives 𝑓(25) = 𝑓(1) = 5.",
-    "MATHEMATICS AA HL Solutions / 2.14 AHL"
+    "Since 25 = 1 + 4(6), applying periodicity four times gives 𝑓(25) = 𝑓(1) = 5."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -37683,7 +37568,6 @@ window.CONTENT = {
    "solution": [
     "Because 19 = −1 + 2(10), periodicity gives 𝑓(19) = 𝑓(−1).",
     "Oddness then gives 𝑓(−1) = −𝑓(1) = −5.",
-    "MATHEMATICS AA HL Solutions / 2.15 AHL 2.15 AHL solutions | Comparing functions Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -37851,8 +37735,7 @@ window.CONTENT = {
    "solution": [
     "The three simple roots are −2 < 1 < 3 .",
     "The product is positive on (−2, 1)and (3, ∞).",
-    "Include all three roots because equality is allowed.",
-    "MATHEMATICS AA HL Solutions / 2.15 AHL"
+    "Include all three roots because equality is allowed."
    ],
    "misconceptions": [],
    "format": "short",
@@ -38023,8 +37906,7 @@ window.CONTENT = {
    "solution": [
     "The critical values are zero 4, pole 6, and zero 8.",
     "A sign chart gives positive signs on (4, 6)and (8, ∞).",
-    "All endpoints are excluded.",
-    "MATHEMATICS AA HL Solutions / 2.15 AHL"
+    "All endpoints are excluded."
    ],
    "misconceptions": [],
    "format": "short",
@@ -38171,7 +38053,6 @@ window.CONTENT = {
     "2 , 4) The logs require 3 < 𝑥 < 4.",
     "Since ln increases, compare arguments: 𝑥−3 > 4−𝑥 , so 𝑥 > 7 2 .",
     "Intersecting gives (7 2 , 4).",
-    "MATHEMATICS AA HL Solutions / 2.16 AHL 2.16 AHL solutions | Further transformations and modulus Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -38401,8 +38282,7 @@ window.CONTENT = {
    ],
    "solution": [
     "5 , 2] The inequality is −6 ≤ 5𝑥 − 4 ≤ 6.",
-    "Add 4 and divide by positive 5 to obtain − 2 5 ≤ 𝑥 ≤ 2.",
-    "MATHEMATICS AA HL Solutions / 2.16 AHL"
+    "Add 4 and divide by positive 5 to obtain − 2 5 ≤ 𝑥 ≤ 2."
    ],
    "misconceptions": [],
    "format": "short",
@@ -38632,7 +38512,6 @@ window.CONTENT = {
    "solution": [
     "The left side is the sum of distances from 𝑥 to 3 and 7.",
     "Its minimum is their separation 4, attained precisely when 𝑥 lies between the two points, including the endpoints.",
-    "MATHEMATICS AA HL Solutions / 3.1 SL 3.1 SL solutions | Coordinates and solids Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -38786,8 +38665,7 @@ window.CONTENT = {
     "Add the cylinder’s curved area, hemisphere’s curved area and bottom disk: 2𝜋(2)(3) + 2𝜋(2)2 + 𝜋(2)2 = 24𝜋."
    ],
    "solution": [
-    "Add the cylinder’s curved area, hemisphere’s curved area and bottom disk: 2𝜋(2)(3) + 2𝜋(2)2 + 𝜋(2)2 = 24𝜋.",
-    "MATHEMATICS AA HL Solutions / 3.1 SL"
+    "Add the cylinder’s curved area, hemisphere’s curved area and bottom disk: 2𝜋(2)(3) + 2𝜋(2)2 + 𝜋(2)2 = 24𝜋."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -38945,8 +38823,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The horizontal projection has length √ 62 + 82 = 10.",
-    "Thus 𝜃 = arctan(7 10 ) = 35∘.",
-    "MATHEMATICS AA HL Solutions / 3.1 SL"
+    "Thus 𝜃 = arctan(7 10 ) = 35∘."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -39086,7 +38963,6 @@ window.CONTENT = {
    "solution": [
     "3 Each sloping edge has 𝐿2 = 2 2 + 12 + 12 = 6 .",
     "The cosine rule across the base edge gives cos 𝜃 = [2𝐿2 − (2)2]/(2𝐿2) = 2 3 .",
-    "MATHEMATICS AA HL Solutions / 3.2 SL 3.2 SL solutions | Triangle calculations Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -39302,8 +39178,7 @@ window.CONTENT = {
     "√ 3 𝑏 = 𝑎 sin 𝐵/sin 𝐴 = 4 sin(𝜋 3 )/sin(𝜋 6 ) = 4 √ 3."
    ],
    "solution": [
-    "√ 3 𝑏 = 𝑎 sin 𝐵/sin 𝐴 = 4 sin(𝜋 3 )/sin(𝜋 6 ) = 4 √ 3.",
-    "MATHEMATICS AA HL Solutions / 3.2 SL"
+    "√ 3 𝑏 = 𝑎 sin 𝐵/sin 𝐴 = 4 sin(𝜋 3 )/sin(𝜋 6 ) = 4 √ 3."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -39530,7 +39405,6 @@ window.CONTENT = {
     "509 The area gives sin 𝐶 = 5 13 .",
     "Since 𝐶 is obtuse, cos 𝐶 = − 12 13 .",
     "Hence 𝑐2 = 132+102−2(13)(10)(−12 13 ) = 509.",
-    "MATHEMATICS AA HL Solutions / 3.3 SL 3.3 SL solutions | Navigation and sight lines Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -39681,8 +39555,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Use east and north components (8, 6), measuring clockwise from north.",
-    "The appropriate quadrant gives 53.130102∘, hence 053.1∘.",
-    "MATHEMATICS AA HL Solutions / 3.3 SL"
+    "The appropriate quadrant gives 53.130102∘, hence 053.1∘."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -39841,8 +39714,7 @@ window.CONTENT = {
    ],
    "solution": [
     "√ 2 km The directions differ by 90∘.",
-    "The displacement’s squared length is 102 + 102 + 2(10)(10)cos(90∘) = 200.",
-    "MATHEMATICS AA HL Solutions / 3.3 SL"
+    "The displacement’s squared length is 102 + 102 + 2(10)(10)cos(90∘) = 200."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -39979,7 +39851,6 @@ window.CONTENT = {
    "solution": [
     "√ 3 + 9 m For height ℎ, the horizontal distances are ℎcot(𝜋 3 )and ℎcot(𝜋 4 ).",
     "Their difference is 6, giving ℎ = 3 √ 3+9 m.",
-    "MATHEMATICS AA HL Solutions / 3.4 SL 3.4 SL solutions | Radians and sectors Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -40202,8 +40073,7 @@ window.CONTENT = {
    ],
    "solution": [
     "𝜃 = 2𝐴/𝑟2 = 3 2 .",
-    "The arc is 12 cm, so the perimeter is 2(8) + 12 = 28 cm.",
-    "MATHEMATICS AA HL Solutions / 3.4 SL"
+    "The arc is 12 cm, so the perimeter is 2(8) + 12 = 28 cm."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -40436,7 +40306,6 @@ window.CONTENT = {
     "Eliminate 𝜃 from 2𝑟 + 𝑟𝜃 = 22 and 1 2 𝑟2𝜃 = 28: 𝑟2 − 11𝑟 + 28 = 0.",
     "The roots are 4, 7.",
     "Radius 4 gives 𝜃 = 7 2 > 𝜋, so 𝑟 = 7 cm.",
-    "MATHEMATICS AA HL Solutions / 3.5 SL 3.5 SL solutions | Unit circle and ambiguous triangles Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -40595,8 +40464,7 @@ window.CONTENT = {
    ],
    "solution": [
     "4 The quadrant and cos 2 𝜃 = 1 − sin2 𝜃 give cos 𝜃 = 4 5 .",
-    "Thus tan 𝜃 = (3 5 )/(4 5 ) = 3 4 .",
-    "MATHEMATICS AA HL Solutions / 3.5 SL"
+    "Thus tan 𝜃 = (3 5 )/(4 5 ) = 3 4 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -40752,8 +40620,7 @@ window.CONTENT = {
    ],
    "solution": [
     "sin 𝐵 = 2 5 gives an acute angle 𝛽 < 𝜋/6 .",
-    "Its supplement would make 𝐴 + 𝐵 > 𝜋 , so only the acute choice works.",
-    "MATHEMATICS AA HL Solutions / 3.5 SL"
+    "Its supplement would make 𝐴 + 𝐵 > 𝜋 , so only the acute choice works."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -40893,7 +40760,6 @@ window.CONTENT = {
     "√ 3 The cosine rule gives 𝑐2 − 30 √ 3 𝑐 + 611 = 0.",
     "Hence 𝑐 = 15 √ 3 ± 8.",
     "Both are positive; the smaller is −8 + 15 √ 3.",
-    "MATHEMATICS AA HL Solutions / 3.6 SL 3.6 SL solutions | Basic trigonometric identities Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -41045,8 +40911,7 @@ window.CONTENT = {
     "13 Divide the double-angle identity by cos 2 𝜃: cos 2𝜃 = 1−tan2 𝜃 1+tan2 𝜃 = 5 13 ."
    ],
    "solution": [
-    "13 Divide the double-angle identity by cos 2 𝜃: cos 2𝜃 = 1−tan2 𝜃 1+tan2 𝜃 = 5 13 .",
-    "MATHEMATICS AA HL Solutions / 3.6 SL"
+    "13 Divide the double-angle identity by cos 2 𝜃: cos 2𝜃 = 1−tan2 𝜃 1+tan2 𝜃 = 5 13 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -41203,8 +41068,7 @@ window.CONTENT = {
    ],
    "solution": [
     "7 cos2 𝜃 = (1 +cos 2𝜃)/2 = 49 625 and sin 2 𝜃 = 576 625 .",
-    "The stated quadrant gives tan 𝜃 = − 24 7 .",
-    "MATHEMATICS AA HL Solutions / 3.6 SL"
+    "The stated quadrant gives tan 𝜃 = − 24 7 ."
    ],
    "misconceptions": [],
    "format": "short",
@@ -41342,7 +41206,6 @@ window.CONTENT = {
     "676 Put 𝑎 = sin2 𝜃, 𝑏 = cos2 𝜃.",
     "Then 𝑎 + 𝑏 = 1 and 𝑎𝑏 = sin2 2𝜃/4 = 25 676 .",
     "Therefore 𝑎3 + 𝑏3 = (𝑎 + 𝑏)3 − 3𝑎𝑏(𝑎 + 𝑏) =601 676 .",
-    "MATHEMATICS AA HL Solutions / 3.7 SL 3.7 SL solutions | Trigonometric graphs and models Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -41498,8 +41361,7 @@ window.CONTENT = {
    ],
    "solution": [
     "4 ) + 6 𝑎 = (10 − (2))/2 = 4, 𝑑 = (10 + (2))/2 = 6, and 𝑏 = 2𝜋/8 = 𝜋 4 .",
-    "Substitute these into 𝑎 cos(𝑏𝑡) + 𝑑.",
-    "MATHEMATICS AA HL Solutions / 3.7 SL"
+    "Substitute these into 𝑎 cos(𝑏𝑡) + 𝑑."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -41660,8 +41522,7 @@ window.CONTENT = {
    ],
    "solution": [
     "4 s Set the height equal to √ 2 + 4: cos (𝜋 5 𝑡) = − √ 2 2 .",
-    "The first nonnegative argument is arccos (− √ 2 2 ), giving 𝑡 = 15 4 s.",
-    "MATHEMATICS AA HL Solutions / 3.7 SL"
+    "The first nonnegative argument is arccos (− √ 2 2 ), giving 𝑡 = 15 4 s."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -41802,7 +41663,6 @@ window.CONTENT = {
     "The condition is sin (2𝜋𝑡/10) >2 3 .",
     "In each period the allowed phase has length 𝜋 − 2 arcsin(2 3 ).",
     "Multiply its fraction of 2𝜋 by 1 ⋅ 10: 2.68 hours.",
-    "MATHEMATICS AA HL Solutions / 3.8 SL 3.8 SL solutions | Trigonometric equations Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -41959,8 +41819,7 @@ window.CONTENT = {
    "solution": [
     "6 , 5𝜋 6 , 3𝜋 2 } Set 𝑢 = sin 𝑥.",
     "Factor 2𝑢2 + 𝑢 − 1 = (𝑢 + 1) (2𝑢 − 1), giving 𝑢 ∈ {−1, 1 2 }.",
-    "Discard impossible ratio values and use the interval to obtain {𝜋 6 , 5𝜋 6 , 3𝜋 2 }.",
-    "MATHEMATICS AA HL Solutions / 3.8 SL"
+    "Discard impossible ratio values and use the interval to obtain {𝜋 6 , 5𝜋 6 , 3𝜋 2 }."
    ],
    "misconceptions": [],
    "format": "short",
@@ -42095,8 +41954,7 @@ window.CONTENT = {
    ],
    "solution": [
     "4 , 𝜋 2 , 3𝜋 4 , 3𝜋 2 } Use sin 2𝑥 = 2 sin 𝑥cos 𝑥: cos 𝑥(2 sin 𝑥 − ( √ 2)) = 0.",
-    "Combine cos 𝑥 = 0 with sin 𝑥 = √ 2 2 , giving {𝜋 4 , 𝜋 2 , 3𝜋 4 , 3𝜋 2 }.",
-    "MATHEMATICS AA HL Solutions / 3.8 SL"
+    "Combine cos 𝑥 = 0 with sin 𝑥 = √ 2 2 , giving {𝜋 4 , 𝜋 2 , 3𝜋 4 , 3𝜋 2 }."
    ],
    "misconceptions": [],
    "format": "short",
@@ -42254,7 +42112,6 @@ window.CONTENT = {
     "Rewrite the cosine as sin (𝜋/2 − 1𝑥).",
     "The two branches are 5𝑥 = 𝜋/2 + 2𝑗𝜋and 3𝑥 = 𝜋/2 + 2𝑗𝜋.",
     "They give 5 and 3 roots with no common root; hence 8 distinct roots.",
-    "MATHEMATICS AA HL Solutions / 3.9 AHL 3.9 AHL solutions | Reciprocal and inverse trigonometry Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -42477,8 +42334,7 @@ window.CONTENT = {
    ],
    "solution": [
     "6 First sin (7𝜋 6 ) = −1 2 .",
-    "Select the angle − 𝜋 6 in the principal range of arcsin with that value.",
-    "MATHEMATICS AA HL Solutions / 3.9 AHL"
+    "Select the angle − 𝜋 6 in the principal range of arcsin with that value."
    ],
    "misconceptions": [],
    "format": "short",
@@ -42712,7 +42568,6 @@ window.CONTENT = {
    "solution": [
     "√ 2 4 + √ 6 4 For −1 ≤ 𝑥 ≤ 1 , arccos 𝑥 + arcsin 𝑥 = 𝜋/2 .",
     "Thus (5 + 1)arcsin 𝑥 = 𝜋/2 , so arcsin 𝑥 = 𝜋 12 and 𝑥 = − √ 2 4 + √ 6 4 .",
-    "MATHEMATICS AA HL Solutions / 3.10 AHL 3.10 AHL solutions | Angle addition Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -42870,8 +42725,7 @@ window.CONTENT = {
    ],
    "solution": [
     "65 The missing ratios are cos 𝛼 = 4 5 and sin 𝛽 = 12 13 .",
-    "Then sin (𝛼 + 𝛽) =sin 𝛼 cos 𝛽 + cos 𝛼 sin 𝛽 = 63 65 .",
-    "MATHEMATICS AA HL Solutions / 3.10 AHL"
+    "Then sin (𝛼 + 𝛽) =sin 𝛼 cos 𝛽 + cos 𝛼 sin 𝛽 = 63 65 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -43027,8 +42881,7 @@ window.CONTENT = {
    ],
    "solution": [
     "7 )) Compare coeﬀicients: 𝑅 cos 𝜙 = 7 and 𝑅 sin 𝜙 = 24.",
-    "Hence 𝑅 = √72 + (24)2 = 25 and tan 𝜙 = 24 7 ; the stated interval fixes 𝜙.",
-    "MATHEMATICS AA HL Solutions / 3.10 AHL"
+    "Hence 𝑅 = √72 + (24)2 = 25 and tan 𝜙 = 24 7 ; the stated interval fixes 𝜙."
    ],
    "misconceptions": [],
    "format": "short",
@@ -43171,7 +43024,6 @@ window.CONTENT = {
     "√ 3 + 15 2 Write the expression as √ 289 cos(𝑥 − 𝛼).",
     "The unrestricted peak is at 𝛼 = arctan(8 15 ).",
     "On this interval the maximum occurs at 𝑥 = 𝜋 3 , giving 4 √ 3 + 15 2 .",
-    "MATHEMATICS AA HL Solutions / 3.11 AHL 3.11 AHL solutions | Trigonometric symmetry Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -43333,8 +43185,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The three terms become −2 sin 𝑥, +7 sin 𝑥, and −1 sin 𝑥.",
-    "Thus 𝑘 = −2 + 7 − 1 = 4.",
-    "MATHEMATICS AA HL Solutions / 3.11 AHL"
+    "Thus 𝑘 = −2 + 7 − 1 = 4."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -43494,8 +43345,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The parity of the factors makes the product even.",
-    "Addition formulas express it using frequencies 4, 2; their greatest common divisor is 2, so the least period is 𝜋.",
-    "MATHEMATICS AA HL Solutions / 3.11 AHL"
+    "Addition formulas express it using frequencies 4, 2; their greatest common divisor is 2, so the least period is 𝜋."
    ],
    "misconceptions": [],
    "format": "short",
@@ -43639,7 +43489,6 @@ window.CONTENT = {
     "15 ) After expansion, the coeﬀicient of sin 𝑥 is 8 cos 𝜙 − 15 sin 𝜙.",
     "Evenness requires this coeﬀicient to vanish, so tan 𝜙 = 8/15 = 8 15 .",
     "The given interval selects one angle.",
-    "MATHEMATICS AA HL Solutions / 3.12 AHL 3.12 AHL solutions | Vector representation and reasoning Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -43802,8 +43651,7 @@ window.CONTENT = {
    ],
    "solution": [
     "⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗𝐴𝑃 = 1 3 ⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗𝐴𝐵.",
-    "Therefore 𝑃 = 𝐴 + 1 3 (𝐵 − 𝐴) = (3, 0, 3).",
-    "MATHEMATICS AA HL Solutions / 3.12 AHL"
+    "Therefore 𝑃 = 𝐴 + 1 3 (𝐵 − 𝐴) = (3, 0, 3)."
    ],
    "misconceptions": [],
    "format": "short",
@@ -43969,8 +43817,7 @@ window.CONTENT = {
    "solution": [
     "Write ⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗𝐴𝐶 = 𝜆 ⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗𝐴𝐵.",
     "The 𝑦-coordinate gives 𝜆 = (−3 − (1))/(−1) = 4.",
-    "Hence 𝑘 = −3 + (4)(2) = 5; the 𝑧-coordinate agrees.",
-    "MATHEMATICS AA HL Solutions / 3.12 AHL"
+    "Hence 𝑘 = −3 + (4)(2) = 5; the 𝑧-coordinate agrees."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -44109,7 +43956,6 @@ window.CONTENT = {
     "5 On 𝐴𝐶, 𝐺 = 𝜆(4 b + d).",
     "On 𝐵𝐷, 𝐺 = (1 − 𝜇)b + 𝜇d.",
     "Comparing coeﬀicients gives 4𝜆 = 1 − 𝜇 and 𝜆 = 𝜇 , so 𝜆 = 1 5 .",
-    "MATHEMATICS AA HL Solutions / 3.13 AHL 3.13 AHL solutions | Scalar products Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -44334,8 +44180,7 @@ window.CONTENT = {
    ],
    "solution": [
     "cos 𝜃 = (a ⋅ b)/(|a||b|) = 0.",
-    "Therefore 𝜃 = arccos(0) = 90∘.",
-    "MATHEMATICS AA HL Solutions / 3.13 AHL"
+    "Therefore 𝜃 = arccos(0) = 90∘."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -44569,7 +44414,6 @@ window.CONTENT = {
     "The two dot conditions give 𝑥 = 𝑠 + 1 , 𝑦 = 𝑠 − 1 , and 𝑧 = −2𝑠 .",
     "The norm gives 6𝑠2 + 2 = 26, hence 𝑠 = ±2.",
     "Since 𝑧 > 0, take 𝑠 = −2, giving (−1, −3, 4).",
-    "MATHEMATICS AA HL Solutions / 3.14 AHL 3.14 AHL solutions | Lines and motion Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -44737,8 +44581,7 @@ window.CONTENT = {
    ],
    "solution": [
     "2 = 𝑦+2 1 = 𝑧−3 −1 The component equations are 𝑥 = 1 + (2)𝜆, 𝑦 = −2 + (1)𝜆, and 𝑧 = 3 + (−1)𝜆.",
-    "Solve each for 𝜆 and equate the results.",
-    "MATHEMATICS AA HL Solutions / 3.14 AHL"
+    "Solve each for 𝜆 and equate the results."
    ],
    "misconceptions": [],
    "format": "short",
@@ -44901,8 +44744,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Use the absolute dot product for the smaller angle: cos 𝜃 = 1 2 .",
-    "Therefore 𝜃 = 60∘.",
-    "MATHEMATICS AA HL Solutions / 3.14 AHL"
+    "Therefore 𝜃 = 60∘."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -45039,7 +44881,6 @@ window.CONTENT = {
    "solution": [
     "51 m The squared separation is (2𝑡 − 10)2 + 4𝑡2 + 12 = 8(𝑡 −5 2 )2 + 51.",
     "Its minimum is 51 at 𝑡 = 5 2 ≥ 0, so the separation is √ 51 m.",
-    "MATHEMATICS AA HL Solutions / 3.15 AHL 3.15 AHL solutions | Relationships between lines Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -45195,8 +45036,7 @@ window.CONTENT = {
    "solution": [
     "Equating the first two coordinates gives 𝜆 = 2 and 𝜇 = −1 .",
     "The third coordinate also agrees.",
-    "Substi- tution gives the intersection (2, 1, 3).",
-    "MATHEMATICS AA HL Solutions / 3.15 AHL"
+    "Substi- tution gives the intersection (2, 1, 3)."
    ],
    "misconceptions": [],
    "format": "short",
@@ -45363,8 +45203,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The 𝑥- and 𝑦-equations give 𝜆 = 1, 𝜇 = −2.",
-    "Matching the 𝑧-coordinates then gives 𝑘 = 0 − (−2)(2) = 4.",
-    "MATHEMATICS AA HL Solutions / 3.15 AHL"
+    "Matching the 𝑧-coordinates then gives 𝑘 = 0 − (−2)(2) = 4."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -45502,7 +45341,6 @@ window.CONTENT = {
    "solution": [
     "Solving the path-intersection equations gives 𝑡 = 6 for 𝐴 and 𝑠 = 1 for 𝐵.",
     "To reach that point simultaneously, 𝐵 must start 6 − 1 = 5 seconds after 𝐴.",
-    "MATHEMATICS AA HL Solutions / 3.16 AHL 3.16 AHL solutions | Vector products and area Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -45673,8 +45511,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The edge vectors are (2, 0, 0)and (0, 3, 4), with cross product (0, −8, 6).",
-    "The triangle area is half its magnitude: 5.",
-    "MATHEMATICS AA HL Solutions / 3.16 AHL"
+    "The triangle area is half its magnitude: 5."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -45808,8 +45645,7 @@ window.CONTENT = {
    ],
    "solution": [
     "46 (−6, −1, 3) A perpendicular direction with positive 𝑧-component is (−6, −1, 3).",
-    "Its magnitude is √ 46, so divide by√ 46.",
-    "MATHEMATICS AA HL Solutions / 3.16 AHL"
+    "Its magnitude is √ 46, so divide by√ 46."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -45969,7 +45805,6 @@ window.CONTENT = {
     "The cross product is (3, −3𝑡, 𝑡2 −1).",
     "Its squared magnitude is 54, so setting 𝑢 = 𝑡2 gives 𝑢2 +7𝑢−44 = 0, with roots {−11, 4}.",
     "Only 𝑢 = 4 is positive; hence 𝑡 = 2.",
-    "MATHEMATICS AA HL Solutions / 3.17 AHL 3.17 AHL solutions | Plane equations Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -46151,8 +45986,7 @@ window.CONTENT = {
    ],
    "solution": [
     "A normal is the cross product of the two directions, (−2, 1, 2).",
-    "Its dot product with the base point is −3, giving the stated Cartesian equation.",
-    "MATHEMATICS AA HL Solutions / 3.17 AHL"
+    "Its dot product with the base point is −3, giving the stated Cartesian equation."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -46294,8 +46128,7 @@ window.CONTENT = {
    "solution": [
     "Two in-plane directions are (1, 2, 0)and (−1, 1, 3).",
     "Their cross product is (6, −3, 3).",
-    "Use the first point to obta in the plane constant 18.",
-    "MATHEMATICS AA HL Solutions / 3.17 AHL"
+    "Use the first point to obta in the plane constant 18."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -46440,7 +46273,6 @@ window.CONTENT = {
     "Use the plane family (𝑥 + 𝑦 + 𝑧 − 1) + 𝜆(𝑥 − 𝑦 + 2𝑧) = 0.",
     "Substitution of (1, 0, −1)gives −1 + (−1)𝜆 = 0, so 𝜆 = −1.",
     "Substitute and simplify.",
-    "MATHEMATICS AA HL Solutions / 3.18 AHL 3.18 AHL solutions | Intersections and spatial angles Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -46620,8 +46452,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Subtracting gives 𝑦 = 2, and adding gives 𝑥 + 𝑧 = 3.",
-    "Setting 𝑧 = 0 gives (3, 2, 0); a direction is (1, 0, −1).",
-    "MATHEMATICS AA HL Solutions / 3.18 AHL"
+    "Setting 𝑧 = 0 gives (3, 2, 0); a direction is (1, 0, −1)."
    ],
    "misconceptions": [],
    "format": "short",
@@ -46761,8 +46592,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The line-plane angle is complementary to the angle with the normal.",
-    "Hence sin 𝜃 = |d⋅n|/(|d||n|) = √ 21 14 , giving 𝜃 = 19.1∘.",
-    "MATHEMATICS AA HL Solutions / 3.18 AHL"
+    "Hence sin 𝜃 = |d⋅n|/(|d||n|) = √ 21 14 , giving 𝜃 = 19.1∘."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -46906,7 +46736,6 @@ window.CONTENT = {
    "solution": [
     "6 The first two planes give 𝑦 = 1 and 𝑥 + 𝑧 = 1 , so 𝐿 has direction (1, 0, −1).",
     "With the third plane’s normal (1, 1, 0), sin 𝜃 = 1 2 , hence 𝜃 = 𝜋 6 .",
-    "MATHEMATICS AA HL Solutions / 4.1 SL 4.1 SL solutions | Data quality and sampling Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -47135,8 +46964,7 @@ window.CONTENT = {
     "If willingness to respond is related to fitness, the respondents may not represent all staff."
    ],
    "solution": [
-    "If willingness to respond is related to fitness, the respondents may not represent all staff.",
-    "MATHEMATICS AA HL Solutions / 4.1 SL"
+    "If willingness to respond is related to fitness, the respondents may not represent all staff."
    ],
    "misconceptions": [],
    "format": "short",
@@ -47367,7 +47195,6 @@ window.CONTENT = {
    ],
    "solution": [
     "Complete cases under-represent high spenders, which can pull the estimated mean downward.",
-    "MATHEMATICS AA HL Solutions / 4.2 SL 4.2 SL solutions | Statistical displays Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -47584,8 +47411,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The median cumulative frequency is 35.",
-    "Linear interpolation gives 10 + 2035 − 13 45 − 13 = 23.750.",
-    "MATHEMATICS AA HL Solutions / 4.2 SL"
+    "Linear interpolation gives 10 + 2035 − 13 45 − 13 = 23.750."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -47807,7 +47633,6 @@ window.CONTENT = {
    "solution": [
     "The cumulative proportion is (6 + 𝑘)/(14 + 𝑘) =9 13 .",
     "Cross-multiplying and solving gives 𝑘 = 12.",
-    "MATHEMATICS AA HL Solutions / 4.3 SL 4.3 SL solutions | Location and spread Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -48021,8 +47846,7 @@ window.CONTENT = {
    ],
    "solution": [
     "6 The mean is 3.",
-    "The variance is ((3)2 + 0 + (3)2)/3 = 6, so the standard deviation is √ 6.",
-    "MATHEMATICS AA HL Solutions / 4.3 SL"
+    "The variance is ((3)2 + 0 + (3)2)/3 = 6, so the standard deviation is √ 6."
    ],
    "misconceptions": [],
    "format": "short",
@@ -48249,7 +48073,6 @@ window.CONTENT = {
     "The mean is (8 + 𝑡)/3.",
     "Substitution in the variance formula simplifies to 2(𝑡 − 4)2/9 = 8 9 .",
     "Therefore 𝑡 − 4 = 2 using 𝑡 > 4, so 𝑡 = 6.",
-    "MATHEMATICS AA HL Solutions / 4.4 SL 4.4 SL solutions | Correlation and predicting y Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -48451,8 +48274,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The fitted slope is 2.7 and intercept is 1.3.",
-    "Hence ̂ 𝑦 = 1.3 + (2.7)(3.5) = 10.750.",
-    "MATHEMATICS AA HL Solutions / 4.4 SL"
+    "Hence ̂ 𝑦 = 1.3 + (2.7)(3.5) = 10.750."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -48702,7 +48524,6 @@ window.CONTENT = {
    "solution": [
     "2 Substitute 𝑥 = (𝑢 − 3)/4 and 𝑣 = 5 ̂ 𝑦 + 4.",
     "The coeﬀicient of 𝑢 becomes 5 × 6/4 = 15 2 .",
-    "MATHEMATICS AA HL Solutions / 4.5 SL 4.5 SL solutions | Probability foundations Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -48851,8 +48672,7 @@ window.CONTENT = {
    ],
    "solution": [
     "9 There are 36 equally likely ordered outcomes.",
-    "Exactly 4 pairs have sum 5, so the probability is 4/36 = 1 9 .",
-    "MATHEMATICS AA HL Solutions / 4.5 SL"
+    "Exactly 4 pairs have sum 5, so the probability is 4/36 = 1 9 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -48984,8 +48804,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Add the individual expected indicators: 𝐸(𝑁 ) = 120 ×3 10 = 36.",
-    "Independence is not needed for this expectation.",
-    "MATHEMATICS AA HL Solutions / 4.5 SL"
+    "Independence is not needed for this expectation."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -49137,7 +48956,6 @@ window.CONTENT = {
    ],
    "solution": [
     "170 Pool counts before dividing: the event occurs 41 times in 170 trials, giving 41 170 .",
-    "MATHEMATICS AA HL Solutions / 4.6 SL 4.6 SL solutions | Combining events Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -49330,8 +49148,7 @@ window.CONTENT = {
     "11 Multiply branch probabilities: 5 11 4 10 = 2 11 ."
    ],
    "solution": [
-    "11 Multiply branch probabilities: 5 11 4 10 = 2 11 .",
-    "MATHEMATICS AA HL Solutions / 4.6 SL"
+    "11 Multiply branch probabilities: 5 11 4 10 = 2 11 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -49570,7 +49387,6 @@ window.CONTENT = {
    ],
    "solution": [
     "3 Add the probabilities of the two disjoint success paths: 4 5 (3/4) + (1 −4 5 )(1/3) =2 3 .",
-    "MATHEMATICS AA HL Solutions / 4.7 SL 4.7 SL solutions | Discrete distributions and expectation Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -49785,8 +49601,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The expected prize is 25 × 2 5 = 10.",
-    "A fair fee equals this expectation.",
-    "MATHEMATICS AA HL Solutions / 4.7 SL"
+    "A fair fee equals this expectation."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -50006,7 +49821,6 @@ window.CONTENT = {
     "9 𝑃 (𝑅𝑅) =5 18 and 𝑃 (one of each ) = 5 9 .",
     "The expected payout is 30(5 18 ) + 8(5 9 ) = 115 9 .",
     "Subtract the fee 5 to obtain 70 9 .",
-    "MATHEMATICS AA HL Solutions / 4.8 SL 4.8 SL solutions | Binomial models Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -50200,8 +50014,7 @@ window.CONTENT = {
     "𝑃 (𝑋 = 4) = (12 4 )(0.4)4(0.6)8 ≈ 0.213."
    ],
    "solution": [
-    "𝑃 (𝑋 = 4) = (12 4 )(0.4)4(0.6)8 ≈ 0.213.",
-    "MATHEMATICS AA HL Solutions / 4.8 SL"
+    "𝑃 (𝑋 = 4) = (12 4 )(0.4)4(0.6)8 ≈ 0.213."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -50439,7 +50252,6 @@ window.CONTENT = {
    "solution": [
     "Require 1 − (0.80)𝑛 ≥ 0.94, so 𝑛 ≥ ln(0.06)/ln(0.80) = 12.60808.",
     "Round upward to 13.",
-    "MATHEMATICS AA HL Solutions / 4.9 SL 4.9 SL solutions | Normal models with known parameters Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -50660,8 +50472,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Standardize to 𝑧 = (134 − 130)/8 = 0.5.",
-    "The upper-tail area is 1 − Φ(0.5) ≈ 0.309.",
-    "MATHEMATICS AA HL Solutions / 4.9 SL"
+    "The upper-tail area is 1 − Φ(0.5) ≈ 0.309."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -50879,7 +50690,6 @@ window.CONTENT = {
    ],
    "solution": [
     "Since {𝑋 > 89} ⊂ {𝑋 > 80}, the conditional probability is 𝑃 (𝑋 > 89)/𝑃 (𝑋 > 80) = [1 − Φ(1.5)]/0.5 ≈ 0.134.",
-    "MATHEMATICS AA HL Solutions / 4.10 SL 4.10 SL solutions | Predicting x from y Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -51100,8 +50910,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Using 𝑦 as the predictor gives slope 2.1 and intercept 2.9.",
-    "Therefore ̂ 𝑥 = 2.9 + (2.1)(3.5) = 10.250.",
-    "MATHEMATICS AA HL Solutions / 4.10 SL"
+    "Therefore ̂ 𝑥 = 2.9 + (2.1)(3.5) = 10.250."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -51333,7 +51142,6 @@ window.CONTENT = {
     "The correct prediction is 8 3 + 16/3 = 8 .",
     "Reversing the other line gives (16 − (1))/(3/2) = 10.",
     "Their difference is 2.",
-    "MATHEMATICS AA HL Solutions / 4.11 SL 4.11 SL solutions | Conditional probability and indepen- dence Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -51488,8 +51296,7 @@ window.CONTENT = {
    ],
    "solution": [
     "7 The union probability is 3 10 + 1/2 − 1 10 = 7 10 .",
-    "Since the intersection is contained in the union, divide 1 10 by 7 10 to obtain 1 7 .",
-    "MATHEMATICS AA HL Solutions / 4.11 SL"
+    "Since the intersection is contained in the union, divide 1 10 by 7 10 to obtain 1 7 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -51621,8 +51428,7 @@ window.CONTENT = {
    ],
    "solution": [
     "13 Among the 26 people in B, 10 are also in A.",
-    "Thus 𝑃 (𝐴 ∣ 𝐵) = 10/26 =5 13 .",
-    "MATHEMATICS AA HL Solutions / 4.11 SL"
+    "Thus 𝑃 (𝐴 ∣ 𝐵) = 10/26 =5 13 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -51783,7 +51589,6 @@ window.CONTENT = {
     "5 Write 𝑝 = 𝑃 (𝐵).",
     "Then 4 5 /(4 5 + 𝑝 − 4 5 𝑝) =20 23 .",
     "Solving this equation gives 𝑝 = 3 5 .",
-    "MATHEMATICS AA HL Solutions / 4.12 SL 4.12 SL solutions | Standardization and unknown parameters Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -51998,8 +51803,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The standard-normal percentile is 𝑧 = 1.9599640.",
-    "Thus (56 − 45)/𝜎 = 𝑧, giving 𝜎 = (11)/𝑧 ≈ 5.612.",
-    "MATHEMATICS AA HL Solutions / 4.12 SL"
+    "Thus (56 − 45)/𝜎 = 𝑧, giving 𝜎 = (11)/𝑧 ≈ 5.612."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -52229,7 +52033,6 @@ window.CONTENT = {
     "The mean is the midpoint 64.",
     "Each tail has probability 0.025, so (78 − 64)/𝜎 = Φ−1(0.975) = 1.9599640.",
     "Hence 𝜎 ≈ 7.143.",
-    "MATHEMATICS AA HL Solutions / 4.13 AHL 4.13 AHL solutions | Bayesian updating Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -52381,8 +52184,7 @@ window.CONTENT = {
    ],
    "solution": [
     "3 Total success probability is (1/4)(1 10 ) + (1/4)(1 5 ) + (1/2)(3 10 ) = 9 40 .",
-    "The C-success probability is 3 20 , so the posterior is 2 3 .",
-    "MATHEMATICS AA HL Solutions / 4.13 AHL"
+    "The C-success probability is 3 20 , so the posterior is 2 3 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -52514,8 +52316,7 @@ window.CONTENT = {
    ],
    "solution": [
     "29 Conditional independence gives 𝑃 (++ ∣ 𝐴) = (3/4)2 and 𝑃 (++ ∣ 𝐵) = (1/4)2.",
-    "Bayes gives 27 80 29 80 = 27 29 .",
-    "MATHEMATICS AA HL Solutions / 4.13 AHL"
+    "Bayes gives 27 80 29 80 = 27 29 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -52673,7 +52474,6 @@ window.CONTENT = {
     "5 Let 𝑝 = 𝑃 (𝐴).",
     "Bayes gives 3𝑝/4 3𝑝/4 + (1 − 𝑝)/4= 9 11 , or 3𝑝/(1 + 2𝑝) =9 11 .",
     "Solving gives 𝑝 = 3 5 .",
-    "MATHEMATICS AA HL Solutions / 4.14 AHL 4.14 AHL solutions | Moments and continuous distributions Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -52827,8 +52627,7 @@ window.CONTENT = {
     "3 𝐸(𝑋) =∫ 2 0 𝑥𝑓(𝑥) 𝑑𝑥 =1 2 ∫ 2 0 𝑥2 𝑑𝑥 = 4 3 ."
    ],
    "solution": [
-    "3 𝐸(𝑋) =∫ 2 0 𝑥𝑓(𝑥) 𝑑𝑥 =1 2 ∫ 2 0 𝑥2 𝑑𝑥 = 4 3 .",
-    "MATHEMATICS AA HL Solutions / 4.14 AHL"
+    "3 𝐸(𝑋) =∫ 2 0 𝑥𝑓(𝑥) 𝑑𝑥 =1 2 ∫ 2 0 𝑥2 𝑑𝑥 = 4 3 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -52981,8 +52780,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The density is a downward-opening quadratic with zeros 0, 4.",
-    "Its maximum occurs halfway between them, at 𝑥 = 2.",
-    "MATHEMATICS AA HL Solutions / 4.14 AHL"
+    "Its maximum occurs halfway between them, at 𝑥 = 2."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -53121,7 +52919,6 @@ window.CONTENT = {
     "32 Normalization and the mean give 4𝑎 + 8𝑏 = 1 and 8𝑎 + 64 3 𝑏 = 7 3 .",
     "Solving gives 𝑎 = 1 8 , 𝑏 = 1 16 .",
     "Thus 𝑃 (𝑋 > 1) = 1 −∫ 1 0 (𝑎 + 𝑏𝑥) 𝑑𝑥 = 1 − 𝑎 − 𝑏/2 =27 32 .",
-    "MATHEMATICS AA HL Solutions / 5.1 SL 5.1 SL solutions | Limits and the meaning of a derivative Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -53138,7 +52935,7 @@ window.CONTENT = {
    "node": "m-5-1",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "For ℎ = −0.1, −0.01, 0.01, 0.1, the secant gradients [𝑓(2 + ℎ) − 𝑓(2)]/ℎare respectively 39 10 , 399 100 , 401 100 , 41 10 . Estimate 𝑓 ′(2).",
+   "prompt": "For ℎ = −0.1, −0.01, 0.01, 0.1, the secant gradients [𝑓(2 + ℎ) − 𝑓(2)]/ℎ are respectively 39/10, 399/100, 401/100, 41/10. Estimate 𝑓 ′(2).",
    "hints": [
     "The secant gradients approach 4 as ℎ tends to zero from both sides."
    ],
@@ -53160,7 +52957,7 @@ window.CONTENT = {
    "node": "m-5-1",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "For ℎ = −0.1, −0.01, 0.01, 0.1 , the secant gradients [𝑓(2 + ℎ) − 𝑓(2)]/ℎ are respectively − 16 5 , − 151 50 , − 149 50 , − 14 5 . Estimate 𝑓 ′(2).",
+   "prompt": "For ℎ = −0.1, −0.01, 0.01, 0.1 , the secant gradients [𝑓(2 + ℎ) − 𝑓(2)]/ℎ are respectively −16/5, −151/50, −149/50, −14/5. Estimate 𝑓 ′(2).",
    "hints": [
     "The secant gradients approach −3 as ℎ tends to zero from both sides."
    ],
@@ -53182,7 +52979,7 @@ window.CONTENT = {
    "node": "m-5-1",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "For ℎ = −0.1, −0.01, 0.01, 0.1, the secant gradients [𝑓(2 + ℎ) − 𝑓(2)]/ℎare respectively 71 10 , 701 100 , 699 100 , 69 10 . Estimate 𝑓 ′(2).",
+   "prompt": "For ℎ = −0.1, −0.01, 0.01, 0.1, the secant gradients [𝑓(2 + ℎ) − 𝑓(2)]/ℎ are respectively 71/10, 701/100, 699/100, 69/10. Estimate 𝑓 ′(2).",
    "hints": [
     "The secant gradients approach 7 as ℎ tends to zero from both sides."
    ],
@@ -53280,8 +53077,7 @@ window.CONTENT = {
    ],
    "solution": [
     "From either side the sampled outputs approach 5.",
-    "The separate value 𝑓(1) = 9 does not change this estimated limit.",
-    "MATHEMATICS AA HL Solutions / 5.1 SL"
+    "The separate value 𝑓(1) = 9 does not change this estimated limit."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -53435,8 +53231,7 @@ window.CONTENT = {
    ],
    "solution": [
     "A two-sided limit requires the two one-sided values to agree.",
-    "Since 7 ≠ 6, it does not exist.",
-    "MATHEMATICS AA HL Solutions / 5.1 SL"
+    "Since 7 ≠ 6, it does not exist."
    ],
    "misconceptions": [],
    "format": "short",
@@ -53568,8 +53363,7 @@ window.CONTENT = {
    ],
    "solution": [
     "2 A kilogram contains 1000 grams.",
-    "Divide the numerical rate by 1000: 3500/1000 = 3.5 kilograms per second.",
-    "MATHEMATICS AA HL Solutions / 5.1 SL"
+    "Divide the numerical rate by 1000: 3500/1000 = 3.5 kilograms per second."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -53799,8 +53593,7 @@ window.CONTENT = {
    ],
    "solution": [
     "A small change satisfies Δ𝑌 = 2Δ𝑉 and Δ𝑋 = Δ𝑡/5 .",
-    "Hence the plotted slope is 10Δ𝑉 /Δ𝑡, so the physical rate is 30/10 = 3.",
-    "MATHEMATICS AA HL Solutions / 5.1 SL"
+    "Hence the plotted slope is 10Δ𝑉 /Δ𝑡, so the physical rate is 30/10 = 3."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -54030,8 +53823,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Five minutes is 1/12 hour, so the change is approximately −36/12 = −3 litres.",
-    "The rate in cubic metres per second is −36/(1000 ⋅ 3600) = −10−5.",
-    "MATHEMATICS AA HL Solutions / 5.1 SL"
+    "The rate in cubic metres per second is −36/(1000 ⋅ 3600) = −10−5."
    ],
    "misconceptions": [],
    "format": "short",
@@ -54253,8 +54045,7 @@ window.CONTENT = {
    "solution": [
     "The numerator error is at most 2𝜀, and the denominator is 2ℎ, giving bound 𝜀/ℎ.",
     "This is 0.1 and 1 for the two steps.",
-    "Although a smaller step can reduce the ideal secant approximation error, its larger error amplification may dominate.",
-    "MATHEMATICS AA HL Solutions / 5.1 SL"
+    "Although a smaller step can reduce the ideal secant approximation error, its larger error amplification may dominate."
    ],
    "misconceptions": [],
    "format": "short",
@@ -54278,7 +54069,6 @@ window.CONTENT = {
     "The displayed gradient is 5𝑉 ′(4)/𝑎 = −10/𝑎.",
     "Equating it to −5/2 gives 𝑎 = 4; 4𝑎 + 𝑏 = 10 gives 𝑏 = −6.",
     "The displayed input changes by 0.08, so the tangent estimate is 14 − (5/2)(0.08) = 13.8.",
-    "MATHEMATICS AA HL Solutions / 5.2 SL 5.2 SL solutions | Increasing and decreasing behaviour Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -54450,8 +54240,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The denominator 𝑥2 + 1 is always positive.",
-    "The numerator is negative exactly when 𝑥 < 2 , giving (−∞, 2).",
-    "MATHEMATICS AA HL Solutions / 5.2 SL"
+    "The numerator is negative exactly when 𝑥 < 2 , giving (−∞, 2)."
    ],
    "misconceptions": [],
    "format": "short",
@@ -54626,8 +54415,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The squared factor is non-negative and vanishes only at 2, which lies above 0.",
-    "The product is negative precisely for 𝑥 < 0, so the answer is (−∞, 0).",
-    "MATHEMATICS AA HL Solutions / 5.2 SL"
+    "The product is negative precisely for 𝑥 < 0, so the answer is (−∞, 0)."
    ],
    "misconceptions": [],
    "format": "short",
@@ -54765,8 +54553,7 @@ window.CONTENT = {
    ],
    "solution": [
     "We need 𝑘 ≥ 𝑥2 everywhere.",
-    "The largest 𝑥2 on the interval is max (9, 25) = 25, so the smallest allowed 𝑘 is 25.",
-    "MATHEMATICS AA HL Solutions / 5.2 SL"
+    "The largest 𝑥2 on the interval is max (9, 25) = 25, so the smallest allowed 𝑘 is 25."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -55003,8 +54790,7 @@ window.CONTENT = {
    "solution": [
     "The denominator is positive.",
     "The inequality 1 −ln 𝑥 > 0 is equivalent to ln 𝑥 < 1, or 𝑥 < 𝑒.",
-    "Reta in the domain restriction 𝑥 > 0.",
-    "MATHEMATICS AA HL Solutions / 5.2 SL"
+    "Reta in the domain restriction 𝑥 > 0."
    ],
    "misconceptions": [],
    "format": "short",
@@ -55239,8 +55025,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The inequality is |𝑥 − 1| < √ 𝑘, giving an interval of length 2 √ 𝑘.",
-    "Setting this equal to 6 gives 𝑘 = 9 , and its endpoints are 1 ± 3.",
-    "MATHEMATICS AA HL Solutions / 5.2 SL"
+    "Setting this equal to 6 gives 𝑘 = 9 , and its endpoints are 1 ± 3."
    ],
    "misconceptions": [],
    "format": "short",
@@ -55451,8 +55236,7 @@ window.CONTENT = {
    "solution": [
     "The derivative is nonpositive everywhere and is zero at at most two isolated inputs.",
     "Between any two distinct inputs it is negative on some nonempty interval, so the function has a strictly negative net change.",
-    "The same argument applies when the two zeros coincide; there is still no constant interval.",
-    "MATHEMATICS AA HL Solutions / 5.2 SL"
+    "The same argument applies when the two zeros coincide; there is still no constant interval."
    ],
    "misconceptions": [],
    "format": "short",
@@ -55476,7 +55260,6 @@ window.CONTENT = {
     "Negativity throughout (1, 3)means the root interval contains it: 𝑎 ≤ 1 and 𝑏 ≥ 3 .",
     "Positivity at every 𝑥 > 4 requires 𝑏 ≤ 4; otherwise some such inputs lie between the roots.",
     "Using 𝑏 = 4 − 𝑎gives 0 ≤ 𝑎 ≤ 1, which also ensures 𝑎 < 𝑏.",
-    "MATHEMATICS AA HL Solutions / 5.3 SL 5.3 SL solutions | Differentiating integer powers Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -55699,8 +55482,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Differentiation gives 𝑓 ′(𝑥) = 5𝑎𝑥4 + 10.",
-    "Therefore 5𝑎 + 10 = 0, so 𝑎 = −2.",
-    "MATHEMATICS AA HL Solutions / 5.3 SL"
+    "Therefore 5𝑎 + 10 = 0, so 𝑎 = −2."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -55947,8 +55729,7 @@ window.CONTENT = {
    "solution": [
     "The derivative is 3𝑥2 + 2𝑎𝑥 + 𝑏.",
     "A repeated root at 3 requires 𝑓 ′(𝑥) = 3(𝑥 − 3)2.",
-    "Comparing coeﬀicients gives 𝑎 = −9 and 𝑏 = 27.",
-    "MATHEMATICS AA HL Solutions / 5.3 SL"
+    "Comparing coeﬀicients gives 𝑎 = −9 and 𝑏 = 27."
    ],
    "misconceptions": [],
    "format": "short",
@@ -56203,8 +55984,7 @@ window.CONTENT = {
    "solution": [
     "The derivative is 6𝑥2 + 2𝑎𝑥 + 𝑏.",
     "Equality gives 6 − 2𝑎 + 𝑏 = 24 + 4𝑎 + 𝑏.",
-    "Cancel 𝑏, obtaining −6𝑎 = 18, so 𝑎 = −3.",
-    "MATHEMATICS AA HL Solutions / 5.3 SL"
+    "Cancel 𝑏, obtaining −6𝑎 = 18, so 𝑎 = −3."
    ],
    "misconceptions": [],
    "format": "short",
@@ -56442,8 +56222,7 @@ window.CONTENT = {
     "√ 2.",
     "𝑓′(𝑥) = 3𝑥2 − 12/𝑥2.",
     "Multiplication by 𝑥2 gives 3𝑥4 − 12 = 0 , so 𝑥4 = 4.",
-    "The two real solutions are ± √ 2, both nonzero.",
-    "MATHEMATICS AA HL Solutions / 5.3 SL"
+    "The two real solutions are ± √ 2, both nonzero."
    ],
    "misconceptions": [],
    "format": "short",
@@ -56659,7 +56438,6 @@ window.CONTENT = {
     "The derivative is 3𝑥2 + 𝑝 − 𝑞/𝑥2, so its equation becomes 3𝑢2 + 𝑝𝑢 − 𝑞 = 0.",
     "The repeated-root condition requires 3(𝑢 − 4)2 = 3𝑢2 − 24𝑢 + 48.",
     "Hence 𝑝 = −24, 𝑞 = −48, and the domain gives 𝑥 = √ 4 = 2.",
-    "MATHEMATICS AA HL Solutions / 5.4 SL 5.4 SL solutions | Tangents and normals Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -56820,8 +56598,7 @@ window.CONTENT = {
    ],
    "solution": [
     "At the point, 𝑦 = 6 and the tangent gradient is 11.",
-    "Using 𝑦 − 𝑦0 = 𝑚(𝑥 − 𝑥0)gives 𝑦 = 11𝑥 − 16.",
-    "MATHEMATICS AA HL Solutions / 5.4 SL"
+    "Using 𝑦 − 𝑦0 = 𝑚(𝑥 − 𝑥0)gives 𝑦 = 11𝑥 − 16."
    ],
    "misconceptions": [],
    "format": "short",
@@ -56981,8 +56758,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The normal gradient is −1/(6), and the point has 𝑦 = 13.",
-    "In 𝑦 − 13 = −1 6 (𝑥 − (3)), set 𝑦 = 0 to obtain 𝑥 = 81.",
-    "MATHEMATICS AA HL Solutions / 5.4 SL"
+    "In 𝑦 − 13 = −1 6 (𝑥 − (3)), set 𝑦 = 0 to obtain 𝑥 = 81."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -57120,8 +56896,7 @@ window.CONTENT = {
    "solution": [
     "A tangent of gradient 𝑚 to 𝑥2 has intercept −𝑚2/4.",
     "Tangency to the second parabola gives intercept 12 − 5𝑚 + 𝑚2/4.",
-    "Equating gives 𝑚2 − 10𝑚 + 24 = 0, whose roots are {4, 6}.",
-    "MATHEMATICS AA HL Solutions / 5.4 SL"
+    "Equating gives 𝑚2 − 10𝑚 + 24 = 0, whose roots are {4, 6}."
    ],
    "misconceptions": [],
    "format": "short",
@@ -57384,8 +57159,7 @@ window.CONTENT = {
    "solution": [
     "The point of contact lies on the line, so 𝑎 + 𝑏 + 1 = 2 , or 𝑎 + 𝑏 = 1 .",
     "Its gradient is 3, so 2𝑎 + 𝑏 = 3 .",
-    "Subtraction gives 𝑎 = 2, then 𝑏 = −1.",
-    "MATHEMATICS AA HL Solutions / 5.4 SL"
+    "Subtraction gives 𝑎 = 2, then 𝑏 = −1."
    ],
    "misconceptions": [],
    "format": "short",
@@ -57630,8 +57404,7 @@ window.CONTENT = {
    "solution": [
     "A slope- 𝑚 tangent to the first parabola has intercept −𝑚2/4.",
     "To the second it has intercept 4 − 2𝑚 − 𝑚2/4.",
-    "Equating intercepts gives 4 − 2𝑚 = 0, so 𝑚 = 2 and the common intercept is −1.",
-    "MATHEMATICS AA HL Solutions / 5.4 SL"
+    "Equating intercepts gives 4 − 2𝑚 = 0, so 𝑚 = 2 and the common intercept is −1."
    ],
    "misconceptions": [],
    "format": "short",
@@ -57850,8 +57623,7 @@ window.CONTENT = {
     "At 1, the curve value is 3 and gradient is 4, giving 𝑎 + 𝑏 + 𝑐 = 3 and 2𝑎 + 𝑏 = 4.",
     "A normal slope −1/6 at 2 requires 4𝑎 + 𝑏 = 6 .",
     "Hence 𝑎 = 1, 𝑏 = 2, 𝑐 = 0 .",
-    "The point at 2 is (2, 8), which fixes the normal equation.",
-    "MATHEMATICS AA HL Solutions / 5.5 SL 5.5 SL solutions | Antiderivatives and numerical integrals Question numbers link back to the practice section."
+    "The point at 2 is (2, 8), which fixes the normal equation."
    ],
    "misconceptions": [],
    "format": "short",
@@ -58031,8 +57803,7 @@ window.CONTENT = {
    "solution": [
     "Write 𝑓(𝑥) = 2𝑥3 − 𝑥 + 𝐶.",
     "The change from 0 to 2 is [2𝑥3 − 𝑥]2 0 = 14.",
-    "Adding the given starting value gives 17.",
-    "MATHEMATICS AA HL Solutions / 5.5 SL"
+    "Adding the given starting value gives 17."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -58166,8 +57937,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The curve is positive, so its area is ∫ 1 0 𝑒−4𝑥2 𝑑𝑥.",
-    "Numerical integration gives 0.441040695 …, so the answer is 0.441.",
-    "MATHEMATICS AA HL Solutions / 5.5 SL"
+    "Numerical integration gives 0.441040695 …, so the answer is 0.441."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -58305,8 +58075,7 @@ window.CONTENT = {
    "solution": [
     "Solve ∫ 𝑢 0 𝑒−𝑥2 𝑑𝑥 = 7 10 numerically.",
     "The integrand is positive, so the area increases with 𝑢 and the solution is unique.",
-    "Numerical solving gives 𝑢 = 0.886143006 …, hence 0.886.",
-    "MATHEMATICS AA HL Solutions / 5.5 SL"
+    "Numerical solving gives 𝑢 = 0.886143006 …, hence 0.886."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -58556,8 +58325,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Numerical integration gives 0.605326031.",
-    "Since both 𝑒−𝑥 and 1 + 𝑥2 are positive, there is no region below the axis to cancel, so the integral is the area.",
-    "MATHEMATICS AA HL Solutions / 5.5 SL"
+    "Since both 𝑒−𝑥 and 1 + 𝑥2 are positive, there is no region below the axis to cancel, so the integral is the area."
    ],
    "misconceptions": [],
    "format": "short",
@@ -58792,8 +58560,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Numerically solve ∫ 2 0 𝑒−𝑘𝑥2 𝑑𝑥 = 1, giving 𝑘 ≈ 0.764495761.",
-    "Increasing 𝑘 reduces the integrand at every 𝑥 > 0, so the area strictly decreases; hence there is at most one solution.",
-    "MATHEMATICS AA HL Solutions / 5.5 SL"
+    "Increasing 𝑘 reduces the integrand at every 𝑥 > 0, so the area strictly decreases; hence there is at most one solution."
    ],
    "misconceptions": [],
    "format": "short",
@@ -59000,7 +58767,6 @@ window.CONTENT = {
     "First 𝐴∫ 3 0 𝑒−𝑡2 𝑑𝑡 = 50, giving 𝐴 ≈ 56.4202.",
     "For the required time 𝑏, divide the 45-unit equation by the 50-unit equation to eliminate 𝐴: ∫ 𝑏 0 𝑒−𝑡2 𝑑𝑡 = 0.9∫ 3 0 𝑒−𝑡2 𝑑𝑡.",
     "Numerical solution gives 𝑏 ≈ 1.163019005.",
-    "MATHEMATICS AA HL Solutions / 5.6 SL 5.6 SL solutions | Differentiation rules Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -59155,8 +58921,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The inner derivative is 4𝑥.",
-    "Multiplying it by the outer derivative gives 𝑓 ′(𝑥) = 12𝑥 (2𝑥2 + 1) 2 , so 𝑓 ′(1) = 108.",
-    "MATHEMATICS AA HL Solutions / 5.6 SL"
+    "Multiplying it by the outer derivative gives 𝑓 ′(𝑥) = 12𝑥 (2𝑥2 + 1) 2 , so 𝑓 ′(1) = 108."
    ],
    "misconceptions": [],
    "format": "short",
@@ -59314,8 +59079,7 @@ window.CONTENT = {
    ],
    "solution": [
     "By the product rule, 𝑓 ′(𝑥) = (2𝑥3 + 3𝑥2) 𝑒2𝑥.",
-    "At 𝑥 = 1 this gives 5𝑒2.",
-    "MATHEMATICS AA HL Solutions / 5.6 SL"
+    "At 𝑥 = 1 this gives 5𝑒2."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -59452,8 +59216,7 @@ window.CONTENT = {
    "solution": [
     "12 Use logarithm laws to write 𝑓(𝑥) =ln(𝑥2 + 2) −ln(𝑥 + 3).",
     "Then 𝑓 ′(𝑥) = 2𝑥/(𝑥2 + 2) − 1/(𝑥 + 3).",
-    "At 1, this equals 5 12 .",
-    "MATHEMATICS AA HL Solutions / 5.6 SL"
+    "At 1, this equals 5 12 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -59705,8 +59468,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The product rule gives ℎ′ = 𝑓 ′𝑔 + 𝑓𝑔 ′.",
-    "Substitute the data: (−1)(4) + (3)(2) = 2.",
-    "MATHEMATICS AA HL Solutions / 5.6 SL"
+    "Substitute the data: (−1)(4) + (3)(2) = 2."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -59933,8 +59695,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Product and chain rules give 𝑓′ = 2 sin 𝑥cos2 𝑥 − sin3 𝑥 = sin 𝑥(2 − 3 sin2 𝑥).",
-    "Since sin 𝑥 ≠ 0 on this open interval, sin 2 𝑥 = 2/3, giving the two stated inputs.",
-    "MATHEMATICS AA HL Solutions / 5.6 SL"
+    "Since sin 𝑥 ≠ 0 on this open interval, sin 2 𝑥 = 2/3, giving the two stated inputs."
    ],
    "misconceptions": [],
    "format": "short",
@@ -60158,8 +59919,7 @@ window.CONTENT = {
     "The initial value gives 𝐴 = 2 .",
     "The quotient rule gives 𝑓′/𝑓 = 𝑘 − 1/(1 + 𝑥).",
     "At 1, 𝑘 − 1/2 = 3 , so 𝑘 = 7/2.",
-    "At zero, 𝑓′(0) = 𝑓(0)(𝑘 − 1) = 2(5/2) = 5.",
-    "MATHEMATICS AA HL Solutions / 5.7 SL 5.7 SL solutions | Second derivatives and graphs Question numbers link back to the practice section."
+    "At zero, 𝑓′(0) = 𝑓(0)(𝑘 − 1) = 2(5/2) = 5."
    ],
    "misconceptions": [],
    "format": "short",
@@ -60313,8 +60073,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Differentiate twice to obtain 𝑓 ″(𝑥) = 9𝑒3𝑥.",
-    "At 𝑥 = 0, this equals 9.",
-    "MATHEMATICS AA HL Solutions / 5.7 SL"
+    "At 𝑥 = 0, this equals 9."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -60470,8 +60229,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The sign of 𝑓 ′ gives decrease, while the sign of 𝑓 ″ gives downward concavity.",
-    "Therefore the correct combination is decreasing and concave down.",
-    "MATHEMATICS AA HL Solutions / 5.7 SL"
+    "Therefore the correct combination is decreasing and concave down."
    ],
    "misconceptions": [],
    "format": "short",
@@ -60614,8 +60372,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Here 𝑓 ″(𝑥) = 12𝑥2 + 2𝑏, whose minimum is 2𝑏 at 𝑥 = 0.",
-    "Thus 2𝑏 ≥ 10, giving the smallest value 𝑏 = 5 .",
-    "MATHEMATICS AA HL Solutions / 5.7 SL"
+    "Thus 2𝑏 ≥ 10, giving the smallest value 𝑏 = 5 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -60843,8 +60600,7 @@ window.CONTENT = {
    ],
    "solution": [
     "𝑓″(𝑥) = 12𝑥2, which is positive for every nonzero input on either side of zero.",
-    "Thus upward concavity persists despite the zero second derivative at the point.",
-    "MATHEMATICS AA HL Solutions / 5.7 SL"
+    "Thus upward concavity persists despite the zero second derivative at the point."
    ],
    "misconceptions": [],
    "format": "short",
@@ -61077,8 +60833,7 @@ window.CONTENT = {
     "𝑓″ = 12𝑎𝑥2 + 6𝑏𝑥 + 2𝑐.",
     "The zero input gives 𝑐 = 2 .",
     "The other conditions reduce to 12𝑎 + 6𝑏 = 6 and 12𝑎 − 6𝑏 = −6.",
-    "Addition gives 𝑎 = 0, then 𝑏 = 1.",
-    "MATHEMATICS AA HL Solutions / 5.7 SL"
+    "Addition gives 𝑎 = 0, then 𝑏 = 1."
    ],
    "misconceptions": [],
    "format": "short",
@@ -61290,8 +61045,7 @@ window.CONTENT = {
     "The leading second-derivative coeﬀicient is 12, so 𝑓″(𝑥) = 12(𝑥 + 1)(𝑥 − 2) = 12𝑥2 − 12𝑥 − 24.",
     "Compare with 12𝑥2 + 6𝑎𝑥 + 2𝑏, giving 𝑎 = −2, 𝑏 = −12.",
     "The remaining conditions give 𝑐 = 5, 𝑑 = 1 .",
-    "The simple roots do produce sign changes.",
-    "MATHEMATICS AA HL Solutions / 5.7 SL"
+    "The simple roots do produce sign changes."
    ],
    "misconceptions": [],
    "format": "short",
@@ -61318,7 +61072,6 @@ window.CONTENT = {
     "Since the leading second-derivative coeﬀicient is 12, 𝑓″ = 12(𝑥 + 1)(𝑥 − 3) = 12𝑥2 − 24𝑥 − 36.",
     "Matching gives 𝑎 = −4, 𝑏 = −18.",
     "The tangent at zero supplies 𝑓′(0) = 𝑐 = 3 and 𝑓(0) = 𝑑 = −2.",
-    "MATHEMATICS AA HL Solutions / 5.8 SL 5.8 SL solutions | Extrema, inflexions and optimization Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -61476,8 +61229,7 @@ window.CONTENT = {
    "solution": [
     "The second derivative is 6𝑥(2𝑥 − 2).",
     "It changes sign at both simple zeros 0 and 1.",
-    "Hence both are inflexion abscissas; the one at zero also has zero first derivative.",
-    "MATHEMATICS AA HL Solutions / 5.8 SL"
+    "Hence both are inflexion abscissas; the one at zero also has zero first derivative."
    ],
    "misconceptions": [],
    "format": "short",
@@ -61638,8 +61390,7 @@ window.CONTENT = {
    "solution": [
     "If one side is 𝑥, the other is 18 − 𝑥, so 𝐴 = 𝑥(18 − 𝑥).",
     "Setting 𝐴′ = 18 − 2𝑥 = 0 gives 𝑥 = 9 .",
-    "Since 𝐴″ = −2, the maximum area is 81.",
-    "MATHEMATICS AA HL Solutions / 5.8 SL"
+    "Since 𝐴″ = −2, the maximum area is 81."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -61777,8 +61528,7 @@ window.CONTENT = {
    "solution": [
     "Stationary points satisfy 𝑥 = ±√𝑎.",
     "Their function values are ±2𝑎3/2, so the vertical separation is 4𝑎3/2.",
-    "Solving 4𝑎3/2 = 256 gives 𝑎 = 16.",
-    "MATHEMATICS AA HL Solutions / 5.8 SL"
+    "Solving 4𝑎3/2 = 256 gives 𝑎 = 16."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -62244,8 +61994,7 @@ window.CONTENT = {
     "𝑓′ = 3(𝑥2 − 𝑘)gives stationary points at ± √ 𝑘.",
     "Their ordinates are 2 + 2𝑘3/2 and 2 − 2𝑘3/2.",
     "The first is automatically positive; the second is positive exactly when 𝑘 < 1.",
-    "Combine this with 𝑘 > 0.",
-    "MATHEMATICS AA HL Solutions / 5.8 SL"
+    "Combine this with 𝑘 > 0."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -62448,8 +62197,7 @@ window.CONTENT = {
     "𝑓′ = 1−4/𝑥2, so the function decreases to 𝑓(2) = 4 and increases after 2.",
     "This determines the minimum.",
     "The maximum is at an endpoint: compare 𝑓(1) = 5 with 𝑓(𝑏) = 𝑏+4/𝑏.",
-    "The difference is (𝑏−1)(𝑏−4)/𝑏, which changes sign at 4 on the stated range.",
-    "MATHEMATICS AA HL Solutions / 5.8 SL"
+    "The difference is (𝑏−1)(𝑏−4)/𝑏, which changes sign at 4 on the stated range."
    ],
    "misconceptions": [],
    "format": "short",
@@ -62740,8 +62488,7 @@ window.CONTENT = {
     "Displacement is the signed integral ∫ 3 0 (4𝑡 + 2) 𝑑𝑡 = [2𝑡2 + 2𝑡]3 0 = 24 metres."
    ],
    "solution": [
-    "Displacement is the signed integral ∫ 3 0 (4𝑡 + 2) 𝑑𝑡 = [2𝑡2 + 2𝑡]3 0 = 24 metres.",
-    "MATHEMATICS AA HL Solutions / 5.9 SL"
+    "Displacement is the signed integral ∫ 3 0 (4𝑡 + 2) 𝑑𝑡 = [2𝑡2 + 2𝑡]3 0 = 24 metres."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -62964,8 +62711,7 @@ window.CONTENT = {
    "solution": [
     "Integrating gives 𝑣 = 3𝑡2 − 24𝑡 + 𝐶 and 𝑠 = 𝑡 3 − 12𝑡2 + 𝐶𝑡.",
     "The displacement condition gives 𝐶 = 45 .",
-    "Hence 𝑣 = 3(𝑡 − 3)(𝑡 − 5), whose first positive zero is 3 seconds.",
-    "MATHEMATICS AA HL Solutions / 5.9 SL"
+    "Hence 𝑣 = 3(𝑡 − 3)(𝑡 − 5), whose first positive zero is 3 seconds."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -63207,8 +62953,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The displacement is −4 − 1 = −5 m, so average velocity is −5/5 = −1 .",
-    "The directional information ensures total distance is (5 − 1) + (5 − (−4)) = 13 m, so average speed is 13/5.",
-    "MATHEMATICS AA HL Solutions / 5.9 SL"
+    "The directional information ensures total distance is (5 − 1) + (5 − (−4)) = 13 m, so average speed is 13/5."
    ],
    "misconceptions": [],
    "format": "short",
@@ -63427,8 +63172,7 @@ window.CONTENT = {
     "Velocity is positive only between 𝜋/6 and 5𝜋/6.",
     "The positive displacement there is [−2 cos 𝑡 − 𝑡]5𝜋/6 𝜋/6 = 2 √ 3 − 2𝜋/3.",
     "The signed displacement for the whole interval is −2𝜋.",
-    "Hence distance is twice the positive displacement minus the signed displacement, giving 4 √ 3 + 2𝜋/3.",
-    "MATHEMATICS AA HL Solutions / 5.9 SL"
+    "Hence distance is twice the positive displacement minus the signed displacement, giving 4 √ 3 + 2𝜋/3."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -63633,8 +63377,7 @@ window.CONTENT = {
     "The velocity changes sign at 𝜋/2, 3𝜋/2, 5𝜋/2.",
     "Numerically integrate the velocity over the whole interval for displacement.",
     "For distance, add the absolute values of its integrals over the four intervals separated by those zeros.",
-    "An optional check is the antiderivative 𝐹 (𝑡) = 𝑒−𝑡/5(−1 5 cos 𝑡 + sin 𝑡)/(1 + 1/25), whose consecutive changes give the same results.",
-    "MATHEMATICS AA HL Solutions / 5.9 SL"
+    "An optional check is the antiderivative 𝐹 (𝑡) = 𝑒−𝑡/5(−1 5 cos 𝑡 + sin 𝑡)/(1 + 1/25), whose consecutive changes give the same results."
    ],
    "misconceptions": [],
    "format": "short",
@@ -63708,8 +63451,7 @@ window.CONTENT = {
     "Equating positions gives the positive meeting time 𝑇 = 2(𝑢 − 6).",
     "A reverses at 𝑢/2, B at 6, so 𝑢/2 < 𝑇 < 6 gives 8 < 𝑢 < 9 .",
     "Before meeting, signed separation is 𝑑 = (𝑢 − 6)𝑡 − 𝑡2/2 ≥ 0 .",
-    "Its maximum occurs at 𝑡 = 𝑢 − 6 = 𝑇 /2, where 𝑑 = (𝑢 − 6)2/2.",
-    "MATHEMATICS AA HL Solutions / 5.10 SL 5.10 SL solutions | Standard integrals and reverse chain rule Question numbers link back to the practice section."
+    "Its maximum occurs at 𝑡 = 𝑢 − 6 = 𝑇 /2, where 𝑑 = (𝑢 − 6)2/2."
    ],
    "misconceptions": [],
    "format": "short",
@@ -63864,8 +63606,7 @@ window.CONTENT = {
    ],
    "solution": [
     "3 + 𝐶 Set 𝑢 = 𝑥2 + 2, so 𝑑𝑢 = 2𝑥 𝑑𝑥.",
-    "The integral becomes 3∫ 𝑢2 𝑑𝑢, giving (𝑥2 + 2) 3 + 𝐶.",
-    "MATHEMATICS AA HL Solutions / 5.10 SL"
+    "The integral becomes 3∫ 𝑢2 𝑑𝑢, giving (𝑥2 + 2) 3 + 𝐶."
    ],
    "misconceptions": [],
    "format": "short",
@@ -64005,8 +63746,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Use 𝑢 = 𝑥 2 + 4, 𝑑𝑢 = 2𝑥 𝑑𝑥.",
-    "Integrate the resulting standard function of 𝑢, then substitute back to obtain ln (𝑥2 + 4) + 𝐶.",
-    "MATHEMATICS AA HL Solutions / 5.10 SL"
+    "Integrate the resulting standard function of 𝑢, then substitute back to obtain ln (𝑥2 + 4) + 𝐶."
    ],
    "misconceptions": [],
    "format": "short",
@@ -64165,8 +63905,7 @@ window.CONTENT = {
    "solution": [
     "The integral is [ln(1 + 𝑥2)]𝑢 0 = ln(1 + 𝑢2).",
     "Hence 1 + 𝑢2 = 17.",
-    "The positive solution is 𝑢 = 4.",
-    "MATHEMATICS AA HL Solutions / 5.10 SL"
+    "The positive solution is 𝑢 = 4."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -64403,8 +64142,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Set 𝑢 = ln 𝑥, so 𝑑𝑢 = 𝑑𝑥/𝑥.",
-    "The integral becomes ∫𝑢2𝑑𝑢 = 𝑢3/3 + 𝐶.",
-    "MATHEMATICS AA HL Solutions / 5.10 SL"
+    "The integral becomes ∫𝑢2𝑑𝑢 = 𝑢3/3 + 𝐶."
    ],
    "misconceptions": [],
    "format": "short",
@@ -64658,8 +64396,7 @@ window.CONTENT = {
    "solution": [
     "7 − √ 3.",
     "The derivative of √1 + 2𝑒𝑥 is exactly the integrand.",
-    "At the two bounds the radicands are 3 and 7, so subtracting the antiderivative values gives the result.",
-    "MATHEMATICS AA HL Solutions / 5.10 SL"
+    "At the two bounds the radicands are 3 and 7, so subtracting the antiderivative values gives the result."
    ],
    "misconceptions": [],
    "format": "short",
@@ -64876,7 +64613,6 @@ window.CONTENT = {
     "Differentiating the proposed expression gives 𝑒−𝑥[−𝐴𝑥2 + (2𝐴 − 𝐵)𝑥 + 𝐵 − 𝐶].",
     "Match coeﬀicients with 𝑒−𝑥(𝑥2 − 2𝑥 + 1): −𝐴 = 1, 2𝐴 − 𝐵 = −2, 𝐵 − 𝐶 = 1 .",
     "Thus the antiderivative is −(𝑥2 + 1)𝑒−𝑥, whose change from 0 to 1 is −2/𝑒 − (−1).",
-    "MATHEMATICS AA HL Solutions / 5.11 SL 5.11 SL solutions | Definite integrals and enclosed areas Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -65055,8 +64791,7 @@ window.CONTENT = {
    ],
    "solution": [
     "2 The curve crosses the axis at 2.",
-    "Add positive areas: ∫ 2 0 (2 − 𝑥) 𝑑𝑥 +∫ 3 2 (𝑥 − 2) 𝑑𝑥 =5 2 .",
-    "MATHEMATICS AA HL Solutions / 5.11 SL"
+    "Add positive areas: ∫ 2 0 (2 − 𝑥) 𝑑𝑥 +∫ 3 2 (𝑥 − 2) 𝑑𝑥 =5 2 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -65192,8 +64927,7 @@ window.CONTENT = {
    "solution": [
     "3 Intersections satisfy 𝑥(𝑥 − 4) = 0, so the bounds are 0 and 4.",
     "The line is above the parabola between them.",
-    "Hence 𝐴 = ∫ 4 0 (4𝑥 − 𝑥2) 𝑑𝑥 =32 3 .",
-    "MATHEMATICS AA HL Solutions / 5.11 SL"
+    "Hence 𝐴 = ∫ 4 0 (4𝑥 − 𝑥2) 𝑑𝑥 =32 3 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -65325,8 +65059,7 @@ window.CONTENT = {
    ],
    "solution": [
     "First ∫ 3 5 𝑓 = ∫ 3 1 𝑓 − ∫ 5 1 𝑓 = −3 .",
-    "Linearity gives −2(−3) + (1)(3 − 5) = 4.",
-    "MATHEMATICS AA HL Solutions / 5.11 SL"
+    "Linearity gives −2(−3) + (1)(3 − 5) = 4."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -65556,8 +65289,7 @@ window.CONTENT = {
     "√ 2.",
     "The total area is ∫ 3 0 2𝑥 𝑑𝑥 = 9.",
     "The left area is 𝑎2, so 𝑎2 = 9/2.",
-    "The positive solution in the required interval is 3/ √ 2.",
-    "MATHEMATICS AA HL Solutions / 5.11 SL"
+    "The positive solution in the required interval is 3/ √ 2."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -65794,8 +65526,7 @@ window.CONTENT = {
    "solution": [
     "The total area is 1−𝑒− ln 16 = 15/16.",
     "Thus 1−𝑒−𝑏 = 15/32, which gives 𝑒−𝑏 = 17/32.",
-    "Taking logarithms yields 𝑏 = ln(32/17), with in the stated bounds.",
-    "MATHEMATICS AA HL Solutions / 5.11 SL"
+    "Taking logarithms yields 𝑏 = ln(32/17), with in the stated bounds."
    ],
    "misconceptions": [],
    "format": "short",
@@ -65988,8 +65719,7 @@ window.CONTENT = {
     "The roots of 𝑥2 − 𝑚𝑥 − 1 = 0 are separated by 𝑑 = √ 𝑚2 + 4.",
     "After shifting to the lower root, the vertical difference is 𝑢(𝑑 − 𝑢), 0 ≤ 𝑢 ≤ 𝑑 .",
     "Its integral is 𝑑3/6.",
-    "Since 𝑚2 + 4 ≥ 4 , the minimum is 8/6 = 4/3, attained only at 𝑚 = 0.",
-    "MATHEMATICS AA HL Solutions / 5.11 SL"
+    "Since 𝑚2 + 4 ≥ 4 , the minimum is 8/6 = 4/3, attained only at 𝑚 = 0."
    ],
    "misconceptions": [],
    "format": "short",
@@ -66038,7 +65768,6 @@ window.CONTENT = {
     "Thus 𝐴′ = −2+2 √ 𝑘, changing from negative to positive at 1.",
     "For 𝑘 ≥ 4 , 𝐴 = 2𝑘 − 8/3, which is increasing.",
     "Therefore the global minimum is 𝐴(1) = 2.",
-    "MATHEMATICS AA HL Solutions / 5.12 AHL 5.12 AHL solutions | First principles and higher derivatives Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -66237,8 +65966,7 @@ window.CONTENT = {
    ],
    "solution": [
     "After 4 differentiations, 𝑓 (4)(𝑥) = 120𝑥.",
-    "Evaluating at 2 gives 240.",
-    "MATHEMATICS AA HL Solutions / 5.12 AHL"
+    "Evaluating at 2 gives 240."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -66483,8 +66211,7 @@ window.CONTENT = {
    "solution": [
     "Each differentiation multiplies the coeﬀicient by the next negative integer.",
     "Thus 𝐶 = (−1)66!",
-    "= 720.",
-    "MATHEMATICS AA HL Solutions / 5.12 AHL"
+    "= 720."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -66720,8 +66447,7 @@ window.CONTENT = {
    "solution": [
     "Four differentiations give 𝑓(4)(𝑥) = 6 ⋅ 5 ⋅ 4 ⋅ 3 ⋅ 24(2𝑥 − 1)2.",
     "At 𝑥 = 1, the remaining power is 1.",
-    "Thus the value is 360 ⋅ 16 = 5760.",
-    "MATHEMATICS AA HL Solutions / 5.12 AHL"
+    "Thus the value is 360 ⋅ 16 = 5760."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -66933,8 +66659,7 @@ window.CONTENT = {
     "The first difference quotient is sgn (ℎ)|ℎ|𝑝−1, which has a finite two-sided limit exactly when 𝑝 > 1, then zero.",
     "For these 𝑝, 𝑓′(𝑥) = 𝑝sgn(𝑥)|𝑥|𝑝−1 away from zero.",
     "Its difference quotient at zero is 𝑝|ℎ|𝑝−2.",
-    "This tends to 2 for 𝑝 = 2, to 0 for 𝑝 > 2, and is unbounded for 1 < 𝑝 < 2 .",
-    "MATHEMATICS AA HL Solutions / 5.12 AHL"
+    "This tends to 2 for 𝑝 = 2, to 0 for 𝑝 > 2, and is unbounded for 1 < 𝑝 < 2 ."
    ],
    "misconceptions": [],
    "format": "short",
@@ -67126,8 +66851,7 @@ window.CONTENT = {
     "Matching values gives 𝑎 + 𝑏 + 𝑐 = 1.",
     "Matching first derivatives gives 2𝑎 + 𝑏 = 3, and second derivatives gives 2𝑎 = 6.",
     "Thus 𝑎 = 3, 𝑏 = −3, 𝑐 = 1 .",
-    "The second derivative is 6𝑥 to the left and 6 to the right, so its one-sided derivatives are 6 and 0; a third derivative at 1 does not exist.",
-    "MATHEMATICS AA HL Solutions / 5.12 AHL"
+    "The second derivative is 6𝑥 to the left and 6 to the right, so its one-sided derivatives are 6 and 0; a third derivative at 1 does not exist."
    ],
    "misconceptions": [],
    "format": "short",
@@ -67202,7 +66926,6 @@ window.CONTENT = {
     "Its quotient is 3𝑎𝑥2 + 3𝑎𝑥ℎ + 𝑎ℎ2 + 2𝑏𝑥 + 𝑏ℎ + 𝑐 .",
     "Comparing the coeﬀicients of 𝑥2, 𝑥, 1 gives 𝑎 = 2, 𝑏 = 5, 𝑐 = −4 , while 𝑑 = 𝑝(0) = 7.",
     "The other coeﬀicients are then 𝐴 = 3𝑎 = 6, 𝐵 = 𝑎 = 2, 𝐶 = 𝑏 = 5 .",
-    "MATHEMATICS AA HL Solutions / 5.13 AHL 5.13 AHL solutions | Indeterminate limits Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -67359,8 +67082,7 @@ window.CONTENT = {
    ],
    "solution": [
     "2 The first differentiated quotient is (1𝑒1𝑥 −1)/(2𝑥), still 0/0.",
-    "A second differentiation gives 1𝑒1𝑥/2, whose limit is 1 2 .",
-    "MATHEMATICS AA HL Solutions / 5.13 AHL"
+    "A second differentiation gives 1𝑒1𝑥/2, whose limit is 1 2 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -67511,8 +67233,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The first application gives 2 ln 𝑥/𝑥, still of form ∞/∞.",
-    "The second gives 2/𝑥 → 0.",
-    "MATHEMATICS AA HL Solutions / 5.13 AHL"
+    "The second gives 2/𝑥 → 0."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -67650,8 +67371,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The numerator starts with (4𝑥)2/2 and the denominator with (1𝑥)2/2.",
-    "Their ratio therefore tends to 16/1 = 16.",
-    "MATHEMATICS AA HL Solutions / 5.13 AHL"
+    "Their ratio therefore tends to 16/1 = 16."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -67880,8 +67600,7 @@ window.CONTENT = {
    ],
    "solution": [
     "After one differentiation the quotient is [1/(1 + 𝑥) − 1]/(2𝑥) = −1/[2(1 + 𝑥)]for nonzero 𝑥.",
-    "Its limit is −1/2.",
-    "MATHEMATICS AA HL Solutions / 5.13 AHL"
+    "Its limit is −1/2."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -68112,8 +67831,7 @@ window.CONTENT = {
    "solution": [
     "Expand 𝑒𝑥2 = 1 + 𝑥 2 + 𝑥4/2 + 𝑂(𝑥6)and cos 𝑥 = 1 − 𝑥 2/2 + 𝑥4/24 + 𝑂(𝑥6).",
     "Subtraction cancels the constant terms, and the prescribed 3𝑥2/2 cancels the quadratic term.",
-    "The remaining coeﬀicient is 1/2 − 1/24 = 11/24.",
-    "MATHEMATICS AA HL Solutions / 5.13 AHL"
+    "The remaining coeﬀicient is 1/2 − 1/24 = 11/24."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -68331,8 +68049,7 @@ window.CONTENT = {
     "Factor out 𝑒𝑥, leaving 𝑒𝑥[𝑒sin 𝑥−𝑥 − 1]/𝑥3.",
     "Put 𝑢 = sin 𝑥 − 𝑥.",
     "Then (𝑒𝑢 − 1)/𝑢 → 1, while 𝑢/𝑥3 → −1/6 and 𝑒𝑥 → 1.",
-    "Multiplying these limits gives −1/6.",
-    "MATHEMATICS AA HL Solutions / 5.13 AHL"
+    "Multiplying these limits gives −1/6."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -68357,7 +68074,6 @@ window.CONTENT = {
     "Subtract the standard expansions to obtain ln (1 + 𝑥) −sin 𝑥 = −𝑥2/2 + 𝑥3/2 − 𝑥4/4 + 𝑂(𝑥5).",
     "Finiteness after division by 𝑥4 forces the quadratic and cubic coeﬀicients to vanish, so 𝑎 = 1/2, 𝑏 = −1/2 .",
     "The remaining fourth-order coeﬀicient is −1/4.",
-    "MATHEMATICS AA HL Solutions / 5.14 AHL 5.14 AHL solutions | Implicit differentiation and related rates Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -68595,8 +68311,7 @@ window.CONTENT = {
    ],
    "solution": [
     "8 Differentiation gives 𝑦 + (𝑥 + 2𝑦)𝑦′ = 0.",
-    "Therefore 𝑦′ = −𝑦/(𝑥 + 2𝑦) = −3/8 = −3 8 at the point.",
-    "MATHEMATICS AA HL Solutions / 5.14 AHL"
+    "Therefore 𝑦′ = −𝑦/(𝑥 + 2𝑦) = −3/8 = −3 8 at the point."
    ],
    "misconceptions": [],
    "format": "short",
@@ -68826,8 +68541,7 @@ window.CONTENT = {
    "solution": [
     "The radius relation gives 𝑉 = 𝜋ℎ(36 − ℎ2/4).",
     "On 0 ≤ ℎ ≤ 6 , 𝑉 ′ = 𝜋(36 − 3ℎ2/4) > 0.",
-    "Hence the maximum occurs at the allowed endpoint ℎ = 6 and equals 162𝜋.",
-    "MATHEMATICS AA HL Solutions / 5.14 AHL"
+    "Hence the maximum occurs at the allowed endpoint ℎ = 6 and equals 162𝜋."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -69075,8 +68789,7 @@ window.CONTENT = {
    "solution": [
     "5 cm3 s−1.",
     "From 𝑉 = 𝜋𝑟 2ℎ, ̇𝑉 = 𝜋(2𝑟ℎ ̇ 𝑟 + 𝑟2 ̇ℎ).",
-    "Substitution gives 𝜋[2(2)(5)(1/10) + 4(−1/5)] = 6𝜋/5.",
-    "MATHEMATICS AA HL Solutions / 5.14 AHL"
+    "Substitution gives 𝜋[2(2)(5)(1/10) + 4(−1/5)] = 6𝜋/5."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -69309,8 +69022,7 @@ window.CONTENT = {
     "The first derivative equation is 2𝑥 + 𝑘𝑦 + (𝑘𝑥 + 2𝑦)𝑦′ = 0.",
     "Horizontal tangency gives 4 + 𝑘 = 0 , hence 𝑘 = −4 .",
     "Substitution in the curve gives 𝑐 = −3 .",
-    "Differentiating again and setting 𝑦′ = 0 gives 2 + (𝑘𝑥 + 2𝑦)𝑦′′ = 0; the coeﬀicient is −6.",
-    "MATHEMATICS AA HL Solutions / 5.14 AHL"
+    "Differentiating again and setting 𝑦′ = 0 gives 2 + (𝑘𝑥 + 2𝑦)𝑦′′ = 0; the coeﬀicient is −6."
    ],
    "misconceptions": [],
    "format": "short",
@@ -69540,8 +69252,7 @@ window.CONTENT = {
     "Write 𝑦 = (3/4) √ 16 − 𝑥2, so 𝐴 = (3/4)𝑥 √ 16 − 𝑥2.",
     "Its derivative is (3/4)(16 − 2𝑥2)/ √ 16 − 𝑥2.",
     "It changes from positive to negative at 𝑥 = 2 √ 2.",
-    "On [3, 4] the derivative is negative, so the constrained maximum occurs at 𝑥 = 3.",
-    "MATHEMATICS AA HL Solutions / 5.14 AHL"
+    "On [3, 4] the derivative is negative, so the constrained maximum occurs at 𝑥 = 3."
    ],
    "misconceptions": [],
    "format": "short",
@@ -69749,8 +69460,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Apply the inverse-trigonometric rule and the chain rule: 𝑓 ′(𝑥) = 2√ 1−4𝑥2 .",
-    "Substitution gives 2.",
-    "MATHEMATICS AA HL Solutions / 5.15 AHL"
+    "Substitution gives 2."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -69908,8 +69618,7 @@ window.CONTENT = {
    ],
    "solution": [
     "2 ln (5)+ 𝐶 The derivative of 52𝑥 is 2 ln 5 ⋅ 52𝑥.",
-    "Dividing by 2 ln 5 gives the antiderivative 52𝑥/(2 ln 5) + 𝐶.",
-    "MATHEMATICS AA HL Solutions / 5.15 AHL"
+    "Dividing by 2 ln 5 gives the antiderivative 52𝑥/(2 ln 5) + 𝐶."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -70047,8 +69756,7 @@ window.CONTENT = {
    ],
    "solution": [
     "2 ) 2 Partial fractions give an antiderivative 1 2 ln((𝑥−1)/(𝑥+1)).",
-    "Therefore 𝑓(3)−𝑓(2) =1 2 ln[(2/4)/(1/3)] = 1 2 ln(3/2).",
-    "MATHEMATICS AA HL Solutions / 5.15 AHL"
+    "Therefore 𝑓(3)−𝑓(2) =1 2 ln[(2/4)/(1/3)] = 1 2 ln(3/2)."
    ],
    "misconceptions": [],
    "format": "short",
@@ -70283,8 +69991,7 @@ window.CONTENT = {
     "2 ln(𝑥2 + 4) +1 2 arctan(𝑥/2) + 𝐶.",
     "Split the numerator into 𝑥 and 1.",
     "The first term integrates by the substitution 𝑢 = 𝑥 2 + 4.",
-    "For the second, use ∫𝑑𝑥/(𝑥2 + 𝑎2) = 𝑎−1 arctan(𝑥/𝑎) + 𝐶with 𝑎 = 2.",
-    "MATHEMATICS AA HL Solutions / 5.15 AHL"
+    "For the second, use ∫𝑑𝑥/(𝑥2 + 𝑎2) = 𝑎−1 arctan(𝑥/𝑎) + 𝐶with 𝑎 = 2."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -70705,8 +70412,7 @@ window.CONTENT = {
     "Put 𝑡 = ln 𝑥/ln 𝑎; then 𝐹 = 𝑡 + 1/𝑡 and 𝑑𝑡/𝑑𝑥 > 0.",
     "The derivative with respect to 𝑡 is 1 − 1/𝑡2, zero at 𝑡 = ±1.",
     "On 𝑡 > 0 it changes from negative to positive; on 𝑡 < 0, from positive to negative.",
-    "The limits at 0 and at the unbounded ends give the stated ranges.",
-    "MATHEMATICS AA HL Solutions / 5.15 AHL"
+    "The limits at 0 and at the unbounded ends give the stated ranges."
    ],
    "misconceptions": [],
    "format": "short",
@@ -70948,8 +70654,7 @@ window.CONTENT = {
    ],
    "solution": [
     "By parts, an antiderivative is −𝑥cos(1𝑥)/1 +sin(1𝑥)/1.",
-    "Evaluating at 𝜋/1 and 0 gives 𝜋.",
-    "MATHEMATICS AA HL Solutions / 5.16 AHL"
+    "Evaluating at 𝜋/1 and 0 gives 𝜋."
    ],
    "misconceptions": [],
    "format": "short",
@@ -71103,8 +70808,7 @@ window.CONTENT = {
    ],
    "solution": [
     "√ 3 + 16𝜋 3 The limits become 0 and 𝜋/6, while 𝑑𝑥 = 8 cos 𝜃 𝑑𝜃.",
-    "The integral is 64∫ 𝜋/6 0 cos2 𝜃 𝑑𝜃 = 64[𝜃/2 + sin(2𝜃)/4]𝜋/6 0 = 8 √ 3 + 16𝜋 3 .",
-    "MATHEMATICS AA HL Solutions / 5.16 AHL"
+    "The integral is 64∫ 𝜋/6 0 cos2 𝜃 𝑑𝜃 = 64[𝜃/2 + sin(2𝜃)/4]𝜋/6 0 = 8 √ 3 + 16𝜋 3 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -71244,8 +70948,7 @@ window.CONTENT = {
    ],
    "solution": [
     "10 + 𝑒3𝜋 10 Writing 𝐼 = ∫ 𝑒3𝑥 sin 𝑥 𝑑𝑥, two integrations by parts give (10)𝐼 = 𝑒3𝑥(3 sin 𝑥 − cos 𝑥).",
-    "Thus evaluate 𝑒3𝑥(3 sin 𝑥 − cos 𝑥)/10 at 0, 𝜋 to obtain 1 10 + 𝑒3𝜋 10 .",
-    "MATHEMATICS AA HL Solutions / 5.16 AHL"
+    "Thus evaluate 𝑒3𝑥(3 sin 𝑥 − cos 𝑥)/10 at 0, 𝜋 to obtain 1 10 + 𝑒3𝜋 10 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -71483,8 +71186,7 @@ window.CONTENT = {
    "solution": [
     "By parts, the integral is [𝑥2 sin 𝑥]1 0 − 2∫ 1 0 𝑥sin 𝑥 𝑑𝑥.",
     "A second integration by parts gives ∫ 1 0 𝑥sin 𝑥 𝑑𝑥 = − cos 1 + sin 1.",
-    "Substitution gives the result.",
-    "MATHEMATICS AA HL Solutions / 5.16 AHL"
+    "Substitution gives the result."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -71732,8 +71434,7 @@ window.CONTENT = {
     "If 𝑎 ≠ −1, integrate by parts with 𝑢 = ln 𝑥 and 𝑣 = 𝑥 𝑎+1/(𝑎+1).",
     "An antiderivative is 𝑥𝑎+1 ln 𝑥/(𝑎+1)− 𝑥𝑎+1/(𝑎 + 1)2.",
     "Evaluation gives the stated quotient.",
-    "If 𝑎 = −1, set 𝑢 = ln 𝑥 to obtain ∫ 1 0 𝑢 𝑑𝑢 = 1/2.",
-    "MATHEMATICS AA HL Solutions / 5.16 AHL"
+    "If 𝑎 = −1, set 𝑢 = ln 𝑥 to obtain ∫ 1 0 𝑢 𝑑𝑢 = 1/2."
    ],
    "misconceptions": [],
    "format": "short",
@@ -71956,8 +71657,7 @@ window.CONTENT = {
     "Split the integral into 𝐽1 − 𝐽 2, where 𝐽𝑛 = ∫ 1 0 𝑥𝑛 ln(1 + 𝑥)𝑑𝑥.",
     "Parts gives 𝐽𝑛 = ln 2/(𝑛 + 1) − 1 𝑛+1 ∫ 1 0 𝑥𝑛+1/(1 + 𝑥)𝑑𝑥.",
     "Polynomial division yields 𝐽1 = 1/4 and 𝐽2 = (2/3)ln 2 − 5/18.",
-    "Subtrac- t.",
-    "MATHEMATICS AA HL Solutions / 5.16 AHL"
+    "Subtrac- t."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -71983,8 +71683,7 @@ window.CONTENT = {
     "By parts, an antiderivative is 𝑥2 ln(1 + 𝑥)/2 −1 2 ∫𝑥2/(1 + 𝑥)𝑑𝑥.",
     "Use 𝑥2/(1 + 𝑥) = 𝑥 − 1 + 1/(1 + 𝑥) and evaluate at 0 and 𝑎.",
     "Since 𝐹 ′(𝑎) = 𝑎ln(1 + 𝑎) > 0, 𝐹 is strictly increasing from 0 to infinity, so one solution exists.",
-    "Numerical solution of the exact expression gives 𝑎 ≈ 1.66007717.",
-    "MATHEMATICS AA HL Solutions / 5.17 AHL 5.17 AHL solutions | Areas with respect to y and solid vol- umes Question numbers link back to the practice section."
+    "Numerical solution of the exact expression gives 𝑎 ≈ 1.66007717."
    ],
    "misconceptions": [],
    "format": "short",
@@ -72166,8 +71865,7 @@ window.CONTENT = {
    ],
    "solution": [
     "5 The radius at height 𝑦 is 2𝑦2.",
-    "Therefore 𝑉 = 𝜋 ∫ 1 0 (2𝑦2)2 𝑑𝑦 = 4𝜋 5 .",
-    "MATHEMATICS AA HL Solutions / 5.17 AHL"
+    "Therefore 𝑉 = 𝜋 ∫ 1 0 (2𝑦2)2 𝑑𝑦 = 4𝜋 5 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -72309,8 +72007,7 @@ window.CONTENT = {
    "solution": [
     "15 The curves meet at 𝑥 = 0, 4.",
     "The outer radius is 4𝑥 and the inner radius is 𝑥2.",
-    "Thus 𝑉 = 𝜋 ∫ 4 0 (16𝑥2 − 𝑥4) 𝑑𝑥 =2048𝜋 15 .",
-    "MATHEMATICS AA HL Solutions / 5.17 AHL"
+    "Thus 𝑉 = 𝜋 ∫ 4 0 (16𝑥2 − 𝑥4) 𝑑𝑥 =2048𝜋 15 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -72452,8 +72149,7 @@ window.CONTENT = {
    "solution": [
     "3 About the 𝑥-axis, 𝑉𝑥 = 𝜋 ∫ 1 0 𝑥8 𝑑𝑥 = 𝜋/9.",
     "About the 𝑦-axis the radii are 1 and 𝑦1/4, so 𝑉𝑦 = 𝜋 ∫ 1 0 (1 − 𝑦2/4) 𝑑𝑦 = 2𝜋/6.",
-    "Their ratio is 1 3 .",
-    "MATHEMATICS AA HL Solutions / 5.17 AHL"
+    "Their ratio is 1 3 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -72683,8 +72379,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The squared radii are 9 and 𝑒2𝑦.",
-    "Hence 𝑉 = 𝜋 ∫ ln 3 0 (9 − 𝑒2𝑦)𝑑𝑦 = 𝜋[9𝑦 − 𝑒2𝑦/2]ln 3 0 , giving the result.",
-    "MATHEMATICS AA HL Solutions / 5.17 AHL"
+    "Hence 𝑉 = 𝜋 ∫ ln 3 0 (9 − 𝑒2𝑦)𝑑𝑦 = 𝜋[9𝑦 − 𝑒2𝑦/2]ln 3 0 , giving the result."
    ],
    "misconceptions": [],
    "format": "short",
@@ -72896,8 +72591,7 @@ window.CONTENT = {
     "Intersections satisfy 𝑦2 = 𝑦+2, so 𝑦 = −1, 2.",
     "The right boundary is 𝑦+2, and both radii are nonnegative.",
     "Thus 𝐴 = ∫ 2 −1(𝑦 +2−𝑦2)𝑑𝑦 = 9/2.",
-    "Also 𝑉 = 𝜋 ∫ 2 −1[(𝑦 +2)2 −𝑦4]𝑑𝑦 = 𝜋[𝑦3/3+2𝑦2 +4𝑦 −𝑦5/5]2 −1 = 72𝜋/5.",
-    "MATHEMATICS AA HL Solutions / 5.17 AHL"
+    "Also 𝑉 = 𝜋 ∫ 2 −1[(𝑦 +2)2 −𝑦4]𝑑𝑦 = 𝜋[𝑦3/3+2𝑦2 +4𝑦 −𝑦5/5]2 −1 = 72𝜋/5."
    ],
    "misconceptions": [],
    "format": "short",
@@ -73093,8 +72787,7 @@ window.CONTENT = {
    "solution": [
     "About 𝑥, integrate 𝜋∫ 2 0 𝑥2(2 − 𝑥)2𝑑𝑥 = 16𝜋/15.",
     "For rotation about 𝑦, solve 𝑦 = 1 − (𝑥 − 1)2: the two radii are 1±√1 − 𝑦, for 0 ≤ 𝑦 ≤ 1 .",
-    "Their squared difference is 4√1 − 𝑦, so 𝑉𝑦 = 4𝜋 ∫ 1 0 √1 − 𝑦𝑑𝑦 = 8𝜋/3.",
-    "MATHEMATICS AA HL Solutions / 5.17 AHL"
+    "Their squared difference is 4√1 − 𝑦, so 𝑉𝑦 = 4𝜋 ∫ 1 0 √1 − 𝑦𝑑𝑦 = 8𝜋/3."
    ],
    "misconceptions": [],
    "format": "short",
@@ -73167,8 +72860,7 @@ window.CONTENT = {
     "A horizontal washer has radii 𝑎 and 𝑓−1(𝑦), so 𝑉 = 𝜋𝑎 2𝑓(𝑎)−𝜋∫ 𝑓(𝑎) 0 [𝑓−1(𝑦)]2𝑑𝑦.",
     "Substitute 𝑦 = 𝑓(𝑥)to get ∫ 𝑎 0 𝑥2𝑓′(𝑥)𝑑𝑥 = 𝑎2𝑓(𝑎) − 2∫ 𝑎 0 𝑥𝑓(𝑥)𝑑𝑥by parts.",
     "Cancellation proves the identity.",
-    "For the example, parts and division give ∫ 1 0 𝑥ln(1 + 𝑥)𝑑𝑥 = 1/4, so 𝑉 = 𝜋/2 .",
-    "MATHEMATICS AA HL Solutions / 5.18 AHL 5.18 AHL solutions | First-order differential equations Question numbers link back to the practice section."
+    "For the example, parts and division give ∫ 1 0 𝑥ln(1 + 𝑥)𝑑𝑥 = 1/4, so 𝑉 = 𝜋/2 ."
    ],
    "misconceptions": [],
    "format": "short",
@@ -73326,8 +73018,7 @@ window.CONTENT = {
    ],
    "solution": [
     "1000 The first step gives 𝑦1 = 1 − 1 10 = 9 10 at 𝑥1 = 1 10 .",
-    "The second gives 𝑦2 = 9 10 + (1 10 )[1 10 − (9 10 )2] = 829 1000 .",
-    "MATHEMATICS AA HL Solutions / 5.18 AHL"
+    "The second gives 𝑦2 = 9 10 + (1 10 )[1 10 − (9 10 )2] = 829 1000 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -73488,8 +73179,7 @@ window.CONTENT = {
    "solution": [
     "Separation and partial fractions give ln [𝑃 /(80 − 𝑃 )] = 𝑡/4 −ln 7.",
     "At half the capacity the ratio is 1, so 0 = 𝑡/4 − ln 7.",
-    "Thus 𝑡 = 4 ln (7).",
-    "MATHEMATICS AA HL Solutions / 5.18 AHL"
+    "Thus 𝑡 = 4 ln (7)."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -73634,8 +73324,7 @@ window.CONTENT = {
    "solution": [
     "16 The integrating factor is 𝑥3, giving (𝑥3𝑦)′ = 𝑥 5.",
     "Integrate and impose 𝑦(1) = 0 to obtain 𝑦 = (𝑥6 − 1)/[(6)𝑥3].",
-    "At 2, this is 21 16 .",
-    "MATHEMATICS AA HL Solutions / 5.18 AHL"
+    "At 2, this is 21 16 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -73876,8 +73565,7 @@ window.CONTENT = {
     "Separation gives 𝑇 = 20 + 60𝑒 −𝑘𝑡.",
     "At 𝑡 = 10 , 30 = 60𝑒−10𝑘, hence 𝑘 = ln 2/10.",
     "At 20 minutes the excess temperature is 60/4 = 15.",
-    "For 𝑇 = 25, solve 5 = 60𝑒−𝑘𝑡, giving 𝑡 = ln 12/𝑘.",
-    "MATHEMATICS AA HL Solutions / 5.18 AHL"
+    "For 𝑇 = 25, solve 5 = 60𝑒−𝑘𝑡, giving 𝑡 = ln 12/𝑘."
    ],
    "misconceptions": [],
    "format": "short",
@@ -74109,8 +73797,7 @@ window.CONTENT = {
     "The integrating factor is (𝑥 − 1)2, so [(𝑥 − 1)2𝑦]′ = (𝑥 − 1)3.",
     "Integrate and use 𝑦(2) = 1 to obta in the formula.",
     "Set 𝑧 = 𝑥 − 1 > 0 ; then 𝑑𝑦/𝑑𝑧 = 𝑧/2 − 3/(2𝑧3), which changes from negative to positive at 𝑧4 = 3.",
-    "Substitution gives √ 3/2.",
-    "MATHEMATICS AA HL Solutions / 5.18 AHL"
+    "Substitution gives √ 3/2."
    ],
    "misconceptions": [],
    "format": "short",
@@ -74319,8 +74006,7 @@ window.CONTENT = {
     "Since 𝑦(0) = 0, 𝐶 = 1 .",
     "Thus 1 − 𝑦 = 1/(1 + 𝑥) > 0 for every finite nonnegative 𝑥.",
     "Solve 𝑥/(1 + 𝑥) = 99/100 to get 99.",
-    "Integrating 1/(1 + 𝑥)from 0 to 𝑇 gives the final expression.",
-    "MATHEMATICS AA HL Solutions / 5.18 AHL"
+    "Integrating 1/(1 + 𝑥)from 0 to 𝑇 gives the final expression."
    ],
    "misconceptions": [],
    "format": "short",
@@ -74399,7 +74085,6 @@ window.CONTENT = {
     "The tangent addition formula gives 𝑦 = (1 + 𝑥)/(1 − 𝑥); its pole at 1 ends the interval, which extends indefinitely to the left.",
     "Multipli- cation by 1 − 𝑥gives limit 2.",
     "Finally 𝑦 = −1 + 2/(1 − 𝑥), so the area is [−𝑥 − 2 ln(1 − 𝑥)]1/2 0 = 2 ln 2 − 1/2.",
-    "MATHEMATICS AA HL Solutions / 5.19 AHL 5.19 AHL solutions | Maclaurin expansions Question numbers link back to the practice section.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -74634,8 +74319,7 @@ window.CONTENT = {
    ],
    "solution": [
     "128 Use the coeﬀicient (−1/2 4 ) = (−1/2)(−3/2)(−5/2)(−7/2)/4!.",
-    "The resulting coeﬀicient is 35 128 .",
-    "MATHEMATICS AA HL Solutions / 5.19 AHL"
+    "The resulting coeﬀicient is 35 128 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -74866,8 +74550,7 @@ window.CONTENT = {
    "solution": [
     "4 Write 𝑦 = ∑ 𝑎𝑛𝑥𝑛.",
     "The equation gives 𝑎0 = 4, 𝑎1 = 2 and (𝑛 + 1)𝑎𝑛+1 = 3𝑎𝑛−1 for 𝑛 ≥ 1.",
-    "The needed chain is 𝑎0 = 4, 𝑎2 = 6, 𝑎4 = 9 2 , 𝑎6 = 9 4 , so the requested coeﬀicient is 9 4 .",
-    "MATHEMATICS AA HL Solutions / 5.19 AHL"
+    "The needed chain is 𝑎0 = 4, 𝑎2 = 6, 𝑎4 = 9 2 , 𝑎6 = 9 4 , so the requested coeﬀicient is 9 4 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -75107,8 +74790,7 @@ window.CONTENT = {
    "solution": [
     "Write tan 𝑥 = 𝑥 + 𝑎𝑥3 + 𝑏𝑥5 + 𝑂(𝑥7).",
     "Multiplication by 1 − 𝑥2/2 + 𝑥4/24 + ⋯ must equal 𝑥 − 𝑥3/6 + 𝑥5/120 + ⋯.",
-    "Thus 𝑎 − 1/2 = −1/6, so 𝑎 = 1/3; then 𝑏 − 𝑎/2 + 1/24 = 1/120, giving 𝑏 = 2/15.",
-    "MATHEMATICS AA HL Solutions / 5.19 AHL"
+    "Thus 𝑎 − 1/2 = −1/6, so 𝑎 = 1/3; then 𝑏 − 𝑎/2 + 1/24 = 1/120, giving 𝑏 = 2/15."
    ],
    "misconceptions": [],
    "format": "short",
@@ -75331,8 +75013,7 @@ window.CONTENT = {
     "Use (1 + 𝑢)1/2 = 1 + 𝑢/2 − 𝑢 2/8 + 𝑢 3/16 − 5𝑢4/128 + ⋯, with 𝑢 = 𝑥 + 𝑥 2.",
     "Through degree 4, 𝑢2 = 𝑥 2 + 2𝑥3 + 𝑥4, 𝑢3 = 𝑥 3 + 3𝑥4 + ⋯, and 𝑢4 = 𝑥 4 + ⋯.",
     "Collect terms.",
-    "The fourth derivative is 24(3/128) = 9/16.",
-    "MATHEMATICS AA HL Solutions / 5.19 AHL"
+    "The fourth derivative is 24(3/128) = 9/16."
    ],
    "misconceptions": [],
    "format": "short",
@@ -75528,8 +75209,7 @@ window.CONTENT = {
     "Writing 𝑦 = ∑ 𝑎𝑛𝑥𝑛 gives 𝑎0 = 𝑎1 = 0, 2𝑎2 = 1, and for subsequent powers (𝑛 + 1)𝑎𝑛+1 = ∑ 𝑛 𝑗=0 𝑎𝑗𝑎𝑛−𝑗.",
     "The first nonzero square term is 𝑎2 2𝑥4 = 𝑥4/4, giving 𝑎5 = 1/20.",
     "The next is 2𝑎2𝑎5𝑥7 = 𝑥7/20, giving 𝑎8 = 1/160.",
-    "All intervening sums vanish.",
-    "MATHEMATICS AA HL Solutions / 5.19 AHL"
+    "All intervening sums vanish."
    ],
    "misconceptions": [],
    "format": "short",
@@ -75599,7 +75279,7 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find 𝑎, 𝑏 so that 𝑅(𝑥) = (𝑥 + 𝑎𝑥3)/(1 + 𝑏𝑥2) agrees with arctan 𝑥 through degree 5. Determine lim𝑥→0[arctan 𝑥 − 𝑅(𝑥)]/𝑥7. MATHEMATICS AA HL Solutions / 1.1 SL 1.1",
+   "prompt": "Find 𝑎, 𝑏 so that 𝑅(𝑥) = (𝑥 + 𝑎𝑥3)/(1 + 𝑏𝑥2) agrees with arctan 𝑥 through degree 5. Determine lim𝑥→0[arctan 𝑥 − 𝑅(𝑥)]/𝑥7.",
    "hints": [
     "Expand 𝑅 = 𝑥+(𝑎−𝑏)𝑥3+(𝑏2−𝑎𝑏)𝑥5+(−𝑏3+𝑎𝑏2)𝑥7+⋯."
    ],
@@ -75608,8 +75288,7 @@ window.CONTENT = {
     "Matching arctan 𝑥 = 𝑥−𝑥3/3+𝑥5/5−𝑥7/7+⋯ gives 𝑎 − 𝑏 = −1/3, and 𝑏2 − 𝑎𝑏 = 𝑏/3 = 1/5.",
     "Hence 𝑏 = 3/5, 𝑎 = 4/15.",
     "The degree-7 coeﬀicient of 𝑅 is 𝑏2(𝑎 − 𝑏) = −3/25.",
-    "The difference coeﬀicient is −1/7 + 3/25 = −4/175.",
-    "MATHEMATICS AA HL Sources Sources and construction notes Verified source trail [S1] IB Documents, Mathematics Analysis and Approaches subject-guide index."
+    "The difference coeﬀicient is −1/7 + 3/25 = −4/175."
    ],
    "misconceptions": [],
    "format": "short",
@@ -80186,8 +79865,7 @@ window.CONTENT = {
     "For successive turning points on opposite sides, with amplitudes 𝑎 and 𝑏, energy gives 1 2 𝑘(𝑎2−𝑏2) = 𝑓𝑘(𝑎+𝑏), so 𝑏 = 𝑎−2𝑓𝑘/𝑘 = 𝑎−0.0400 m.",
     "The first turning point is −0.0620 m, where the spring force 6.20 N exceeds maximum static friction and the block restarts.",
     "The next is +0.0220 m, where 2.20 N < 2.50 N, so static friction holds it.",
-    "The dissipated energy is 1 2 (100)(0.1022 − 0.02202) = 0.496 J, also equal to 2.00[(0.102 + 0.0620) + (0.0620 + 0.0220)].",
-    "A.4 solutions | Rigid body mechanics Question numbers link back to the practice section."
+    "The dissipated energy is 1 2 (100)(0.1022 − 0.02202) = 0.496 J, also equal to 2.00[(0.102 + 0.0620) + (0.0620 + 0.0220)]."
    ],
    "misconceptions": [],
    "format": "short",
@@ -83469,9 +83147,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Radiated power scales with area, 𝑃 ∝ 𝑅 2, while thermal capacity scales with mass, 𝑚𝑐 ∝ 𝑅 3.",
-    "The temperature-fall rate is 𝑃 /(𝑚𝑐) ∝ 1/𝑅, so doubling radius halves this rate.",
-    "B.2 solutions | Greenhouse effect Question numbers link back to the practice section.",
-    "Each answer is followed by the essential physical reasoning and working."
+    "The temperature-fall rate is 𝑃 /(𝑚𝑐) ∝ 1/𝑅, so doubling radius halves this rate."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -84012,9 +83688,7 @@ window.CONTENT = {
    "solution": [
     "The absolute uncertainty in 1 − 𝛼 is 0.020.",
     "Thus Δ𝑇 /𝑇 = 1 4 [0.020 + 0.020/0.700 + 0.030/0.900] = 0.020476 ….",
-    "The percentage uncertainty is 2.05%.",
-    "B.3 solutions | Gas laws Question numbers link back to the practice section.",
-    "Each answer is followed by the essential physical reasoning and working."
+    "The percentage uncertainty is 2.05%."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -84538,9 +84212,7 @@ window.CONTENT = {
    ],
    "solution": [
     "First Δ𝑣/𝑣 = Δ𝑑/𝑑 + Δ𝑡/𝑡 = 3.00%.",
-    "The inverse square in 𝑚 ∝ 𝑇 𝑣 −2 contributes twice this amount: Δ𝑚/𝑚 = 1.00% + 2(3.00%) = 7.00%.",
-    "B.4 solutions | Thermodynamics Question numbers link back to the practice section.",
-    "Each answer is followed by the essential physical reasoning and working."
+    "The inverse square in 𝑚 ∝ 𝑇 𝑣 −2 contributes twice this amount: Δ𝑚/𝑚 = 1.00% + 2(3.00%) = 7.00%."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -85056,9 +84728,7 @@ window.CONTENT = {
    "solution": [
     "The first engine passes fraction 400/600 = 2/3 of its input onward.",
     "The second passes fraction 300/400 = 3/4 of that to the cold reservoir.",
-    "Thus the total rejected fraction is (2/3)(3/4) = 1/2 and the combined eﬀiciency is 1 − 1/2 = 50.0%.",
-    "B.5 solutions | Current and circuits Question numbers link back to the practice section.",
-    "Each answer is followed by the essential physical reasoning and working."
+    "Thus the total rejected fraction is (2/3)(3/4) = 1/2 and the combined eﬀiciency is 1 − 1/2 = 50.0%."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -85599,9 +85269,7 @@ window.CONTENT = {
     "Constant volume makes the area halve, so the wire resistance becomes 4𝑅.",
     "Initially 𝑃1 = [ℰ/(2𝑅)]2𝑅 = ℰ2/(4𝑅).",
     "Finally 𝑃2 = [ℰ/(5𝑅)]2(4𝑅) = 4ℰ2/(25𝑅).",
-    "Their ratio is 𝑃2/𝑃1 = 16/25.",
-    "C.1 solutions | Simple harmonic motion Question numbers link back to the practice section.",
-    "Each answer is followed by the essential physical reasoning and working."
+    "Their ratio is 𝑃2/𝑃1 = 16/25."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -86138,9 +85806,7 @@ window.CONTENT = {
    ],
    "solution": [
     "sin 𝜙 = 1/2 gives 𝜙 = 𝜋/6 or 5𝜋/6.",
-    "Negative velocity requires cos 𝜙 < 0, selecting 𝜙 = 5𝜋/6.",
-    "C.2 solutions | Wave model Question numbers link back to the practice section.",
-    "Each answer is followed by the essential physical reasoning and working."
+    "Negative velocity requires cos 𝜙 < 0, selecting 𝜙 = 5𝜋/6."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -86696,9 +86362,7 @@ window.CONTENT = {
    "solution": [
     "Opposite equilibrium crossings are separated by half a period, so 𝑇 = 0.300 s.",
     "Four crests span three wavelengths, giving 𝜆 = 1.80/3 = 0.600 m.",
-    "Thus 𝑣 = 𝜆/𝑇 = 2.00 m s−1.",
-    "C.3 solutions | Wave phenomena Question numbers link back to the practice section.",
-    "Each answer is followed by the essential physical reasoning and working."
+    "Thus 𝑣 = 𝜆/𝑇 = 2.00 m s−1."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -87234,9 +86898,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The first measurement gives 𝑑 = 2(500 nm)/sin 30.0∘ = 2000 nm.",
-    "The second gives 𝜆2 = 𝑑 sin 18.0∘ = 618 nm.",
-    "C.4 solutions | Standing waves and resonance Question numbers link back to the practice section.",
-    "Each answer is followed by the essential physical reasoning and working."
+    "The second gives 𝜆2 = 𝑑 sin 18.0∘ = 618 nm."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -87777,9 +87439,7 @@ window.CONTENT = {
    "solution": [
     "The original frequency is 𝑓 = 3(340)/(4 × 0.850) = 300 Hz.",
     "The new length must be 𝐿′ = 5(360)/(4 × 300) = 1.50 m.",
-    "The increase is 1.50 − 0.850 = 0.650 m.",
-    "C.5 solutions | Doppler effect Question numbers link back to the practice section.",
-    "Each answer is followed by the essential physical reasoning and working."
+    "The increase is 1.50 − 0.850 = 0.650 m."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -88335,9 +87995,7 @@ window.CONTENT = {
    "solution": [
     "The emitted period is 𝑇 = 1/800 s.",
     "The detected wavelength is 352/880 = 0.400 m, while sound travels 352/800 = 0.440 m in one emitted period.",
-    "Their difference, 0.0400 m, is the source displacement.",
-    "D.1 solutions | Gravitational fields Question numbers link back to the practice section.",
-    "Each answer is followed by the essential physical reasoning and working."
+    "Their difference, 0.0400 m, is the source displacement."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -88883,9 +88541,7 @@ window.CONTENT = {
    ],
    "solution": [
     "For circular motion, 𝐾 = 𝐺𝑀 𝑚/(2𝑟) and 𝐸 = −𝐺𝑀 𝑚/(2𝑟).",
-    "Both scale as 1/𝑟, so doubling the radius halves each value; the total energy becomes less negative.",
-    "D.2 solutions | Electric and magnetic fields Question numbers link back to the practice section.",
-    "Each answer is followed by the essential physical reasoning and working."
+    "Both scale as 1/𝑟, so doubling the radius halves each value; the total energy becomes less negative."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -89456,9 +89112,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Balance the field magnitudes: 2/𝑥2 = 8/(0.600−𝑥)2, so 𝑥 = 0.200 m from the smaller charge.",
-    "Potentials add: 𝑉 = 𝑘 𝑒[2.00 × 10−9/0.200 + 8.00 × 10−9/0.400] = 270 V.",
-    "D.3 solutions | Motion in electromagnetic fields Question numbers link back to the practice section.",
-    "Each answer is followed by the essential physical reasoning and working."
+    "Potentials add: 𝑉 = 𝑘 𝑒[2.00 × 10−9/0.200 + 8.00 × 10−9/0.400] = 270 V."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -90024,9 +89678,7 @@ window.CONTENT = {
    "solution": [
     "The third wire is attracted towards each outer wire.",
     "Setting the force magnitudes per unit length equal gives 4.00/𝑥 = 9.00/(0.500 − 𝑥)after common factors cancel.",
-    "Therefore 𝑥 = 0.500(4.00)/(4.00 + 9.00) = 0.154 m.",
-    "D.4 solutions | Induction Question numbers link back to the practice section.",
-    "Each answer is followed by the essential physical reasoning and working."
+    "Therefore 𝑥 = 0.500(4.00)/(4.00 + 9.00) = 0.154 m."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -90569,9 +90221,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Rightward motion removes inward flux and adds outward flux, so the signed flux-change rates add.",
-    "Thus |𝜀| = 𝑁 𝐿𝑣(𝐵left + 𝐵right) = 40(0.100)(0.600)(0.200 + 0.300) = 1.20 V.",
-    "E.1 solutions | Structure of the atom Question numbers link back to the practice section.",
-    "Each answer is followed by the essential physical reasoning and working."
+    "Thus |𝜀| = 𝑁 𝐿𝑣(𝐵left + 𝐵right) = 40(0.100)(0.600)(0.200 + 0.300) = 1.20 V."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -91106,9 +90756,7 @@ window.CONTENT = {
    "solution": [
     "The 420 nmline requires R, and the 450 and 590 nmlines require S.",
     "T would produce a detectable 620 nmline, which is absent.",
-    "The shared 510 nmline is already supplied by R.",
-    "E.2 solutions | Quantum physics Question numbers link back to the practice section.",
-    "Each answer is followed by the essential physical reasoning and working."
+    "The shared 510 nmline is already supplied by R."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -91673,9 +91321,7 @@ window.CONTENT = {
    "solution": [
     "The photon has energy 4.97250 eV, so 𝐾max = 2.97250 eV.",
     "Hence 𝜆𝑒 = ℎ/√2𝑚𝑒𝐾 = 7.12227 × 10−10 m.",
-    "Substituting into 𝜃 = arcsin(𝜆𝑒/𝑎) gives 0.0356 rad.",
-    "E.3 solutions | Radioactive decay Question numbers link back to the practice section.",
-    "Each answer is followed by the essential physical reasoning and working."
+    "Substituting into 𝜃 = arcsin(𝜆𝑒/𝑎) gives 0.0356 rad."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -92234,9 +91880,7 @@ window.CONTENT = {
    "solution": [
     "The released energy is 𝑄 = 0.00600 × 931.5 = 5.589 MeV.",
     "Momentum conservation gives equal opposite momenta; since 𝐾 = 𝑝 2/(2𝑚), 𝐾𝛼/𝐾𝐷 = 206/4.",
-    "Therefore 𝐾𝛼 = [206/(206 + 4)]𝑄 = 5.48 MeV.",
-    "E.4 solutions | Fission Question numbers link back to the practice section.",
-    "Each answer is followed by the essential physical reasoning and working."
+    "Therefore 𝐾𝛼 = [206/(206 + 4)]𝑄 = 5.48 MeV."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -92799,9 +92443,7 @@ window.CONTENT = {
    "solution": [
     "The initial residual power is 0.0300(1.00×109) = 3.00×107 W.",
     "Four halvings reduce it to 1.875×106 W.",
-    "Using 𝑃 = ̇ 𝑚𝑐𝑝Δ𝑇 gives ̇ 𝑚 = 1.875 × 106/(4200 × 20.0) = 22.3 kg s−1.",
-    "E.5 solutions | Fusion and stars Question numbers link back to the practice section.",
-    "Each answer is followed by the essential physical reasoning and working."
+    "Using 𝑃 = ̇ 𝑚𝑐𝑝Δ𝑇 gives ̇ 𝑚 = 1.875 × 106/(4200 × 20.0) = 22.3 kg s−1."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -93371,7 +93013,6 @@ window.CONTENT = {
     "Combining the distance and radiation laws gives 𝑅 ∝ 𝑝 −1𝑏1/2𝑇−2.",
     "Maximum fractional contributions therefore add as Δ𝑅/𝑅 ≃ Δ𝑝/𝑝 + 1 2 Δ𝑏/𝑏 + 2Δ𝑇 /𝑇.",
     "The percentage is 5.00 + 2.00 + 4.00 = 11.0%.",
-    "PHYSICS HL Sources Sources and construction notes Verified source trail [S1] IB Documents, Physics subject-guide collection.",
     "The requested website lists both the 2025 guide and a version labelled “Update Nov2024” .",
     "The catalogue uses the current A–E structure, not the earlier 2016 syllabus."
    ],

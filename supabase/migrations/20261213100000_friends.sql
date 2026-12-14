@@ -28,7 +28,13 @@ alter table public.progress_public enable row level security;
 
 revoke all on public.friendships from anon;
 revoke all on public.progress_public from anon;
-grant select, insert, update, delete on public.friendships to authenticated;
+-- Accepting a request changes only its status. Update on every column would
+-- let the person accepting also rewrite requester and so befriend anyone,
+-- so signed-in users may update the status column only. The revoke comes
+-- first so that running this file again also removes a wider update grant.
+revoke update on public.friendships from authenticated;
+grant select, insert, delete on public.friendships to authenticated;
+grant update (status) on public.friendships to authenticated;
 grant select, insert, update, delete on public.progress_public to authenticated;
 
 do $$

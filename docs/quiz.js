@@ -67,6 +67,158 @@
     return x === v || Math.abs(x - v) <= 1e-9 * Math.max(Math.abs(x), Math.abs(v));
   }
 
+  // A long answer with several parts can be right in the student's own words:
+  // "t = 1.67 s, height 6.38 m, both balls moving downwards" for the stored
+  // "𝑡 = 1.67 s; height 6.38 m; both balls are moving downwards".
+  // Maths is exact. Once plain-keyboard forms are read (pi, sqrt, inf, >=, <=,
+  // !=, +-, ->, ~=, a typed -, f', ^, x or * for ×, U for ∪, \ for ∖, "t in R",
+  // lambda, mu, degrees), the numbers, letters, signs, operators and brackets
+  // must be exactly the stored ones, in the same order: nothing missing,
+  // nothing extra. Words are less strict: small words (the, is, of, and) do
+  // not count, but every other stored word must be there in order, and "not"
+  // (no, never, isn't, isnt, cannot, fails, lacks ...) and "or" must sit in the
+  // same place. To, by, from, into, in and on carry meaning ("decreases to 1"
+  // is not "decreases by 1"), so the stored ones must be there in order; an
+  // extra one is fine ("equal to") unless it is the opposite of the stored
+  // word beside it (in and out). No other word may be added except filler
+  // ("Answer:", going, hence) and a stored word after "no" ("no roots" for
+  // "none"): a new word ("global", "greater", "anti-") or a stored word said
+  // twice ("upper and lower acceleration") could change the meaning, so it is
+  // wrong.
+  // Anything that cannot be read this way stays "Not quite".
+  var SMALL_WORD = /^(?:an?|as|at|be|do|if|is|it|of|so|we|the|and|are|was|were|been|for|with|that|this|then|than|its|has|have|had|each|also|which|there|does|did|can|will)$/;
+  var SMALL_CAP = /^(?:It|If|Is|As|At|An|Of|So|We|Do)$/;
+  var PREP = /^(?:to|by|from|into|onto|in|on)$/;
+  var FILLER = /^(?:answer|answers|going|goes|gives|giving|hence|therefore|thus)$/;
+  // Words that are maths, so they must match exactly like a sign.
+  var MATH_WORD = Object.assign(Object.create(null), { pi: "π", sqrt: "√", inf: "∞", infinity: "∞",
+    approx: "≈", approximately: "≈", deg: "°", degree: "°", degrees: "°", alpha: "α", delta: "δ",
+    theta: "θ", lambda: "λ", mu: "μ", tau: "τ", omega: "ω", or: "or", zero: 0, one: 1, two: 2,
+    three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10 });
+  var NEGATION = /^(?:not|no|non|none|never|neither|nor|nothing|nowhere|nobody|without|unable|fail|fails|failed|failing|lack|lacks|lacked|lacking)$/;
+  var FUNC = /^(?:arcsin|arccos|arctan|sinh|cosh|tanh|sin|cos|tan|sec|csc|cosec|cot|ln|log|exp|lim)$/;
+  var PUNCT = /[.,;:∶?"“”‘`…_]/;
+  // After these a "+" in front of a number is only its sign: "= +0.8c", "to +∞".
+  var OPENS = /^(?:[=(\[{<>≤≥≈≠→∈±∪∩∖]|not|or)$/;
+  var OPPOSITE = Object.create(null);
+  ("up down|upward downward|positive negative|increase decrease|larger smaller|bigger smaller|" +
+   "greater less|greatest least|largest smallest|higher lower|highest lowest|more less|most least|" +
+   "maximum minimum|maxima minima|max min|above below|left right|inside outside|forward backward|" +
+   "before after|faster slower|rise fall|gain lose|attract repel|attractive repulsive|" +
+   "exothermic endothermic|oxidised reduced|oxidized reduced|oxidation reduction|acidic alkaline|" +
+   "acidic basic|strong weak|odd even|horizontal vertical|parallel perpendicular|converge diverge|" +
+   "convergent divergent|concave convex|true false|same opposite|north south|east west|first second|" +
+   "real imaginary|toward away|accelerate decelerate|in out|on off|into out").split("|").forEach(function (pair) {
+    var w = pair.split(" ").map(stem);
+    OPPOSITE[w[0] + " " + w[1]] = OPPOSITE[w[1] + " " + w[0]] = true;
+  });
+
+  function stem(w) {
+    return w.length > 3 ? w.replace(/(?:ing|ed|es|e|s|ly)$/, "") : w;
+  }
+
+  // Tokens: {n} a number, {m} maths that must match exactly (a letter, sign,
+  // bracket, function, "not", "or"), {w} a word. In a stored answer {m: "^",
+  // opt} marks a power the import wrote flat (x2, e−x, s−1, 10−3): the student
+  // may type the ^ there or leave it out.
+  function partTokens(raw, stored) {
+    var s = String(raw || "").replace(/<\/?[a-z][a-z0-9]*(?:\s[^<>]*)?>/gi, " ")
+      .replace(/(\uD835[\uDC00-\uDFFF])(?=\uD835|[A-Za-z])/g, "$1 ")
+      .replace(/([A-Za-z])(?=\uD835[\uDC00-\uDFFF])/g, "$1 ").normalize("NFKC");
+    if (stored) s = s.replace(/([A-Za-z)\]])(?=\d|−[\dA-Za-z(])|(×\s?10)(?=−\d)/g, "$1$2\u2063");
+    // Typed with or without the apostrophe: can't and cant, isn't and isnt.
+    s = s.replace(/\b(ca|wo|sha)n['’]?t\b/gi, function (x, w) {
+      return { ca: "can", wo: "will", sha: "shall" }[w.toLowerCase()] + " not";
+    }).replace(/n['’]t\b/gi, " not").replace(/\bcannot\b/gi, "can not")
+      .replace(/\b(is|are|was|were|does|do|did|has|have|had|could|should|would|must|need|might)nt\b/gi, "$1 not")
+      .replace(/([A-Za-z]{2})['’]s\b/g, "$1s")
+      // anti-clockwise is one word, so it is never read as "clockwise".
+      .replace(/\b(anti|counter)-(?=[A-Za-z])/gi, "$1")
+      // A hyphen between words (non-polar, one-sided) is not a minus.
+      .replace(/([A-Za-z]{2})-(?=[A-Za-z]{2})/g, "$1 ").replace(/—/g, " ").replace(/[−–]/g, "-")
+      .replace(/->/g, "→").replace(/<=|⩽/g, "≤").replace(/>=|⩾/g, "≥").replace(/!=|=\/=/g, "≠")
+      .replace(/~=|≃/g, "≈").replace(/\+\/?-/g, "±").replace(/[∘º]/g, "°").replace(/\\/g, "∖")
+      .replace(/[*·⋅∙]/g, "×").replace(/(\d)\s*[xX]\s*(?=10)/g, "$1×").replace(/(\d)\s+[xX]\s+(?=\d)/g, "$1 × ")
+      .replace(/([)\]}])\s*[Uu]\s*(?=[(\[{])/g, "$1 ∪ ").replace(/(^|[^A-Za-z])([A-Za-z]|[α-ωΔ]|lambda|mu|theta|alpha|tau|omega|delta)\s+in\s+(?=[RZNQC]\b)/gi, "$1$2 ∈ ")
+      .replace(/\b(arcsin|arccos|arctan|sinh|cosh|tanh|sin|cos|tan|sec|csc|cot|lim|ln|log|exp)([xyz])\b/gi, "$1 $2");
+    var out = [], m, open = true, re = /(\d+(?:\.\d+)?|\.\d+)|([′'’]+)|([A-Za-z]+)|(\S)/gu;
+    function push(t, opens) { out.push(t); open = !!opens; }
+    while ((m = re.exec(s))) {
+      if (m[1]) push({ n: parseFloat(m[1]) });
+      // A prime after a one-letter name (f′, 𝑓 ″, x') is part of the answer.
+      else if (m[2]) {
+        if (/(?:^|[^A-Za-z])[A-Za-z]\s*$/.test(s.slice(0, m.index))) push({ m: m[2].replace(/./g, "′") });
+      } else if (m[3]) {
+        var w = m[3], lw = w.toLowerCase(), v = MATH_WORD[lw];
+        if (NEGATION.test(lw)) push({ m: "not" }, true);
+        else if (typeof v === "number") push({ n: v });
+        else if (v) push({ m: v }, OPENS.test(v));
+        else if (FUNC.test(lw)) push({ m: lw });
+        // to, by, from, in, on: kept, but "IN" in capitals is still letters.
+        else if (PREP.test(lw) && !/^[A-Z]{2}$/.test(w)) push({ w: lw, raw: lw, prep: true }, true);
+        // Small words do not count; "a" only as a variable ("a ≤ 0", not "a minimum").
+        else if (w.length === 1 ? w === "a" && /^\s+[A-Za-z]{3}/.test(s.slice(re.lastIndex))
+          : w.length === 2 && /^[A-Z]/.test(w) ? SMALL_CAP.test(w) : SMALL_WORD.test(lw)) open = true;
+        else if (w.length > 2 || lw === "up") push({ w: stem(lw), raw: lw }, true);
+        // Names, symbols and units go letter by letter: "Vx" = V x, "Cu" = C u.
+        else lw.toUpperCase().split("").forEach(function (l) { push({ m: l }); });
+      } else if (m[4] === "\u2063") push({ m: "^", opt: true });
+      else if (PUNCT.test(m[4])) open = true;
+      else if (!(m[4] === "+" && open && /^\s*(?:[\d.∞π√]|inf|pi|sqrt)/i.test(s.slice(re.lastIndex)))) {
+        push({ m: m[4].toLowerCase() }, OPENS.test(m[4]));
+      }
+    }
+    // √(3) is √3 and e^(−x) is e^−x.
+    for (var i = 0; i < out.length; i++) {
+      if ((out[i].m === "√" || out[i].m === "^") && out[i + 1] && out[i + 1].m === "(") {
+        var k = out[i + 2] && out[i + 2].m === "-" ? i + 3 : i + 2;
+        if (out[k] && (out[k].n !== undefined || /^[A-Zα-ωπ∞]$/.test(out[k].m || "")) &&
+            out[k + 1] && out[k + 1].m === ")") { out.splice(k + 1, 1); out.splice(i + 1, 1); }
+      }
+    }
+    return out;
+  }
+
+  function sameToken(x, y) {
+    if (x.n !== undefined) return y.n !== undefined && sameNumber(y.n, x.n);
+    if (x.m !== undefined) return y.m === x.m;
+    return y.w === x.w;
+  }
+
+  // "invalid" when the stored answer says "valid" (or the other way round),
+  // "down" when it says "up".
+  var NEG_PREFIX = ["un", "in", "im", "ir", "il", "dis", "non", "anti", "counter"];
+
+  function opposite(a, b) {
+    if (!a.w || !b.w || a.w === b.w) return false;
+    if (OPPOSITE[a.w + " " + b.w]) return true;
+    return !!(a.raw && b.raw) && NEG_PREFIX.some(function (x) {
+      return stem(x + a.raw) === b.w || stem(x + b.raw) === a.w;
+    });
+  }
+
+  function partsMatch(given, text) {
+    var said = Object.create(null), need = partTokens(text, true);
+    need.forEach(function (t) { if (t.w) said[t.w] = true; });
+    if (!need.length) return false;
+    var mine = partTokens(given), i = 0;
+    for (var j = 0; j < mine.length; j++) {
+      var t = mine[j];
+      if (i < need.length && need[i].opt) { i++; if (t.m === "^") continue; }
+      if (i < need.length && sameToken(need[i], t)) { i++; continue; }
+      // Maths, "not" and "or": nothing extra and nothing out of place.
+      if (t.w === undefined) return false;
+      // A new word ("local and global", "the other choice", "lacks") or a
+      // stored word said twice ("upper and lower acceleration") could change
+      // the meaning. Only linking words, filler, and a stored word after "no"
+      // ("no roots" for "none") may be added.
+      if (!t.prep && !FILLER.test(t.raw) && !(said[t.w] && j > 0 && mine[j - 1].m === "not")) return false;
+      // "positive, negative" where the stored answer says positive here.
+      for (var k = Math.max(i - 1, 0); k <= i && k < need.length; k++) if (opposite(t, need[k])) return false;
+    }
+    return i === need.length;
+  }
+
   function shortMatch(given, a) {
     var g = normalizeShort(given);
     if (!g) return false;
@@ -86,7 +238,7 @@
     }
     // A number is checked as a number, so 6 × 10^-3, 6e-3 and 0.006 all match.
     var v = answerNumber(text);
-    if (isNaN(v)) return false;
+    if (isNaN(v)) return !pick && text.trim().split(/\s+/).length >= 4 && partsMatch(given, text);
     return sameNumber(parseNumber(String(given).normalize("NFKC").replace(/⁄/g, "/")), v);
   }
 

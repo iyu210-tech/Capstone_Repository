@@ -92,6 +92,40 @@ def strip_catalogue_banner(text: str) -> str:
     return _CATALOGUE_BANNER.sub("", text).strip()
 
 
+# Headings that strip_catalogue_banner does not catch, because they come from
+# the solutions half of the PDF and land in solution steps (and the odd prompt)
+# once the text is split into sentences: the solutions page heading
+# ("MATHEMATICS AA HL Solutions / 1.2 SL") and the PDF's source list, which both
+# run to the end of the text, and a solutions section's title line
+# ("A.4 solutions | Rigid body mechanics") with its intro sentences.
+_SOLUTION_HEADINGS = [
+    re.compile(r"\s*\b(?:CHEMISTRY|PHYSICS|MATHEMATICS)(?: AA)? HL (?:Solutions / |Sources\b).*$", re.S),
+    re.compile(r"^[A-Z0-9][A-Z0-9.]*(?: SL| AHL)? solutions \| [^|]*$"),
+    re.compile(r"^[^.|]*\bQuestion numbers link back to the practice section\.$"),
+    re.compile(r"^Each answer is followed by the essential \w+ reasoning and working\.$"),
+    re.compile(r"\s*\b[A-Z0-9][A-Z0-9.]*(?: SL| AHL)? solutions \| [^|]*? Question numbers link back to the practice section\.\s*$"),
+]
+
+
+def drop_headings(text: str) -> str:
+    for p in _SOLUTION_HEADINGS:
+        text = p.sub("", text)
+    return text
+
+
+def drop_question_headings(questions: list[dict]) -> list[dict]:
+    """Strip the solutions headings above from prompts, hints, choices and
+    solution steps; clean_prompt has already removed the catalogue banners.
+    A solution step that was only a heading is removed."""
+    for q in questions:
+        q["prompt"] = drop_headings(q["prompt"])
+        q["hints"] = [drop_headings(s) for s in q.get("hints", [])]
+        q["solution"] = [s for s in (drop_headings(s) for s in q.get("solution", [])) if s.strip()]
+        for c in q.get("choices") or []:
+            c["text"] = drop_headings(c["text"])
+    return questions
+
+
 def clean_prompt(text: str) -> str:
     t = text.strip()
     t = re.sub(r"\n+", " ", t)
@@ -762,6 +796,29 @@ def migrate_lessons():
         print(f"migrated lesson {old} → {new}")
 
 
+# Prompt text the PDF extraction flattened, fixed by hand and kept here so a
+# re-import does not bring the old text back: question id -> (old, new) pairs.
+# Applied after drop_question_headings.
+_PROMPT_FIXES = {
+    "m-5-1-01": [("/ℎare respectively 39 10 , 399 100 , 401 100 , 41 10 .",
+                  "/ℎ are respectively 39/10, 399/100, 401/100, 41/10.")],
+    "m-5-1-02": [("respectively − 16 5 , − 151 50 , − 149 50 , − 14 5 .",
+                  "respectively −16/5, −151/50, −149/50, −14/5.")],
+    "m-5-1-03": [("/ℎare respectively 71 10 , 701 100 , 699 100 , 69 10 .",
+                  "/ℎ are respectively 71/10, 701/100, 699/100, 69/10.")],
+}
+
+
+def fix_prompts(questions: list[dict]) -> list[dict]:
+    for q in questions:
+        for old, new in _PROMPT_FIXES.get(q["id"], []):
+            if old in q["prompt"]:
+                q["prompt"] = q["prompt"].replace(old, new)
+            elif new not in q["prompt"]:
+                print(f"  warning: {q['id']}: prompt fix no longer matches; check it by hand")
+    return questions
+
+
 def write_json(path: Path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
@@ -804,7 +861,7 @@ def main():
         for q in extra:
             if q["id"] not in have:
                 imported.append(q)
-        write_json(CONTENT / "questions" / f"{subject}.json", imported)
+        write_json(CONTENT / "questions" / f"{subject}.json", fix_prompts(drop_question_headings(imported)))
         print(f"  {subject}: {len(imported)} questions")
 
     migrate_lessons()

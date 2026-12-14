@@ -1544,6 +1544,9 @@ a.account-who:hover { color: var(--ink); border-color: var(--accent); }
   .mnav-item span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .mnav-item[aria-current="page"] { color: var(--ink); font-weight: 600; }
   .mnav-item:focus-visible { outline-offset: -3px; }
+  /* The phone copy of the header's "Other" menu opens upwards, over the page. */
+  .mnav-more-menu { top: auto; left: auto; right: .5rem; bottom: calc(100% + .2rem); }
+  .mnav-more-menu a { display: flex; align-items: center; min-height: 44px; font-size: .95rem; }
 
   /* The bar floats over the page, so the end of the page needs room to clear it. */
   body { padding-bottom: calc(60px + env(safe-area-inset-bottom, 0px)); }

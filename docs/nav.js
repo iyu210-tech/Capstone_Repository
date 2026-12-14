@@ -24,9 +24,12 @@
     });
   }
 
-  var moreBtn = document.querySelector(".nav-more-btn");
-  var moreMenu = document.getElementById("nav-more-menu");
-  if (moreBtn && moreMenu) {
+  // The header's "Other" menu, and the phone bar's copy of it.
+  wireMenu(document.querySelector(".nav-more-btn"), document.getElementById("nav-more-menu"));
+  wireMenu(document.getElementById("mnav-more-btn"), document.getElementById("mnav-more-menu"));
+
+  function wireMenu(moreBtn, moreMenu) {
+    if (!moreBtn || !moreMenu) return;
     function closeMore() {
       moreMenu.hidden = true;
       moreBtn.setAttribute("aria-expanded", "false");

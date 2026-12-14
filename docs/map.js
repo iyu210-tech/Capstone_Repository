@@ -647,10 +647,16 @@
       else if (e.key === "+" || e.key === "=") zoomAt(1.25, svgEl.clientWidth / 2, svgEl.clientHeight / 2);
       else if (e.key === "-") zoomAt(0.8, svgEl.clientWidth / 2, svgEl.clientHeight / 2);
     });
+    // Centre a topic when the keyboard moves focus to it. A mouse or finger
+    // press focuses it too (a finger only after it lifts); centring then
+    // would move it out from under the click, which selects and centres it.
     gNodes.addEventListener("focusin", function (e) {
       var g = e.target.closest(".mnode");
-      if (g) centerOn(g.dataset.id);
+      if (g && keyboardFocus(g)) centerOn(g.dataset.id);
     });
+    function keyboardFocus(el) {
+      try { return el.matches(":focus-visible"); } catch (err) { return true; }
+    }
     side.addEventListener("keydown", function (e) { if (e.key === "Escape") deselect(); });
 
     /* ------------------------------------------------------- toolbar */
