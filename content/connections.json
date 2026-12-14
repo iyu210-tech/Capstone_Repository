@@ -1,0 +1,3932 @@
+[
+  {
+    "from": "m-1-5",
+    "to": "m-1-1",
+    "type": "application",
+    "note": "Exponent laws combine powers of ten when multiplying or dividing scientific notation."
+  },
+  {
+    "from": "m-1-15",
+    "to": "m-1-2",
+    "type": "application",
+    "note": "Induction proves arithmetic term and sum formulas for every positive integer index."
+  },
+  {
+    "from": "m-1-16",
+    "to": "m-1-2",
+    "type": "application",
+    "note": "Simultaneous equations recover an arithmetic sequence's first term and common difference."
+  },
+  {
+    "from": "m-1-2",
+    "to": "m-2-1",
+    "type": "similarity",
+    "note": "An arithmetic sequence is a straight-line model evaluated at integer inputs."
+  },
+  {
+    "from": "m-2-7",
+    "to": "m-1-2",
+    "type": "application",
+    "note": "Arithmetic-series sums produce quadratic inequalities when finding how many terms are needed."
+  },
+  {
+    "from": "m-1-7",
+    "to": "m-1-3",
+    "type": "application",
+    "note": "Logarithms recover the term number when a geometric sequence reaches a specified value."
+  },
+  {
+    "from": "m-1-3",
+    "to": "m-1-8",
+    "type": "prerequisite",
+    "note": "Infinite geometric sums extend finite geometric sums by taking the number of terms without bound."
+  },
+  {
+    "from": "m-1-15",
+    "to": "m-1-3",
+    "type": "application",
+    "note": "Induction proves geometric sum formulas and recurrence claims for every positive integer index."
+  },
+  {
+    "from": "m-1-3",
+    "to": "m-2-9",
+    "type": "similarity",
+    "note": "A positive-ratio geometric sequence samples an exponential model at equally spaced integer inputs."
+  },
+  {
+    "from": "m-1-7",
+    "to": "m-1-4",
+    "type": "application",
+    "note": "Logarithms determine how long compound growth or depreciation takes to reach a target."
+  },
+  {
+    "from": "m-2-9",
+    "to": "m-1-4",
+    "type": "application",
+    "note": "Exponential models describe repeated percentage increases, depreciation and inflation adjustments."
+  },
+  {
+    "from": "m-1-5",
+    "to": "m-1-7",
+    "type": "prerequisite",
+    "note": "Integer exponent laws and logarithm definitions underpin rational powers and logarithmic equation solving."
+  },
+  {
+    "from": "m-1-5",
+    "to": "m-5-3",
+    "type": "application",
+    "note": "Exponent laws rewrite reciprocal expressions as negative powers before applying the power rule."
+  },
+  {
+    "from": "m-1-6",
+    "to": "m-1-15",
+    "type": "prerequisite",
+    "note": "Checking each logical implication prepares students to construct induction and contradiction proofs."
+  },
+  {
+    "from": "m-1-6",
+    "to": "m-2-10",
+    "type": "application",
+    "note": "Equivalence checks prevent extraneous solutions introduced by squaring or multiplying by expressions."
+  },
+  {
+    "from": "m-1-6",
+    "to": "m-3-6",
+    "type": "application",
+    "note": "Identity reasoning proves trigonometric equalities without assuming the result being established."
+  },
+  {
+    "from": "m-1-7",
+    "to": "m-2-9",
+    "type": "prerequisite",
+    "note": "Logarithm laws and domain restrictions support solving exponential and logarithmic models."
+  },
+  {
+    "from": "m-1-7",
+    "to": "m-2-10",
+    "type": "application",
+    "note": "Taking logarithms turns unknown exponents into equations that can be solved analytically."
+  },
+  {
+    "from": "m-1-7",
+    "to": "m-5-6",
+    "type": "application",
+    "note": "Rational powers rewrite roots for differentiation, while logarithm laws simplify logarithmic expressions."
+  },
+  {
+    "from": "m-1-7",
+    "to": "m-5-15",
+    "type": "application",
+    "note": "Change of base rewrites general logarithms using natural logarithms before differentiation."
+  },
+  {
+    "from": "m-5-1",
+    "to": "m-1-8",
+    "type": "application",
+    "note": "Limits of finite partial sums explain when an infinite geometric series converges."
+  },
+  {
+    "from": "m-1-8",
+    "to": "m-5-19",
+    "type": "application",
+    "note": "The geometric series supplies reciprocal-function expansions and their convergence intervals."
+  },
+  {
+    "from": "m-1-15",
+    "to": "m-1-9",
+    "type": "application",
+    "note": "Induction proves binomial expansions for every positive integer exponent."
+  },
+  {
+    "from": "m-1-9",
+    "to": "m-4-8",
+    "type": "prerequisite",
+    "note": "Binomial coefficients count the success positions contributing to each binomial probability."
+  },
+  {
+    "from": "m-1-9",
+    "to": "m-5-12",
+    "type": "application",
+    "note": "Binomial expansions simplify difference quotients when deriving polynomial derivatives from first principles."
+  },
+  {
+    "from": "m-1-10",
+    "to": "m-4-5",
+    "type": "application",
+    "note": "Permutations and combinations count equally likely outcomes needed for probability calculations."
+  },
+  {
+    "from": "m-1-10",
+    "to": "m-4-6",
+    "type": "application",
+    "note": "Restricted selections count intersections and unions when constructing probabilities without replacement."
+  },
+  {
+    "from": "m-1-10",
+    "to": "m-4-11",
+    "type": "application",
+    "note": "Counting within a stated condition supplies the restricted sample space for conditional probabilities."
+  },
+  {
+    "from": "m-1-10",
+    "to": "m-5-13",
+    "type": "application",
+    "note": "Generalized binomial expansions resolve indeterminate limits involving fractional powers."
+  },
+  {
+    "from": "m-1-10",
+    "to": "m-5-19",
+    "type": "application",
+    "note": "Generalized binomial expansions provide Maclaurin series for fractional and negative powers."
+  },
+  {
+    "from": "m-1-16",
+    "to": "m-1-11",
+    "type": "application",
+    "note": "Matching coefficients in partial fractions produces simultaneous equations for the unknown constants."
+  },
+  {
+    "from": "m-2-12",
+    "to": "m-1-11",
+    "type": "application",
+    "note": "Factoring denominator polynomials identifies the linear terms needed for partial fractions."
+  },
+  {
+    "from": "m-1-11",
+    "to": "m-2-13",
+    "type": "application",
+    "note": "Partial fractions separate rational expressions into reciprocal terms whose asymptotes are easier to interpret."
+  },
+  {
+    "from": "m-1-11",
+    "to": "m-5-15",
+    "type": "prerequisite",
+    "note": "Partial-fraction decomposition converts rational integrands into simpler terms with standard antiderivatives."
+  },
+  {
+    "from": "m-1-11",
+    "to": "m-5-18",
+    "type": "application",
+    "note": "Separating variables can produce rational integrals that require partial-fraction decomposition."
+  },
+  {
+    "from": "m-1-12",
+    "to": "m-1-14",
+    "type": "prerequisite",
+    "note": "Complex arithmetic and conjugation are needed to calculate roots and use conjugate root pairs."
+  },
+  {
+    "from": "m-1-12",
+    "to": "m-2-7",
+    "type": "application",
+    "note": "Complex arithmetic supplies quadratic roots when the discriminant is negative."
+  },
+  {
+    "from": "m-1-12",
+    "to": "m-3-12",
+    "type": "similarity",
+    "note": "Complex addition and modulus match addition and magnitude of two-dimensional position vectors."
+  },
+  {
+    "from": "m-3-4",
+    "to": "m-1-13",
+    "type": "prerequisite",
+    "note": "Radian angles describe complex arguments and the exponent in exponential complex notation."
+  },
+  {
+    "from": "m-3-5",
+    "to": "m-1-13",
+    "type": "prerequisite",
+    "note": "Unit-circle coordinates and quadrant signs convert between Cartesian and polar complex forms."
+  },
+  {
+    "from": "m-1-13",
+    "to": "m-3-7",
+    "type": "application",
+    "note": "Complex exponentials represent cosine and sine as their real and imaginary parts."
+  },
+  {
+    "from": "m-1-13",
+    "to": "m-3-10",
+    "type": "application",
+    "note": "Multiplying complex exponentials derives the sine and cosine angle-addition formulas."
+  },
+  {
+    "from": "m-3-11",
+    "to": "m-1-13",
+    "type": "application",
+    "note": "Trigonometric periodicity explains why complex arguments are equivalent modulo a full revolution."
+  },
+  {
+    "from": "m-1-14",
+    "to": "m-2-12",
+    "type": "application",
+    "note": "Complex roots and conjugate pairs complete the factorization of real polynomials."
+  },
+  {
+    "from": "m-3-2",
+    "to": "m-1-14",
+    "type": "application",
+    "note": "Triangle area formulas calculate areas of regular polygons formed by complex roots."
+  },
+  {
+    "from": "m-1-14",
+    "to": "m-3-8",
+    "type": "application",
+    "note": "Roots of unity locate equally spaced angles used in multiple-angle trigonometric equations."
+  },
+  {
+    "from": "m-1-16",
+    "to": "m-2-1",
+    "type": "application",
+    "note": "Solving simultaneous linear equations finds the intersection of two straight lines."
+  },
+  {
+    "from": "m-1-16",
+    "to": "m-2-12",
+    "type": "application",
+    "note": "Specified polynomial values produce simultaneous equations for unknown coefficients."
+  },
+  {
+    "from": "m-1-16",
+    "to": "m-3-15",
+    "type": "application",
+    "note": "Simultaneous equations test whether two parametric lines share a common point."
+  },
+  {
+    "from": "m-1-16",
+    "to": "m-3-17",
+    "type": "application",
+    "note": "Three noncollinear points give linear constraints determining plane coefficients up to a common scale."
+  },
+  {
+    "from": "m-1-16",
+    "to": "m-3-18",
+    "type": "application",
+    "note": "Linear systems locate line–plane intersections and classify intersections of several planes."
+  },
+  {
+    "from": "m-1-16",
+    "to": "m-4-7",
+    "type": "application",
+    "note": "Normalization and a specified expectation provide simultaneous equations for unknown probability parameters."
+  },
+  {
+    "from": "m-1-16",
+    "to": "m-4-12",
+    "type": "application",
+    "note": "Two percentile equations determine an unknown normal mean and standard deviation."
+  },
+  {
+    "from": "m-2-1",
+    "to": "m-2-13",
+    "type": "application",
+    "note": "Slope and intercept describe the oblique asymptote obtained by polynomial division."
+  },
+  {
+    "from": "m-2-1",
+    "to": "m-3-14",
+    "type": "prerequisite",
+    "note": "Direction vectors extend slope-based line equations to two and three dimensions."
+  },
+  {
+    "from": "m-2-1",
+    "to": "m-4-4",
+    "type": "application",
+    "note": "Regression predictions use a straight line's slope and intercept in their statistical context."
+  },
+  {
+    "from": "m-2-1",
+    "to": "m-4-10",
+    "type": "application",
+    "note": "The regression of x on y uses a linear equation with the prediction direction reversed."
+  },
+  {
+    "from": "m-2-1",
+    "to": "m-5-1",
+    "type": "prerequisite",
+    "note": "Secant-line gradients approach the tangent gradient used to define a derivative."
+  },
+  {
+    "from": "m-2-1",
+    "to": "m-5-4",
+    "type": "prerequisite",
+    "note": "Line equations and perpendicular gradients construct tangent and normal equations."
+  },
+  {
+    "from": "m-2-2",
+    "to": "m-2-5",
+    "type": "prerequisite",
+    "note": "Composition and inversion require careful tracking of inputs, outputs, domains and ranges."
+  },
+  {
+    "from": "m-2-3",
+    "to": "m-5-1",
+    "type": "application",
+    "note": "Tables and graph windows reveal limiting behaviour before algebraic evaluation."
+  },
+  {
+    "from": "m-2-6",
+    "to": "m-2-4",
+    "type": "application",
+    "note": "Factorized and vertex forms reveal a quadratic's intercepts, symmetry axis and extremum."
+  },
+  {
+    "from": "m-2-4",
+    "to": "m-2-10",
+    "type": "application",
+    "note": "Intersections of two function graphs give numerical solutions where their outputs are equal."
+  },
+  {
+    "from": "m-2-12",
+    "to": "m-2-4",
+    "type": "application",
+    "note": "Root multiplicity predicts whether a polynomial crosses or touches the horizontal axis."
+  },
+  {
+    "from": "m-2-4",
+    "to": "m-2-15",
+    "type": "application",
+    "note": "Intersection points divide the domain into intervals for comparing which function is larger."
+  },
+  {
+    "from": "m-5-8",
+    "to": "m-2-4",
+    "type": "application",
+    "note": "Stationary-point and concavity tests locate extrema and inflexions when sketching a graph."
+  },
+  {
+    "from": "m-2-4",
+    "to": "m-5-11",
+    "type": "application",
+    "note": "Curve intersections determine integration bounds and where upper and lower curves exchange."
+  },
+  {
+    "from": "m-2-5",
+    "to": "m-2-9",
+    "type": "application",
+    "note": "Inversion explains why logarithms undo exponentials and swaps their domains and ranges."
+  },
+  {
+    "from": "m-2-5",
+    "to": "m-2-11",
+    "type": "application",
+    "note": "A sequence of graph transformations is function composition, so its order matters."
+  },
+  {
+    "from": "m-2-5",
+    "to": "m-2-14",
+    "type": "prerequisite",
+    "note": "Constructing inverses requires composition tests and identification of one-to-one behaviour."
+  },
+  {
+    "from": "m-2-5",
+    "to": "m-3-9",
+    "type": "prerequisite",
+    "note": "Inverse-function reasoning distinguishes arcsine from the reciprocal function cosecant."
+  },
+  {
+    "from": "m-2-5",
+    "to": "m-5-6",
+    "type": "prerequisite",
+    "note": "Recognizing composite functions is necessary to identify inner and outer functions in the chain rule."
+  },
+  {
+    "from": "m-2-5",
+    "to": "m-5-17",
+    "type": "application",
+    "note": "Inverse functions express horizontal slice boundaries as x in terms of y."
+  },
+  {
+    "from": "m-2-6",
+    "to": "m-5-8",
+    "type": "application",
+    "note": "Vertex form provides an algebraic check on quadratic maxima and minima found using calculus."
+  },
+  {
+    "from": "m-2-7",
+    "to": "m-2-12",
+    "type": "application",
+    "note": "Quadratic formulas and discriminants analyze the remaining factors of higher-degree polynomials."
+  },
+  {
+    "from": "m-2-7",
+    "to": "m-2-13",
+    "type": "application",
+    "note": "Quadratic roots locate excluded inputs; discriminants determine whether quadratic denominators have real zeros."
+  },
+  {
+    "from": "m-2-7",
+    "to": "m-2-15",
+    "type": "prerequisite",
+    "note": "Quadratic sign analysis extends to polynomial and rational inequalities after factoring."
+  },
+  {
+    "from": "m-2-7",
+    "to": "m-3-8",
+    "type": "application",
+    "note": "Substituting a trigonometric expression often reduces an equation to a quadratic."
+  },
+  {
+    "from": "m-2-7",
+    "to": "m-5-2",
+    "type": "application",
+    "note": "Quadratic inequalities locate increasing and decreasing intervals when a derivative is quadratic."
+  },
+  {
+    "from": "m-2-7",
+    "to": "m-5-8",
+    "type": "application",
+    "note": "Quadratic discriminants determine how many stationary points a parameterized cubic can have."
+  },
+  {
+    "from": "m-2-8",
+    "to": "m-2-13",
+    "type": "prerequisite",
+    "note": "Reciprocal graphs establish poles and asymptotes before more complicated rational functions are analysed."
+  },
+  {
+    "from": "m-5-1",
+    "to": "m-2-8",
+    "type": "application",
+    "note": "One-sided limits explain divergent behaviour on either side of a rational function's vertical asymptote."
+  },
+  {
+    "from": "m-2-9",
+    "to": "m-5-6",
+    "type": "prerequisite",
+    "note": "Exponential and logarithmic function definitions underpin their derivative formulas and valid domains."
+  },
+  {
+    "from": "m-5-18",
+    "to": "m-2-9",
+    "type": "application",
+    "note": "Differential equations derive exponential models from a rate proportional to the quantity present."
+  },
+  {
+    "from": "m-2-10",
+    "to": "m-4-8",
+    "type": "application",
+    "note": "Numerical equation solving recovers a binomial success probability from a specified cumulative probability."
+  },
+  {
+    "from": "m-2-10",
+    "to": "m-5-8",
+    "type": "application",
+    "note": "Numerical equation solving locates stationary points when derivative equations lack convenient exact solutions."
+  },
+  {
+    "from": "m-2-10",
+    "to": "m-5-11",
+    "type": "application",
+    "note": "Numerical roots provide bounds for enclosed regions whose intersections cannot be solved algebraically."
+  },
+  {
+    "from": "m-2-11",
+    "to": "m-2-14",
+    "type": "application",
+    "note": "Graph reflections reveal even and odd symmetry and show when translations destroy that symmetry."
+  },
+  {
+    "from": "m-2-11",
+    "to": "m-2-16",
+    "type": "prerequisite",
+    "note": "Basic translations, reflections and stretches underpin combined input changes and modulus transformations."
+  },
+  {
+    "from": "m-2-11",
+    "to": "m-3-7",
+    "type": "application",
+    "note": "Stretches and translations determine the amplitude, period and phase of trigonometric models."
+  },
+  {
+    "from": "m-2-11",
+    "to": "m-4-3",
+    "type": "application",
+    "note": "Translations change location, while stretches rescale standard deviation and variance predictably."
+  },
+  {
+    "from": "m-2-11",
+    "to": "m-4-12",
+    "type": "application",
+    "note": "Standardization translates observations by the mean and rescales them by the standard deviation."
+  },
+  {
+    "from": "m-2-11",
+    "to": "m-4-14",
+    "type": "application",
+    "note": "Affine transformations of a random variable determine how its expectation and variance change."
+  },
+  {
+    "from": "m-2-12",
+    "to": "m-2-15",
+    "type": "prerequisite",
+    "note": "Factorization and root multiplicity determine sign changes in polynomial inequalities."
+  },
+  {
+    "from": "m-2-12",
+    "to": "m-5-8",
+    "type": "application",
+    "note": "The multiplicity of a derivative's roots helps distinguish extrema from stationary inflexions."
+  },
+  {
+    "from": "m-2-12",
+    "to": "m-5-13",
+    "type": "application",
+    "note": "Factoring and cancelling polynomial factors can resolve indeterminate limits before differentiation is needed."
+  },
+  {
+    "from": "m-2-13",
+    "to": "m-2-15",
+    "type": "prerequisite",
+    "note": "Zeros and excluded denominator values divide rational inequalities into valid sign intervals."
+  },
+  {
+    "from": "m-5-12",
+    "to": "m-2-13",
+    "type": "application",
+    "note": "Limits and continuity distinguish removable holes from poles after factors cancel."
+  },
+  {
+    "from": "m-2-13",
+    "to": "m-5-13",
+    "type": "application",
+    "note": "Polynomial division reveals end behaviour and resolves some rational limits without repeated differentiation."
+  },
+  {
+    "from": "m-2-13",
+    "to": "m-5-15",
+    "type": "application",
+    "note": "Polynomial division separates an improper rational integrand into polynomial and proper-fraction parts."
+  },
+  {
+    "from": "m-2-14",
+    "to": "m-3-9",
+    "type": "prerequisite",
+    "note": "Restricting a trigonometric function's domain makes its inverse single-valued and sets its principal range."
+  },
+  {
+    "from": "m-2-14",
+    "to": "m-3-11",
+    "type": "application",
+    "note": "Trigonometric symmetry applies evenness, oddness and periodicity to circular functions."
+  },
+  {
+    "from": "m-2-14",
+    "to": "m-4-9",
+    "type": "application",
+    "note": "Symmetry about the mean equates opposite normal-tail probabilities."
+  },
+  {
+    "from": "m-2-14",
+    "to": "m-5-11",
+    "type": "application",
+    "note": "Odd and even symmetry simplify definite integrals over intervals symmetric about zero."
+  },
+  {
+    "from": "m-2-14",
+    "to": "m-5-19",
+    "type": "application",
+    "note": "Evenness or oddness identifies which powers must have zero coefficients in a Maclaurin expansion."
+  },
+  {
+    "from": "m-2-15",
+    "to": "m-4-14",
+    "type": "application",
+    "note": "Inequality analysis restricts parameters so a proposed probability density remains nonnegative."
+  },
+  {
+    "from": "m-2-15",
+    "to": "m-5-2",
+    "type": "application",
+    "note": "Sign analysis solves derivative inequalities to find intervals of increase and decrease."
+  },
+  {
+    "from": "m-2-15",
+    "to": "m-5-11",
+    "type": "application",
+    "note": "Comparing functions identifies which curve is uppermost on each integration interval."
+  },
+  {
+    "from": "m-2-16",
+    "to": "m-3-9",
+    "type": "application",
+    "note": "Reciprocal output transformations turn sine and cosine graphs into cosecant and secant graphs."
+  },
+  {
+    "from": "m-2-16",
+    "to": "m-5-9",
+    "type": "application",
+    "note": "Taking the modulus of velocity gives speed and determines total distance travelled."
+  },
+  {
+    "from": "m-2-16",
+    "to": "m-5-11",
+    "type": "application",
+    "note": "Modulus transformations turn signed integrands into nonnegative heights when calculating total area."
+  },
+  {
+    "from": "m-2-16",
+    "to": "m-5-12",
+    "type": "application",
+    "note": "The cusp in an absolute-value graph demonstrates continuity without differentiability."
+  },
+  {
+    "from": "m-3-1",
+    "to": "m-3-12",
+    "type": "similarity",
+    "note": "Position vectors and coordinates describe the same point, displacement and distance in space."
+  },
+  {
+    "from": "m-3-1",
+    "to": "m-5-8",
+    "type": "application",
+    "note": "Surface-area and volume formulas supply objectives and constraints in geometric optimization problems."
+  },
+  {
+    "from": "m-3-1",
+    "to": "m-5-14",
+    "type": "application",
+    "note": "Volume and surface-area formulas relate changing dimensions in related-rates problems."
+  },
+  {
+    "from": "m-3-1",
+    "to": "m-5-17",
+    "type": "application",
+    "note": "Circular cross-sectional areas supply the integrands in disk-method volume calculations."
+  },
+  {
+    "from": "m-3-2",
+    "to": "m-3-5",
+    "type": "prerequisite",
+    "note": "The sine rule produces the two possible angles behind the ambiguous triangle case."
+  },
+  {
+    "from": "m-3-2",
+    "to": "m-3-12",
+    "type": "application",
+    "note": "Trigonometry resolves vectors into perpendicular components and reconstructs their magnitudes and directions."
+  },
+  {
+    "from": "m-3-2",
+    "to": "m-3-13",
+    "type": "application",
+    "note": "The cosine rule derives the dot-product formula relating components to the angle between vectors."
+  },
+  {
+    "from": "m-3-2",
+    "to": "m-3-16",
+    "type": "application",
+    "note": "The sine-area formula explains why a cross-product magnitude gives parallelogram area."
+  },
+  {
+    "from": "m-3-2",
+    "to": "m-5-14",
+    "type": "application",
+    "note": "Pythagorean and trigonometric relations connect changing lengths and angles in related-rates problems."
+  },
+  {
+    "from": "m-3-12",
+    "to": "m-3-3",
+    "type": "application",
+    "note": "Vector components combine displacements before converting the resultant into a bearing."
+  },
+  {
+    "from": "m-3-3",
+    "to": "m-3-14",
+    "type": "application",
+    "note": "Bearings and elevation angles determine direction-vector components for motion models."
+  },
+  {
+    "from": "m-3-4",
+    "to": "m-3-7",
+    "type": "prerequisite",
+    "note": "Radian measure links angular frequency with the period of trigonometric models."
+  },
+  {
+    "from": "m-3-4",
+    "to": "m-5-6",
+    "type": "prerequisite",
+    "note": "The standard derivatives of sine and cosine require angles measured in radians."
+  },
+  {
+    "from": "m-3-5",
+    "to": "m-3-7",
+    "type": "prerequisite",
+    "note": "Unit-circle coordinates generate sine and cosine graphs and their exact intercepts."
+  },
+  {
+    "from": "m-3-5",
+    "to": "m-3-8",
+    "type": "application",
+    "note": "Quadrant signs and reference angles identify every trigonometric solution in a given interval."
+  },
+  {
+    "from": "m-3-5",
+    "to": "m-3-11",
+    "type": "application",
+    "note": "Unit-circle reflections explain parity and supplementary-angle relationships geometrically."
+  },
+  {
+    "from": "m-3-6",
+    "to": "m-3-8",
+    "type": "application",
+    "note": "Pythagorean and double-angle identities reduce equations to a single trigonometric function."
+  },
+  {
+    "from": "m-3-6",
+    "to": "m-3-9",
+    "type": "prerequisite",
+    "note": "Dividing the basic identity produces the identities involving secant, cosecant and cotangent."
+  },
+  {
+    "from": "m-3-10",
+    "to": "m-3-6",
+    "type": "application",
+    "note": "Setting equal angles in addition formulas produces the double-angle identities."
+  },
+  {
+    "from": "m-3-6",
+    "to": "m-5-10",
+    "type": "application",
+    "note": "Double-angle identities rewrite squared trigonometric functions into forms with standard antiderivatives."
+  },
+  {
+    "from": "m-3-6",
+    "to": "m-5-13",
+    "type": "application",
+    "note": "Trigonometric identities expose cancellations that resolve certain indeterminate limits."
+  },
+  {
+    "from": "m-3-6",
+    "to": "m-5-16",
+    "type": "application",
+    "note": "Pythagorean identities simplify integrals after trigonometric substitutions remove square roots."
+  },
+  {
+    "from": "m-3-7",
+    "to": "m-3-9",
+    "type": "prerequisite",
+    "note": "Trigonometric graphs locate the branches and asymptotes of their reciprocal graphs."
+  },
+  {
+    "from": "m-3-10",
+    "to": "m-3-7",
+    "type": "application",
+    "note": "Angle-addition formulas rewrite a sine–cosine sum as one sinusoid with a phase shift."
+  },
+  {
+    "from": "m-3-7",
+    "to": "m-3-11",
+    "type": "application",
+    "note": "Periodic graphs make trigonometric reflection and translation identities visible."
+  },
+  {
+    "from": "m-3-7",
+    "to": "m-5-6",
+    "type": "application",
+    "note": "Sinusoidal graphs predict the signs and phase relationships of their derivative graphs."
+  },
+  {
+    "from": "m-3-10",
+    "to": "m-3-8",
+    "type": "application",
+    "note": "Angle-addition formulas combine shifted sine and cosine terms before solving trigonometric equations."
+  },
+  {
+    "from": "m-3-11",
+    "to": "m-3-8",
+    "type": "application",
+    "note": "Periodicity and reflection generate the full solution set from principal trigonometric solutions."
+  },
+  {
+    "from": "m-3-8",
+    "to": "m-5-8",
+    "type": "application",
+    "note": "Trigonometric equations locate every stationary point of a periodic function on a specified interval."
+  },
+  {
+    "from": "m-3-8",
+    "to": "m-5-11",
+    "type": "application",
+    "note": "Trigonometric equations determine exact boundaries of regions enclosed by periodic curves."
+  },
+  {
+    "from": "m-3-9",
+    "to": "m-5-15",
+    "type": "prerequisite",
+    "note": "Reciprocal and inverse trigonometric functions supply the additional derivative and integral families."
+  },
+  {
+    "from": "m-3-10",
+    "to": "m-5-10",
+    "type": "application",
+    "note": "Angle-addition identities transform products of trigonometric functions into integrable sums."
+  },
+  {
+    "from": "m-3-12",
+    "to": "m-3-14",
+    "type": "prerequisite",
+    "note": "Position and direction vectors construct parametric lines and constant-velocity trajectories."
+  },
+  {
+    "from": "m-3-12",
+    "to": "m-3-16",
+    "type": "prerequisite",
+    "note": "The cross product requires vector components, orientation and scalar multiplication."
+  },
+  {
+    "from": "m-3-12",
+    "to": "m-3-17",
+    "type": "prerequisite",
+    "note": "A point and two nonparallel direction vectors generate every point in a plane."
+  },
+  {
+    "from": "m-3-13",
+    "to": "m-3-15",
+    "type": "application",
+    "note": "Direction-vector dot products identify perpendicular line directions, even when the lines are skew."
+  },
+  {
+    "from": "m-3-13",
+    "to": "m-3-17",
+    "type": "prerequisite",
+    "note": "A plane's normal form sets the dot product of its normal and displacement to zero."
+  },
+  {
+    "from": "m-3-13",
+    "to": "m-3-18",
+    "type": "application",
+    "note": "Dot products give plane angles directly and line–plane angles through complementary normal angles."
+  },
+  {
+    "from": "m-3-14",
+    "to": "m-3-17",
+    "type": "prerequisite",
+    "note": "Adding a second independent direction extends a vector line to a parametric plane."
+  },
+  {
+    "from": "m-3-14",
+    "to": "m-3-18",
+    "type": "application",
+    "note": "Parametric line equations are substituted into plane equations to find line–plane intersections."
+  },
+  {
+    "from": "m-3-15",
+    "to": "m-3-17",
+    "type": "application",
+    "note": "Classifying two lines determines whether they define a unique common plane."
+  },
+  {
+    "from": "m-3-16",
+    "to": "m-3-18",
+    "type": "application",
+    "note": "For nonparallel planes, their normals' cross product gives the direction of their intersection line."
+  },
+  {
+    "from": "m-4-1",
+    "to": "m-4-3",
+    "type": "application",
+    "note": "Outlier sensitivity guides the choice between mean and standard deviation or median and interquartile range."
+  },
+  {
+    "from": "m-4-1",
+    "to": "m-4-4",
+    "type": "prerequisite",
+    "note": "Assessing bias and outliers is necessary before trusting a fitted correlation or regression."
+  },
+  {
+    "from": "m-4-2",
+    "to": "m-4-9",
+    "type": "application",
+    "note": "Normal quantiles are cumulative-probability cutoffs, just as percentiles are cutoffs on cumulative-frequency graphs."
+  },
+  {
+    "from": "m-4-2",
+    "to": "m-4-14",
+    "type": "application",
+    "note": "Density areas and medians extend the histogram-area and cumulative-frequency methods used for observed data."
+  },
+  {
+    "from": "m-4-3",
+    "to": "m-4-7",
+    "type": "application",
+    "note": "Expected values use the weighted-mean calculation with probabilities replacing relative frequencies."
+  },
+  {
+    "from": "m-4-3",
+    "to": "m-4-9",
+    "type": "prerequisite",
+    "note": "A normal model is positioned by its mean and scaled by its standard deviation."
+  },
+  {
+    "from": "m-4-3",
+    "to": "m-4-10",
+    "type": "application",
+    "note": "The regression slope uses both standard deviations, and the fitted line passes through the means."
+  },
+  {
+    "from": "m-4-3",
+    "to": "m-4-12",
+    "type": "application",
+    "note": "Standardization subtracts the mean and divides by standard deviation to compare relative positions."
+  },
+  {
+    "from": "m-4-3",
+    "to": "m-4-14",
+    "type": "similarity",
+    "note": "Population-data variance and distribution variance use the same mean-square-minus-square-mean identity."
+  },
+  {
+    "from": "m-4-4",
+    "to": "m-4-10",
+    "type": "prerequisite",
+    "note": "Reversing prediction direction requires refitting regression rather than rearranging the original regression line."
+  },
+  {
+    "from": "m-5-8",
+    "to": "m-4-4",
+    "type": "application",
+    "note": "When the line passes through the means, minimizing squared residuals determines its regression slope."
+  },
+  {
+    "from": "m-4-5",
+    "to": "m-4-7",
+    "type": "prerequisite",
+    "note": "A discrete probability distribution must assign non-negative probabilities that sum to one."
+  },
+  {
+    "from": "m-4-5",
+    "to": "m-4-8",
+    "type": "application",
+    "note": "Complement probabilities simplify binomial questions asking for at least one success or an upper tail."
+  },
+  {
+    "from": "m-4-5",
+    "to": "m-4-9",
+    "type": "application",
+    "note": "Complement probabilities convert normal lower-tail areas into upper-tail probabilities."
+  },
+  {
+    "from": "m-4-6",
+    "to": "m-4-8",
+    "type": "prerequisite",
+    "note": "The binomial model requires independent trials with constant success probability, unlike successive draws without replacement."
+  },
+  {
+    "from": "m-4-6",
+    "to": "m-4-11",
+    "type": "prerequisite",
+    "note": "Conditional-probability calculations reuse tree diagrams, intersections and the multiplication rule."
+  },
+  {
+    "from": "m-4-6",
+    "to": "m-4-13",
+    "type": "application",
+    "note": "Tree diagrams supply the joint probabilities and total-probability denominator needed for Bayesian updating."
+  },
+  {
+    "from": "m-4-7",
+    "to": "m-4-14",
+    "type": "prerequisite",
+    "note": "Continuous expectations replace discrete probability-weighted sums with integrals, while retaining the same averaging principle."
+  },
+  {
+    "from": "m-4-11",
+    "to": "m-4-8",
+    "type": "application",
+    "note": "Conditional probabilities handle binomial questions restricted to outcomes already known to have occurred."
+  },
+  {
+    "from": "m-4-8",
+    "to": "m-4-13",
+    "type": "application",
+    "note": "Binomial probabilities supply likelihoods when Bayesian evidence consists of several successes or failures."
+  },
+  {
+    "from": "m-4-14",
+    "to": "m-4-8",
+    "type": "application",
+    "note": "Moment formulas recover binomial variance from the first and second moments."
+  },
+  {
+    "from": "m-4-11",
+    "to": "m-4-9",
+    "type": "application",
+    "note": "Conditional normal probabilities divide an intersection area by the probability of the given event."
+  },
+  {
+    "from": "m-4-9",
+    "to": "m-4-12",
+    "type": "prerequisite",
+    "note": "Recovering unknown normal parameters requires interpreting the probability areas and percentiles of a normal model."
+  },
+  {
+    "from": "m-4-9",
+    "to": "m-4-13",
+    "type": "application",
+    "note": "Normal tail areas can supply likelihoods for Bayesian comparisons of competing populations."
+  },
+  {
+    "from": "m-4-14",
+    "to": "m-4-9",
+    "type": "application",
+    "note": "The normal curve is a probability density, so its intervals represent integrated probabilities."
+  },
+  {
+    "from": "m-5-11",
+    "to": "m-4-9",
+    "type": "application",
+    "note": "Normal probabilities are definite integrals of the density curve over the requested interval."
+  },
+  {
+    "from": "m-4-11",
+    "to": "m-4-13",
+    "type": "prerequisite",
+    "note": "Bayesian updating reverses a conditional probability using joint probabilities and the probability of the evidence."
+  },
+  {
+    "from": "m-4-11",
+    "to": "m-4-14",
+    "type": "application",
+    "note": "Conditioning on an interval renormalizes a density over the restricted range."
+  },
+  {
+    "from": "m-4-14",
+    "to": "m-4-12",
+    "type": "application",
+    "note": "Affine-transformation rules explain why standardized variables have mean zero and variance one."
+  },
+  {
+    "from": "m-5-8",
+    "to": "m-4-14",
+    "type": "application",
+    "note": "A density's mode maximizes the density, using derivative tests and checks at boundaries and piecewise junctions."
+  },
+  {
+    "from": "m-5-11",
+    "to": "m-4-14",
+    "type": "application",
+    "note": "Definite integrals normalize densities and calculate continuous probabilities, expectations, variances and medians."
+  },
+  {
+    "from": "m-5-16",
+    "to": "m-4-14",
+    "type": "application",
+    "note": "Integration by parts evaluates moments when densities contain polynomial factors multiplied by exponentials."
+  },
+  {
+    "from": "m-5-1",
+    "to": "m-5-4",
+    "type": "prerequisite",
+    "note": "A derivative gives the tangent gradient, from which the normal gradient follows."
+  },
+  {
+    "from": "m-5-1",
+    "to": "m-5-9",
+    "type": "application",
+    "note": "Instantaneous velocity differentiates displacement, and instantaneous acceleration differentiates velocity."
+  },
+  {
+    "from": "m-5-1",
+    "to": "m-5-12",
+    "type": "prerequisite",
+    "note": "First-principles differentiation computes the derivative by taking a difference-quotient limit."
+  },
+  {
+    "from": "m-5-1",
+    "to": "m-5-13",
+    "type": "prerequisite",
+    "note": "Recognizing a limit's indeterminate form is necessary before applying an appropriate resolution method."
+  },
+  {
+    "from": "m-5-2",
+    "to": "m-5-7",
+    "type": "application",
+    "note": "Applying increase-and-decrease tests to the first derivative explains the sign of the second derivative."
+  },
+  {
+    "from": "m-5-2",
+    "to": "m-5-8",
+    "type": "prerequisite",
+    "note": "First-derivative sign changes distinguish local maxima and minima from stationary points without extrema."
+  },
+  {
+    "from": "m-5-2",
+    "to": "m-5-9",
+    "type": "application",
+    "note": "Velocity signs identify increasing or decreasing displacement and locate reversals of direction."
+  },
+  {
+    "from": "m-5-3",
+    "to": "m-5-5",
+    "type": "prerequisite",
+    "note": "Power-function antiderivatives reverse the power rule, with the reciprocal function requiring separate treatment."
+  },
+  {
+    "from": "m-5-3",
+    "to": "m-5-6",
+    "type": "prerequisite",
+    "note": "Power-rule differentiation supplies component derivatives for many product, quotient and chain calculations."
+  },
+  {
+    "from": "m-5-12",
+    "to": "m-5-3",
+    "type": "application",
+    "note": "First-principles limits justify the polynomial power rule instead of merely applying it."
+  },
+  {
+    "from": "m-5-14",
+    "to": "m-5-4",
+    "type": "application",
+    "note": "Implicit differentiation supplies tangent and normal gradients when y is not isolated."
+  },
+  {
+    "from": "m-5-4",
+    "to": "m-5-18",
+    "type": "application",
+    "note": "Euler's method advances along local tangent lines supplied by the differential equation."
+  },
+  {
+    "from": "m-5-4",
+    "to": "m-5-19",
+    "type": "similarity",
+    "note": "The first-order Maclaurin approximation is the tangent-line approximation at zero."
+  },
+  {
+    "from": "m-5-5",
+    "to": "m-5-9",
+    "type": "application",
+    "note": "Integrating acceleration gives velocity, while integrating velocity gives signed displacement."
+  },
+  {
+    "from": "m-5-5",
+    "to": "m-5-10",
+    "type": "prerequisite",
+    "note": "Standard integrals extend elementary antiderivatives to trigonometric, exponential and reciprocal functions."
+  },
+  {
+    "from": "m-5-5",
+    "to": "m-5-11",
+    "type": "prerequisite",
+    "note": "The fundamental theorem evaluates definite integrals using antiderivatives and endpoint differences."
+  },
+  {
+    "from": "m-5-5",
+    "to": "m-5-18",
+    "type": "prerequisite",
+    "note": "An initial condition fixes the integration constant when recovering a solution from its derivative."
+  },
+  {
+    "from": "m-5-6",
+    "to": "m-5-8",
+    "type": "application",
+    "note": "Chain, product and quotient rules produce derivatives needed to optimize composite models."
+  },
+  {
+    "from": "m-5-6",
+    "to": "m-5-10",
+    "type": "prerequisite",
+    "note": "Reverse-chain integration recognizes integrands produced by differentiating composite functions."
+  },
+  {
+    "from": "m-5-6",
+    "to": "m-5-12",
+    "type": "application",
+    "note": "Higher derivatives repeatedly apply the same product, quotient and chain rules."
+  },
+  {
+    "from": "m-5-6",
+    "to": "m-5-13",
+    "type": "application",
+    "note": "L'Hôpital's rule differentiates numerator and denominator separately, sometimes repeatedly."
+  },
+  {
+    "from": "m-5-6",
+    "to": "m-5-14",
+    "type": "prerequisite",
+    "note": "Implicit differentiation applies the chain rule to dependent quantities such as y as a function of x."
+  },
+  {
+    "from": "m-5-6",
+    "to": "m-5-15",
+    "type": "application",
+    "note": "Differentiating reciprocal trigonometric functions uses the quotient and chain rules."
+  },
+  {
+    "from": "m-5-6",
+    "to": "m-5-16",
+    "type": "prerequisite",
+    "note": "Substitution reverses the chain rule, and integration by parts reverses the product rule."
+  },
+  {
+    "from": "m-5-6",
+    "to": "m-5-18",
+    "type": "application",
+    "note": "An integrating factor turns a linear differential equation into a product derivative."
+  },
+  {
+    "from": "m-5-7",
+    "to": "m-5-9",
+    "type": "application",
+    "note": "Acceleration is the second derivative of displacement, so its sign determines displacement-graph concavity."
+  },
+  {
+    "from": "m-5-8",
+    "to": "m-5-14",
+    "type": "prerequisite",
+    "note": "Constrained optimization extends stationary-point tests by checking the permitted domain and its endpoints."
+  },
+  {
+    "from": "m-5-11",
+    "to": "m-5-9",
+    "type": "application",
+    "note": "Total distance integrates speed and requires splitting intervals where velocity changes sign."
+  },
+  {
+    "from": "m-5-18",
+    "to": "m-5-9",
+    "type": "application",
+    "note": "Solving first-order differential equations determines motion when acceleration depends on velocity."
+  },
+  {
+    "from": "m-5-10",
+    "to": "m-5-15",
+    "type": "prerequisite",
+    "note": "Partial-fraction integrals reduce to standard logarithmic and power-function antiderivatives."
+  },
+  {
+    "from": "m-5-10",
+    "to": "m-5-16",
+    "type": "prerequisite",
+    "note": "Substitution and integration by parts reduce unfamiliar integrals to recognizable standard forms."
+  },
+  {
+    "from": "m-5-10",
+    "to": "m-5-18",
+    "type": "prerequisite",
+    "note": "Separating variables produces integrals that must be evaluated using standard antiderivatives."
+  },
+  {
+    "from": "m-5-10",
+    "to": "m-5-19",
+    "type": "application",
+    "note": "Within its convergence interval, termwise series integration uses power antiderivatives and an integration constant."
+  },
+  {
+    "from": "m-5-11",
+    "to": "m-5-17",
+    "type": "prerequisite",
+    "note": "Volume calculations extend area accumulation by integrating cross-sectional areas over the chosen coordinate."
+  },
+  {
+    "from": "m-5-12",
+    "to": "m-5-19",
+    "type": "prerequisite",
+    "note": "Maclaurin coefficients are determined by successive derivatives evaluated at zero."
+  },
+  {
+    "from": "m-5-19",
+    "to": "m-5-13",
+    "type": "application",
+    "note": "Maclaurin expansions reveal leading non-zero terms when direct substitution gives an indeterminate limit."
+  },
+  {
+    "from": "m-5-14",
+    "to": "m-5-18",
+    "type": "application",
+    "note": "Implicit differentiation verifies differential-equation solutions that are not conveniently expressed with y isolated."
+  },
+  {
+    "from": "m-5-14",
+    "to": "m-5-19",
+    "type": "application",
+    "note": "Implicit differentiation supplies derivatives for Maclaurin expansions of implicitly defined functions."
+  },
+  {
+    "from": "m-5-15",
+    "to": "m-5-18",
+    "type": "application",
+    "note": "Partial fractions make separated differential equations with rational expressions integrable."
+  },
+  {
+    "from": "m-5-16",
+    "to": "m-5-18",
+    "type": "application",
+    "note": "Integration by parts evaluates product integrals arising after applying an integrating factor."
+  },
+  {
+    "from": "m-2-1",
+    "to": "p-a-1",
+    "type": "application",
+    "note": "Gradients and intercepts of velocity–time lines determine constant acceleration and initial velocity."
+  },
+  {
+    "from": "m-2-6",
+    "to": "p-a-1",
+    "type": "application",
+    "note": "Quadratic representations reveal the vertex and symmetry of a projectile's parabolic trajectory."
+  },
+  {
+    "from": "m-2-7",
+    "to": "p-a-1",
+    "type": "application",
+    "note": "Quadratic equations determine when a projectile reaches a specified height, including multiple possible times."
+  },
+  {
+    "from": "m-3-2",
+    "to": "p-a-1",
+    "type": "application",
+    "note": "Triangle calculations resolve launch velocity into horizontal and vertical components and reconstruct impact direction."
+  },
+  {
+    "from": "m-3-12",
+    "to": "p-a-1",
+    "type": "application",
+    "note": "Vector components distinguish displacement from distance and combine motion in perpendicular directions."
+  },
+  {
+    "from": "m-3-14",
+    "to": "p-a-1",
+    "type": "similarity",
+    "note": "Parametric straight lines and constant-velocity trajectories use the same position-plus-velocity-times-time model."
+  },
+  {
+    "from": "m-5-1",
+    "to": "p-a-1",
+    "type": "application",
+    "note": "Instantaneous velocity and acceleration are derivatives of position and velocity with respect to time."
+  },
+  {
+    "from": "m-5-9",
+    "to": "p-a-1",
+    "type": "similarity",
+    "note": "Both topics connect displacement, velocity, acceleration, distance and speed through the same motion model."
+  },
+  {
+    "from": "m-5-11",
+    "to": "p-a-1",
+    "type": "application",
+    "note": "Signed velocity–time areas give displacement, while splitting at direction changes gives total distance."
+  },
+  {
+    "from": "m-1-16",
+    "to": "p-a-2",
+    "type": "application",
+    "note": "Simultaneous equations determine unknown forces in connected bodies and velocity components after collisions."
+  },
+  {
+    "from": "m-3-2",
+    "to": "p-a-2",
+    "type": "application",
+    "note": "Resolving forces along and perpendicular to an incline produces the equations for friction and acceleration."
+  },
+  {
+    "from": "m-3-12",
+    "to": "p-a-2",
+    "type": "application",
+    "note": "Force and momentum conservation require adding vectors component by component rather than adding magnitudes."
+  },
+  {
+    "from": "m-5-11",
+    "to": "p-a-2",
+    "type": "application",
+    "note": "The integral of a varying force over time gives impulse and therefore momentum change."
+  },
+  {
+    "from": "m-5-18",
+    "to": "p-a-2",
+    "type": "application",
+    "note": "Separable differential equations determine velocity when Newton's law includes a specified linear drag force."
+  },
+  {
+    "from": "m-3-13",
+    "to": "p-a-3",
+    "type": "application",
+    "note": "The scalar product selects the force component that transfers energy along a displacement."
+  },
+  {
+    "from": "m-5-1",
+    "to": "p-a-3",
+    "type": "application",
+    "note": "Instantaneous power is the time derivative of energy transferred or work done."
+  },
+  {
+    "from": "m-5-11",
+    "to": "p-a-3",
+    "type": "application",
+    "note": "Integrating force along displacement calculates work when the force is not constant."
+  },
+  {
+    "from": "m-1-16",
+    "to": "p-a-4",
+    "type": "application",
+    "note": "Simultaneous force and torque equations determine support forces and other unknowns in rotational equilibrium."
+  },
+  {
+    "from": "m-3-4",
+    "to": "p-a-4",
+    "type": "application",
+    "note": "Radian measure connects angular displacement with arc length and angular speed with tangential speed."
+  },
+  {
+    "from": "m-3-16",
+    "to": "p-a-4",
+    "type": "application",
+    "note": "The vector product gives a torque's magnitude and its direction about the rotation axis."
+  },
+  {
+    "from": "m-5-9",
+    "to": "p-a-4",
+    "type": "application",
+    "note": "Replacing linear quantities with angular quantities transfers constant-acceleration calculations to rotating bodies."
+  },
+  {
+    "from": "m-1-16",
+    "to": "p-a-5",
+    "type": "application",
+    "note": "Simultaneous linear coordinate equations recover event coordinates in the original inertial frame."
+  },
+  {
+    "from": "m-2-1",
+    "to": "p-a-5",
+    "type": "application",
+    "note": "Worldline slopes on spacetime diagrams encode velocity and help locate meetings between moving observers."
+  },
+  {
+    "from": "m-5-19",
+    "to": "p-a-5",
+    "type": "application",
+    "note": "Expanding the Lorentz factor at low speeds explains why relativistic corrections become small."
+  },
+  {
+    "from": "m-2-1",
+    "to": "p-b-1",
+    "type": "application",
+    "note": "Heating-curve gradients connect temperature rise to heater power and the sample's heat capacity."
+  },
+  {
+    "from": "m-2-8",
+    "to": "p-b-1",
+    "type": "application",
+    "note": "Reciprocal graphs describe how a thermal spectrum's peak wavelength changes with absolute temperature."
+  },
+  {
+    "from": "m-3-1",
+    "to": "p-b-1",
+    "type": "application",
+    "note": "Surface-area calculations connect an emitting object's dimensions to its total radiative power."
+  },
+  {
+    "from": "m-1-16",
+    "to": "p-b-2",
+    "type": "application",
+    "note": "Coupled energy-balance equations determine surface and atmospheric radiation in simplified greenhouse models."
+  },
+  {
+    "from": "m-3-1",
+    "to": "p-b-2",
+    "type": "application",
+    "note": "A planet intercepts sunlight over a disk but emits over a sphere, producing different areas."
+  },
+  {
+    "from": "m-2-1",
+    "to": "p-b-3",
+    "type": "application",
+    "note": "Straight-line gas-law plots reveal proportionality constants and the extrapolated absolute-zero temperature."
+  },
+  {
+    "from": "m-2-8",
+    "to": "p-b-3",
+    "type": "application",
+    "note": "Boyle's law produces a reciprocal pressure–volume graph when temperature and gas amount remain fixed."
+  },
+  {
+    "from": "m-4-14",
+    "to": "p-b-3",
+    "type": "application",
+    "note": "The second moment of molecular speed determines root-mean-square speed and mean translational kinetic energy."
+  },
+  {
+    "from": "m-1-10",
+    "to": "p-b-4",
+    "type": "application",
+    "note": "Counting permitted microscopic arrangements provides the microstate multiplicities used to compare entropies."
+  },
+  {
+    "from": "m-5-10",
+    "to": "p-b-4",
+    "type": "application",
+    "note": "Integrating reciprocal volume gives the logarithmic work expression for an isothermal ideal-gas expansion."
+  },
+  {
+    "from": "m-5-11",
+    "to": "p-b-4",
+    "type": "application",
+    "note": "Pressure–volume integrals give work, and the signed cycle area gives net work."
+  },
+  {
+    "from": "m-1-16",
+    "to": "p-b-5",
+    "type": "application",
+    "note": "Junction and loop conservation laws give simultaneous equations for unknown currents and potential differences."
+  },
+  {
+    "from": "m-2-1",
+    "to": "p-b-5",
+    "type": "application",
+    "note": "Straight-line gradients distinguish resistance from conductance on current–voltage graphs with different axis choices."
+  },
+  {
+    "from": "m-2-8",
+    "to": "p-b-5",
+    "type": "application",
+    "note": "A potential divider's output is a linear-over-linear function of its variable resistance."
+  },
+  {
+    "from": "m-5-8",
+    "to": "p-b-5",
+    "type": "application",
+    "note": "Differentiating load power identifies the resistance giving maximum power transfer from a source."
+  },
+  {
+    "from": "m-3-4",
+    "to": "p-c-1",
+    "type": "application",
+    "note": "Radian measure connects angular frequency to period and makes sinusoidal displacement formulas consistent."
+  },
+  {
+    "from": "m-3-6",
+    "to": "p-c-1",
+    "type": "application",
+    "note": "The sine-squared plus cosine-squared identity explains constant total energy during ideal harmonic motion."
+  },
+  {
+    "from": "m-3-7",
+    "to": "p-c-1",
+    "type": "similarity",
+    "note": "Amplitude, period and phase describe the same sinusoidal motion in both topics."
+  },
+  {
+    "from": "m-3-8",
+    "to": "p-c-1",
+    "type": "application",
+    "note": "Trigonometric equations find every time an oscillator reaches a specified displacement within an interval."
+  },
+  {
+    "from": "m-5-6",
+    "to": "p-c-1",
+    "type": "application",
+    "note": "Differentiating sinusoidal displacement gives velocity, acceleration and their phase relationships."
+  },
+  {
+    "from": "m-5-19",
+    "to": "p-c-1",
+    "type": "application",
+    "note": "The small-angle sine expansion explains when a pendulum's restoring acceleration is approximately proportional to displacement."
+  },
+  {
+    "from": "m-3-4",
+    "to": "p-c-2",
+    "type": "application",
+    "note": "Radian phase differences convert a fraction of a wavelength or period into an angle."
+  },
+  {
+    "from": "m-3-7",
+    "to": "p-c-2",
+    "type": "application",
+    "note": "Sinusoidal graph parameters distinguish a wave's amplitude, spatial wavelength and temporal period."
+  },
+  {
+    "from": "m-3-2",
+    "to": "p-c-3",
+    "type": "application",
+    "note": "Triangle geometry relates screen positions and path differences to interference and diffraction angles."
+  },
+  {
+    "from": "m-3-9",
+    "to": "p-c-3",
+    "type": "application",
+    "note": "Inverse trigonometric functions recover refraction angles and identify when a critical angle can exist."
+  },
+  {
+    "from": "m-3-10",
+    "to": "p-c-3",
+    "type": "application",
+    "note": "Angle-addition identities combine coherent sinusoidal waves and relate resultant amplitude to their phase difference."
+  },
+  {
+    "from": "m-5-19",
+    "to": "p-c-3",
+    "type": "application",
+    "note": "Small-angle expansions justify the approximations used in interference-fringe and diffraction calculations."
+  },
+  {
+    "from": "m-1-2",
+    "to": "p-c-4",
+    "type": "application",
+    "note": "Permitted harmonic frequencies form arithmetic sequences, with different patterns for open and closed boundaries."
+  },
+  {
+    "from": "m-3-8",
+    "to": "p-c-4",
+    "type": "application",
+    "note": "Solving the standing-wave displacement equation locates nodes and enforces the allowed boundary conditions."
+  },
+  {
+    "from": "m-3-10",
+    "to": "p-c-4",
+    "type": "application",
+    "note": "Angle-addition identities combine counter-propagating waves into a standing-wave expression."
+  },
+  {
+    "from": "m-2-8",
+    "to": "p-c-5",
+    "type": "application",
+    "note": "Rational-function structure explains the unequal frequency shifts from approaching and receding sound sources."
+  },
+  {
+    "from": "m-3-13",
+    "to": "p-c-5",
+    "type": "application",
+    "note": "Scalar projection isolates the radial velocity used in slow-motion Doppler calculations."
+  },
+  {
+    "from": "m-2-9",
+    "to": "p-d-1",
+    "type": "application",
+    "note": "Taking logarithms linearizes Kepler's power law so orbital data can reveal its exponent."
+  },
+  {
+    "from": "m-2-13",
+    "to": "p-d-1",
+    "type": "application",
+    "note": "Inverse-square rational graphs explain how gravitational field strength changes with distance from a point mass."
+  },
+  {
+    "from": "m-3-12",
+    "to": "p-d-1",
+    "type": "application",
+    "note": "Vector superposition determines the resultant gravitational field produced by several masses."
+  },
+  {
+    "from": "m-5-1",
+    "to": "p-d-1",
+    "type": "application",
+    "note": "The negative spatial derivative of gravitational potential gives the gravitational field component."
+  },
+  {
+    "from": "m-5-10",
+    "to": "p-d-1",
+    "type": "application",
+    "note": "The negative radial integral of gravitational force gives inverse-distance gravitational potential energy."
+  },
+  {
+    "from": "m-2-13",
+    "to": "p-d-2",
+    "type": "application",
+    "note": "Inverse-square rational graphs describe the distance dependence of a point charge's electric field."
+  },
+  {
+    "from": "m-3-12",
+    "to": "p-d-2",
+    "type": "application",
+    "note": "Electric fields combine as vectors, whereas the corresponding electric potentials combine as scalars."
+  },
+  {
+    "from": "m-5-1",
+    "to": "p-d-2",
+    "type": "application",
+    "note": "The negative spatial derivative of electric potential gives the electric field component."
+  },
+  {
+    "from": "m-5-11",
+    "to": "p-d-2",
+    "type": "application",
+    "note": "Integrating electric force along a path relates work to the change in electric potential energy."
+  },
+  {
+    "from": "m-2-6",
+    "to": "p-d-3",
+    "type": "application",
+    "note": "A charged particle's trajectory in a transverse uniform electric field has quadratic, parabolic form."
+  },
+  {
+    "from": "m-3-12",
+    "to": "p-d-3",
+    "type": "application",
+    "note": "Velocity components parallel and perpendicular to a magnetic field separate straight motion from circular motion."
+  },
+  {
+    "from": "m-3-16",
+    "to": "p-d-3",
+    "type": "application",
+    "note": "The vector product determines magnetic-force magnitude and direction for moving charges and current-carrying wires."
+  },
+  {
+    "from": "m-3-7",
+    "to": "p-d-4",
+    "type": "application",
+    "note": "Sinusoidal models describe changing magnetic flux and the alternating emf of a uniformly rotating coil."
+  },
+  {
+    "from": "m-3-13",
+    "to": "p-d-4",
+    "type": "application",
+    "note": "The scalar product of magnetic field and area vector gives magnetic flux through a coil."
+  },
+  {
+    "from": "m-5-1",
+    "to": "p-d-4",
+    "type": "application",
+    "note": "Faraday's law interprets induced emf as the negative time derivative of flux linkage."
+  },
+  {
+    "from": "m-5-6",
+    "to": "p-d-4",
+    "type": "application",
+    "note": "Differentiating sinusoidal magnetic flux explains a generator's emf amplitude and phase."
+  },
+  {
+    "from": "m-5-11",
+    "to": "p-d-4",
+    "type": "application",
+    "note": "The signed area under an emf–time graph gives the negative change in magnetic flux linkage."
+  },
+  {
+    "from": "m-1-1",
+    "to": "p-e-1",
+    "type": "application",
+    "note": "Scientific notation makes atomic and nuclear length scales directly comparable across several orders of magnitude."
+  },
+  {
+    "from": "m-2-13",
+    "to": "p-e-1",
+    "type": "application",
+    "note": "Inverse-square dependence explains how hydrogen energy levels crowd toward the ionization threshold."
+  },
+  {
+    "from": "m-3-1",
+    "to": "p-e-1",
+    "type": "application",
+    "note": "Spherical-volume scaling connects nuclear radius and nucleon number to approximately constant nuclear density."
+  },
+  {
+    "from": "m-2-1",
+    "to": "p-e-2",
+    "type": "application",
+    "note": "Photoelectric graph gradients determine Planck's constant, while intercepts identify work function or threshold frequency."
+  },
+  {
+    "from": "m-2-8",
+    "to": "p-e-2",
+    "type": "application",
+    "note": "The reciprocal momentum–wavelength relationship explains how de Broglie wavelength changes as particle momentum increases."
+  },
+  {
+    "from": "m-3-12",
+    "to": "p-e-2",
+    "type": "application",
+    "note": "Componentwise momentum conservation relates photon and electron directions during Compton scattering."
+  },
+  {
+    "from": "m-4-4",
+    "to": "p-e-2",
+    "type": "application",
+    "note": "Regression of stopping potential on light frequency estimates Planck's constant from noisy photoelectric measurements."
+  },
+  {
+    "from": "m-1-3",
+    "to": "p-e-3",
+    "type": "application",
+    "note": "Expected surviving populations form a geometric sequence when sampled at equal time intervals."
+  },
+  {
+    "from": "m-1-7",
+    "to": "p-e-3",
+    "type": "application",
+    "note": "Taking logarithms recovers elapsed time or half-life from an exponential decay ratio."
+  },
+  {
+    "from": "m-2-9",
+    "to": "p-e-3",
+    "type": "similarity",
+    "note": "Constant decay probability produces the same exponential model for the expected surviving population."
+  },
+  {
+    "from": "m-4-8",
+    "to": "p-e-3",
+    "type": "application",
+    "note": "Independent nuclei of one isotope give binomial decay counts over a fixed observation interval."
+  },
+  {
+    "from": "m-4-11",
+    "to": "p-e-3",
+    "type": "application",
+    "note": "Conditional survival probabilities express why a nucleus's chance of decaying does not increase with age."
+  },
+  {
+    "from": "m-4-14",
+    "to": "p-e-3",
+    "type": "application",
+    "note": "Radioactive half-life is the median lifetime, found from the exponential lifetime density."
+  },
+  {
+    "from": "m-5-1",
+    "to": "p-e-3",
+    "type": "application",
+    "note": "Activity is the negative instantaneous rate of change of the undecayed population."
+  },
+  {
+    "from": "m-5-18",
+    "to": "p-e-3",
+    "type": "application",
+    "note": "Solving the first-order decay equation derives exponential population change from a constant decay probability rate."
+  },
+  {
+    "from": "m-1-3",
+    "to": "p-e-4",
+    "type": "application",
+    "note": "Expected neutron counts form a geometric sequence when the multiplication factor stays constant."
+  },
+  {
+    "from": "m-1-8",
+    "to": "p-e-4",
+    "type": "application",
+    "note": "Summing a subcritical chain's expected neutron generations uses a convergent geometric series."
+  },
+  {
+    "from": "m-2-3",
+    "to": "p-e-5",
+    "type": "application",
+    "note": "Reading reversed and logarithmic axes correctly prevents misinterpreting locations on Hertzsprung–Russell diagrams."
+  },
+  {
+    "from": "m-3-1",
+    "to": "p-e-5",
+    "type": "application",
+    "note": "A star's spherical surface area connects its luminosity, temperature and radius."
+  },
+  {
+    "from": "m-3-2",
+    "to": "p-e-5",
+    "type": "application",
+    "note": "Parallax distances follow right-triangle geometry linking an observing baseline and a small angular displacement."
+  },
+  {
+    "from": "m-2-1",
+    "to": "c-s1-1",
+    "type": "application",
+    "note": "Slopes and plateaus on heating curves distinguish temperature changes from changes of physical state."
+  },
+  {
+    "from": "m-1-16",
+    "to": "c-s1-2",
+    "type": "application",
+    "note": "Abundance totals and weighted atomic masses give simultaneous equations for unknown isotope proportions."
+  },
+  {
+    "from": "m-4-3",
+    "to": "c-s1-2",
+    "type": "application",
+    "note": "The weighted-mean calculation combines relative isotope masses using their percentage abundances."
+  },
+  {
+    "from": "m-4-7",
+    "to": "c-s1-2",
+    "type": "application",
+    "note": "Relative atomic mass is an expectation of relative isotope masses weighted by fractional abundances."
+  },
+  {
+    "from": "m-2-13",
+    "to": "c-s1-3",
+    "type": "application",
+    "note": "Inverse-square dependence explains hydrogen energy-level spacing and approach to the ionization threshold."
+  },
+  {
+    "from": "m-5-1",
+    "to": "c-s1-3",
+    "type": "application",
+    "note": "The spectral convergence limit connects a limiting photon energy to ionization from a specified level."
+  },
+  {
+    "from": "m-1-1",
+    "to": "c-s1-4",
+    "type": "application",
+    "note": "Scientific notation makes conversions between macroscopic amounts and Avogadro-scale particle counts manageable."
+  },
+  {
+    "from": "m-1-3",
+    "to": "c-s1-4",
+    "type": "application",
+    "note": "Repeated dilution by the same factor generates a geometric sequence of concentrations."
+  },
+  {
+    "from": "m-1-16",
+    "to": "c-s1-4",
+    "type": "application",
+    "note": "Total amount and mass constraints determine unknown amounts of components in a mixture."
+  },
+  {
+    "from": "m-2-1",
+    "to": "c-s1-5",
+    "type": "application",
+    "note": "Linearized gas-law plots use gradients to determine gas amount or an unknown molar mass."
+  },
+  {
+    "from": "m-2-8",
+    "to": "c-s1-5",
+    "type": "application",
+    "note": "A reciprocal pressure–volume graph represents an ideal gas at fixed temperature and amount."
+  },
+  {
+    "from": "m-3-12",
+    "to": "c-s2-2",
+    "type": "application",
+    "note": "Adding bond-dipole vectors explains why some polar bonds produce a non-polar molecule."
+  },
+  {
+    "from": "m-3-13",
+    "to": "c-s2-2",
+    "type": "application",
+    "note": "Dot products recover ideal bond angles from vectors representing tetrahedral molecular directions."
+  },
+  {
+    "from": "m-1-2",
+    "to": "c-s3-2",
+    "type": "application",
+    "note": "Successive members of a homologous series gain a fixed repeat group and fixed molar-mass increment."
+  },
+  {
+    "from": "m-1-9",
+    "to": "c-s3-2",
+    "type": "application",
+    "note": "Binomial coefficients give relative line intensities for simple splitting patterns in proton NMR."
+  },
+  {
+    "from": "m-4-8",
+    "to": "c-s3-2",
+    "type": "application",
+    "note": "Independent choices between two isotopes give binomial molecular peak ratios for repeated atoms of that element."
+  },
+  {
+    "from": "m-5-11",
+    "to": "c-s3-2",
+    "type": "application",
+    "note": "Integrated NMR signal areas measure relative proton populations, so peak height alone can mislead."
+  },
+  {
+    "from": "m-2-1",
+    "to": "c-r1-1",
+    "type": "application",
+    "note": "Extrapolated temperature–time lines estimate the temperature rise corrected for heat loss."
+  },
+  {
+    "from": "m-1-16",
+    "to": "c-r1-2",
+    "type": "application",
+    "note": "Solving linear combinations of reaction equations determines the coefficients needed in a Hess cycle."
+  },
+  {
+    "from": "m-1-7",
+    "to": "c-r1-4",
+    "type": "application",
+    "note": "Logarithm laws connect equilibrium constants and reaction quotients to Gibbs-energy changes."
+  },
+  {
+    "from": "m-2-1",
+    "to": "c-r1-4",
+    "type": "application",
+    "note": "With constant enthalpy and entropy changes, Gibbs energy is linear in temperature."
+  },
+  {
+    "from": "m-2-15",
+    "to": "c-r1-4",
+    "type": "application",
+    "note": "Solving the Gibbs-energy inequality identifies temperatures where a reaction is thermodynamically feasible."
+  },
+  {
+    "from": "m-1-16",
+    "to": "c-r2-1",
+    "type": "application",
+    "note": "Mass and reaction-amount constraints give simultaneous equations for unknown mixture composition or purity."
+  },
+  {
+    "from": "m-1-7",
+    "to": "c-r2-2",
+    "type": "application",
+    "note": "Logarithms extract reaction orders from concentration and rate ratios while other concentrations remain fixed."
+  },
+  {
+    "from": "m-2-1",
+    "to": "c-r2-2",
+    "type": "application",
+    "note": "Arrhenius gradients determine activation energy, while exponentiated intercepts give frequency factors."
+  },
+  {
+    "from": "m-2-9",
+    "to": "c-r2-2",
+    "type": "application",
+    "note": "The Arrhenius equation models an exponential dependence on reciprocal absolute temperature."
+  },
+  {
+    "from": "m-4-4",
+    "to": "c-r2-2",
+    "type": "application",
+    "note": "Regression fits an Arrhenius line to noisy measurements before activation energy is estimated."
+  },
+  {
+    "from": "m-4-14",
+    "to": "c-r2-2",
+    "type": "application",
+    "note": "Tail areas under a normalized energy distribution give the fraction of particles above activation energy."
+  },
+  {
+    "from": "m-5-1",
+    "to": "c-r2-2",
+    "type": "application",
+    "note": "A concentration–time curve's derivative gives the instantaneous reaction rate with the appropriate stoichiometric factor."
+  },
+  {
+    "from": "m-5-18",
+    "to": "c-r2-2",
+    "type": "application",
+    "note": "Separating a first-order rate equation produces exponential concentration decay and its half-life relation."
+  },
+  {
+    "from": "m-2-7",
+    "to": "c-r2-3",
+    "type": "application",
+    "note": "Equilibrium-constant equations often become quadratics whose roots must satisfy non-negative concentration constraints."
+  },
+  {
+    "from": "m-2-10",
+    "to": "c-r2-3",
+    "type": "application",
+    "note": "Numerical equation solving finds equilibrium compositions when rearrangement does not produce a convenient analytic solution."
+  },
+  {
+    "from": "m-5-8",
+    "to": "c-r2-3",
+    "type": "application",
+    "note": "At fixed temperature and pressure, Gibbs energy is minimized over compositions satisfying material balances."
+  },
+  {
+    "from": "m-1-5",
+    "to": "c-r3-1",
+    "type": "application",
+    "note": "The negative base-ten logarithm defines pH and converts concentration ratios into differences on the pH scale."
+  },
+  {
+    "from": "m-1-7",
+    "to": "c-r3-1",
+    "type": "application",
+    "note": "Logarithm laws turn acid-equilibrium expressions into the relationships used for buffers and pH calculations."
+  },
+  {
+    "from": "m-2-7",
+    "to": "c-r3-1",
+    "type": "application",
+    "note": "Quadratic equations give weak-acid ion concentrations when the small-dissociation approximation is unjustified."
+  },
+  {
+    "from": "m-5-7",
+    "to": "c-r3-1",
+    "type": "application",
+    "note": "Curvature changes help identify the steep transition regions in titration curves."
+  },
+  {
+    "from": "m-1-16",
+    "to": "c-r3-2",
+    "type": "application",
+    "note": "Conservation of atoms and charge gives simultaneous equations for balancing redox reactions."
+  },
+  {
+    "from": "m-5-11",
+    "to": "c-r3-2",
+    "type": "application",
+    "note": "Integrating changing current gives the charge used to calculate deposited metal mass."
+  },
+  {
+    "from": "m-4-5",
+    "to": "c-r3-3",
+    "type": "application",
+    "note": "Counting reactive hydrogens predicts substitution-product probabilities when equal reactivity is explicitly assumed."
+  },
+  {
+    "from": "m-4-5",
+    "to": "c-r3-4",
+    "type": "application",
+    "note": "Equally accessible carbocation faces predict equal enantiomer probabilities when a chiral product forms."
+  },
+  {
+    "from": "p-a-1",
+    "to": "p-a-3",
+    "type": "application",
+    "note": "Constant-acceleration kinematics derives the connection between work and change in kinetic energy."
+  },
+  {
+    "from": "p-a-1",
+    "to": "p-a-4",
+    "type": "application",
+    "note": "Linear kinematic relations transfer to angular motion when displacement, velocity and acceleration are replaced by angular quantities."
+  },
+  {
+    "from": "p-a-1",
+    "to": "p-a-5",
+    "type": "prerequisite",
+    "note": "Position–time graphs and relative velocities underpin Galilean transformations and spacetime worldlines."
+  },
+  {
+    "from": "p-a-1",
+    "to": "p-b-3",
+    "type": "application",
+    "note": "Molecular travel times between opposite container walls determine how frequently momentum is transferred."
+  },
+  {
+    "from": "p-a-1",
+    "to": "p-c-1",
+    "type": "prerequisite",
+    "note": "Displacement, velocity and acceleration must be distinguished to interpret their phase relationships during oscillation."
+  },
+  {
+    "from": "p-a-1",
+    "to": "p-c-2",
+    "type": "application",
+    "note": "Gradients of particle displacement–time graphs give particle velocities, which differ from wave propagation speed."
+  },
+  {
+    "from": "p-a-1",
+    "to": "p-c-5",
+    "type": "prerequisite",
+    "note": "Relative velocities and travel distances during one period underpin source and observer Doppler calculations."
+  },
+  {
+    "from": "p-a-1",
+    "to": "p-d-3",
+    "type": "application",
+    "note": "Projectile kinematics combines uniform forward motion with acceleration caused by a uniform electric field."
+  },
+  {
+    "from": "p-a-1",
+    "to": "p-d-4",
+    "type": "application",
+    "note": "A translating coil's position and velocity determine how quickly its area inside a magnetic field changes."
+  },
+  {
+    "from": "p-a-2",
+    "to": "p-a-4",
+    "type": "prerequisite",
+    "note": "Rotational dynamics extends force balance and Newton's second law to torques and angular acceleration."
+  },
+  {
+    "from": "p-a-2",
+    "to": "p-a-5",
+    "type": "prerequisite",
+    "note": "Newton's first law identifies the inertial frames compared in special relativity."
+  },
+  {
+    "from": "p-a-2",
+    "to": "p-b-1",
+    "type": "application",
+    "note": "Buoyancy explains why warmer, less dense fluid rises and drives convection."
+  },
+  {
+    "from": "p-a-2",
+    "to": "p-b-3",
+    "type": "application",
+    "note": "Molecular impacts transfer momentum, so collision rates determine the gas pressure."
+  },
+  {
+    "from": "p-a-2",
+    "to": "p-b-4",
+    "type": "application",
+    "note": "Force balance on a piston connects gas pressure to external loads during thermodynamic processes."
+  },
+  {
+    "from": "p-a-2",
+    "to": "p-c-1",
+    "type": "prerequisite",
+    "note": "Newton's second law turns spring or pendulum restoring forces into the acceleration condition for harmonic motion."
+  },
+  {
+    "from": "p-a-2",
+    "to": "p-c-4",
+    "type": "application",
+    "note": "Increasing a velocity-opposing resistive force changes an oscillator from light through critical to heavy damping."
+  },
+  {
+    "from": "p-a-2",
+    "to": "p-d-1",
+    "type": "prerequisite",
+    "note": "Centripetal acceleration and Newton's second law are needed to derive circular satellite orbits."
+  },
+  {
+    "from": "p-a-2",
+    "to": "p-d-2",
+    "type": "application",
+    "note": "Force balance determines equilibrium positions and support forces for charges in electric fields."
+  },
+  {
+    "from": "p-a-2",
+    "to": "p-d-3",
+    "type": "prerequisite",
+    "note": "Newton's second law and centripetal acceleration connect electromagnetic forces to charged-particle trajectories."
+  },
+  {
+    "from": "p-a-2",
+    "to": "p-d-4",
+    "type": "application",
+    "note": "Force balance determines the pull needed to keep an inducing rod or coil moving steadily."
+  },
+  {
+    "from": "p-a-2",
+    "to": "p-e-1",
+    "type": "application",
+    "note": "Centripetal dynamics connects Coulomb attraction to electron speed and radius in the hydrogen orbit model."
+  },
+  {
+    "from": "p-a-2",
+    "to": "p-e-2",
+    "type": "application",
+    "note": "Momentum conservation links incoming and scattered photon directions to electron recoil in Compton scattering."
+  },
+  {
+    "from": "p-a-2",
+    "to": "p-e-3",
+    "type": "application",
+    "note": "Momentum conservation predicts daughter-nucleus recoil when radioactive decay emits a particle."
+  },
+  {
+    "from": "p-a-2",
+    "to": "p-e-4",
+    "type": "application",
+    "note": "Elastic-collision momentum calculations explain why light nuclei are effective neutron moderators."
+  },
+  {
+    "from": "p-a-2",
+    "to": "p-e-5",
+    "type": "application",
+    "note": "The outward force from a pressure gradient balances inward gravity in stellar hydrostatic equilibrium."
+  },
+  {
+    "from": "p-a-3",
+    "to": "p-b-1",
+    "type": "application",
+    "note": "Mechanical energy lost through friction appears as internal energy, linking work calculations to heating."
+  },
+  {
+    "from": "p-a-3",
+    "to": "p-b-2",
+    "type": "application",
+    "note": "Energy conservation sets the absorbed-radiation and emitted-radiation balance used to find equilibrium temperature."
+  },
+  {
+    "from": "p-a-3",
+    "to": "p-b-3",
+    "type": "application",
+    "note": "Molecular kinetic energy connects gas temperature with mean-square speed and monatomic internal energy."
+  },
+  {
+    "from": "p-a-3",
+    "to": "p-b-4",
+    "type": "similarity",
+    "note": "The first law is energy conservation written in terms of heat, work and internal energy."
+  },
+  {
+    "from": "p-a-3",
+    "to": "p-b-5",
+    "type": "application",
+    "note": "Work per charge and charge per time combine to give electrical power as voltage times current."
+  },
+  {
+    "from": "p-a-3",
+    "to": "p-c-1",
+    "type": "application",
+    "note": "Energy conservation converts between an oscillator's displacement and speed without solving for time."
+  },
+  {
+    "from": "p-a-3",
+    "to": "p-c-3",
+    "type": "application",
+    "note": "Interference redistributes wave energy, so destructive interference at one position does not destroy energy."
+  },
+  {
+    "from": "p-a-3",
+    "to": "p-c-4",
+    "type": "application",
+    "note": "At steady resonance, energy supplied per cycle equals energy dissipated, setting the vibration amplitude."
+  },
+  {
+    "from": "p-a-3",
+    "to": "p-d-1",
+    "type": "application",
+    "note": "Energy conservation determines escape speed and the energy changes needed to move between orbits."
+  },
+  {
+    "from": "p-a-3",
+    "to": "p-d-2",
+    "type": "prerequisite",
+    "note": "Work and potential-energy changes underpin electric potential, potential difference and equipotential surfaces."
+  },
+  {
+    "from": "p-a-3",
+    "to": "p-d-3",
+    "type": "application",
+    "note": "Electric fields can change particle kinetic energy, while perpendicular magnetic forces change direction without doing work."
+  },
+  {
+    "from": "p-a-3",
+    "to": "p-d-4",
+    "type": "application",
+    "note": "Energy conservation explains why induced currents oppose the change in magnetic flux that produces them."
+  },
+  {
+    "from": "p-a-3",
+    "to": "p-e-1",
+    "type": "application",
+    "note": "Energy conservation determines the closest approach of an alpha particle in head-on nuclear scattering."
+  },
+  {
+    "from": "p-a-3",
+    "to": "p-e-2",
+    "type": "application",
+    "note": "Energy conservation gives the photoelectric energy balance and constrains photon–electron scattering."
+  },
+  {
+    "from": "p-a-3",
+    "to": "p-e-3",
+    "type": "application",
+    "note": "Energy conservation accounts for emitted-particle energies and nuclear recoil in radioactive decay."
+  },
+  {
+    "from": "p-a-3",
+    "to": "p-e-4",
+    "type": "application",
+    "note": "Power and efficiency connect energy per fission to reactor output and the rate of fuel consumption."
+  },
+  {
+    "from": "p-a-3",
+    "to": "p-e-5",
+    "type": "application",
+    "note": "Luminosity is power, so fusion energy per reaction determines a star's fuel-consumption rate."
+  },
+  {
+    "from": "p-a-4",
+    "to": "p-c-1",
+    "type": "application",
+    "note": "Torque and angular acceleration provide a rotational derivation of the small-angle pendulum period."
+  },
+  {
+    "from": "p-a-4",
+    "to": "p-d-1",
+    "type": "application",
+    "note": "Zero gravitational torque conserves orbital angular momentum and explains Kepler's equal-area law."
+  },
+  {
+    "from": "p-a-4",
+    "to": "p-d-3",
+    "type": "application",
+    "note": "Magnetic forces on opposite sides of a current loop form the torque that turns a motor."
+  },
+  {
+    "from": "p-a-4",
+    "to": "p-d-4",
+    "type": "application",
+    "note": "Angular speed sets generator frequency, while an opposing magnetic torque determines the required mechanical input."
+  },
+  {
+    "from": "p-a-4",
+    "to": "p-e-1",
+    "type": "application",
+    "note": "Quantized orbital angular momentum selects the allowed radii and energies in the hydrogen model."
+  },
+  {
+    "from": "p-a-4",
+    "to": "p-e-5",
+    "type": "application",
+    "note": "Conserving angular momentum explains why a collapsing stellar core spins faster as its radius decreases."
+  },
+  {
+    "from": "p-c-2",
+    "to": "p-a-5",
+    "type": "application",
+    "note": "The vacuum speed of electromagnetic waves supplies the invariant speed used in Lorentz transformations."
+  },
+  {
+    "from": "p-a-5",
+    "to": "p-c-5",
+    "type": "application",
+    "note": "Light-speed invariance explains why optical Doppler shifts change frequency without changing vacuum light speed."
+  },
+  {
+    "from": "p-e-3",
+    "to": "p-a-5",
+    "type": "application",
+    "note": "Exponential decay predicts muon survival, allowing measured counts to test time dilation."
+  },
+  {
+    "from": "p-b-1",
+    "to": "p-b-3",
+    "type": "prerequisite",
+    "note": "Temperature and internal energy must be distinguished before linking gas temperature to mean molecular kinetic energy."
+  },
+  {
+    "from": "p-b-1",
+    "to": "p-b-4",
+    "type": "prerequisite",
+    "note": "Distinguishing heat transfer from temperature and internal energy is essential for first-law and entropy calculations."
+  },
+  {
+    "from": "p-b-5",
+    "to": "p-b-1",
+    "type": "application",
+    "note": "Electrical power provides the measured heat input in specific-heat-capacity and latent-heat experiments."
+  },
+  {
+    "from": "p-c-2",
+    "to": "p-b-1",
+    "type": "application",
+    "note": "Electromagnetic-wave wavelength and frequency identify the radiation emitted in thermal spectra."
+  },
+  {
+    "from": "p-e-3",
+    "to": "p-b-1",
+    "type": "application",
+    "note": "Activity multiplied by absorbed energy per decay gives the heating power deposited by a radioactive source."
+  },
+  {
+    "from": "p-b-1",
+    "to": "p-e-4",
+    "type": "application",
+    "note": "Specific heat capacity determines how much coolant is needed to remove a reactor's thermal output."
+  },
+  {
+    "from": "p-b-1",
+    "to": "p-e-5",
+    "type": "prerequisite",
+    "note": "Stellar temperatures, luminosities and radii are inferred using thermal-radiation and brightness laws."
+  },
+  {
+    "from": "p-b-4",
+    "to": "p-b-2",
+    "type": "application",
+    "note": "A steady greenhouse temperature requires zero net energy accumulation, not zero radiation exchange."
+  },
+  {
+    "from": "p-c-2",
+    "to": "p-b-2",
+    "type": "application",
+    "note": "The electromagnetic spectrum distinguishes incoming short-wavelength sunlight from longer-wavelength terrestrial emission."
+  },
+  {
+    "from": "p-c-4",
+    "to": "p-b-2",
+    "type": "application",
+    "note": "Resonant absorption occurs when infrared radiation couples to an allowed molecular vibrational frequency."
+  },
+  {
+    "from": "p-e-1",
+    "to": "p-b-2",
+    "type": "application",
+    "note": "Energy-gap absorption extends from atomic transitions to allowed molecular infrared transitions."
+  },
+  {
+    "from": "p-e-5",
+    "to": "p-b-2",
+    "type": "application",
+    "note": "Stellar luminosity and orbital distance determine the radiation input used in planetary temperature models."
+  },
+  {
+    "from": "p-b-3",
+    "to": "p-d-1",
+    "type": "application",
+    "note": "Comparing thermal molecular speeds with escape speed helps assess whether a planet retains an atmosphere."
+  },
+  {
+    "from": "p-b-3",
+    "to": "p-e-4",
+    "type": "application",
+    "note": "The temperature–kinetic-energy relation identifies the energy scale of thermal neutrons in a reactor."
+  },
+  {
+    "from": "p-b-3",
+    "to": "p-e-5",
+    "type": "application",
+    "note": "Ideal-gas pressure helps model how hot stellar gas resists gravitational collapse."
+  },
+  {
+    "from": "p-b-4",
+    "to": "p-c-2",
+    "type": "application",
+    "note": "Rapid sound-wave compressions are approximately adiabatic because little heat transfers during an oscillation."
+  },
+  {
+    "from": "p-b-4",
+    "to": "p-c-4",
+    "type": "application",
+    "note": "Resistive damping converts ordered oscillation energy into dispersed thermal energy, illustrating irreversible change."
+  },
+  {
+    "from": "p-b-4",
+    "to": "p-e-4",
+    "type": "application",
+    "note": "Heat-engine efficiency limits how much reactor thermal energy can become electrical work."
+  },
+  {
+    "from": "p-b-4",
+    "to": "p-e-5",
+    "type": "application",
+    "note": "Compression work increases internal energy during gravitational contraction, while radiation removes part of the released energy."
+  },
+  {
+    "from": "p-b-5",
+    "to": "p-d-2",
+    "type": "similarity",
+    "note": "Circuit voltage and field potential difference are the same energy-per-charge quantity."
+  },
+  {
+    "from": "p-b-5",
+    "to": "p-d-3",
+    "type": "application",
+    "note": "Summing the forces on moving charge carriers gives the magnetic force on a current-carrying wire."
+  },
+  {
+    "from": "p-b-5",
+    "to": "p-d-4",
+    "type": "prerequisite",
+    "note": "Circuit resistance converts induced emf into current and determines resistive power dissipation."
+  },
+  {
+    "from": "p-b-5",
+    "to": "p-e-2",
+    "type": "application",
+    "note": "Saturation photocurrent measures the photoelectron emission rate, while stopping voltage measures maximum kinetic energy."
+  },
+  {
+    "from": "p-c-1",
+    "to": "p-c-3",
+    "type": "application",
+    "note": "Oscillation phase determines whether two coherent waves reinforce or cancel when superposed."
+  },
+  {
+    "from": "p-c-1",
+    "to": "p-c-4",
+    "type": "prerequisite",
+    "note": "Natural frequency and oscillation energy are needed to interpret resonance and damping."
+  },
+  {
+    "from": "p-c-1",
+    "to": "p-d-4",
+    "type": "application",
+    "note": "Harmonic-motion phase relationships help relate sinusoidal flux to a generator's induced emf."
+  },
+  {
+    "from": "p-c-2",
+    "to": "p-c-4",
+    "type": "prerequisite",
+    "note": "Wavelength and phase relationships determine the node patterns and permitted frequencies of standing waves."
+  },
+  {
+    "from": "p-c-2",
+    "to": "p-c-5",
+    "type": "prerequisite",
+    "note": "Wave speed, wavelength and emission period underpin the derivation of Doppler frequency shifts."
+  },
+  {
+    "from": "p-d-2",
+    "to": "p-c-2",
+    "type": "application",
+    "note": "Electric and magnetic field definitions explain which quantities oscillate in an electromagnetic wave."
+  },
+  {
+    "from": "p-c-2",
+    "to": "p-e-1",
+    "type": "prerequisite",
+    "note": "Wavelength and frequency connect observed spectral lines to atomic transition energies."
+  },
+  {
+    "from": "p-c-2",
+    "to": "p-e-2",
+    "type": "prerequisite",
+    "note": "Wave wavelength and frequency are needed to interpret photon energies and de Broglie wavelengths."
+  },
+  {
+    "from": "p-c-2",
+    "to": "p-e-3",
+    "type": "application",
+    "note": "The electromagnetic spectrum identifies gamma radiation as short-wavelength waves rather than emitted massive particles."
+  },
+  {
+    "from": "p-c-3",
+    "to": "p-c-5",
+    "type": "application",
+    "note": "Diffraction gratings measure shifted spectral wavelengths used to infer a source's radial motion."
+  },
+  {
+    "from": "p-c-3",
+    "to": "p-e-1",
+    "type": "application",
+    "note": "Diffraction gratings measure atomic line wavelengths, which determine electronic transition energies."
+  },
+  {
+    "from": "p-c-3",
+    "to": "p-e-2",
+    "type": "prerequisite",
+    "note": "Recognizing diffraction is necessary to interpret electron diffraction as evidence of matter waves."
+  },
+  {
+    "from": "p-c-4",
+    "to": "p-e-1",
+    "type": "application",
+    "note": "Standing-wave boundary conditions explain the integer wavelength condition used in the hydrogen orbit model."
+  },
+  {
+    "from": "p-e-1",
+    "to": "p-c-5",
+    "type": "application",
+    "note": "Known atomic transition wavelengths supply the rest-frame references used to identify Doppler shifts."
+  },
+  {
+    "from": "p-c-5",
+    "to": "p-e-5",
+    "type": "application",
+    "note": "Doppler shifts of stellar spectral lines determine a star's radial velocity."
+  },
+  {
+    "from": "p-d-1",
+    "to": "p-e-1",
+    "type": "application",
+    "note": "The inverse-square circular-orbit energy relation also connects kinetic and potential energy in the hydrogen model."
+  },
+  {
+    "from": "p-d-1",
+    "to": "p-e-5",
+    "type": "prerequisite",
+    "note": "Gravity sets stellar compression and binding, supplying the inward force balanced by pressure."
+  },
+  {
+    "from": "p-d-2",
+    "to": "p-d-4",
+    "type": "prerequisite",
+    "note": "Magnetic field strength and direction are needed to define flux and apply electromagnetic induction."
+  },
+  {
+    "from": "p-d-2",
+    "to": "p-e-1",
+    "type": "prerequisite",
+    "note": "Coulomb forces and electrostatic potential energy explain nuclear scattering and bound electron orbits."
+  },
+  {
+    "from": "p-d-2",
+    "to": "p-e-2",
+    "type": "application",
+    "note": "Electric potential differences convert measured stopping voltages or accelerating voltages into electron energies."
+  },
+  {
+    "from": "p-d-2",
+    "to": "p-e-3",
+    "type": "application",
+    "note": "Proton–proton electrostatic repulsion helps explain why heavier stable nuclei need a larger neutron proportion."
+  },
+  {
+    "from": "p-d-2",
+    "to": "p-e-4",
+    "type": "application",
+    "note": "Electrostatic repulsion accelerates the positively charged fragments after a nucleus undergoes fission."
+  },
+  {
+    "from": "p-d-2",
+    "to": "p-e-5",
+    "type": "application",
+    "note": "Repulsion between positively charged nuclei explains the high temperatures needed to obtain appreciable fusion rates."
+  },
+  {
+    "from": "p-d-3",
+    "to": "p-e-1",
+    "type": "application",
+    "note": "Charge-to-mass measurements identify electron properties that atomic models must accommodate."
+  },
+  {
+    "from": "p-d-3",
+    "to": "p-e-2",
+    "type": "application",
+    "note": "Magnetic curvature determines particle momentum, allowing a measured trajectory to predict de Broglie wavelength."
+  },
+  {
+    "from": "p-d-3",
+    "to": "p-e-3",
+    "type": "application",
+    "note": "Electric and magnetic deflections distinguish charged decay products from uncharged gamma radiation."
+  },
+  {
+    "from": "p-d-4",
+    "to": "p-e-4",
+    "type": "application",
+    "note": "Induction explains how a turbine-driven generator converts reactor-supplied mechanical power into electrical output."
+  },
+  {
+    "from": "p-e-1",
+    "to": "p-e-3",
+    "type": "prerequisite",
+    "note": "Nuclear notation and isotope structure are needed to balance radioactive-decay changes and identify daughter nuclei."
+  },
+  {
+    "from": "p-e-1",
+    "to": "p-e-4",
+    "type": "prerequisite",
+    "note": "Nuclear notation and nucleon counts are needed to balance fission reactions."
+  },
+  {
+    "from": "p-e-1",
+    "to": "p-e-5",
+    "type": "application",
+    "note": "Atomic transition wavelengths identify stellar elements and help interpret temperature-dependent absorption spectra."
+  },
+  {
+    "from": "p-e-2",
+    "to": "p-e-5",
+    "type": "application",
+    "note": "Photon momentum explains how radiation contributes to the outward pressure supporting a star."
+  },
+  {
+    "from": "p-e-3",
+    "to": "p-e-5",
+    "type": "prerequisite",
+    "note": "Fusion-energy calculations require the mass-defect and binding-energy concepts introduced with nuclear decay."
+  },
+  {
+    "from": "c-s1-1",
+    "to": "c-s1-4",
+    "type": "prerequisite",
+    "note": "Distinguishing atoms, molecules and ions identifies which entity an amount in moles counts."
+  },
+  {
+    "from": "c-s1-1",
+    "to": "c-s1-5",
+    "type": "prerequisite",
+    "note": "Particle motion and empty space underpin the assumptions and limits of an ideal-gas model."
+  },
+  {
+    "from": "c-s2-1",
+    "to": "c-s1-1",
+    "type": "application",
+    "note": "Ionic structure explains why dissolving a salt disperses ions rather than neutral molecules."
+  },
+  {
+    "from": "c-s2-2",
+    "to": "c-s1-1",
+    "type": "application",
+    "note": "Intermolecular attractions explain solubility, boiling-point differences and separation by chromatography."
+  },
+  {
+    "from": "c-s1-1",
+    "to": "c-s2-4",
+    "type": "application",
+    "note": "Mixture classification explains why many alloys have variable compositions instead of fixed chemical formulas."
+  },
+  {
+    "from": "c-s1-1",
+    "to": "c-s3-2",
+    "type": "application",
+    "note": "Chromatography separates mixture components before spectra are assigned to individual organic compounds."
+  },
+  {
+    "from": "c-s1-1",
+    "to": "c-r1-1",
+    "type": "application",
+    "note": "State-change knowledge prevents treating every energy transfer as a temperature rise in calorimetry."
+  },
+  {
+    "from": "c-s1-1",
+    "to": "c-r1-2",
+    "type": "application",
+    "note": "State symbols identify the phase changes required when assembling thermochemical cycles."
+  },
+  {
+    "from": "c-s1-1",
+    "to": "c-r1-4",
+    "type": "prerequisite",
+    "note": "Particle freedom and changes of state help predict the sign of entropy changes."
+  },
+  {
+    "from": "c-s1-1",
+    "to": "c-r2-1",
+    "type": "application",
+    "note": "Mixture and compound distinctions identify which sample mass contributes to a theoretical reaction yield."
+  },
+  {
+    "from": "c-s1-1",
+    "to": "c-r2-2",
+    "type": "prerequisite",
+    "note": "Particle motion and contact between phases explain temperature and surface-area effects on reaction rates."
+  },
+  {
+    "from": "c-s1-1",
+    "to": "c-r2-3",
+    "type": "similarity",
+    "note": "Saturated solutions and reversible reactions maintain equilibrium through equal rates of opposing processes."
+  },
+  {
+    "from": "c-s1-2",
+    "to": "c-s1-4",
+    "type": "prerequisite",
+    "note": "Relative atomic masses derived from isotope abundances supply the molar masses used in mole calculations."
+  },
+  {
+    "from": "c-s1-2",
+    "to": "c-s2-1",
+    "type": "prerequisite",
+    "note": "Proton and electron counts determine an ion's charge before ionic formulas are constructed."
+  },
+  {
+    "from": "c-s1-2",
+    "to": "c-s3-1",
+    "type": "prerequisite",
+    "note": "Atomic number fixes an element's identity and periodic-table position, whereas isotope mass does not."
+  },
+  {
+    "from": "c-s1-2",
+    "to": "c-s3-2",
+    "type": "application",
+    "note": "Isotope abundance patterns help identify molecular-ion peaks and reveal chlorine or bromine in organic samples."
+  },
+  {
+    "from": "c-s1-2",
+    "to": "c-r3-2",
+    "type": "application",
+    "note": "Electron-count changes identify oxidation and reduction and determine charge balance in half-equations."
+  },
+  {
+    "from": "c-s1-3",
+    "to": "c-s2-1",
+    "type": "prerequisite",
+    "note": "Valence-electron configurations predict common ion charges and explain electron loss or gain."
+  },
+  {
+    "from": "c-s1-3",
+    "to": "c-s2-2",
+    "type": "prerequisite",
+    "note": "Valence-electron counts and orbital occupancy underpin Lewis structures, covalent bonds and hybridization."
+  },
+  {
+    "from": "c-s1-3",
+    "to": "c-s2-3",
+    "type": "prerequisite",
+    "note": "Valence-electron configurations identify the electrons available for delocalization in metallic bonding."
+  },
+  {
+    "from": "c-s1-3",
+    "to": "c-s3-1",
+    "type": "prerequisite",
+    "note": "Electron configurations locate elements in periods and blocks and explain recurring chemical properties."
+  },
+  {
+    "from": "c-s1-3",
+    "to": "c-s3-2",
+    "type": "application",
+    "note": "Quantized energy differences explain characteristic absorption frequencies in molecular spectra."
+  },
+  {
+    "from": "c-s1-3",
+    "to": "c-r1-2",
+    "type": "application",
+    "note": "Successive ionization energies supply the gas-phase electron-removal steps in Born–Haber cycles."
+  },
+  {
+    "from": "c-s1-3",
+    "to": "c-r3-2",
+    "type": "application",
+    "note": "Transition-metal ion configurations show which electrons are lost during successive oxidation steps."
+  },
+  {
+    "from": "c-s1-3",
+    "to": "c-r3-3",
+    "type": "prerequisite",
+    "note": "Orbital occupancy identifies radicals by unpaired electrons, independently of any net charge."
+  },
+  {
+    "from": "c-s1-4",
+    "to": "c-s2-1",
+    "type": "application",
+    "note": "Mole ratios from composition data determine empirical formulas for ionic compounds."
+  },
+  {
+    "from": "c-s1-4",
+    "to": "c-s2-4",
+    "type": "application",
+    "note": "Molar-mass accounting determines repeat-unit masses and small-molecule losses during condensation polymerization."
+  },
+  {
+    "from": "c-s1-4",
+    "to": "c-s3-2",
+    "type": "prerequisite",
+    "note": "Empirical and molecular formulas constrain structures before spectroscopic evidence distinguishes organic isomers."
+  },
+  {
+    "from": "c-s1-4",
+    "to": "c-r1-1",
+    "type": "prerequisite",
+    "note": "Mole calculations convert measured heat transfers into enthalpy changes per mole of reaction."
+  },
+  {
+    "from": "c-s1-4",
+    "to": "c-r1-2",
+    "type": "application",
+    "note": "Molar masses convert thermochemical data given per gram into molar enthalpy values."
+  },
+  {
+    "from": "c-s1-4",
+    "to": "c-r1-3",
+    "type": "application",
+    "note": "Molar masses convert molar combustion enthalpies into energy per gram for comparing fuels."
+  },
+  {
+    "from": "c-s1-4",
+    "to": "c-r2-1",
+    "type": "prerequisite",
+    "note": "Converting mass, gas volume and concentration into moles enables reaction-ratio calculations."
+  },
+  {
+    "from": "c-s1-4",
+    "to": "c-r2-2",
+    "type": "prerequisite",
+    "note": "Concentration and dilution calculations establish reactant concentrations in rate experiments."
+  },
+  {
+    "from": "c-s1-4",
+    "to": "c-r2-3",
+    "type": "prerequisite",
+    "note": "Equilibrium expressions require concentrations calculated from chemical amounts and the solution volume."
+  },
+  {
+    "from": "c-s1-4",
+    "to": "c-r3-1",
+    "type": "prerequisite",
+    "note": "Moles, concentrations and dilution determine the amounts mixed in titration and buffer calculations."
+  },
+  {
+    "from": "c-s1-4",
+    "to": "c-r3-2",
+    "type": "prerequisite",
+    "note": "Mole ratios connect transferred electrons with substances oxidized, reduced or deposited during electrolysis."
+  },
+  {
+    "from": "c-s2-2",
+    "to": "c-s1-5",
+    "type": "application",
+    "note": "Intermolecular attractions and molecular size explain real-gas deviations, especially at low temperature and high pressure."
+  },
+  {
+    "from": "c-s1-5",
+    "to": "c-s3-2",
+    "type": "application",
+    "note": "Gas-density measurements determine molar mass, helping distinguish molecular formulas consistent with an empirical formula."
+  },
+  {
+    "from": "c-s1-5",
+    "to": "c-r1-3",
+    "type": "application",
+    "note": "The ideal-gas equation converts gaseous fuel volumes into amounts for energy and emissions calculations."
+  },
+  {
+    "from": "c-s1-5",
+    "to": "c-r2-1",
+    "type": "application",
+    "note": "Gas-law conversions turn measured gas volumes into reacting amounts when temperature and pressure differ."
+  },
+  {
+    "from": "c-s1-5",
+    "to": "c-r2-2",
+    "type": "application",
+    "note": "At controlled temperature and volume, pressure changes track changes in gaseous amount during a reaction."
+  },
+  {
+    "from": "c-s1-5",
+    "to": "c-r2-3",
+    "type": "application",
+    "note": "Gas laws connect compression with concentration changes when analysing gaseous equilibrium shifts."
+  },
+  {
+    "from": "c-s1-5",
+    "to": "c-r3-2",
+    "type": "application",
+    "note": "Gas volumes at electrodes can be converted into moles to infer transferred charge and electrolysis stoichiometry."
+  },
+  {
+    "from": "c-s2-1",
+    "to": "c-s2-4",
+    "type": "prerequisite",
+    "note": "Ion charges and lattice attractions explain the ionic end of the bonding continuum."
+  },
+  {
+    "from": "c-s3-1",
+    "to": "c-s2-1",
+    "type": "application",
+    "note": "Periodic trends in ionic size and charge predict relative ionic-lattice strength."
+  },
+  {
+    "from": "c-s2-1",
+    "to": "c-r1-2",
+    "type": "prerequisite",
+    "note": "Ionic lattice formation supplies the lattice-enthalpy step and charge conventions in Born–Haber cycles."
+  },
+  {
+    "from": "c-s2-1",
+    "to": "c-r2-1",
+    "type": "prerequisite",
+    "note": "Correct ionic formulas are needed before equations can be balanced and reacting amounts calculated."
+  },
+  {
+    "from": "c-s2-1",
+    "to": "c-r3-1",
+    "type": "prerequisite",
+    "note": "Ionic dissociation identifies the ions present before salt hydrolysis and acid–base equilibria are analysed."
+  },
+  {
+    "from": "c-s2-1",
+    "to": "c-r3-2",
+    "type": "prerequisite",
+    "note": "Mobile ions explain electrolyte conduction and the substances available for discharge during electrolysis."
+  },
+  {
+    "from": "c-s2-1",
+    "to": "c-r3-4",
+    "type": "application",
+    "note": "Ionic dissociation identifies nucleophiles supplied by reagents such as hydroxide salts."
+  },
+  {
+    "from": "c-s2-2",
+    "to": "c-s2-4",
+    "type": "prerequisite",
+    "note": "Covalent connectivity and intermolecular forces explain polymer repeat units, chain interactions and material properties."
+  },
+  {
+    "from": "c-s3-1",
+    "to": "c-s2-2",
+    "type": "application",
+    "note": "Periodic electronegativity trends predict bond polarity and guide comparisons of covalent character."
+  },
+  {
+    "from": "c-s2-2",
+    "to": "c-s3-2",
+    "type": "prerequisite",
+    "note": "Bonding, geometry and restricted rotation underpin functional groups, structural isomerism and stereoisomerism."
+  },
+  {
+    "from": "c-s2-2",
+    "to": "c-r1-2",
+    "type": "prerequisite",
+    "note": "Bonding models identify which bonds are broken and formed in bond-enthalpy calculations."
+  },
+  {
+    "from": "c-s2-2",
+    "to": "c-r1-3",
+    "type": "application",
+    "note": "Fuel structures specify the bonds broken and formed when estimating combustion energy."
+  },
+  {
+    "from": "c-s2-2",
+    "to": "c-r2-2",
+    "type": "application",
+    "note": "Molecular geometry explains why effective collisions need suitable orientation as well as enough energy."
+  },
+  {
+    "from": "c-s2-2",
+    "to": "c-r3-1",
+    "type": "prerequisite",
+    "note": "Bond polarity, lone pairs and resonance help explain proton transfer and conjugate-base stability."
+  },
+  {
+    "from": "c-s2-2",
+    "to": "c-r3-2",
+    "type": "application",
+    "note": "Assigning bonding electrons to the more electronegative atom determines oxidation states in covalent species."
+  },
+  {
+    "from": "c-s2-2",
+    "to": "c-r3-3",
+    "type": "prerequisite",
+    "note": "Electron-pair bonding diagrams show how homolytic cleavage creates two radicals."
+  },
+  {
+    "from": "c-s2-2",
+    "to": "c-r3-4",
+    "type": "prerequisite",
+    "note": "Lewis structures reveal lone pairs, polar bonds and electron-deficient centres needed to draw electron-pair mechanisms."
+  },
+  {
+    "from": "c-s2-3",
+    "to": "c-s3-1",
+    "type": "application",
+    "note": "Metallic bonding explains conductivity and some melting-point trends among metals in the periodic table."
+  },
+  {
+    "from": "c-s2-3",
+    "to": "c-r1-2",
+    "type": "application",
+    "note": "Breaking metallic bonding supplies the atomization step when constructing Born–Haber cycles."
+  },
+  {
+    "from": "c-s2-3",
+    "to": "c-r3-2",
+    "type": "application",
+    "note": "Delocalized electrons explain electronic conduction through metal electrodes and external electrochemical circuits."
+  },
+  {
+    "from": "c-s3-1",
+    "to": "c-s2-4",
+    "type": "application",
+    "note": "Electronegativity values and periodic trends locate substances within the bonding continuum."
+  },
+  {
+    "from": "c-s3-2",
+    "to": "c-s2-4",
+    "type": "prerequisite",
+    "note": "Recognizing alkenes and bifunctional monomers identifies addition-polymer and condensation-polymer structures."
+  },
+  {
+    "from": "c-s2-4",
+    "to": "c-r2-1",
+    "type": "application",
+    "note": "Polymer repeat units and condensation by-products determine stoichiometric yields and atom economy."
+  },
+  {
+    "from": "c-r2-3",
+    "to": "c-s2-4",
+    "type": "application",
+    "note": "Equilibrium reasoning explains why removing water promotes reversible polyester formation."
+  },
+  {
+    "from": "c-r3-1",
+    "to": "c-s2-4",
+    "type": "application",
+    "note": "Proton-transfer equilibria determine whether hydrolysed polyester groups appear as carboxylic acids or carboxylate ions."
+  },
+  {
+    "from": "c-r3-4",
+    "to": "c-s2-4",
+    "type": "application",
+    "note": "Identifying nucleophilic and electrophilic functional groups explains which monomers can form condensation polymers."
+  },
+  {
+    "from": "c-s3-1",
+    "to": "c-r1-2",
+    "type": "application",
+    "note": "Periodic ionization-energy and ionic-radius trends help compare steps in Born–Haber cycles."
+  },
+  {
+    "from": "c-s3-1",
+    "to": "c-r2-2",
+    "type": "application",
+    "note": "Transition-metal properties explain catalytic pathways involving changing oxidation states or binding reactants."
+  },
+  {
+    "from": "c-s3-1",
+    "to": "c-r3-1",
+    "type": "application",
+    "note": "Periodic trends help predict the acid–base reactions of oxides and their aqueous products."
+  },
+  {
+    "from": "c-s3-1",
+    "to": "c-r3-2",
+    "type": "prerequisite",
+    "note": "Oxidation-state assignments identify which species are oxidized and reduced in a reaction."
+  },
+  {
+    "from": "c-r3-4",
+    "to": "c-s3-1",
+    "type": "application",
+    "note": "Ligand-to-metal electron-pair donation explains complex formation in transition-element chemistry."
+  },
+  {
+    "from": "c-s3-2",
+    "to": "c-r1-2",
+    "type": "application",
+    "note": "Structural formulas identify bond types and counts needed for bond-enthalpy estimates."
+  },
+  {
+    "from": "c-s3-2",
+    "to": "c-r1-3",
+    "type": "application",
+    "note": "Organic formulas determine oxygen demand and carbon dioxide production when comparing fuels."
+  },
+  {
+    "from": "c-s3-2",
+    "to": "c-r2-1",
+    "type": "application",
+    "note": "Molecular formulas and functional groups identify substances needed to calculate organic yields and atom economy."
+  },
+  {
+    "from": "c-s3-2",
+    "to": "c-r3-1",
+    "type": "prerequisite",
+    "note": "Recognizing carboxylic acids and amines identifies common organic proton donors and acceptors."
+  },
+  {
+    "from": "c-s3-2",
+    "to": "c-r3-2",
+    "type": "prerequisite",
+    "note": "Functional-group identification determines the expected products of organic oxidation and reduction."
+  },
+  {
+    "from": "c-s3-2",
+    "to": "c-r3-3",
+    "type": "application",
+    "note": "Structural formulas and equivalent hydrogen environments determine distinct radical-substitution products."
+  },
+  {
+    "from": "c-s3-2",
+    "to": "c-r3-4",
+    "type": "prerequisite",
+    "note": "Functional groups and stereochemistry identify reaction centres and constrain substitution and addition products."
+  },
+  {
+    "from": "c-r1-1",
+    "to": "c-r1-3",
+    "type": "application",
+    "note": "Calorimetry measures fuel combustion enthalpies and exposes heat-loss errors in fuel comparisons."
+  },
+  {
+    "from": "c-r1-1",
+    "to": "c-r1-4",
+    "type": "prerequisite",
+    "note": "Reaction enthalpy provides the energetic term combined with entropy and temperature in Gibbs-energy calculations."
+  },
+  {
+    "from": "c-r2-1",
+    "to": "c-r1-1",
+    "type": "application",
+    "note": "Limiting-reagent calculations determine the reacted amount used when converting measured heat into molar enthalpy."
+  },
+  {
+    "from": "c-r1-1",
+    "to": "c-r2-2",
+    "type": "application",
+    "note": "Reaction profiles distinguish the overall enthalpy change from the activation barrier controlling reaction rate."
+  },
+  {
+    "from": "c-r1-1",
+    "to": "c-r2-3",
+    "type": "application",
+    "note": "The sign of reaction enthalpy predicts how equilibrium responds to a temperature change."
+  },
+  {
+    "from": "c-r3-1",
+    "to": "c-r1-1",
+    "type": "application",
+    "note": "The common net ionic neutralization reaction explains similar measured enthalpies for dilute strong acid–base reactions."
+  },
+  {
+    "from": "c-r1-2",
+    "to": "c-r1-4",
+    "type": "application",
+    "note": "Combining reaction equations supplies enthalpy changes needed for Gibbs-energy calculations."
+  },
+  {
+    "from": "c-r2-1",
+    "to": "c-r1-2",
+    "type": "application",
+    "note": "Balanced reaction coefficients scale each enthalpy contribution in an energy cycle."
+  },
+  {
+    "from": "c-r1-2",
+    "to": "c-r2-2",
+    "type": "application",
+    "note": "For the same transition state, forward and reverse activation energies differ by the reaction enthalpy."
+  },
+  {
+    "from": "c-r1-2",
+    "to": "c-r2-3",
+    "type": "application",
+    "note": "Reversing or adding reaction equations changes equilibrium constants by reciprocation or multiplication."
+  },
+  {
+    "from": "c-r1-2",
+    "to": "c-r3-2",
+    "type": "application",
+    "note": "Reaction-cycle bookkeeping combines electron-transfer energies only after potentials are converted to Gibbs energies."
+  },
+  {
+    "from": "c-r1-2",
+    "to": "c-r3-3",
+    "type": "application",
+    "note": "Bond-dissociation enthalpies estimate the energy needed for homolytic cleavage during radical initiation."
+  },
+  {
+    "from": "c-r2-1",
+    "to": "c-r1-3",
+    "type": "application",
+    "note": "Balanced equations and limiting reagents determine fuel use, oxygen demand and carbon emissions."
+  },
+  {
+    "from": "c-r2-2",
+    "to": "c-r1-3",
+    "type": "application",
+    "note": "Activation barriers explain why a favourable fuel reaction may require ignition or a catalyst."
+  },
+  {
+    "from": "c-r3-1",
+    "to": "c-r1-3",
+    "type": "application",
+    "note": "Acidic or alkaline electrolyte conditions determine which species appear in fuel-cell half-equations."
+  },
+  {
+    "from": "c-r3-2",
+    "to": "c-r1-3",
+    "type": "application",
+    "note": "Redox half-equations explain fuel-cell electron flow and connect fuel consumption with transferred charge."
+  },
+  {
+    "from": "c-r2-1",
+    "to": "c-r1-4",
+    "type": "application",
+    "note": "Reaction coefficients weight standard entropies and Gibbs energies when calculating a reaction's overall thermodynamic change."
+  },
+  {
+    "from": "c-r2-2",
+    "to": "c-r1-4",
+    "type": "application",
+    "note": "Activation barriers explain why negative Gibbs energy does not guarantee an observable reaction rate."
+  },
+  {
+    "from": "c-r1-4",
+    "to": "c-r2-3",
+    "type": "similarity",
+    "note": "Zero reaction Gibbs energy and equality of reaction quotient and equilibrium constant describe the same equilibrium."
+  },
+  {
+    "from": "c-r1-4",
+    "to": "c-r3-1",
+    "type": "application",
+    "note": "Standard Gibbs-energy changes relate acid-dissociation constants to the thermodynamics of proton transfer."
+  },
+  {
+    "from": "c-r1-4",
+    "to": "c-r3-2",
+    "type": "application",
+    "note": "Converting cell potential to Gibbs energy predicts whether a redox reaction is thermodynamically feasible."
+  },
+  {
+    "from": "c-r2-1",
+    "to": "c-r2-3",
+    "type": "prerequisite",
+    "note": "Balanced stoichiometry relates concentration changes when constructing equilibrium-composition tables."
+  },
+  {
+    "from": "c-r2-1",
+    "to": "c-r3-1",
+    "type": "prerequisite",
+    "note": "When neutralization is effectively complete, stoichiometry determines amounts before subsequent acid–base equilibrium calculations."
+  },
+  {
+    "from": "c-r2-1",
+    "to": "c-r3-2",
+    "type": "application",
+    "note": "Electron and atom balances set the mole ratios for electrolysis, electroplating and redox titration calculations."
+  },
+  {
+    "from": "c-r2-1",
+    "to": "c-r3-3",
+    "type": "application",
+    "note": "Atom balances verify propagation and termination steps and the overall radical-substitution equation."
+  },
+  {
+    "from": "c-r3-4",
+    "to": "c-r2-1",
+    "type": "application",
+    "note": "Mechanisms identify substitution and addition products needed to calculate theoretical yield and atom economy."
+  },
+  {
+    "from": "c-r3-1",
+    "to": "c-r2-2",
+    "type": "application",
+    "note": "Acid equilibria determine hydrogen-ion concentrations, helping interpret rates in acid-catalysed reactions."
+  },
+  {
+    "from": "c-r2-2",
+    "to": "c-r3-3",
+    "type": "application",
+    "note": "Multistep mechanism analysis identifies regenerated radicals and separates individual steps from the overall substitution reaction."
+  },
+  {
+    "from": "c-r2-2",
+    "to": "c-r3-4",
+    "type": "prerequisite",
+    "note": "Measured rate laws distinguish one-particle and two-particle rate-determining steps in SN1 and SN2 substitution."
+  },
+  {
+    "from": "c-r2-3",
+    "to": "c-r3-1",
+    "type": "prerequisite",
+    "note": "Weak-acid, weak-base, buffer and indicator calculations apply equilibrium constants and conserved reacting amounts."
+  },
+  {
+    "from": "c-r2-3",
+    "to": "c-r3-2",
+    "type": "application",
+    "note": "Equilibrium constants can be related to standard cell potentials through the reaction's standard Gibbs energy."
+  },
+  {
+    "from": "c-r2-3",
+    "to": "c-r3-4",
+    "type": "application",
+    "note": "Equilibrium reasoning predicts shifts in reversible complex formation when ligand concentration changes."
+  },
+  {
+    "from": "c-r3-1",
+    "to": "c-r3-4",
+    "type": "similarity",
+    "note": "Proton transfer is also described by electron-pair donation from a base to a proton."
+  },
+  {
+    "from": "p-a-1",
+    "to": "c-r2-2",
+    "type": "application",
+    "note": "The tangent-gradient method for instantaneous velocity also determines instantaneous reaction rates from concentration–time graphs."
+  },
+  {
+    "from": "p-a-2",
+    "to": "c-s1-5",
+    "type": "application",
+    "note": "Elastic molecular collisions transfer momentum to container walls, explaining ideal-gas pressure."
+  },
+  {
+    "from": "p-a-3",
+    "to": "c-r1-1",
+    "type": "application",
+    "note": "Energy conservation balances reaction energy release against heating of the solution and calorimeter."
+  },
+  {
+    "from": "p-a-3",
+    "to": "c-r1-2",
+    "type": "application",
+    "note": "Energy conservation makes the sum of enthalpy changes around a closed Hess cycle zero."
+  },
+  {
+    "from": "p-a-3",
+    "to": "c-r1-3",
+    "type": "similarity",
+    "note": "Fuel energy density and efficiency convert a fuel quantity into useful energy in both subjects."
+  },
+  {
+    "from": "p-a-3",
+    "to": "c-r2-2",
+    "type": "application",
+    "note": "Comparing collision kinetic energy with a potential-energy barrier explains the activation-energy requirement."
+  },
+  {
+    "from": "p-b-1",
+    "to": "c-s1-1",
+    "type": "similarity",
+    "note": "Both use the same particle model to interpret temperature changes, phase changes and heating curves."
+  },
+  {
+    "from": "c-s2-2",
+    "to": "p-b-1",
+    "type": "application",
+    "note": "Intermolecular attractions explain latent heat and potential-energy changes during melting or boiling."
+  },
+  {
+    "from": "c-s2-3",
+    "to": "p-b-1",
+    "type": "similarity",
+    "note": "Mobile electrons carry thermal energy through metals in both models."
+  },
+  {
+    "from": "p-b-1",
+    "to": "c-r1-1",
+    "type": "similarity",
+    "note": "Both infer transferred heat from temperature changes using heat capacity and a calorimeter energy balance."
+  },
+  {
+    "from": "p-b-1",
+    "to": "c-r1-3",
+    "type": "application",
+    "note": "Calorimetry converts the temperature rise caused by burning fuel into an estimate of released energy."
+  },
+  {
+    "from": "c-s2-2",
+    "to": "p-b-2",
+    "type": "application",
+    "note": "Bond polarity and molecular geometry help determine which vibrations change dipole moment and absorb infrared."
+  },
+  {
+    "from": "p-b-2",
+    "to": "c-s3-2",
+    "type": "similarity",
+    "note": "Infrared absorption excites molecular vibrations in both greenhouse-gas models and chemical infrared spectroscopy."
+  },
+  {
+    "from": "p-b-2",
+    "to": "c-r1-3",
+    "type": "application",
+    "note": "Infrared absorption by greenhouse gases explains why fuel comparisons include lifecycle carbon dioxide emissions."
+  },
+  {
+    "from": "p-b-3",
+    "to": "c-s1-1",
+    "type": "similarity",
+    "note": "Both interpret gas temperature through the mean random translational kinetic energy of its particles."
+  },
+  {
+    "from": "c-s1-4",
+    "to": "p-b-3",
+    "type": "application",
+    "note": "Avogadro's constant converts between the particle-count and molar forms of the ideal-gas equation."
+  },
+  {
+    "from": "p-b-3",
+    "to": "c-s1-5",
+    "type": "similarity",
+    "note": "Both use the same ideal-gas equation, microscopic assumptions and limits of validity."
+  },
+  {
+    "from": "p-b-3",
+    "to": "c-r2-1",
+    "type": "application",
+    "note": "Gas-law calculations convert measured gas volumes into reacting amounts for stoichiometric calculations."
+  },
+  {
+    "from": "p-b-3",
+    "to": "c-r2-2",
+    "type": "application",
+    "note": "Kinetic theory explains how temperature and particle density affect collision frequency and reaction rates."
+  },
+  {
+    "from": "p-b-3",
+    "to": "c-r2-3",
+    "type": "application",
+    "note": "The ideal-gas equation converts pressure and volume changes into concentration changes in gaseous equilibria."
+  },
+  {
+    "from": "c-s1-5",
+    "to": "p-b-4",
+    "type": "application",
+    "note": "The ideal-gas equation supplies state relations for compression, expansion and heat-engine-cycle calculations."
+  },
+  {
+    "from": "p-b-4",
+    "to": "c-r1-1",
+    "type": "application",
+    "note": "With only pressure–volume work, constant-pressure reaction heat equals the enthalpy change."
+  },
+  {
+    "from": "p-b-4",
+    "to": "c-r1-2",
+    "type": "application",
+    "note": "State-function path independence justifies adding reaction enthalpies along different routes in Hess cycles."
+  },
+  {
+    "from": "p-b-4",
+    "to": "c-r1-3",
+    "type": "application",
+    "note": "Heat-engine efficiency limits constrain the useful work obtainable from combustion heat."
+  },
+  {
+    "from": "p-b-4",
+    "to": "c-r1-4",
+    "type": "similarity",
+    "note": "Both apply the same entropy increase criterion to the combined system and surroundings."
+  },
+  {
+    "from": "p-b-4",
+    "to": "c-r2-3",
+    "type": "application",
+    "note": "At fixed temperature and pressure, the entropy criterion identifies equilibrium by minimizing Gibbs energy over allowed compositions."
+  },
+  {
+    "from": "c-s1-4",
+    "to": "p-b-5",
+    "type": "application",
+    "note": "Avogadro's constant relates moles of charge carriers to the charge transported through a circuit."
+  },
+  {
+    "from": "c-s2-1",
+    "to": "p-b-5",
+    "type": "application",
+    "note": "Mobile ions explain how molten salts and electrolyte solutions carry electric current."
+  },
+  {
+    "from": "p-b-5",
+    "to": "c-s2-2",
+    "type": "application",
+    "note": "Charge-carrier reasoning explains conductivity differences between covalent networks such as graphite and diamond."
+  },
+  {
+    "from": "p-b-5",
+    "to": "c-s2-3",
+    "type": "similarity",
+    "note": "Delocalized electrons in metallic bonding are the mobile charge carriers in metallic circuit conductors."
+  },
+  {
+    "from": "c-s2-4",
+    "to": "p-b-5",
+    "type": "application",
+    "note": "Alloy disorder can increase electron scattering, helping explain the resistivity of resistance-wire materials."
+  },
+  {
+    "from": "p-b-5",
+    "to": "c-r1-1",
+    "type": "application",
+    "note": "Electrical heating supplies a known energy input for calibrating calorimeters and measuring heat capacities."
+  },
+  {
+    "from": "p-b-5",
+    "to": "c-r1-3",
+    "type": "application",
+    "note": "Current, voltage and power convert fuel-cell charge flow into an electrical energy output."
+  },
+  {
+    "from": "p-b-5",
+    "to": "c-r3-1",
+    "type": "application",
+    "note": "At equal concentration, different extents of ionization help explain different acid-solution conductivities."
+  },
+  {
+    "from": "p-b-5",
+    "to": "c-r3-2",
+    "type": "application",
+    "note": "Current and time determine the charge passed, which fixes electron amounts and electrolysis product quantities."
+  },
+  {
+    "from": "p-c-1",
+    "to": "c-s3-2",
+    "type": "application",
+    "note": "A bond behaves approximately like a spring, linking infrared vibration frequency to bond stiffness and atomic masses."
+  },
+  {
+    "from": "p-c-2",
+    "to": "c-s1-3",
+    "type": "application",
+    "note": "The wave relation connects spectral wavelengths with frequencies before photon energies and level gaps are calculated."
+  },
+  {
+    "from": "p-c-2",
+    "to": "c-s3-1",
+    "type": "application",
+    "note": "The wave-speed relation converts a complex's absorbed wavelength into the electronic transition frequency."
+  },
+  {
+    "from": "p-c-2",
+    "to": "c-s3-2",
+    "type": "application",
+    "note": "Wavelength, frequency and wavenumber conversions connect infrared spectral positions with molecular vibrational frequencies."
+  },
+  {
+    "from": "p-c-3",
+    "to": "c-s1-3",
+    "type": "application",
+    "note": "Diffraction gratings separate atomic emission lines so their wavelengths and energy-level spacings can be measured."
+  },
+  {
+    "from": "p-c-4",
+    "to": "c-s3-2",
+    "type": "application",
+    "note": "Resonance explains selective NMR absorption at transition frequencies between nuclear levels split by a magnetic field."
+  },
+  {
+    "from": "c-s1-3",
+    "to": "p-c-5",
+    "type": "application",
+    "note": "Known atomic transition wavelengths supply reference lines needed to calculate Doppler shifts."
+  },
+  {
+    "from": "c-s1-2",
+    "to": "p-d-2",
+    "type": "application",
+    "note": "Proton and electron counts determine net atomic or ionic charge in multiples of the elementary charge."
+  },
+  {
+    "from": "p-d-2",
+    "to": "c-s1-3",
+    "type": "application",
+    "note": "Electrostatic potential-energy changes clarify why removing a bound electron requires energy."
+  },
+  {
+    "from": "p-d-2",
+    "to": "c-s2-1",
+    "type": "application",
+    "note": "Coulomb attraction explains how ionic charge and separation affect lattice strength."
+  },
+  {
+    "from": "p-d-2",
+    "to": "c-s2-2",
+    "type": "application",
+    "note": "Electrostatic attraction between partial charges helps explain dipole interactions and hydrogen bonding."
+  },
+  {
+    "from": "p-d-2",
+    "to": "c-s2-3",
+    "type": "application",
+    "note": "Attraction between metal cations and delocalized electrons explains metallic cohesion."
+  },
+  {
+    "from": "p-d-2",
+    "to": "c-s3-1",
+    "type": "application",
+    "note": "Coulomb attraction connects effective nuclear charge and radius with periodic ionization and electronegativity trends."
+  },
+  {
+    "from": "p-d-2",
+    "to": "c-r1-2",
+    "type": "application",
+    "note": "Electrostatic potential-energy changes explain lattice-enthalpy signs and the effects of ionic charge and size."
+  },
+  {
+    "from": "p-d-2",
+    "to": "c-r3-2",
+    "type": "application",
+    "note": "Electrical work per unit charge connects cell potential to the reaction's Gibbs-energy change."
+  },
+  {
+    "from": "p-d-2",
+    "to": "c-r3-4",
+    "type": "application",
+    "note": "Electrostatic attraction helps predict where electron-rich nucleophiles attack electron-deficient electrophiles."
+  },
+  {
+    "from": "p-d-3",
+    "to": "c-s1-2",
+    "type": "application",
+    "note": "Magnetic deflection sorts ions by mass-to-charge ratio in magnetic-sector mass spectrometers used to distinguish isotopes."
+  },
+  {
+    "from": "p-d-3",
+    "to": "c-s3-2",
+    "type": "application",
+    "note": "Magnetic-sector mass spectrometers use ion deflection to separate molecular ions and fragments by mass-to-charge ratio."
+  },
+  {
+    "from": "p-d-3",
+    "to": "c-r3-2",
+    "type": "application",
+    "note": "Electric forces on ions help explain charge transport through electrolytes during electrolysis."
+  },
+  {
+    "from": "p-e-1",
+    "to": "c-s1-2",
+    "type": "similarity",
+    "note": "Both use the same nuclear atom, isotope notation and proton–neutron–electron accounting."
+  },
+  {
+    "from": "p-e-1",
+    "to": "c-s1-3",
+    "type": "similarity",
+    "note": "Discrete electronic energy levels and photon transitions explain atomic emission spectra in both subjects."
+  },
+  {
+    "from": "p-e-2",
+    "to": "c-s1-3",
+    "type": "application",
+    "note": "Photon energy determines whether ionization is energetically possible and how much electron kinetic energy remains."
+  },
+  {
+    "from": "p-e-2",
+    "to": "c-s2-2",
+    "type": "application",
+    "note": "Electron matter waves motivate the orbital-overlap description of covalent bonding."
+  },
+  {
+    "from": "p-e-2",
+    "to": "c-s3-1",
+    "type": "application",
+    "note": "Photon-energy calculations connect light absorbed by transition-metal complexes with electronic energy-level separations."
+  },
+  {
+    "from": "p-e-2",
+    "to": "c-s3-2",
+    "type": "application",
+    "note": "Photon energy links infrared and NMR absorption frequencies to differences between molecular or nuclear energy levels."
+  },
+  {
+    "from": "p-e-2",
+    "to": "c-r3-3",
+    "type": "application",
+    "note": "Photon-energy calculations test whether radiation can energetically initiate homolytic bond cleavage."
+  },
+  {
+    "from": "c-s1-2",
+    "to": "p-e-3",
+    "type": "application",
+    "note": "Isotope notation and nucleon accounting identify the daughter nucleus after a radioactive transformation."
+  },
+  {
+    "from": "c-s1-3",
+    "to": "p-e-3",
+    "type": "application",
+    "note": "Electron binding energies set the energy costs of the ionization caused by nuclear radiation."
+  },
+  {
+    "from": "c-s1-4",
+    "to": "p-e-3",
+    "type": "application",
+    "note": "Mole calculations convert radioactive sample mass into the number of nuclei used in activity calculations."
+  },
+  {
+    "from": "p-e-3",
+    "to": "c-r2-2",
+    "type": "similarity",
+    "note": "Expected radioactive populations and first-order reactant concentrations follow the same exponential model and half-life relation."
+  },
+  {
+    "from": "c-s1-2",
+    "to": "p-e-4",
+    "type": "application",
+    "note": "Isotope abundances determine the uranium-235 fraction used in thermal-neutron fission calculations."
+  },
+  {
+    "from": "c-s1-4",
+    "to": "p-e-4",
+    "type": "application",
+    "note": "Mole calculations turn a fissile isotope's mass into the number of nuclei available to fission."
+  },
+  {
+    "from": "c-r1-2",
+    "to": "p-e-4",
+    "type": "application",
+    "note": "The energy accounting used for bond enthalpies gives fission energy from increased total nuclear binding energy."
+  },
+  {
+    "from": "c-r1-3",
+    "to": "p-e-4",
+    "type": "application",
+    "note": "Fuel-energy and efficiency calculations convert fission energy per reaction into fuel use and useful power."
+  },
+  {
+    "from": "p-e-4",
+    "to": "c-r3-3",
+    "type": "similarity",
+    "note": "Both sustain a chain by generating the reactive carrier needed for a subsequent reaction."
+  },
+  {
+    "from": "c-s1-2",
+    "to": "p-e-5",
+    "type": "application",
+    "note": "Isotope notation supplies the nucleon and charge counts used to balance stellar fusion reactions."
+  },
+  {
+    "from": "c-s1-3",
+    "to": "p-e-5",
+    "type": "application",
+    "note": "Element-specific atomic lines identify the composition of stellar atmospheres."
+  },
+  {
+    "from": "c-s1-4",
+    "to": "p-e-5",
+    "type": "application",
+    "note": "Mole calculations convert stellar fuel mass into numbers of nuclei and available fusion reactions."
+  },
+  {
+    "from": "c-s1-5",
+    "to": "p-e-5",
+    "type": "application",
+    "note": "The ideal-gas model relates temperature, particle density and gas pressure in nondegenerate stellar material."
+  },
+  {
+    "from": "c-r1-2",
+    "to": "p-e-5",
+    "type": "application",
+    "note": "For deuterium–tritium fusion, energy cycles give released energy as the increase in total nuclear binding energy."
+  }
+]
