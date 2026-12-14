@@ -21,7 +21,7 @@ TMP = Path("/tmp/qbank")
 PDFS = {
     "math": Path("/Users/ian/Desktop/Homework/Capstone/IB_Math_AA_HL_Catalogue_and_2230_Questions.pdf"),
     "physics": Path("/Users/ian/Desktop/Homework/Capstone/IB_Physics_HL_Catalogue_and_630_Questions.pdf"),
-    "chemistry": Path("/Users/ian/Desktop/Homework/Capstone/IB_Chemistry_HL_Catalogue_and_440_Questions.pdf"),
+    "chemistry": Path("/Users/ian/Desktop/Homework/Capstone/IB_Chemistry_HL_Catalogue_and_590_Questions.pdf"),
 }
 
 TITLE_FIXES = (

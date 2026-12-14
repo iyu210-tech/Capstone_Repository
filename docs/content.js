@@ -4448,16 +4448,14 @@ window.CONTENT = {
    "node": "c-s1-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A gas starts at −33∘C. It is heated until its mean particle kinetic energy is 1.50 times the original value, then cooled by 40.0 K. Find its final temperature in Celsius. S1.2 | The nuclear atom Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 82",
+   "prompt": "A gas starts at −33∘C. It is heated until its mean particle kinetic energy is 1.50 times the original value, then cooled by 40.0 K. Find its final temperature in Celsius.",
    "hints": [
     "The initial temperature is −33 + 273 = 240 K."
    ],
    "solution": [
     "The initial temperature is −33 + 273 = 240 K.",
     "The heating step gives 1.50(240) = 360 K, and cooling gives 320 K.",
-    "Thus the final Celsius temperature is 320 − 273 = 47.0∘C.",
-    "S1.2 solutions | The nuclear atom Question numbers link back to the practice section.",
-    "Each answer is followed by the essential chemical reasoning and working."
+    "Thus the final Celsius temperature is 320 − 273 = 47.0∘C."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -4466,6 +4464,815 @@ window.CONTENT = {
     "value": 47.0,
     "tol": 0.005,
     "units": "∘C"
+   },
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-21",
+   "node": "c-s1-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A sealed vessel contains only pure ice and pure liquid water in equilibrium. There is no gas space. Which description is correct?",
+   "hints": [
+    "Both phases conta in the same substance, H 2 O."
+   ],
+   "solution": [
+    "Both phases conta in the same substance, H 2 O.",
+    "Its chemical identity and fixed composition do not change on melting.",
+    "A pure compound may therefore occupy two phases; the number of phases alone does not determine whether a sample is a mixture."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "A homogeneous mixture of two elements",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "A mixture of two compounds because two phases are visible",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "A pure compound present in two phases",
+     "correct": true
+    },
+    {
+     "text": "A pure element because all particles have the same formula",
+     "why": "Not the best match for the stem; compare with the correct option."
+    }
+   ],
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-22",
+   "node": "c-s1-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Two bottles contain ethanol. Bottle P contains pure ethanol at room temperature; bottle Q contains a dilute solution of ethanol in water, with water as the solvent. Write the state symbol for ethanol in each bottle and classify the contents of Q. Explain why the two state symbols differ.",
+   "hints": [
+    "In P, ethanol itself is the liquid substance, so the symbol is (𝑙)."
+   ],
+   "solution": [
+    "In P, ethanol itself is the liquid substance, so the symbol is (𝑙).",
+    "In Q, ethanol is dissolved in water, so it is labelled (𝑎𝑞).",
+    "The solution has a uniform composition but contains both water and ethanol in a variable ratio, making it a homogeneous mixture."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "P: (𝑙); Q: (𝑎𝑞); Q is a homogeneous mixture.",
+    "accept": []
+   },
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-23",
+   "node": "c-s1-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "In paper chromatography, define 𝑅𝑓 as the distance travelled by a spot divided by the solvent-front distance. An unknown spot travels 3.60 cm with a 6.00 cm solvent front. In a separate run under the same conditions, a reference travels 2.10 cm with a 3.50 cm solvent front. Calculate both 𝑅𝑓 values. Does this evidence establish that the unknown is the reference substance?",
+   "hints": [
+    "For the unknown, 𝑅𝑓 = 3.60/6.00 = 0.600; for the reference, 𝑅𝑓 = 2.10/3.50 = 0.600."
+   ],
+   "solution": [
+    "For the unknown, 𝑅𝑓 = 3.60/6.00 = 0.600; for the reference, 𝑅𝑓 = 2.10/3.50 = 0.600.",
+    "Normalizing removes the different travel distances of the solvent fronts.",
+    "Different substances can nevertheless have the same 𝑅𝑓 in one system, so a second separation system or another independent test is needed."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Both 𝑅𝑓 = 0.600; the identity is consistent with the results but is not established.",
+    "accept": []
+   },
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-24",
+   "node": "c-s1-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Two gas samples are both at 300 K. Sample P contains helium atoms and sample Q contains oxygen molecules. A student claims that every particle in both samples has the same translational kinetic energy and the same speed. Evaluate both parts of the claim using the meaning of temperature.",
+   "hints": [
+    "speeds need not be equal."
+   ],
+   "solution": [
+    "speeds need not be equal.",
+    "Temperature measures the average particle translational kinetic energy, not the energy of each particle.",
+    "Each sample has a distribution of particle energies.",
+    "Equal mean translational kinetic energy also does not imply equal speed for particles of different mass: the lighter helium particles have a greater characteristic speed at the same temperature."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "The mean particle translational kinetic energies are equal; individual energies and particle",
+    "accept": []
+   },
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-25",
+   "node": "c-s1-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A suspension contains sand and a solution of a non-volatile, water-soluble salt. After filtration, the wet sand is dried without washing. Explain why the measured dry mass can exceed the mass of sand originally present, and describe how to reduce this error while retaining the sand.",
+   "hints": [
+    "before drying."
+   ],
+   "solution": [
+    "before drying.",
+    "Some salt solution remains between and on the sand grains.",
+    "Evaporation removes its water but leaves the dissolved salt on the sand, increasing the dry mass.",
+    "Water washes dissolve and carry this salt into the filtrate.",
+    "The insoluble sand is retained; drying it to constant mass then removes residual water."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "Salt from retained solution remains on drying; wash the residue with small portions of water",
+    "accept": []
+   },
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-26",
+   "node": "c-s1-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A mixture consists only of two non-reacting, immiscible liquids P and Q. P has density 0.82 g cm−3 and Q has density 1.20 g cm−3. Which procedure most directly separates the bulk liquids without heating?",
+   "hints": [
+    "The denser liquid Q forms the lower layer."
+   ],
+   "solution": [
+    "The denser liquid Q forms the lower layer.",
+    "A separating funnel allows Q to drain through the tap while the upper P layer remains.",
+    "Filtration does not separate two liquids in this way, and neither dissolution in each other nor vaporization is required."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "Use a separating funnel and drain Q first",
+     "correct": true
+    },
+    {
+     "text": "Use a separating funnel and drain P first",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "Filter the mixture and retain P on the filter paper",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "Evaporate Q at room temperature until only P remains",
+     "why": "Not the best match for the stem; compare with the correct option."
+    }
+   ],
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-27",
+   "node": "c-s1-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A miscible mixture of two volatile liquids is distilled. The first fraction contains a greater proportion of the more volatile liquid than the original mixture. Explain why this observation alone does not justify labelling the fraction a pure substance, and identify a separation modification that can improve the separation when the boiling temperatures are close.",
+   "hints": [
+    "Both liquids may enter the vapour, although the more volatile component is preferentially present."
+   ],
+   "solution": [
+    "Both liquids may enter the vapour, although the more volatile component is preferentially present.",
+    "The condensate can therefore still contain both substances.",
+    "A fractionating column provides repeated vaporization and condensation, improving separation of liquids with similar boiling temperatures.",
+    "It does not by itself guarantee complete separation."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "Enrichment does not imply purity; use fractional distillation.",
+    "accept": []
+   },
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-28",
+   "node": "c-s1-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A hot solution contains the desired solid X and an insoluble impurity. The solution becomes cloudy with X crystals when poured through a cold filter funnel. Explain how this affects the amount of X recovered from the filtrate after cooling, and suggest two practical changes that reduce the loss.",
+   "hints": [
+    "filter promptly while hot."
+   ],
+   "solution": [
+    "filter promptly while hot.",
+    "Cooling reduces the solubility of X, causing it to crystallize before the impurity has been removed.",
+    "These crystals are trapped on the filter and excluded from the filtrate.",
+    "Pre-warming the apparatus and carrying out hot filtration promptly maintain dissolution during separation.",
+    "A small hot-solvent rinse can transfer remaining dissolved X without unnecessarily increasing the final solvent volume."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "Premature X crystals are retained with the impurity, lowering recovery; warm the funnel and",
+    "accept": []
+   },
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-29",
+   "node": "c-s1-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A pure liquid is cooled slowly. Its temperature falls below its normal freezing temperature before any solid appears. When crystals first form, the measured temperature rises briefly toward the freezing temperature even though energy continues to leave the apparatus. Explain this rise in terms of particle arrangement and energy.",
+   "hints": [
+    "raising the temperature of the sample."
+   ],
+   "solution": [
+    "raising the temperature of the sample.",
+    "The liquid initially remains unfrozen below the usual freezing temperature.",
+    "Once crystallization begins, stronger overall particle attractions in the ordered solid lower the potential energy.",
+    "Some of the released energy increases particle kinetic energy in the sample, so its temperature can rise while the apparatus still loses energy to its surroundings."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "Crystallization releases energy as particles enter a lower-potential-energy solid arrangement,",
+    "accept": []
+   },
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-30",
+   "node": "c-s1-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "An unchanged sample gives two separated spots in solvent system I and three separated spots in solvent system II. Detection is sensitive to every component, no component reacts or decomposes, and each component gives one spot in each system. State the minimum number of components. Explain why the observations do not establish the exact number.",
+   "hints": [
+    "The three separate spots in system II require at least three substances."
+   ],
+   "solution": [
+    "The three separate spots in system II require at least three substances.",
+    "Two or more substances can travel together in one system and produce one observed spot, accounting for the two spots in system I.",
+    "Additional substances might co-migrate in both systems, so the results provide a lower bound rather than an exact component count."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "At least three components; co-migration may conceal additional components.",
+    "accept": []
+   },
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-31",
+   "node": "c-s1-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Sample P contains 5.00 g of a salt dissolved in 20.0 g of water. Sample Q contains the same salt mass dissolved in 45.0 g of water. Both are uniform and unsaturated. Calculate the salt mass percentage in each. Explain why their uniform appearance does not make either solution a compound.",
+   "hints": [
+    "The total masses are 25.0 and 50.0 g."
+   ],
+   "solution": [
+    "The total masses are 25.0 and 50.0 g.",
+    "Thus the salt percentages are 100(5.00/25.0) = 20.0%and 100(5.00/50.0) = 10.0%.",
+    "The components can occur in different proportions while retaining their identities.",
+    "A homogeneous appearance describes uniformity, whereas a compound has a fixed chemical composition."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "P: 20.0%; Q: 10.0%; both are homogeneous mixtures.",
+    "accept": []
+   },
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-32",
+   "node": "c-s1-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Two identical pure solid samples are melted at the same constant pressure. Heater Q supplies energy at twice the rate of heater P. Neglect heat loss and assume both samples remain in thermal equilibrium during melting. Compared with P, what happens to the melting temperature and the duration of the melting plateau for Q?",
+   "hints": [
+    "The melting temperature is a property of the pure substance at the stated pressure, so it remains unchanged."
+   ],
+   "solution": [
+    "The melting temperature is a property of the pure substance at the stated pressure, so it remains unchanged.",
+    "The same mass requires the same energy for complete melting.",
+    "Supplying this energy at twice the rate halves the plateau duration; the mean particle kinetic energy remains constant during each plateau."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "The temperature doubles and the duration halves",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "The temperature is unchanged and the duration doubles",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "The temperature doubles and the duration is unchanged",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "The temperature is unchanged and the duration halves",
+     "correct": true
+    }
+   ],
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-33",
+   "node": "c-s1-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A hot solution contains 12.0 g of A and 3.00 g of B in 20.0 g of water. Both are fully dissolved. At the final temperature, their solubilities are respectively 20.0 and 40.0 g per 100 g water. Assume each solubility is unaffected by the other solute and no water is lost. Calculate the masses of A and B that crystallize.",
+   "hints": [
+    "The cold water can retain 20.0(20.0/100) = 4.00 g A, so 12.0 − 4.00 = 8.00 g A crystallizes."
+   ],
+   "solution": [
+    "The cold water can retain 20.0(20.0/100) = 4.00 g A, so 12.0 − 4.00 = 8.00 g A crystallizes.",
+    "It can retain 40.0(20.0/100) = 8.00 g B, which exceeds the 3.00 g present.",
+    "All B therefore remains dissolved.",
+    "Under the assumptions, the crystals contain only A."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "A: 8.00 g; B: 0 g.",
+    "accept": []
+   },
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-34",
+   "node": "c-s1-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A sample contains 6.00 g of desired solid X and an impurity insoluble in both candidate solvents. X has hot/cold solubilities of 30.0/2.00 g per 100 g solvent P and 8.00/7.00 g per 100 g solvent Q. For each solvent, use the minimum hot solvent mass that dissolves all X, filter hot, then cool without evaporation. Which solvent gives the greater theoretical mass of X crystals, and what is that mass?",
+   "hints": [
+    "P requires 100(6.00/30.0) = 20.0 g solvent and retains 2.00(20.0/100) = 0.400 g X cold, giving 5.60 g crystals."
+   ],
+   "solution": [
+    "P requires 100(6.00/30.0) = 20.0 g solvent and retains 2.00(20.0/100) = 0.400 g X cold, giving 5.60 g crystals.",
+    "Q requires 75.0 g solvent and retains 7.00(75.0/100) = 5.25 g X, giving only 0.750 g.",
+    "P has the more useful hot-to-cold solubility change."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "P; 5.60 g of X.",
+    "accept": []
+   },
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-35",
+   "node": "c-s1-1",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A 39.0 g sample of a saturated solution contains only water and a stable, non-volatile solute. Complete evaporation leaves 9.00 g solute. Calculate the solubility in grams per 100 g water at the original temperature. What minimum additional water mass would dissolve a further 3.00 g of this solute in another identical 39.0 g sample at the same temperature?",
+   "hints": [
+    "The original water mass is 39.0 − 9.00 = 30.0 g, so the solubility is 100(9.00/30.0) = 30.0 g per 100 g water."
+   ],
+   "solution": [
+    "The original water mass is 39.0 − 9.00 = 30.0 g, so the solubility is 100(9.00/30.0) = 30.0 g per 100 g water.",
+    "Dissolving 12.0 g total solute requires 12.0/0.300 = 40.0 g water.",
+    "The second sample already contains 30.0 g, so another 10.0 g is needed."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "30.0 g per 100 g water; 10.0 g additional water.",
+    "accept": []
+   },
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-36",
+   "node": "c-s1-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "An unknown contains exactly two of A, B, C and",
+   "hints": [
+    "System I requires one member of {𝐴, 𝐵}and one of {𝐶, 𝐷}."
+   ],
+   "solution": [
+    "System I requires one member of {𝐴, 𝐵}and one of {𝐶, 𝐷}.",
+    "System II requires one of {𝐴, 𝐶}and one of {𝐵, 𝐷}.",
+    "Both the pair A+D and the pair B+C satisfy these conditions.",
+    "No information links an individual spot in the first run to one in the second, so the two pairs remain indistinguishable."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "Their 𝑅𝑓 values in systems I and II are A: (0.20, 0.40), B: (0.20, 0.60), C: (0.70, 0.40), D: (0.70, 0.60). The unknown gives spots at 0.20, 0.70 in I and 0.40, 0.60 in II. All components are detected and none reacts. Which conclusion follows?",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "The pair must be A and D",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "The pair must be B and C",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "The pair may be A and D or B and C",
+     "correct": true
+    },
+    {
+     "text": "The sample must contain all four substances",
+     "why": "Not the best match for the stem; compare with the correct option."
+    }
+   ],
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-37",
+   "node": "c-s1-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A student labels a sample pure because it gives a nearly horizontal freezing region. Chromatography of a dissolved portion then produces two distinct spots. Both sample components are detectable, and dissolving and chromatography cause no chemical change. Which conclusion about purity is justified? Explain why the freezing observation does not override the chromatographic evidence.",
+   "hints": [
+    "Two distinct spots establish at least two substances under the stated assumptions."
+   ],
+   "solution": [
+    "Two distinct spots establish at least two substances under the stated assumptions.",
+    "A nearly horizontal thermal region is not, by itself, a unique test of purity: limited measurement resolution and the be- haviour of some mixtures can produce such an observation.",
+    "The conclusion must accommodate both measurements, so the sample cannot be assigned purity solely from the cooling curve."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "The sample is a mixture containing at least two components.",
+    "accept": []
+   },
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-38",
+   "node": "c-s1-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A mixture contains 18.0 g A and 2.00 g B. Their hot solubilities are 60.0 and 20.0 g per 100 g water; their cold solubilities are 10.0 and 8.00 g per 100 g water. Solubilities are independent. Find the range of water masses that dissolves both solids when hot, keeps all B dissolved when cold and yields at least 80.0%of A as crystals. No water is lost.",
+   "hints": [
+    "Write the water mass as 𝑤 grams."
+   ],
+   "solution": [
+    "Write the water mass as 𝑤 grams.",
+    "Hot dissolution requires 0.600𝑤 ≥ 18.0 and 0.200𝑤 ≥ 2.00, giving 𝑤 ≥ 30.0 and 𝑤 ≥ 10.0.",
+    "Keeping B dissolved cold requires 0.0800𝑤 ≥ 2.00, or 𝑤 ≥ 25.0.",
+    "A recovery of at least 14.4 g requires 18.0 − 0.100𝑤 ≥ 14.4, or 𝑤 ≤ 36.0.",
+    "Combining all bounds gives the stated interval."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 30.0,
+    "tol": 0.005,
+    "units": "≤ 𝑚water ≤ 36.0 g."
+   },
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-39",
+   "node": "c-s1-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A closed model system initially contains six X 2 molecules and five Y 2 molecules. A reaction forms only XY molecules, with any excess starting material unchanged. All Y 2 is consumed. Determine the final particle inventory and classify the final sample. Explain why its overall fixed X:Y ratio does not make it a pure compound.",
+   "hints": [
+    "Initially there are 12 X atoms and 10 Y atoms."
+   ],
+   "solution": [
+    "Initially there are 12 X atoms and 10 Y atoms.",
+    "Consuming all Y makes 10 XY molecules, using 10 X atoms.",
+    "The remaining two X atoms form one unchanged X 2 molecule.",
+    "The final sample contains two chemically distinct substances.",
+    "Its overall 12 ∶ 10 = 6 ∶ 5 atomic ratio reflects the chosen starting amounts, not the composition of a single compound."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Ten XY molecules and one X 2 molecule; a mixture.",
+    "accept": []
+   },
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-40",
+   "node": "c-s1-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A dry mixture contains three stable, non-volatile solids A, B and C. A dissolves in water but not ethanol; B dissolves in either solvent; C dissolves in neither. No reactions occur and suﬀicient solvent is available. Design an ordered procedure to recover all three as separate dry solids. Explain why adding water first is less useful for the initial separation.",
+   "hints": [
+    "filtration."
+   ],
+   "solution": [
+    "filtration.",
+    "Add ethanol to dissolve B, filter, and wash the residue with ethanol.",
+    "Evaporate the combined filtrate to recover B.",
+    "Dry the residue to remove ethanol, add water to dissolve A, and filter again.",
+    "Wash and dry the final residue to obtain C; evaporate the aqueous filtrate to obtain A.",
+    "Water first would dissolve A and B together, leaving them still requiring a separation."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "Extract B with ethanol first; then extract A from the dried residue with water; retain C by",
+    "accept": []
+   },
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-41",
+   "node": "c-s1-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A 100 g mixture contains only liquids A and B. Distillation removes a first 30.0 g fraction containing 80.0%A by mass. The remaining liquid contains 40.0%A by mass. A second 20.0 g fraction containing 60.0% A is then removed. With no other losses, determine the initial mass percentage of A and its mass percentage in the final residue.",
+   "hints": [
+    "The first fraction contains 30.0(0.800) = 24.0 g A."
+   ],
+   "solution": [
+    "The first fraction contains 30.0(0.800) = 24.0 g A.",
+    "The first residue has mass 70.0 g and contains 70.0(0.400) = 28.0 g A.",
+    "Thus the original mixture contains 52.0 g A.",
+    "The second fraction removes 20.0(0.600) = 12.0 g A, leaving 16.0 g A in 50.0 g residue: 100(16.0/50.0) = 32.0%."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Initially 52.0%A; final residue 32.0%A.",
+    "accept": []
+   },
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-42",
+   "node": "c-s1-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A gas sample changes from 20∘C to 40∘C, while half its particles are removed. Compare the final and initial mean particle translational kinetic energies and the sums of all particle translational kinetic ener- gies. Use absolute temperature, and take each sum as particle number multiplied by mean translational kinetic energy.",
+   "hints": [
+    "The absolute temperatures are 293 and 313 K."
+   ],
+   "solution": [
+    "The absolute temperatures are 293 and 313 K.",
+    "The mean-energy ratio is 313/293 = 1.0683, or 1.07.",
+    "Since only half the particles remain, the total-energy ratio is (1/2)(313/293) = 0.534.",
+    "Celsius tempera- tures cannot be used directly in an energy ratio."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "Mean ratio 2.00; total ratio 1.00",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "Mean ratio 1.07; total ratio 0.534",
+     "correct": true
+    },
+    {
+     "text": "Mean ratio 0.534; total ratio 1.07",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "Mean ratio 1.07; total ratio 2.14",
+     "why": "Not the best match for the stem; compare with the correct option."
+    }
+   ],
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-43",
+   "node": "c-s1-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A sensor reading 𝑟 varies linearly with Celsius temperature. It reads 5.0 in melting ice at 0 ∘C and 185.0 in boiling water at 100∘C, both at the stated reference pressure. A gas gives 𝑟 = 95.0. Determine its temperature in kelvin and the ratio of its mean particle translational kinetic energy to that of a gas at 25.0∘C.",
+   "hints": [
+    "The sensor rises 180.0 reading units over 100∘C, so 𝑡 = 100(𝑟 − 5.0)/180.0."
+   ],
+   "solution": [
+    "The sensor rises 180.0 reading units over 100∘C, so 𝑡 = 100(𝑟 − 5.0)/180.0.",
+    "At 𝑟 = 95.0, 𝑡 = 50.0 ∘C and 𝑇 = 323 K.",
+    "The reference temperature is 298 K, giving 𝐸k/𝐸k,ref = 323/298 = 1.08389, or 1.08."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "323 K; mean-energy ratio 1.08.",
+    "accept": []
+   },
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-44",
+   "node": "c-s1-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A hot solution contains 18.0 g A, 8.00 g B and 40.0 g water. On cooling, 12.0 g of pure dry A crystals and 44.0 g of mother liquor are obtained. The mother liquor is saturated with A and retains all B. Only water can have escaped; there are no other losses or reactions. Calculate the water mass lost, the cold solubility of A, and the minimum cold solubility of B, each solubility in grams per 100 g water.",
+   "hints": [
+    "The initial mass is 66.0 g, whereas the recovered masses total 56.0 g, so 10.0 g water escaped."
+   ],
+   "solution": [
+    "The initial mass is 66.0 g, whereas the recovered masses total 56.0 g, so 10.0 g water escaped.",
+    "The mother liquor contains 30.0 g water, 18.0−12.0 = 6.00 g A and 8.00 g B.",
+    "Saturation gives 𝑆𝐴 = 100(6.00/30.0) = 20.0.",
+    "Since all B is dissolved, 𝑆𝐵 ≥ 100(8.00/30.0) = 26.7; it need not equal this lower bound."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Water lost: 10.0 g; A solubility: 20.0; B solubility at least 26.7 g per 100 g water.",
+    "accept": []
+   },
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-45",
+   "node": "c-s1-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "An unknown is exactly one of A, B, C or D. Their 𝑅𝑓 values in three systems are shown below. Ignore uncertainty and assume no reactions. What is the smallest number of systems needed to identify every possible unknown uniquely, and which systems should be selected? Substance I II III A 0.20 0.30 0.40 B 0.20 0.60 0.40 C 0.70 0.30 0.40 D 0.70 0.60 0.80",
+   "hints": [
+    "No one system gives four different results."
+   ],
+   "solution": [
+    "No one system gives four different results.",
+    "Using I and II gives four distinct ordered pairs: (0.20, 0.30), (0.20, 0.60), (0.70, 0.30), (0.70, 0.60).",
+    "I and III leave A and B indistinguishable, while II and III leave A and C indistinguishable.",
+    "Thus I and II are the unique successful pair."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "Two systems: I and II.",
+    "accept": []
+   },
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-46",
+   "node": "c-s1-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For an unknown liquid, a student records: (i) one phase is visible; (ii) three successive small distillate fractions have different compositions; (iii) one chromatographic spot is observed in one solvent. Assume no chemical changes during any test. The student concludes that (i) and (iii) prove purity and that (ii) must be an error. Evaluate the conclusion and identify which observation gives decisive evidence about the sample.",
+   "hints": [
+    "A single visible phase is consistent with a homogeneous mixture."
+   ],
+   "solution": [
+    "A single visible phase is consistent with a homogeneous mixture.",
+    "A single chromatographic spot can contain co-migrating substances, so it is not proof of purity.",
+    "Fractions of different chemical composition obtained by physical distillation establish that the original sample contains separable components.",
+    "These observations can all be valid simultaneously; there is no basis for discarding (ii)."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "The sample is a mixture; observation (ii) is decisive under the stated assumptions.",
+    "accept": []
+   },
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-47",
+   "node": "c-s1-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Two samples P and Q have the same elemental mass percentages and the same 𝑅𝑓 in one solvent system. A student asserts that they must be the same pure compound. Which further observation most directly refutes this assertion? Assume chromatography causes no chemical change and all spots are detected.",
+   "hints": [
+    "If P and Q were the same pure compound, their mixture would still contain that one compound and would give one spot in any successful system under the assumptions."
+   ],
+   "solution": [
+    "If P and Q were the same pure compound, their mixture would still contain that one compound and would give one spot in any successful system under the assumptions.",
+    "Two spots in a different system show two distinguishable substances.",
+    "Different masses, different solvent-front distances, or agreement in one bulk property cannot establish this distinction."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "A mixture of P and Q gives two spots in a second solvent system",
+     "correct": true
+    },
+    {
+     "text": "The original bottles contain different total masses",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "The solvent fronts travel different distances in two separate runs",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "Both samples give the same measured boiling temperature",
+     "why": "Not the best match for the stem; compare with the correct option."
+    }
+   ],
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-48",
+   "node": "c-s1-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A crude sample contains 24.0 g A and 6.00 g insoluble impurity. A has hot/cold solubilities of 80.0/10.0 g per 100 g water. Dissolve it in 40.0 g hot water, filter hot and cool without evaporation. After removing the dry crystals, reheat the mother liquor and evaporate the maximum water mass that leaves all remaining A just dissolved when hot. Cool again. Calculate the water mass evaporated in this second stage, the total crystal mass and the overall percentage recovery of A. Ignore handling losses.",
+   "hints": [
+    "The first cold solution retains 0.100(40.0) = 4.00 g A, so the first crystals have mass 20.0 g."
+   ],
+   "solution": [
+    "The first cold solution retains 0.100(40.0) = 4.00 g A, so the first crystals have mass 20.0 g.",
+    "The 4.00 g remaining requires only 4.00/0.800 = 5.00 g hot water.",
+    "Thus 40.0 − 5.00 = 35.0 g water can be evaporated.",
+    "On recooling, 0.500 g A stays dissolved and 3.50 g crystallizes.",
+    "Total recovery is 23.5 g, or 100(23.5/24.0) = 97.9%."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "35.0 g water evaporated; 23.5 g A recovered; 97.9%recovery.",
+    "accept": []
+   },
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-49",
+   "node": "c-s1-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A 100 g sample contains 65.0 g water, 20.0 g of an immiscible non-volatile oil, 10.0 g of a water-soluble non-volatile salt and 5.00 g sand. The salt is insoluble in the oil; the sand is insoluble in both liquids. A volatile wash solvent is available that is immiscible with water, dissolves oil but neither salt nor sand, and can be distilled completely from the oil. No reactions occur. Describe a sequence that recovers all four original components separately. Explain how to keep salt from contaminating recovered sand and oil, and state the ideal recovered masses before any added wash liquid.",
+   "hints": [
+    "5.00 g, oil 20.0 g, salt 10.0 g, original water 65.0 g."
+   ],
+   "solution": [
+    "5.00 g, oil 20.0 g, salt 10.0 g, original water 65.0 g.",
+    "Filter off the sand before using a separating funnel.",
+    "Wash it with water to remove adhering salt solution, and separate any adhering oil using a suitable oil-dissolving wash solvent if necessary; then dry the sand.",
+    "Separate the oil and aqueous layers, wash the oil with water, and combine aqueous washes with the salt solution.",
+    "Distil the aqueous solution to collect water, leaving salt; dry the salt.",
+    "Remove wash solvent from recovered oil if used."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "Filter and wash; separate the liquid layers; distil the aqueous phase. Ideal masses: sand",
+    "accept": []
+   },
+   "syllabus": "S1.1"
+  },
+  {
+   "id": "c-s1-1-50",
+   "node": "c-s1-1",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A 30.0 g dry mixture contains A, B and C. In 50.0 g hot water, A and B dissolve completely while 4.00 g C is removed by filtration. Cooling to equilibrium yields 14.0 g pure A crystals and a mother liquor saturated with A; all B remains dissolved. A has hot/cold solubilities 60.0/10.0, and B has 50.0/20.0, in grams per 100 g water. Solubilities are independent, and there are no losses. Infer the original masses of A and B. For a fresh identical sample, find the water-mass interval that dissolves A and B hot, keeps B dissolved cold and recovers at least 80.0%of A. Give the maximum attainable recovery within that interval. S1.2 | The nuclear atom Shared + HL 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 111",
+   "hints": [
+    "After cooling, the 50.0 g water retains 5.00 g A, so the original A mass is 14.0 + 5.00 = 19.0 g."
+   ],
+   "solution": [
+    "After cooling, the 50.0 g water retains 5.00 g A, so the original A mass is 14.0 + 5.00 = 19.0 g.",
+    "Thus B has mass 30.0 − 4.00 − 19.0 = 7.00 g.",
+    "For water mass 𝑤, hot dissolution requires 𝑤 ≥ 19.0/0.600 = 31.7 and 𝑤 ≥ 7.00/0.500 = 14.0.",
+    "Keeping B dissolved cold requires 𝑤 ≥ 7.00/0.200 = 35.0.",
+    "Recovering at least 0.800(19.0) = 15.2 g A requires 19.0 − 0.100𝑤 ≥ 15.2, giving 𝑤 ≤ 38.0.",
+    "The largest recovery occurs at 𝑤 = 35.0: 100(19.0 − 3.50)/19.0 = 81.6%."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "A: 19.0 g; B: 7.00 g; water interval 35.0 to 38.0 g; maximum A recovery 81.6%.",
+    "accept": []
    },
    "syllabus": "S1.1"
   },
@@ -4955,16 +5762,14 @@ window.CONTENT = {
    "node": "c-s1-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A selected set contains only 24 12 Mg2+ and 27 13 Al3+ ions. Together they contain 125 protons and 100 electrons. How many neutrons are present in total? S1.3 | Electron configurations Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 85",
+   "prompt": "A selected set contains only 24 12 Mg2+ and 27 13 Al3+ ions. Together they contain 125 protons and 100 electrons. How many neutrons are present in total?",
    "hints": [
     "Each ion has 10 electrons, so there are 10 ions."
    ],
    "solution": [
     "Each ion has 10 electrons, so there are 10 ions.",
     "If 𝑎 are magnesium and 𝑏 aluminium, 𝑎 + 𝑏 = 10 and 12𝑎 + 13𝑏 = 125, giving 𝑎 = 𝑏 = 5 .",
-    "The neutron total is 5(24 − 12) + 5(27 − 13) = 130.",
-    "S1.3 solutions | Electron configurations Question numbers link back to the practice section.",
-    "Each answer is followed by the essential chemical reasoning and working."
+    "The neutron total is 5(24 − 12) + 5(27 − 13) = 130."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -4972,6 +5777,821 @@ window.CONTENT = {
    "answer": {
     "value": 130.0,
     "tol": 0.005
+   },
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-21",
+   "node": "c-s1-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "An ion 𝑋2+ contains four more neutrons than protons. The total number of protons, neutrons and electrons in one ion is 92. Which nuclear symbol represents the ion?",
+   "hints": [
+    "If the proton number is 𝑍, the neutron and electron numbers are 𝑍 + 4 and 𝑍 − 2."
+   ],
+   "solution": [
+    "If the proton number is 𝑍, the neutron and electron numbers are 𝑍 + 4 and 𝑍 − 2.",
+    "Thus 𝑍 + (𝑍 + 4) + (𝑍 − 2) = 92, giving 𝑍 = 30.",
+    "The mass number is 30 + 34 = 64, so the ion is 64 30 Zn2+."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "66 30 Zn2+",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "64 30 Zn2+",
+     "correct": true
+    },
+    {
+     "text": "64 32 Ge2+",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "62 30 Zn2+",
+     "why": "Not the best match for the stem; compare with the correct option."
+    }
+   ],
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-22",
+   "node": "c-s1-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A prepared magnesium sample contains only isotopes of relative masses 24, 25 and 26. The isotope of mass 25 makes up 15.0%of its atoms, and the sample has relative atomic mass 24.70. Determine the percentages of isotopes 24 and 26.",
+   "hints": [
+    "Let the isotope-26 fraction be 𝑥."
+   ],
+   "solution": [
+    "Let the isotope-26 fraction be 𝑥.",
+    "The isotope-24 fraction is 0.850 − 𝑥.",
+    "Therefore 24(0.850 − 𝑥) + 25(0.150) + 26𝑥 = 24.70.",
+    "This simplifies to 24.15 + 2𝑥 = 24.70, so 𝑥 = 0.275 and the isotope-24 fraction is 0.575."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "57.5%isotope 24; 27.5%isotope 26.",
+    "accept": []
+   },
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-23",
+   "node": "c-s1-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A prepared titanium sample gives singly charged isotope peaks at 𝑚/𝑧 = 46, 47, 48, 49, 50, with relative intensities 8, 7, 74, 5, 6, respectively. Titanium has atomic number 22. Approximate relative isotope masses by the peak positions. Calculate the relative atomic mass to four significant figures and the percentage of detected ions with at least 27 neutrons.",
+   "hints": [
+    "The intensities sum to 100."
+   ],
+   "solution": [
+    "The intensities sum to 100.",
+    "The weighted mean is 𝐴𝑟 = 46(8) + 47(7) + 48(74) + 49(5) + 50(6) 100 = 47.94.",
+    "At least 27 neutrons requires a mass number of at least 22 + 27 = 49.",
+    "The peaks at 49 and 50 contribute (5 + 6)/100 = 0.110, or 11.0%."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 47.94,
+    "tol": 0.005,
+    "units": ""
+   },
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-24",
+   "node": "c-s1-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Samples P and Q contain only neon atoms of relative masses 20 and 22. Their relative atomic masses are 20.60 and 20.20. Calculate the ratio of the isotope-22 atom fraction in P to that in Q. Explain why identifying both samples chemically as neon does not establish that their isotope compositions are the same.",
+   "hints": [
+    "For an isotope-22 fraction 𝑥, 𝐴𝑟 = 20(1 − 𝑥) + 22𝑥 = 20 + 2𝑥."
+   ],
+   "solution": [
+    "For an isotope-22 fraction 𝑥, 𝐴𝑟 = 20(1 − 𝑥) + 22𝑥 = 20 + 2𝑥.",
+    "Thus 𝑥𝑃 = 0.300 and 𝑥𝑄 = 0.100, giving 3 ∶ 1.",
+    "Both samples have proton number 10 and the same neutral-atom electron configuration.",
+    "These facts identify neon but do not determine the numbers of neutrons in its atoms."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "3 ∶ 1; elemental identity fixes proton number, not isotope proportions.",
+    "accept": []
+   },
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-25",
+   "node": "c-s1-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "An enriched krypton sample gives singly charged peaks at 𝑚/𝑧 = 78, 80, 82, 84, 86, with relative inten- sities 2, 4, 8, 100, 6. The largest peak has been assigned intensity 100. A total of 5.40 × 105 isotope ions is detected, with intensity proportional to ion count. Determine the number of isotope-84 ions and the percentage abundance of isotope 86.",
+   "hints": [
+    "The intensity sum is 120, so the largest peak represents 100/120, not all, of the detected ions."
+   ],
+   "solution": [
+    "The intensity sum is 120, so the largest peak represents 100/120, not all, of the detected ions.",
+    "Hence 𝑁84 = (100/120)(5.40 × 105) = 4.50 × 105.",
+    "Isotope 86 has abundance (6/120)100% = 5.00%."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "4.50 × 105 isotope-84 ions; 5.00%isotope 86.",
+    "accept": [
+     "4.50 x 105 isotope-84 ions; 5.00%isotope 86.",
+     "4.50 * 105 isotope-84 ions; 5.00%isotope 86."
+    ]
+   },
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-26",
+   "node": "c-s1-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Consider three statements about two isotopes of the same element. I: their neutral ground-state atoms conta in the same number of electrons. II: pure samples can differ in physical properties because the atomic masses differ. III: the relative atomic mass of a mixture must equal the mass number of one isotope. Which statements are correct?",
+   "hints": [
+    "Isotopes have equal proton numbers, so their neutral atoms have equal electron numbers."
+   ],
+   "solution": [
+    "Isotopes have equal proton numbers, so their neutral atoms have equal electron numbers.",
+    "Different masses can affect physical properties.",
+    "A weighted mean need not equal any individual mass number, so III is false."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "I only",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "II and III only",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "I, II and III",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "I and II only",
+     "correct": true
+    }
+   ],
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-27",
+   "node": "c-s1-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A lithium sample contains 6 Li and 7 Li atoms in the number ratio 1 ∶ 9 . Approximate their relative masses by 6 and 7. A student states that 10.0%of the sample mass is isotope 6. Calculate the correct mass percentage and identify the error.",
+   "hints": [
+    "A representative group of ten atoms has relative total mass 6 + 9(7) = 69."
+   ],
+   "solution": [
+    "A representative group of ten atoms has relative total mass 6 + 9(7) = 69.",
+    "Isotope 6 contributes 6 of these mass units, giving (6/69)100% = 8.69565%.",
+    "The isotope-6 atoms are lighter, so their mass fraction is smaller than their number fraction."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "8.70%; the student used number percentage as mass percentage.",
+    "accept": []
+   },
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-28",
+   "node": "c-s1-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A prepared cadmium sample contains two isotopes. All detected ions have charge 2+, and the isotope spectrum has peaks at 𝑚/𝑧 = 54 and 55. Cadmium has atomic number 48. Treat each isotope mass as its mass number. Write the nuclear symbols of the two detected ions and give the neutron number in each.",
+   "hints": [
+    "48 Cd2+: 60 neutrons; 110 48 Cd2+: 62 neutrons."
+   ],
+   "solution": [
+    "48 Cd2+: 60 neutrons; 110 48 Cd2+: 62 neutrons.",
+    "With charge number 𝑧 = 2 , the mass numbers are 2(54) = 108 and 2(55) = 110.",
+    "Subtracting the common proton number 48 gives 60 and 62 neutrons.",
+    "The charge changes the electron count, not the nuclear mass number."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "108",
+    "accept": []
+   },
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-29",
+   "node": "c-s1-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A mixture contains prepared argon, whose isotope number ratio 36 Ar ∶ 40 Ar is 1 ∶ 4, and pure 40 Ca. All ions are singly charged and have the same detection response per ion. At the stated mass resolution the spectrum has only peaks at 𝑚/𝑧 = 36 and 40, of intensities 12 and 88. What percentage of the detected ions is calcium?",
+   "hints": [
+    "Only argon contributes to the peak at 36."
+   ],
+   "solution": [
+    "Only argon contributes to the peak at 36.",
+    "Its intensity 12 therefore implies an argon contribution 4(12) = 48 at 40.",
+    "Calcium contributes the remaining 88 − 48 = 40 intensity units.",
+    "The total is 100, so the calcium fraction is 40/100 = 0.400."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 40.0,
+    "tol": 0.005,
+    "units": "%."
+   },
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-30",
+   "node": "c-s1-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A prepared element contains only isotopes of relative masses 64 and 66. Its measured relative atomic mass is 65.20 ± 0.04. Treat isotope masses as exact. Calculate the isotope-66 percentage and its maximum absolute uncertainty, in percentage points.",
+   "hints": [
+    "If 𝑥 is the isotope-66 fraction, 𝐴𝑟 = 64 + 2𝑥, so 𝑥 = (65.20 − 64)/2 = 0.600."
+   ],
+   "solution": [
+    "If 𝑥 is the isotope-66 fraction, 𝐴𝑟 = 64 + 2𝑥, so 𝑥 = (65.20 − 64)/2 = 0.600.",
+    "The absolute uncertainty in 𝑥 is 0.04/2 = 0.020.",
+    "Multiplying both by 100 gives 60.0%with an uncertainty of 2.0 percentage points; this is not a relative uncertainty of 2.0%."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "60.0% ± 2.0 percentage points.",
+    "accept": []
+   },
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-31",
+   "node": "c-s1-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A sample contains equal numbers of neutral 12 C16 O and 13 C18 O molecules. Carbon and oxygen have atomic numbers 6 and 8. Find the mean number of neutrons per molecule and the number of electrons in either type of molecule. Explain why a fractional mean neutron number is acceptable.",
+   "hints": [
+    "The first type contains (12−6)+(16−8) = 14 neutrons, and the second contains (13−6)+(18−8) = 17."
+   ],
+   "solution": [
+    "The first type contains (12−6)+(16−8) = 14 neutrons, and the second contains (13−6)+(18−8) = 17.",
+    "Equal molecule counts give mean (14+17)/2 = 15.5.",
+    "Each neutral molecule contains 6+8 = 14 electrons.",
+    "Every individual nucleus has an integer neutron count; the fractional value describes an average over the population."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "15.5 neutrons per molecule on average; 14 electrons in either molecule.",
+    "accept": []
+   },
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-32",
+   "node": "c-s1-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Four prepared magnesium samples contain only isotopes 24, 25 and 26. The choices give their singly charged peak intensities in that order. Magnesium has atomic number 12. Which sample has a mean of 13.5 neutrons per atom?",
+   "hints": [
+    "The required mean mass number is 12 + 13.5 = 25.5."
+   ],
+   "solution": [
+    "The required mean mass number is 12 + 13.5 = 25.5.",
+    "For C, [24(1) + 25(1) + 26(4)]/6 = 25.5.",
+    "The means for A, B and D are 24.5, 25.0 and 251 3 , respectively."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "4, 1, 1",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "1, 4, 1",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "1, 1, 4",
+     "correct": true
+    },
+    {
+     "text": "1, 2, 3",
+     "why": "Not the best match for the stem; compare with the correct option."
+    }
+   ],
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-33",
+   "node": "c-s1-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A silicon sample contains only isotopes of relative masses 28 and 30 and has relative atomic mass 28.40. It initially contains 𝑁 atoms. Pure isotope 30 is added until 40.0% of the final atoms are isotope 30. Express the number of atoms added as a fraction of 𝑁.",
+   "hints": [
+    "The initial isotope-30 fraction follows from 28 + 2𝑓 = 28.40, giving 𝑓 = 0.200."
+   ],
+   "solution": [
+    "The initial isotope-30 fraction follows from 28 + 2𝑓 = 28.40, giving 𝑓 = 0.200.",
+    "If 𝑥𝑁 atoms are added, (0.200 + 𝑥)/(1 + 𝑥) = 0.400.",
+    "Hence 0.600𝑥 = 0.200, so 𝑥 = 1/3.",
+    "The added atoms also increase the denominator of the abundance fraction."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑁 /3.",
+    "accept": []
+   },
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-34",
+   "node": "c-s1-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "All detected ions in a three-isotope spectrum have charge 2+ and contain 18 electrons each. Peaks occur at 𝑚/𝑧 = 20, 21, 22, with relative intensities 8, 1, 1. Identify the element, write the nuclear symbol of the most abundant detected ion, and calculate the relative atomic mass using integer isotope masses.",
+   "hints": [
+    "20 Ca2+; 40.6."
+   ],
+   "solution": [
+    "20 Ca2+; 40.6.",
+    "A 2+ ion with 18 electrons has 𝑍 = 18 + 2 = 20 , identifying calcium.",
+    "The isotope masses are 2(20), 2(21), 2(22) = 40, 42, 44.",
+    "Thus the most abundant ion is 40 20 Ca2+, and 𝐴𝑟 = [40(8) + 42 + 44]/10 = 40.6."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Calcium; 40",
+    "accept": []
+   },
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-35",
+   "node": "c-s1-2",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Prepared chlorine samples P and Q have relative atomic masses 35.40 and 36.60, respectively. They are blended to give relative atomic mass 35.90. Determine the required atom-number ratio P:Q and the corresponding mass ratio P:Q. Use these relative atomic masses as the numerical molar masses in g mol−1.",
+   "hints": [
+    "For atom amounts 𝑎 and 𝑏, 35.40𝑎 + 36.60𝑏 = 35.90(𝑎 + 𝑏)."
+   ],
+   "solution": [
+    "For atom amounts 𝑎 and 𝑏, 35.40𝑎 + 36.60𝑏 = 35.90(𝑎 + 𝑏).",
+    "Therefore 0.50𝑎 = 0.70𝑏, giving 𝑎 ∶ 𝑏 = 7 ∶ 5 .",
+    "Masses are proportional to amount multiplied by molar mass, so 𝑚𝑃 ∶ 𝑚 𝑄 = 7(35.40) ∶ 5(36.60) = 247.8 ∶ 183.0 = 1.35410 ∶ 1."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Atom-number ratio 7 ∶ 5; mass ratio 1.35 ∶ 1.",
+    "accept": []
+   },
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-36",
+   "node": "c-s1-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Two silicon samples both have relative atomic mass 28.50 and contain only isotopes of relative masses 28, 29 and 30. In P, 25.0%of atoms are isotope 30. In Q, isotope 30 is absent. Equal masses of P and Q are mixed. What percentage of the mixture atoms is isotope 29?",
+   "hints": [
+    "For either sample, 𝑓29 + 2𝑓30 = 0.50."
+   ],
+   "solution": [
+    "For either sample, 𝑓29 + 2𝑓30 = 0.50.",
+    "Thus P has 𝑓29 = 0, while Q has 𝑓29 = 0.50.",
+    "Their equal relative atomic masses mean that equal sample masses contain equal atom numbers.",
+    "The isotope-29 fraction in the mixture is therefore (0 + 0.50)/2 = 0.25."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "25.0%",
+     "correct": true
+    },
+    {
+     "text": "12.5%",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "33.3%",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "50.0%",
+     "why": "Not the best match for the stem; compare with the correct option."
+    }
+   ],
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-37",
+   "node": "c-s1-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A prepared titanium isotope spectrum has singly charged peaks at 𝑚/𝑧 = 46, 47, 48, 50. The intensity ratio of the first two peaks is 2 ∶ 1, and the peak at 50 represents 10.0%of detected ions. The relative atomic mass is 47.80, using peak positions as relative masses. Determine the percentage abundance of each isotope.",
+   "hints": [
+    "Let the fractions at 46 and 47 be 2𝑥 and 𝑥."
+   ],
+   "solution": [
+    "Let the fractions at 46 and 47 be 2𝑥 and 𝑥.",
+    "The fraction at 48 is 0.900 − 3𝑥.",
+    "The mean is 46(2𝑥) + 47𝑥 + 48(0.900 − 3𝑥) + 50(0.100) = 47.80.",
+    "This gives 48.20 − 5𝑥 = 47.80, hence 𝑥 = 0.0800.",
+    "Substitution gives fractions 0.160, 0.0800, 0.660, 0.100, which sum to one."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "For 46, 47, 48, 50: 16.0%, 8.00%, 66.0%, 10.0%.",
+    "accept": []
+   },
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-38",
+   "node": "c-s1-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A 6.40 g copper sample contains only isotopes of molar masses 63.0 and 65.0 g mol−1, with mean molar mass 64.0 g mol−1. An isotope-separation step removes 0.630 g of pure isotope 63 and nothing else. Calculate the isotope-65 atom percentage and mean molar mass of the remaining sample.",
+   "hints": [
+    "The initial mean halfway between 63 and 65 implies equal isotope amounts."
+   ],
+   "solution": [
+    "The initial mean halfway between 63 and 65 implies equal isotope amounts.",
+    "The total amoun- t is 6.40/64.0 = 0.100 mol, so each isotope contributes 0.0500 mol.",
+    "The removed amount is 0.630/63.0 = 0.0100 mol.",
+    "The remainder has 0.0400 mol isotope 63 and 0.0500 mol isotope 65.",
+    "Thus 𝑓65 = 0.0500/0.0900 = 0.555556, and its mean molar mass is 5.770/0.0900 = 64.1111 g mol−1."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 55.6,
+    "tol": 0.005,
+    "units": "%"
+   },
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-39",
+   "node": "c-s1-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A prepared titanium sample contains only isotopes 46, 48, 49 and 50. A report omits the peak at 46 and normalizes the remaining singly charged peaks to 60 ∶ 20 ∶ 20 at 48, 49 and 50. A separate measurement shows that isotope 46 accounts for 10.0% of all atoms. Using integer isotope masses, determine the true relative atomic mass and the amount by which a mean calculated from the incomplete spectrum would be too high.",
+   "hints": [
+    "The mean of the recorded portion is 48(0.60) + 49(0.20) + 50(0.20) = 48.60."
+   ],
+   "solution": [
+    "The mean of the recorded portion is 48(0.60) + 49(0.20) + 50(0.20) = 48.60.",
+    "That portion represents only 90.0%of the atoms.",
+    "The full mean is 46(0.100) + 48.60(0.900) = 48.34, or 48.3 to three significant figures.",
+    "The upward bias before rounding is 48.60 − 48.34 = 0.260."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "True 𝐴𝑟 = 48.3; the incomplete-spectrum mean is too high by 0.260.",
+    "accept": []
+   },
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-40",
+   "node": "c-s1-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A collection contains 40 iron ions, each either 54 Fe or 56 Fe, and each with charge 2+ or 3+. Iron has atomic number 26. The collection contains 1160 neutrons and has total charge +100𝑒, where 𝑒 is the elementary charge. Is the number of 56 Fe3+ ions uniquely determined? Give its smallest and largest possible values and justify both.",
+   "hints": [
+    "If 𝑎 ions are isotope 56, 28(40−𝑎)+30𝑎 = 1160, giving 𝑎 = 20."
+   ],
+   "solution": [
+    "If 𝑎 ions are isotope 56, 28(40−𝑎)+30𝑎 = 1160, giving 𝑎 = 20.",
+    "If 𝑏 ions are triply charged, 2(40−𝑏)+3𝑏 = 100, giving 𝑏 = 20.",
+    "The isotope and charge totals do not specify which ions belong to both groups.",
+    "The minimum zero occurs with 20 56 Fe2+ and 20 54 Fe3+.",
+    "The maximum 20 occurs with 20 56 Fe3+ and 20 54 Fe2+.",
+    "Intermediate integer overlaps are possible."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "No; the possible integer counts run from 0 to 20.",
+    "accept": []
+   },
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-41",
+   "node": "c-s1-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A zinc sample contains only isotopes 64 and 66. Its spectrum records singly and doubly charged ions, with equal response per detected ion. The peaks at 𝑚/𝑧 = 32, 33, 64, 66 have intensities 18, 12, 42, 28, respectively. Zinc has atomic number 30. Determine the relative atomic mass, approximating isotope masses by mass numbers, and the mean electron count per detected ion.",
+   "hints": [
+    "Peaks 32 and 64 both identify isotope 64, so its total intensity is 18 + 42 = 60."
+   ],
+   "solution": [
+    "Peaks 32 and 64 both identify isotope 64, so its total intensity is 18 + 42 = 60.",
+    "Isotope 66 contributes 12 + 28 = 40.",
+    "Thus 𝐴𝑟 = [64(60) + 66(40)]/100 = 64.8.",
+    "The doubly charged ions contribute 30 intensity units and each has 28 electrons; the singly charged ions contribute 70 and each has 29 electrons.",
+    "The mean is [28(30) + 29(70)]/100 = 28.7."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝐴𝑟 = 64.8; mean electron count 28.7.",
+    "accept": []
+   },
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-42",
+   "node": "c-s1-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A neon sample contains only 20 Ne, 21 Ne and 22 Ne and has relative atomic mass 20.40. Approximate each relative isotope mass by its mass number. Neon has atomic number 10. Which conclusions are guaranteed? I: at least 60.0% of its atoms are isotope 20. II: at most 20.0% are isotope 22. III: its mean neutron count per atom is 10.40.",
+   "hints": [
+    "Let the isotope-21 and isotope-22 fractions be 𝑥 and 𝑦."
+   ],
+   "solution": [
+    "Let the isotope-21 and isotope-22 fractions be 𝑥 and 𝑦.",
+    "Then 𝑥 + 2𝑦 = 0.40 , with 𝑥, 𝑦 ≥ 0 .",
+    "Hence 𝑦 ≤ 0.20 and 𝑓20 = 1 − 𝑥 − 𝑦 = 0.60 + 𝑦 ≥ 0.60.",
+    "The mean neutron number is the mean mass number minus the constant proton number: 20.40 − 10 = 10.40.",
+    "All three conclusions follow."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "I only",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "II and III only",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "I and II only",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "I, II and III",
+     "correct": true
+    }
+   ],
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-43",
+   "node": "c-s1-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A prepared strontium sample has singly charged peaks at 𝑚/𝑧 = 84, 86, 88 of measured intensities 50, 80, 370. A blank recorded for half the sample collection time gives intensities 5, 10, 5 at those positions. Background scales with collection time, and corrected intensity is proportional to isotope count. A subsequent separation removes only isotope 88 until it is 40.0%of the retained atoms. What percentage of the original isotope-88 atoms must be removed, and what is the final relative atomic mass? Use integer isotope masses.",
+   "hints": [
+    "Double the blank before subtracting: corrected intensities are 40, 60, 360."
+   ],
+   "solution": [
+    "Double the blank before subtracting: corrected intensities are 40, 60, 360.",
+    "The non-88 atom count is proportional to 100 and remains unchanged.",
+    "If 𝑥 units of isotope 88 remain, 𝑥/(100 + 𝑥) = 0.400, so 𝑥 = 66.6667.",
+    "The fraction of isotope 88 removed is (360−66.6667)/360 = 0.814815.",
+    "The retained non-88 atoms have mean mass [84(40) + 86(60)]/100 = 85.2.",
+    "The final mean is 0.600(85.2) + 0.400(88) = 86.32, or 86.3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "81.5%of isotope 88 removed; final 𝐴𝑟 = 86.3.",
+    "accept": []
+   },
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-44",
+   "node": "c-s1-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "An ion 𝑋2+ is isoelectronic with an ion 𝑌 −. Their mass numbers satisfy 𝐴𝑋 = 2𝑍𝑋+4 and 𝐴𝑌 = 2𝑍𝑌 +2, where 𝑍 denotes atomic number. A student claims that the two ions also contain equal numbers of neutrons. Test this claim and determine the difference in neutron numbers.",
+   "hints": [
+    "Equal electron counts require 𝑍𝑋 − 2 = 𝑍𝑌 + 1, so 𝑍𝑋 − 𝑍𝑌 = 3."
+   ],
+   "solution": [
+    "Equal electron counts require 𝑍𝑋 − 2 = 𝑍𝑌 + 1, so 𝑍𝑋 − 𝑍𝑌 = 3.",
+    "The neutron numbers are 𝐴𝑋 − 𝑍𝑋 = 𝑍𝑋 + 4 and 𝐴𝑌 − 𝑍𝑌 = 𝑍 𝑌 + 2.",
+    "Their difference is therefore (𝑍𝑋 − 𝑍𝑌 ) + 2 = 5, not zero.",
+    "Ion charge changes the electron count but cannot reconcile the contradictory neutron claim."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "The claim is impossible; 𝑋2+ has five more neutrons than 𝑌 −.",
+    "accept": [
+     "The claim is impossible; 𝑋2+ has five more neutrons than 𝑌 -."
+    ]
+   },
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-45",
+   "node": "c-s1-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A 10.0 g nickel sample gives only doubly charged isotope peaks at 𝑚/𝑧 = 31 and 32, with relative intensities 7 ∶ 3 . Pure atoms of the heavier isotope are added until a new spectrum has equal isotope intensities. Assume intensity is proportional to isotope count and use integer isotope masses as molar masses in g mol −1. Identify the two mass numbers and calculate the mass added.",
+   "hints": [
+    "The charge number 2 makes the isotope masses 62 and 64, so the original mean molar mass is 62(0.70) + 64(0.30) = 62.6 g mol−1."
+   ],
+   "solution": [
+    "The charge number 2 makes the isotope masses 62 and 64, so the original mean molar mass is 62(0.70) + 64(0.30) = 62.6 g mol−1.",
+    "Let the original amount be 𝑛 and the added amount 𝑥.",
+    "Equal final isotope counts require 0.30𝑛 + 𝑥 = 0.70𝑛, hence 𝑥 = 0.40𝑛.",
+    "With 𝑛 = 10.0/62.6, the added mass is 𝑚 = 64(0.40)10.0 62.6 = 4.08946 g."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Mass numbers 62 and 64; 4.09 g added.",
+    "accept": []
+   },
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-46",
+   "node": "c-s1-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A silicon sample contains isotopes of relative masses 28, 29 and 30. Its relative atomic mass is 28.80, and it contains three times as many isotope-28 atoms as isotope-30 atoms. Determine all three original atom percentages. Then calculate the relative atomic mass after exactly half of the isotope-28 atoms, and no other atoms, are removed.",
+   "hints": [
+    "Let 𝑓30 = 𝑥, so 𝑓28 = 3𝑥 and 𝑓29 = 1 − 4𝑥."
+   ],
+   "solution": [
+    "Let 𝑓30 = 𝑥, so 𝑓28 = 3𝑥 and 𝑓29 = 1 − 4𝑥.",
+    "The mean equation gives 28(3𝑥) + 29(1 − 4𝑥) + 30𝑥 = 28.80, or 29 − 2𝑥 = 28.80, hence 𝑥 = 0.100.",
+    "Removing half of isotope 28 removes 0.150 of the original atoms and relative mass 28(0.150) = 4.20 per original atom.",
+    "The retained mean is (28.80 − 4.20)/(1 − 0.150) = 28.9412, which rounds to 28.9."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "30.0%, 60.0%, 10.0%; final 𝐴𝑟 = 28.9.",
+    "accept": []
+   },
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-47",
+   "node": "c-s1-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Two prepared silicon samples give singly charged isotope peaks at 𝑚/𝑧 = 28, 29, 30. Their normalized intensity ratios are P: 90 ∶ 5 ∶ 5 and Q: 20 ∶ 30 ∶ 50. Equal masses of P and Q are mixed. Use integer isotope masses as numerical molar masses. What percentage of the mixture atoms is isotope 30?",
+   "hints": [
+    "The mean molar masses are 𝑀𝑃 = 28.15 and 𝑀𝑄 = 29.30 g mol−1."
+   ],
+   "solution": [
+    "The mean molar masses are 𝑀𝑃 = 28.15 and 𝑀𝑄 = 29.30 g mol−1.",
+    "Equal masses contain amounts proportional to 1/𝑀𝑃 and 1/𝑀𝑄, so 𝑓30 = 0.05/28.15 + 0.50/29.30 1/28.15 + 1/29.30 = 0.270496.",
+    "The arithmetic mean 27.5%would apply to equal atom counts, not equal masses."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "27.5%",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "50.0%",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "27.0%",
+     "correct": true
+    },
+    {
+     "text": "55.0%",
+     "why": "Not the best match for the stem; compare with the correct option."
+    }
+   ],
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-48",
+   "node": "c-s1-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A boron sample contains only isotopes of relative masses 10 and 11. A separation retains 80.0% of the original isotope-10 atoms but only 20.0%of the original isotope-11 atoms. The retained material has relative atomic mass 10.50. Determine the original relative atomic mass and the percentage of all original atoms retained.",
+   "hints": [
+    "The retained mean 10.50 implies equal retained isotope counts."
+   ],
+   "solution": [
+    "The retained mean 10.50 implies equal retained isotope counts.",
+    "If the original isotope-11 fraction is 𝑥, then 0.800(1 − 𝑥) = 0.200𝑥, giving 𝑥 = 0.800.",
+    "The original mean is 10(0.200) + 11(0.800) = 10.80.",
+    "The retained atom fraction is 0.800(0.200) + 0.200(0.800) = 0.320."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Original 𝐴𝑟 = 10.8; 32.0%of atoms retained.",
+    "accept": []
+   },
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-49",
+   "node": "c-s1-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "An unknown mass of silver has singly charged peak ratio 107 Ag ∶ 109 Ag = 3 ∶ 2 . It is mixed with 0.100 g of an enriched silver spike whose isotope number ratio is 1 ∶ 9 . The final spectrum has equal isotope intensities. Assume equal response per ion and use isotope molar masses 107 and 109 g mol−1. Calculate the original sample mass.",
+   "hints": [
+    "The sample and spike have isotope-109 fractions 0.400 and 0.900, and mean molar masses 107.8 and 108.8 g mol−1."
+   ],
+   "solution": [
+    "The sample and spike have isotope-109 fractions 0.400 and 0.900, and mean molar masses 107.8 and 108.8 g mol−1.",
+    "Let their amounts be 𝑛 and 𝑠.",
+    "The final fraction 0.500 gives 0.400𝑛+0.900𝑠 = 0.500(𝑛+𝑠), so 𝑛 = 4𝑠.",
+    "Since 𝑠 = 0.100/108.8, 𝑚sample = 107.8 (40.100 108.8) = 0.396324 g."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 0.396,
+    "tol": 0.005,
+    "units": "g."
+   },
+   "syllabus": "S1.2"
+  },
+  {
+   "id": "c-s1-2-50",
+   "node": "c-s1-2",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A prepared magnesium sample gives singly charged isotope peaks at 𝑚/𝑧 = 24, 25, 26, with unknown intensities. Its relative atomic mass is 25.20. A separation removes exactly half of its isotope-24 atoms, and no other atoms. A new isotope spectrum gives relative atomic mass 25.35. Use integer isotope masses. Determine the original peak-intensity ratio 24 ∶ 25 ∶ 26 in simplest whole numbers and the percentage of all original atoms retained. S1.3 | Electron configurations Shared + HL 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 119",
+   "hints": [
+    "Let the original isotope-24 and isotope-25 fractions be 𝑎 and 𝑏; the isotope-26 fraction is 1 − 𝑎 − 𝑏."
+   ],
+   "solution": [
+    "Let the original isotope-24 and isotope-25 fractions be 𝑎 and 𝑏; the isotope-26 fraction is 1 − 𝑎 − 𝑏.",
+    "The first mean gives 26 − 2𝑎 − 𝑏 = 25.20, so 2𝑎 + 𝑏 = 0.80.",
+    "After removing 𝑎/2 of the original atom count, the mean is 25.20 − 12𝑎 1 − 𝑎/2 = 25.35.",
+    "Thus 0.675𝑎 = 0.150, giving 𝑎 = 2/9 = 10/45 , 𝑏 = 16/45 and 𝑓26 = 19/45.",
+    "The ratio is 10 ∶ 16 ∶ 19 .",
+    "The retained fraction is 1 − 𝑎/2 = 8/9 = 0.888889."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "10 ∶ 16 ∶ 19; 88.9%retained.",
+    "accept": []
    },
    "syllabus": "S1.2"
   },
@@ -5505,15 +7125,13 @@ window.CONTENT = {
    "node": "c-s1-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A neutral ground-state atom with 𝑍 ≤ 36 has exactly eight occupied orbitals and two unpaired electrons. Identify the element by its symbol. S1.4 | Counting particles by mass: The mole Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 88",
+   "prompt": "A neutral ground-state atom with 𝑍 ≤ 36 has exactly eight occupied orbitals and two unpaired electrons. Identify the element by its symbol.",
    "hints": [
     "The filled 1𝑠, 2𝑠 and three 2𝑝 orbitals account for five occupied orbitals; 3𝑠2 adds one."
    ],
    "solution": [
     "The filled 1𝑠, 2𝑠 and three 2𝑝 orbitals account for five occupied orbitals; 3𝑠2 adds one.",
-    "Two singly occupied 3𝑝 orbitals supply the remaining two, giving [Ne] 3𝑠2 3𝑝2, or silicon.",
-    "S1.4 solutions | Counting particles by mass: The mole Question numbers link back to the practice section.",
-    "Each answer is followed by the essential chemical reasoning and working."
+    "Two singly occupied 3𝑝 orbitals supply the remaining two, giving [Ne] 3𝑠2 3𝑝2, or silicon."
    ],
    "misconceptions": [],
    "format": "short",
@@ -5522,6 +7140,828 @@ window.CONTENT = {
     "text": "Si",
     "accept": [
      "(Si)"
+    ]
+   },
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-21",
+   "node": "c-s1-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Cobalt has atomic number 27. Which pair gives the condensed ground-state configuration of an isolated Co2+ ion and its number of unpaired electrons?",
+   "hints": [
+    "Neutral cobalt is [Ar] 3𝑑74𝑠2."
+   ],
+   "solution": [
+    "Neutral cobalt is [Ar] 3𝑑74𝑠2.",
+    "Removing the two 4𝑠 electrons gives [Ar] 3𝑑7.",
+    "Five 𝑑 orbitals first receive one electron each; the next two electrons pair, leaving three unpaired electrons."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "[Ar] 3𝑑54𝑠2; 5",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "[Ar] 3𝑑7; 1",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "[Ar] 3𝑑7; 3",
+     "correct": true
+    },
+    {
+     "text": "[Ar] 3𝑑9; 1",
+     "why": "Not the best match for the stem; compare with the correct option."
+    }
+   ],
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-22",
+   "node": "c-s1-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For copper, 𝑍 = 29 , write the condensed ground-state configurations of Cu, Cu + and Cu 2+. Give the number of unpaired electrons in each isolated species. Explain why the first electron removed is not a 3𝑑 electron.",
+   "hints": [
+    "Copper has the observed 3𝑑104𝑠1 ground state."
+   ],
+   "solution": [
+    "Copper has the observed 3𝑑104𝑠1 ground state.",
+    "When forming its cations, the outer 4𝑠 electron is removed before a 3𝑑 electron.",
+    "The filled 3𝑑10 sublevel in Cu + has all electrons paired.",
+    "Removing one of these electrons gives 3𝑑9, with one singly occupied orbital."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Cu ∶ [Ar] 3𝑑104𝑠1, 1; Cu + ∶ [Ar] 3𝑑10, 0; Cu 2+ ∶ [Ar] 3𝑑9, 1.",
+    "accept": []
+   },
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-23",
+   "node": "c-s1-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Magnesium and aluminium have first ionization energies of 738 and 578 kJ mol−1, respectively. Their atomic numbers are 12 and 13. Identify the sublevel from which each first electron is removed and explain why the value falls from magnesium to aluminium despite the increase in nuclear charge.",
+   "hints": [
+    "The configurations are [Ne] 3𝑠2 and [Ne] 3𝑠23𝑝1."
+   ],
+   "solution": [
+    "The configurations are [Ne] 3𝑠2 and [Ne] 3𝑠23𝑝1.",
+    "Aluminium begins a higher-energy 3𝑝 sublevel.",
+    "Its 3𝑝 electron is less penetrating and more shielded than a 3𝑠 electron, so it is held less strongly.",
+    "This sublevel change outweighs the increased nuclear charge for the first removal."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Mg: 3𝑠; Al: 3𝑝. The higher-energy, more shielded 3𝑝 electron in Al is easier to remove.",
+    "accept": []
+   },
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-24",
+   "node": "c-s1-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A student writes 1𝑠22𝑠22𝑝63𝑠23𝑝24𝑠1 for a neutral phosphorus atom, 𝑍 = 15, with the two 3𝑝 electrons in separate orbitals with parallel spins. State whether this can be an electron configuration of the atom and whether it is the ground state. Write the ground-state configuration and compare the unpaired- electron counts.",
+   "hints": [
+    "arrangements have three unpaired electrons."
+   ],
+   "solution": [
+    "arrangements have three unpaired electrons.",
+    "The proposed configuration contains 15 electrons and exceeds no orbital capacity; its stated 3𝑝 filling satisfies the spin rules.",
+    "However, an electron occupies 4𝑠 before the lower-energy 3𝑝 sublevel has its ground-state occupancy.",
+    "Moving that electron into the third 3𝑝 orbital gives the ground state.",
+    "The proposed state has two unpaired 3𝑝 electrons plus one 4𝑠 electron; the ground state has three unpaired 3𝑝 electrons."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "A possible excited configuration, not the ground state; ground state 1𝑠22𝑠22𝑝63𝑠23𝑝3. Both",
+    "accept": []
+   },
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-25",
+   "node": "c-s1-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "The emission series of a model atom ending at its ground state has convergence wavelength (150±2)nm. Calculate its first ionization energy in kJ mol −1 and the maximum percentage uncertainty from this wavelength measurement. Treat the book constants as exact.",
+   "hints": [
+    "The convergence energy per atom is ℎ𝑐/𝜆."
+   ],
+   "solution": [
+    "The convergence energy per atom is ℎ𝑐/𝜆.",
+    "Therefore 𝐼𝐸 1 = (6.63 × 10−34)(3.00 × 108)(6.02 × 1023) (150 × 10−9)(1000) = 798.252 kJ mol−1.",
+    "Since 𝐼𝐸 1 ∝ 𝜆 −1, the book maximum-uncertainty rule gives percentage uncertainty (2/150)100% = 1.33%."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 798.0,
+    "tol": 0.005,
+    "units": "kJ mol-1"
+   },
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-26",
+   "node": "c-s1-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "The three 3𝑝 orbitals of a sulfur atom, 𝑍 = 16, are drawn as ↑↓ ↑↓ . Which assessment is correct?",
+   "hints": [
+    "No orbital has more than two electrons, and each pair has opposite spins, so Pauli is satisfied."
+   ],
+   "solution": [
+    "No orbital has more than two electrons, and each pair has opposite spins, so Pauli is satisfied.",
+    "The four electrons should occupy all three degenerate 𝑝 orbitals before pairing twice.",
+    "The ground-state pattern has one paired orbital and two singly occupied orbitals, giving two unpaired electrons."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "Pauli is satisfied, but the diagram is not the ground-state Hund arrangement; the ground state has two unpaired electrons.",
+     "correct": true
+    },
+    {
+     "text": "Pauli is violated because two orbitals are doubly occupied.",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "The diagram is the ground state and has no unpaired electrons.",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "The ground state requires one electron in a fourth p orbital.",
+     "why": "Not the best match for the stem; compare with the correct option."
+    }
+   ],
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-27",
+   "node": "c-s1-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A period-2 atom has its first five ionization energies approximately 1087, 2353, 4621, 6223, 37831 kJ mol−1. Identify its group and element. Write the ground-state configuration of its 2+ ion and expla in the large increase between the fourth and fifth values.",
+   "hints": [
+    "Four electrons are removed before the large jump, so the atom has four valence electrons and is in group 14."
+   ],
+   "solution": [
+    "Four electrons are removed before the large jump, so the atom has four valence electrons and is in group 14.",
+    "In period 2 this identifies carbon, 1𝑠22𝑠22𝑝2.",
+    "The first two removals remove the 2𝑝 electrons, giving 1𝑠22𝑠2.",
+    "After four removals, the fifth electron must come from the much more strongly attracted 1𝑠 core."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Group 14; carbon; C 2+ ∶ 1𝑠22𝑠2.",
+    "accept": []
+   },
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-28",
+   "node": "c-s1-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A model atom has four electronic levels A, B, C and D at energies 0, 3, 7, 10 in the same arbitrary energy unit. Assume every downward transition between a pair of levels can emit a photon. A collection of excited atoms can populate all four levels. How many different photon frequencies can appear? Identify two different transitions that produce the same frequency.",
+   "hints": [
+    "The six possible drops have energies 3, 7, 10, 4, 7, 3: B →A, C →A, D →A, C →B, D →B and D →C."
+   ],
+   "solution": [
+    "The six possible drops have energies 3, 7, 10, 4, 7, 3: B →A, C →A, D →A, C →B, D →B and D →C.",
+    "Only four distinct gaps occur: 3, 4, 7 and 10.",
+    "Equal gaps give equal photon frequencies, so six transitions need not give six separate spectral lines.",
+    "C →A and D →B are another equal-frequency pair."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "Four frequencies; for example B →A and D →C have the same frequency.",
+    "accept": []
+   },
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-29",
+   "node": "c-s1-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A student argues that potassium, 𝑍 = 19 , must be [Ar] 3𝑑1, because the third main energy level can hold 18 electrons but argon has only eight in that level. Give potassium's ground-state configuration and expla in the flaw in the argument.",
+   "hints": [
+    "The capacity 2𝑛2 = 18 for 𝑛 = 3 counts all 3𝑠, 3𝑝 and 3𝑑 orbitals."
+   ],
+   "solution": [
+    "The capacity 2𝑛2 = 18 for 𝑛 = 3 counts all 3𝑠, 3𝑝 and 3𝑑 orbitals.",
+    "It does not imply that these must all fill before any 𝑛 = 4 orbital.",
+    "For the neutral potassium ground state, 4𝑠 is occupied before 3𝑑, giving [Ar] 4𝑠1."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "[Ar] 4𝑠1; maximum shell capacity does not prescribe sublevel filling order.",
+    "accept": []
+   },
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-30",
+   "node": "c-s1-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "The first ionization energies of Mg, Ca and Sr are approximately 738, 590 and 550 kJ mol−1. Expla in the decrease down this group despite the increasing proton number. For calcium, 𝑍 = 20 , identify the orbital from which the first electron is removed and write the first-ionization equation with state symbols.",
+   "hints": [
+    "4𝑠."
+   ],
+   "solution": [
+    "4𝑠.",
+    "Ca (g) →Ca+(g) +e−.",
+    "Each step down the group adds an occupied main energy level.",
+    "The outer electron is farther from the nucleus and is screened by more inner electrons.",
+    "These effects outweigh the greater nuclear charge.",
+    "Calcium is [Ar] 4𝑠2, so its first removal is a 4𝑠 electron from a gaseous atom, forming a gaseous 1+ ion."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "More shielding and a more distant outer shell reduce attraction; the electron is removed from",
+    "accept": []
+   },
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-31",
+   "node": "c-s1-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For a model atom, the line from its first excited state to its ground state has frequency 1.50 × 1015 s−1. An emission series ending at that first excited state converges at 1.20 × 1015 s−1. Both series share the same ionization limit. Calculate the first ionization energy in kJ mol −1.",
+   "hints": [
+    "To reach the ionization limit from the ground state, add the ground-to-excited energy and the excited- to-limit energy."
+   ],
+   "solution": [
+    "To reach the ionization limit from the ground state, add the ground-to-excited energy and the excited- to-limit energy.",
+    "The equivalent threshold frequency is (1.50 + 1.20) × 1015 = 2.70 × 1015 s−1.",
+    "Thus 𝐼𝐸 1 = ℎ𝑁𝐴(2.70 × 1015) 1000 = 1077.6402 kJ mol−1.",
+    "Using only the excited-state convergence frequency would omit the excitation energy."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "1.08 × 103 kJ mol−1.",
+    "accept": [
+     "1.08 x 103 kJ mol−1.",
+     "1.08 * 103 kJ mol−1.",
+     "1.08 × 103 kJ mol-1."
+    ]
+   },
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-32",
+   "node": "c-s1-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Phosphorus and sulfur have ground-state valence configurations 3𝑠23𝑝3 and 3𝑠23𝑝4. Which comparison of their emission-series convergence wavelengths, for series ending at the ground state, is correct?",
+   "hints": [
+    "The first electron removed from sulfur is paired in a 3𝑝 orbital."
+   ],
+   "solution": [
+    "The first electron removed from sulfur is paired in a 3𝑝 orbital.",
+    "Repulsion with in the pair lowers its removal energy relative to phosphorus, whose three 3𝑝 electrons occupy separate orbitals.",
+    "Since 𝐼𝐸 1 ∝ 1/𝜆limit, sulfur has the longer convergence wavelength."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "Sulfur has a shorter wavelength because every extra proton must increase first ionization energy.",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "The wavelengths are equal because both atoms lose a 3 p electron.",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "Phosphorus has a longer wavelength because its 3 p sublevel is half-filled.",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "Sulfur has a longer wavelength because removal of a paired 3 p electron requires less energy.",
+     "correct": true
+    }
+   ],
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-33",
+   "node": "c-s1-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Among neutral ground-state atoms with 1 ≤ 𝑍 ≤ 20 , identify all elements that have exactly three unpaired electrons. Write their condensed electron configurations and explain why there are no other answers in this range.",
+   "hints": [
+    "Within this atomic-number range, no 𝑑 sublevel is occupied."
+   ],
+   "solution": [
+    "Within this atomic-number range, no 𝑑 sublevel is occupied.",
+    "An 𝑠 sublevel contributes at most one unpaired electron; in these ground states it is paired before a 𝑝 sublevel fills.",
+    "The 𝑝1 to 𝑝6 patterns have 1, 2, 3, 2, 1 and 0 unpaired electrons.",
+    "Exactly three therefore requires 2𝑝3 or 3𝑝3, identifying N and P."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "N ∶ [He] 2𝑠22𝑝3; P ∶ [Ne] 3𝑠23𝑝3.",
+    "accept": []
+   },
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-34",
+   "node": "c-s1-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For an unknown main-group atom with a noble-gas core, the first four values of log 10(𝐼𝐸/kJ mol−1)are 3.00, 3.36, 3.71, 4.90. Deduce its group number and calculate the ratio of its fourth to third ionization energy.",
+   "hints": [
+    "The successive log increases are 0.36, 0.35 and 1.19."
+   ],
+   "solution": [
+    "The successive log increases are 0.36, 0.35 and 1.19.",
+    "The much larger third-to-fourth jump indicates that three valence electrons have been removed before a core electron is removed, giving group 13.",
+    "A log difference is the log of a ratio: 𝐼𝐸 4/𝐼𝐸 3 = 104.90−3.71 = 101.19 = 15.4882.",
+    "The ratio is not 4.90/3.71."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Group 13; 𝐼𝐸 4/𝐼𝐸 3 = 15.5.",
+    "accept": []
+   },
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-35",
+   "node": "c-s1-3",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Iron and cobalt have atomic numbers 26 and 27. Derive the ground-state electron configurations of isolated Fe 2+ and Co 3+ ions. Give the occupied-orbital count and unpaired-electron count for each. State why identical electron configurations do not make the ions the same chemical species.",
+   "hints": [
+    "and charges differ."
+   ],
+   "solution": [
+    "and charges differ.",
+    "Fe is [Ar] 3𝑑64𝑠2, so removing its two 4𝑠 electrons gives 3𝑑6.",
+    "Co is [Ar] 3𝑑74𝑠2; remove two 4𝑠 electrons and one 3𝑑 electron.",
+    "The argon core occupies nine orbitals, and 3𝑑6 occupies all five 𝑑 orbitals with one pair and four unpaired electrons.",
+    "Equal electron arrangements do not erase the difference between nuclei with 26 and 27 protons or between charges 2+ and 3+."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Both [Ar] 3𝑑6; each has 14 occupied orbitals and 4 unpaired electrons. Their proton numbers",
+    "accept": []
+   },
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-36",
+   "node": "c-s1-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "For neutral ground-state chromium and copper, 𝑍 = 24 and 29, respectively, which option gives (number of occupied orbitals, number of unpaired electrons) for chromium, followed by the same pair for copper?",
+   "hints": [
+    "The configurations are [Ar] 3𝑑54𝑠1 and [Ar] 3𝑑104𝑠1."
+   ],
+   "solution": [
+    "The configurations are [Ar] 3𝑑54𝑠1 and [Ar] 3𝑑104𝑠1.",
+    "The argon core occupies nine orbitals.",
+    "In either atom, five 3𝑑 orbitals and one 4𝑠 orbital are also occupied, giving 15.",
+    "Chromium has five unpaired 3𝑑 electrons plus the 4𝑠 electron, whereas copper has only the unpaired 4𝑠 electron."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "Cr: (14, 4); Cu: (15, 1)",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "Cr: (15, 6); Cu: (15, 1)",
+     "correct": true
+    },
+    {
+     "text": "Cr: (15, 5); Cu: (15, 0)",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "Cr: (14, 6); Cu: (14, 1)",
+     "why": "Not the best match for the stem; compare with the correct option."
+    }
+   ],
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-37",
+   "node": "c-s1-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A model element has first, second and third ionization energies of 600, 1800 and 2750 kJ mol−1. Starting with 0.0200 mol of gaseous neutral atoms, a process leaves 25.0%of them as 2+ ions and 75.0%as 3+ ions. Calculate the minimum energy absorbed for these ionizations. Ignore kinetic energy and all other energy changes.",
+   "hints": [
+    "Every atom undergoes the first two ionizations, but only 75.0% undergoes the third."
+   ],
+   "solution": [
+    "Every atom undergoes the first two ionizations, but only 75.0% undergoes the third.",
+    "The required energy is 𝐸 = 0.0200 [600 + 1800 + 0.750(2750)] = 89.25 kJ.",
+    "Successive ionization energies refer to successive removals, so making a 3+ ion requires their sum, not just the third value."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 89.3,
+    "tol": 0.005,
+    "units": "kJ."
+   },
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-38",
+   "node": "c-s1-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Two proposed configurations for an isolated ground-state Ni 2+ ion, 𝑍 = 28 , are A: [Ar] 3𝑑64𝑠2 and B: [Ar] 3𝑑8. Both contain 26 electrons. Select the ground-state configuration, calculate the unpaired- electron count for each proposed arrangement, and explain why the statement “4 s fills before 3 d” does not justify A.",
+   "hints": [
+    "Neutral Ni is [Ar] 3𝑑84𝑠2; cation formation removes the 4𝑠 electrons first, giving B."
+   ],
+   "solution": [
+    "Neutral Ni is [Ar] 3𝑑84𝑠2; cation formation removes the 4𝑠 electrons first, giving B.",
+    "In A, six 3𝑑 electrons have one pair and four single electrons, while the two 4𝑠 electrons pair.",
+    "In B, three of eight 3𝑑 electrons pair with the first five, leaving two unpaired.",
+    "The simple Aufbau sequence for building neutral atoms is not a fixed ordering for all ions; orbital energies depend on electron configuration and charge."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "B is the ground state; A has 4 unpaired electrons and B has 2.",
+    "accept": []
+   },
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-39",
+   "node": "c-s1-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Two series of a model atom converge to the same ionization limit. One ends at the ground state and has convergence wavelength 100 nm; the other ends at an excited state and has convergence wavelength 400 nm. A student subtracts the wavelengths and predicts a 300 nm photon for the excited-to-ground transition. Calculate the correct wavelength and expla in the error.",
+   "hints": [
+    "The ground-to-limit energy is ℎ𝑐/(100 nm), while the excited-to-limit energy is ℎ𝑐/(400 nm)."
+   ],
+   "solution": [
+    "The ground-to-limit energy is ℎ𝑐/(100 nm), while the excited-to-limit energy is ℎ𝑐/(400 nm).",
+    "Their difference is the excited-to-ground photon energy.",
+    "Therefore 1 𝜆 = 1 100 − 1 400 = 0.00750 nm−1, 𝜆 = 133.333 nm.",
+    "Photon energy is proportional to frequency, or to 1/𝜆, not to wavelength itself."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "133 nm; energy differences require differences of reciprocal wavelengths.",
+    "accept": []
+   },
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-40",
+   "node": "c-s1-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Two different neutral period-3 ground-state atoms each have exactly two unpaired electrons. Identify both possible elements, write their condensed configurations, and determine the unpaired-electron count in each corresponding isolated 2+ ion. Explain why the two cations need not have the same unpaired- electron count.",
+   "hints": [
+    "A ground-state 𝑝 sublevel has two unpaired electrons at occupancies 𝑝2 and 𝑝4, identifying silicon and sulfur in period 3."
+   ],
+   "solution": [
+    "A ground-state 𝑝 sublevel has two unpaired electrons at occupancies 𝑝2 and 𝑝4, identifying silicon and sulfur in period 3.",
+    "Removing two 3𝑝 electrons gives [Ne] 3𝑠2 for Si 2+, with no unpaired electrons, but [Ne] 3𝑠23𝑝2 for S 2+, with two singly occupied 𝑝 orbitals.",
+    "Equal initial unpaired counts do not imply equal occupancies."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Si ∶ [Ne] 3𝑠23𝑝2 and S ∶ [Ne] 3𝑠23𝑝4. Si 2+ has 0 unpaired electrons; S 2+ has 2.",
+    "accept": []
+   },
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-41",
+   "node": "c-s1-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Magnesium has 𝐼𝐸 1 = 738 and 𝐼𝐸 2 = 1451 kJ mol−1; aluminium has 𝐼𝐸 1 = 578 and 𝐼𝐸 2 = 1817 kJ mol−1. Explain why aluminium has the lower first value but the higher second value. Refer to the species and sublevels involved in each comparison.",
+   "hints": [
+    "from cations, where Al has greater nuclear charge with similar core shielding."
+   ],
+   "solution": [
+    "from cations, where Al has greater nuclear charge with similar core shielding.",
+    "Neutral Mg and Al are [Ne] 3𝑠2 and [Ne] 3𝑠23𝑝1.",
+    "The Al 3𝑝 electron is easier to remove than a Mg 3𝑠 electron, giving the first-value drop.",
+    "After that removal, Mg + is [Ne] 3𝑠1 and Al + is [Ne] 3𝑠2.",
+    "Both second removals are from 3𝑠; Al has one more proton with the same inner-shell structure, so its 3𝑠 electrons experience stronger attraction overall.",
+    "The sublevel change responsible for the first-value reversal no longer applies."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "The first Al electron is from higher-energy 3𝑝; the second comparison removes 3𝑠 electrons",
+    "accept": []
+   },
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-42",
+   "node": "c-s1-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Model atom X has a ground-state convergence wavelength of 160 nm. Model atom Y has a ground- state convergence wavelength of 120 nm, but every Y atom has first absorbed one 240 nm photon into a long-lived excited state. A 200 nm beam then illuminates ground-state X and these excited Y atoms. Assume single-photon ionization with no further excitation route. Which atoms can be ionized by this beam?",
+   "hints": [
+    "In units proportional to ℎ𝑐, the X threshold is 1/160, greater than the beam energy 1/200, so X cannot be ionized."
+   ],
+   "solution": [
+    "In units proportional to ℎ𝑐, the X threshold is 1/160, greater than the beam energy 1/200, so X cannot be ionized.",
+    "The remaining Y threshold is 1/120 − 1/240 = 1/240, less than 1/200, so excited Y can be ionized.",
+    "Excitation has reduced the energy still needed to reach Y's ionization limit."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "X only",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "Y only",
+     "correct": true
+    },
+    {
+     "text": "Both X and Y",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "Neither X nor Y",
+     "why": "Not the best match for the stem; compare with the correct option."
+    }
+   ],
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-43",
+   "node": "c-s1-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Consider four proposed configurations for neutral neon, 𝑍 = 10 : A: 1𝑠22𝑠22𝑝53𝑠1; B: 1𝑠22𝑠22𝑝6; C: 1𝑠22𝑠12𝑝7; D: 1𝑠22𝑠12𝑝63𝑠1. Identify the ground state, the possible excited configurations, and any impossible configuration. Can the relative energies of the two excited configurations be ranked solely from the electron-capacity rules? Explain.",
+   "hints": [
+    "do not rank A and D."
+   ],
+   "solution": [
+    "do not rank A and D.",
+    "All four expressions contain ten electrons.",
+    "B fills the lowest sublevels and is the ground state.",
+    "A and D promote an electron to 3𝑠 without exceeding any orbital capacity, so they can represent excited configurations.",
+    "C assigns seven electrons to 2𝑝, whose three orbitals can hold only six, violating the Pauli capacity limit.",
+    "Ranking A and D requires their electronic energies, including interactions; allowed occupancies alone do not supply those numerical energy differences."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "concept",
+   "answer": {
+    "text": "Ground state B; possible excited configurations A and D; C impossible. Capacity rules alone",
+    "accept": []
+   },
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-44",
+   "node": "c-s1-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A period-4 atom with atomic number 20 has successive ionization energies approximately 590, 1145, 4912, 6491, 8153, 10496 kJ mol−1. Expla in the large increase after the second removal. Then derive the condensed configuration and unpaired-electron count of its isolated 4+ ion. Do not assume that a noble-gas configuration cannot be ionized further.",
+   "hints": [
+    "unpaired electrons."
+   ],
+   "solution": [
+    "unpaired electrons.",
+    "The neutral atom is Ca, [Ar] 4𝑠2.",
+    "Its first two removals leave [Ar].",
+    "The third removal starts the lower, more strongly bound 𝑛 = 3 shell, explaining the jump.",
+    "Two further removals from the 3𝑝6 sublevel produce [Ne] 3𝑠23𝑝4.",
+    "Hund filling of 𝑝4 gives one paired and two singly occupied orbitals."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "After two 4𝑠 removals, a 3𝑝 core electron must be removed. Ca 4+ ∶ [Ne] 3𝑠23𝑝4, with 2",
+    "accept": []
+   },
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-45",
+   "node": "c-s1-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Among elements with 21 ≤ 𝑍 ≤ 30 , two have isolated ground-state 2+ ions with exactly two unpaired electrons. Identify both elements and give the ionic configurations. Show why the same unpaired count can correspond to very different 3𝑑 electron numbers.",
+   "hints": [
+    "For these 2+ ions the 4𝑠 electrons have been removed."
+   ],
+   "solution": [
+    "For these 2+ ions the 4𝑠 electrons have been removed.",
+    "The 3𝑑1 to 3𝑑10 Hund patterns have 1, 2, 3, 4, 5, 4, 3, 2, 1 and 0 unpaired electrons.",
+    "Thus two unpaired electrons occur at 𝑑2 and 𝑑8, containing 18 + 2 = 20 and 18 + 8 = 26 electrons.",
+    "Adding the two missing electrons gives neutral atomic numbers 22 and 28, Ti and Ni."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Ti2+ ∶ [Ar] 3𝑑2; Ni 2+ ∶ [Ar] 3𝑑8.",
+    "accept": []
+   },
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-46",
+   "node": "c-s1-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A model element has a ground-state convergence wavelength of 200 nm for its neutral atom. Its gaseous singly charged ion has a ground-state convergence wavelength of 60.0 nm for removal of a second electron. Calculate the minimum energy needed to convert one mole of gaseous neutral atoms into gaseous 2+ ions. Explain why using only the 60.0 nm limit would be incomplete.",
+   "hints": [
+    "The two limits give the first and second ionization energies separately."
+   ],
+   "solution": [
+    "The two limits give the first and second ionization energies separately.",
+    "Both removals are required: 𝐼𝐸 1 + 𝐼𝐸 2 = ℎ𝑐𝑁𝐴 1000 [ 1 200 × 10−9 + 1 60.0 × 10−9 ] = 2594.319 kJ mol−1.",
+    "The 60.0 nm threshold applies to an existing 1+ ion and omits the energy needed to create that ion from the neutral atom."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "2.59 × 103 kJ mol−1.",
+    "accept": [
+     "2.59 x 103 kJ mol−1.",
+     "2.59 * 103 kJ mol−1.",
+     "2.59 × 103 kJ mol-1."
+    ]
+   },
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-47",
+   "node": "c-s1-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A period-4 element X forms a ground-state 3− ion with a filled 4𝑝 sublevel and 36 electrons. For the isolated ground-state 𝑋+ ion, which choice gives (atomic number of X, number of occupied orbitals, number of unpaired electrons)?",
+   "hints": [
+    "The neutral atom has 36 − 3 = 33 electrons, so X is As: [Ar] 3𝑑104𝑠24𝑝3."
+   ],
+   "solution": [
+    "The neutral atom has 36 − 3 = 33 electrons, so X is As: [Ar] 3𝑑104𝑠24𝑝3.",
+    "Removing one 4𝑝 electron gives 𝑋+ ∶ [Ar] 3𝑑104𝑠24𝑝2.",
+    "The occupied-orbital count is 9 + 5 + 1 + 2 = 17, and the two 4𝑝 electrons remain unpaired in different orbitals."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "(33, 18, 3)",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "(36, 18, 0)",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "(33, 17, 2)",
+     "correct": true
+    },
+    {
+     "text": "(32, 17, 2)",
+     "why": "Not the best match for the stem; compare with the correct option."
+    }
+   ],
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-48",
+   "node": "c-s1-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A model atom's ground-state convergence wavelength is measured as (100 ± 2.00)nm. Two proposed identities have first ionization energies M: 1180 and N: 1220 kJ mol−1. Treat these candidate values and the book constants as exact, and treat an uncertainty interval as an inclusive allowed range. Calculate each predicted wavelength and determine which candidates are consistent with the measurement. If the central reading stays at 100 nm but the uncertainty is reduced to ±1.50 nm, which candidates remain consistent?",
+   "hints": [
+    "the improvement."
+   ],
+   "solution": [
+    "the improvement.",
+    "Use 𝜆 = ℎ𝑐𝑁 𝐴/(1000𝐼𝐸1).",
+    "In nanometres the numerator is 119737.8, giving 𝜆𝑀 = 119737.8/1180 = 101.4727 nm and 𝜆𝑁 = 119737.8/1220 = 98.1457 nm.",
+    "Both lie in the initial interval [98.00, 102.00].",
+    "The improved interval is [98.50, 101.50], which contains M but excludes N.",
+    "Unrounded values must be used for the interval comparison."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "M: 101 nm (unrounded 101.473); N: 98.1 nm (unrounded 98.146). Both initially; only M after",
+    "accept": []
+   },
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-49",
+   "node": "c-s1-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "X and Y are elements in the first 𝑑 series, 21 ≤ 𝑍 ≤ 30 . Their isolated ground-state ions 𝑋2+ and 𝑌 3+ each have 14 occupied orbitals and two unpaired electrons. Identify X and Y and give their common ionic configuration. Use the usual ground-state removal of 4𝑠 electrons before 3𝑑 electrons.",
+   "hints": [
+    "The argon core occupies nine orbitals, so all five 3𝑑 orbitals are occupied."
+   ],
+   "solution": [
+    "The argon core occupies nine orbitals, so all five 3𝑑 orbitals are occupied.",
+    "Two unpaired electrons could in principle occur at 𝑑2 or 𝑑8, but 𝑑2 occupies only two 𝑑 orbitals and fails the occupied-orbital count.",
+    "Thus the ions are 𝑑8, with 18 + 8 = 26 electrons.",
+    "Their neutral atomic numbers are 26 + 2 = 28 and 26 + 3 = 29, giving nickel and copper."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "X is Ni; Y is Cu; both ions are [Ar] 3𝑑8.",
+    "accept": []
+   },
+   "syllabus": "S1.3"
+  },
+  {
+   "id": "c-s1-3-50",
+   "node": "c-s1-3",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "In a simplified atomic model, an unknown period-3 element has its first four successive ionization energies in the approximate ratio 1.00 ∶ 3.15 ∶ 4.75 ∶ 20.0 . Its neutral ground-state emission series converges at 207 nm. Another series ends at an excited state and converges to the same ionization limit at 400 nm. Identify the element and write the configuration of its 2+ ion. Calculate the wavelength for the excited-to-ground transition and the approximate third ionization energy in kJ mol −1. S1.4 | Counting particles by mass: The mole Shared 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 127",
+   "hints": [
+    "The largest jump occurs after three removals, identifying three valence electrons and group 13."
+   ],
+   "solution": [
+    "The largest jump occurs after three removals, identifying three valence electrons and group 13.",
+    "In period 3 the element is aluminium, [Ne] 3𝑠23𝑝1.",
+    "Removing one 3𝑝 and one 3𝑠 electron gives [Ne] 3𝑠1.",
+    "The connecting photon has 1 𝜆 = 1 207 − 1 400, 𝜆 = 429.0155 nm.",
+    "The first ionization energy is 𝐼𝐸 1 = ℎ𝑐𝑁𝐴/[1000(207 × 10−9)] = 578.4435 kJ mol−1.",
+    "Therefore 𝐼𝐸 3 ≈ 4.75𝐼𝐸1 = 2747.61 kJ mol−1."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Al; Al 2+ ∶ [Ne] 3𝑠1; 429 nm; 2.75 × 103 kJ mol−1.",
+    "accept": [
+     "Al; Al 2+ ∶ [Ne] 3𝑠1; 429 nm; 2.75 x 103 kJ mol−1.",
+     "Al; Al 2+ ∶ [Ne] 3𝑠1; 429 nm; 2.75 * 103 kJ mol−1.",
+     "Al; Al 2+ ∶ [Ne] 3𝑠1; 429 nm; 2.75 × 103 kJ mol-1."
     ]
    },
    "syllabus": "S1.3"
@@ -6020,9 +8460,7 @@ window.CONTENT = {
    "solution": [
     "The hydrated molar mass is 159.61 + 5(18.02) = 249.71 g mol−1.",
     "It supplies 1.5961/249.71 = 0.0063918 molcopper(II) ions.",
-    "Dividing by 0.1000 dm3 gives 0.0639 mol dm−3.",
-    "S1.5 solutions | Ideal gases Question numbers link back to the practice section.",
-    "Each answer is followed by the essential chemical reasoning and working."
+    "Dividing by 0.1000 dm3 gives 0.0639 mol dm−3."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -6041,10 +8479,854 @@ window.CONTENT = {
      "why": "Not the best match for the stem; compare with the correct option."
     },
     {
-     "text": "0.156 mol dm−3 S1.5 | Ideal gases Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 91",
+     "text": "0.156 mol dm−3",
      "why": "Not the best match for the stem; compare with the correct option."
     }
    ],
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-21",
+   "node": "c-s1-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Which sample contains the greatest number of oxygen atoms?",
+   "hints": [
+    "Compare amounts of oxygen atoms, rather than amounts of compounds."
+   ],
+   "solution": [
+    "Compare amounts of oxygen atoms, rather than amounts of compounds.",
+    "The four samples contain respectively 0.100, 2(0.0600) = 0.120, 3(0.0400) = 0.120, and 12(0.0150) = 0.180 mol oxygen atoms.",
+    "Multiplication by the same A vogadro constant preserves this order."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "0.100 mol of H 2 O",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "0.0600 mol of CO 2",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "0.0400 mol of KNO 3",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "0.0150 mol of Al 2(SO4)3",
+     "correct": true
+    }
+   ],
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-22",
+   "node": "c-s1-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A sample contains 1.00 mmol of NH + 4 ions. Nitrogen and hydrogen have atomic numbers 7 and 1, respectively. Determine the number of electrons contained in these ions. Do not include any other species that might accompany the ions.",
+   "hints": [
+    "The nuclei in one ion have total charge number 7 + 4(1) = 11."
+   ],
+   "solution": [
+    "The nuclei in one ion have total charge number 7 + 4(1) = 11.",
+    "Its charge of +1 means that it contains 10 electrons.",
+    "The ion amount is 1.00 × 10−3 mol, so the electron amount is 0.0100 mol.",
+    "Hence 𝑁𝑒 = 0.0100(6.02 × 1023) = 6.02 × 1021."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "6.02 × 1021 electrons.",
+    "accept": [
+     "6.02 x 1021 electrons.",
+     "6.02 * 1021 electrons."
+    ]
+   },
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-23",
+   "node": "c-s1-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A 0.250 g sample of pure MgCl 2 ⋅ 6 H2 O is considered before any water is added. Calculate (a) the number of chloride ions in the crystal and (b) the number of water molecules of crystallization.",
+   "hints": [
+    "The molar mass is 24.31 + 2(35.45) + 6(18.02) = 203.33 g mol−1."
+   ],
+   "solution": [
+    "The molar mass is 24.31 + 2(35.45) + 6(18.02) = 203.33 g mol−1.",
+    "Thus 𝑛hydrate = 0.250/203.33 = 1.22953 × 10−3 mol.",
+    "Each formula unit contains two chloride ions and six water molecules.",
+    "Their counts are 2𝑛𝑁𝐴 = 1.48035 × 1021 and 6𝑛𝑁𝐴 = 4.44106 × 1021, respectively."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(a) 1.48 × 1021 chloride ions; (b) 4.44 × 1021 water molecules.",
+    "accept": [
+     "(a) 1.48 x 1021 chloride ions; (b) 4.44 x 1021 water molecules.",
+     "(a) 1.48 * 1021 chloride ions; (b) 4.44 * 1021 water molecules."
+    ]
+   },
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-24",
+   "node": "c-s1-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A compound has empirical formula CH. A 0.2604 g sample contains 2.0067 ×1021 molecules. Determine the molecular formula.",
+   "hints": [
+    "The amount is 𝑛 = (2.0067 × 1021)/(6.02 × 1023) = 0.00333339 mol."
+   ],
+   "solution": [
+    "The amount is 𝑛 = (2.0067 × 1021)/(6.02 × 1023) = 0.00333339 mol.",
+    "Therefore 𝑀 = 0.2604/𝑛 = 78.1187 g mol−1.",
+    "The empirical-formula mass is 12.01 + 1.01 = 13.02.",
+    "The ratio 78.1187/13.02 is 6 with in the precision of the data, so each molecule contains six empirical units."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "C6 H6.",
+    "accept": []
+   },
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-25",
+   "node": "c-s1-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A 0.800 mol dm−3 stock must be diluted to 0.0640 mol dm−3 using one complete pipette transfer and one volumetric flask. A vailable pipettes deliver 10.0, 20.0 or 25.0 cm3; available flasks hold 100.0, 250.0 or 500.0 cm3. Select the pipette and flask, and state how the flask should be filled.",
+   "hints": [
+    "Preserving solute amount gives 𝑉pipette/𝑉flask = 0.0640/0.800 = 0.0800."
+   ],
+   "solution": [
+    "Preserving solute amount gives 𝑉pipette/𝑉flask = 0.0640/0.800 = 0.0800.",
+    "The available pair satisfying this ratio is 20.0/250.0.",
+    "Transfer the stock aliquot, add water to the final-volume mark, stopper and mix thoroughly.",
+    "The required volume is the final solution volume, not the volume of added water."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Use the 20.0 cm3 pipette and 250.0 cm3 flask; dilute to the mark and mix.",
+    "accept": []
+   },
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-26",
+   "node": "c-s1-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A student dissolves 0.0100 mol of a solute in 100.0 cm3 of water. The measured final solution volume is 108.0 cm3. What is the solute concentration?",
+   "hints": [
+    "Concentration uses the final volume of solution."
+   ],
+   "solution": [
+    "Concentration uses the final volume of solution.",
+    "Thus 𝑐 = 0.0100/0.1080 = 0.0925926 mol dm−3, giving 0.0926 mol dm−3.",
+    "Using the water volume would incorrectly give 0.100 mol dm−3."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "0.100 mol dm−3",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "0.0926 mol dm−3",
+     "correct": true
+    },
+    {
+     "text": "0.108 mol dm−3",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "1.25 mol dm−3",
+     "why": "Not the best match for the stem; compare with the correct option."
+    }
+   ],
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-27",
+   "node": "c-s1-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A 250.0 cm3 solution contains only water and completely dissociated Na 2 SO4, with [Na+] = 0.120 mol dm−3. Determine the mass of anhydrous salt used and the number of sulfate ions present.",
+   "hints": [
+    "The sodium-ion amount is 0.120(0.2500) = 0.0300 mol."
+   ],
+   "solution": [
+    "The sodium-ion amount is 0.120(0.2500) = 0.0300 mol.",
+    "Two sodium ions are supplied by each formula unit, so 𝑛salt = 𝑛 SO2− 4 = 0.0150 mol.",
+    "With 𝑀 = 2(22.99) + 32.06 + 4(16.00) = 142.04, the mass is 0.0150(142.04) = 2.1306 g.",
+    "The sulfate count is 0.0150(6.02 × 1023) = 9.03 × 1021."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "2.13 g salt; 9.03 × 1021 sulfate ions.",
+    "accept": [
+     "2.13 g salt; 9.03 x 1021 sulfate ions.",
+     "2.13 g salt; 9.03 * 1021 sulfate ions."
+    ]
+   },
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-28",
+   "node": "c-s1-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Pure CH 4 and pure O 2 samples each have mass 1.00 g. Calculate the ratio of the total number of atoms in the methane sample to that in the oxygen sample. Explain why equal masses do not imply equal molecular counts.",
+   "hints": [
+    "Methane and oxygen have molar masses 16.05 and 32.00 g mol−1."
+   ],
+   "solution": [
+    "Methane and oxygen have molar masses 16.05 and 32.00 g mol−1.",
+    "Their atom amounts are 5(1.00/16.05) and 2(1.00/32.00)mol, giving a ratio 160.00/32.10 = 4.98442.",
+    "The molecular counts depend on 𝑚/𝑀; equal masses give different amounts when molar masses differ."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Atom-count ratio 4.98 ∶ 1.",
+    "accept": []
+   },
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-29",
+   "node": "c-s1-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A 5.08325 g sample of pure MgCl 2 ⋅ xH2 O is dissolved and made up to 250.0 cm3. The solution has [Cl−] = 0.2000 mol dm−3. Assuming complete dissociation, determine the integer 𝑥.",
+   "hints": [
+    "The chloride amount is 0.2000(0.2500) = 0.05000 mol, so the hydrate amount is 0.02500 mol."
+   ],
+   "solution": [
+    "The chloride amount is 0.2000(0.2500) = 0.05000 mol, so the hydrate amount is 0.02500 mol.",
+    "Its molar mass is 5.08325/0.02500 = 203.33 g mol−1.",
+    "Anhydrous MgCl 2 contributes 95.21, leaving 108.12 g mol−1 for water.",
+    "Thus 𝑥 = 108.12/18.02 = 6."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑥 = 6.",
+    "accept": []
+   },
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-30",
+   "node": "c-s1-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A 10.0 cm3 aliquot of a 0.600 mol dm−3 molecular solute is diluted to 200.0 cm3. A 25.0 cm3 aliquot of that mixture is diluted to 500.0 cm3. The solute does not dissociate or react. Find the final concentration and the number of solute molecules in 25.0 cm3 of the final solution.",
+   "hints": [
+    "The two dilution factors are 10.0/200.0 and 25.0/500.0, so 𝑐 = 0.600(0.0500)(0.0500) = 0.00150 mol dm−3."
+   ],
+   "solution": [
+    "The two dilution factors are 10.0/200.0 and 25.0/500.0, so 𝑐 = 0.600(0.0500)(0.0500) = 0.00150 mol dm−3.",
+    "A final 0.0250 dm3 portion contains 3.75 × 10−5 mol.",
+    "Its molecular count is (3.75 × 10−5)(6.02 × 1023) = 2.2575 × 1019."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "1.50 × 10−3 mol dm−3; 2.26 × 1019 molecules.",
+    "accept": [
+     "1.50 x 10−3 mol dm−3; 2.26 x 1019 molecules.",
+     "1.50 * 10−3 mol dm−3; 2.26 * 1019 molecules.",
+     "1.50 × 10-3 mol dm-3; 2.26 × 1019 molecules."
+    ]
+   },
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-31",
+   "node": "c-s1-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Mix 25.0 cm3 of 0.100 mol dm−3 MgCl2 with 75.0 cm3 of a NaCl solution of unknown concentration. The final [Cl−] is 0.350 mol dm−3. Assume additive volumes and complete dissociation. Find the original NaCl concentration.",
+   "hints": [
+    "The final chloride amount is 0.350(0.1000) = 0.0350 mol."
+   ],
+   "solution": [
+    "The final chloride amount is 0.350(0.1000) = 0.0350 mol.",
+    "Magnesium chloride supplies 2(0.100)(0.0250) = 0.00500 mol.",
+    "Sodium chloride therefore supplies 0.0300 mol, and its concentration is 0.0300/0.0750 = 0.400 mol dm−3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 0.4,
+    "tol": 0.005,
+    "units": "mol dm-3."
+   },
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-32",
+   "node": "c-s1-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A mixture of 0.0100 mol Al2(SO4)3 and 0.0200 mol NaCl dissolves completely in water. Assume complete dissociation without other reactions. What is the total amount of anions?",
+   "hints": [
+    "Each formula unit of aluminum sulfate contributes three sulfate anions, giving 0.0300 mol."
+   ],
+   "solution": [
+    "Each formula unit of aluminum sulfate contributes three sulfate anions, giving 0.0300 mol.",
+    "Sodium chloride contributes 0.0200 mol chloride anions.",
+    "The total is 0.0500 mol anions.",
+    "Their charges do not multiply their particle counts."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "0.0200 mol",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "0.0300 mol",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "0.0500 mol",
+     "correct": true
+    },
+    {
+     "text": "0.0800 mol",
+     "why": "Not the best match for the stem; compare with the correct option."
+    }
+   ],
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-33",
+   "node": "c-s1-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "An iron oxide contains 3.351 g Fe and 1.440 g O. A student divides the mole amounts by the smaller value, obtains approximately 1 ∶ 1.5, and rounds this to 1 ∶ 2 . Determine the empirical formula and expla in the correct handling of the fractional ratio.",
+   "hints": [
+    "The amounts are 𝑛Fe = 3.351/55.85 = 0.06000 mol and 𝑛O = 1.440/16.00 = 0.09000 mol."
+   ],
+   "solution": [
+    "The amounts are 𝑛Fe = 3.351/55.85 = 0.06000 mol and 𝑛O = 1.440/16.00 = 0.09000 mol.",
+    "Their ratio is exactly 1 ∶ 1.5 for the stated data.",
+    "Multiplying both entries by two gives 2 ∶ 3.",
+    "Rounding an entry by one third would change the composition substantially rather than account for measurement precision."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Fe2 O3; multiply the entire ratio by two instead of rounding 1.5 to 2.",
+    "accept": []
+   },
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-34",
+   "node": "c-s1-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For a solute, absorbance varies linearly with molar concentration. Standards of 0.0200 and 0.0500 mol dm−3 give absorbances 0.140 and 0.320, respectively. A 10.0 cm3 unknown is diluted to 200.0 cm3 and gives absorbance 0.230. Determine the original concentration, retaining the non-zero calibration intercept.",
+   "hints": [
+    "The slope is (0.320−0.140)/(0.0500 −0.0200) = 6.00 dm3 mol−1."
+   ],
+   "solution": [
+    "The slope is (0.320−0.140)/(0.0500 −0.0200) = 6.00 dm3 mol−1.",
+    "The intercept is 0.140−6.00(0.0200) = 0.0200, so 𝐴 = 6.00𝑐 + 0.0200.",
+    "The diluted solution has 𝑐 = (0.230 − 0.0200)/6.00 = 0.0350 mol dm−3.",
+    "Undoing the twentyfold dilution gives 0.700 mol dm−3."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 0.7,
+    "tol": 0.005,
+    "units": "mol dm-3."
+   },
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-35",
+   "node": "c-s1-4",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A gas mixture contains 30.0 cm3 CO, 20.0 cm3 O2 and 10.0 cm3 Ar. Carbon monoxide reacts completely according to 2 CO + O2 → 2 CO2; argon does not react. All gases are ideal and all volumes refer to the same temperature and pressure. Determine the final total gas volume and the percentage of final gas particles that are argon atoms.",
+   "hints": [
+    "The 30.0 cm3 CO consumes 15.0 cm3 oxygen and produces 30.0 cm3 carbon dioxide."
+   ],
+   "solution": [
+    "The 30.0 cm3 CO consumes 15.0 cm3 oxygen and produces 30.0 cm3 carbon dioxide.",
+    "Oxygen remaining is 5.00 cm3; argon remains 10.0 cm3.",
+    "Total volume is 30.0 + 5.00 + 10.0 = 45.0 cm3.",
+    "At common conditions, gas-particle fractions equal volume fractions, so argon accounts for 100(10.0/45.0) = 22.2%."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "45.0 cm3; 22.2%argon atoms by particle count.",
+    "accept": []
+   },
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-36",
+   "node": "c-s1-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Equal volumes of AlCl 3 and MgCl 2 solutions have the same chloride-ion concentration. Assume each salt dissociates completely, with no other reaction. What is the ratio of the total number of solute ions in the aluminum chloride solution to that in the magnesium chloride solution?",
+   "hints": [
+    "Let each solution contain 𝑛 moles of chloride ions."
+   ],
+   "solution": [
+    "Let each solution contain 𝑛 moles of chloride ions.",
+    "Aluminum chloride then contributes 𝑛/3 moles of cations, for 4𝑛/3 moles of ions in total.",
+    "Magnesium chloride contributes 𝑛/2 moles of cations, for 3𝑛/2 moles total.",
+    "The ratio is (4𝑛/3) ∶ (3𝑛/2) = 8 ∶ 9.",
+    "Equal anion amounts do not imply equal total ion amounts."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "8 ∶ 9",
+     "correct": true
+    },
+    {
+     "text": "2 ∶ 3",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "3 ∶ 2",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "1 ∶ 1",
+     "why": "Not the best match for the stem; compare with the correct option."
+    }
+   ],
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-37",
+   "node": "c-s1-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A 4.0096 g dry sample contains only NaCl and Na 2 SO4. It is dissolved and made up to 250.0 cm3, giving [Na+] = 0.2400 mol dm−3. Assume complete dissociation. Determine the mass of NaCl and its mass percentage in the original sample.",
+   "hints": [
+    "Let the amounts of NaCl and Na 2 SO4 be 𝑥 and 𝑦 moles."
+   ],
+   "solution": [
+    "Let the amounts of NaCl and Na 2 SO4 be 𝑥 and 𝑦 moles.",
+    "Sodium balance gives 𝑥+2𝑦 = 0.2400(0.2500) = 0.06000.",
+    "Mass balance gives 58.44𝑥 + 142.04𝑦 = 4.0096.",
+    "Substituting 𝑥 = 0.06000 − 2𝑦yields 25.16𝑦 = 0.5032, so 𝑦 = 𝑥 = 0.02000.",
+    "The sodium chloride mass is 1.1688 g, or 100(1.1688/4.0096) = 29.1500%."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 1.17,
+    "tol": 0.005,
+    "units": "g NaCl"
+   },
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-38",
+   "node": "c-s1-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A flask initially holds 200.0 cm3 of a 0.400 mol dm−3 solution of a stable, non-volatile solute. Remove 50.0 cm3, replace it with water to restore 200.0 cm3, and mix. Then remove 75.0 cm3, restore the volume to 200.0 cm3 and mix again. Finally evaporate water until the measured solution volume is 175.0 cm3. Determine the final concentration and the total amount of solute discarded.",
+   "hints": [
+    "Initially 𝑛0 = 0.400(0.2000) = 0.0800 mol."
+   ],
+   "solution": [
+    "Initially 𝑛0 = 0.400(0.2000) = 0.0800 mol.",
+    "The first withdrawal leaves 150/200 of this amount; the second leaves 125/200 of what remains.",
+    "Thus 𝑛𝑓 = 0.0800(0.750)(0.625) = 0.0375 mol.",
+    "Evaporation removes no solute, so 𝑐𝑓 = 0.0375/0.1750 = 0.214286 mol dm−3.",
+    "The discarded amount is 0.0800 − 0.0375 = 0.0425 mol."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Final concentration 0.214 mol dm−3; discarded amount 0.0425 mol.",
+    "accept": [
+     "Final concentration 0.214 mol dm-3; discarded amount 0.0425 mol."
+    ]
+   },
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-39",
+   "node": "c-s1-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A 5.00 g sample contains MgSO 4 ⋅ 7 H2 O and an insoluble impurity containing no magnesium. All hydrate is dissolved, the impurity is removed, and the filtrate and washings are made up to 500.0 cm3. Analysis shows that a 15.0 cm3 aliquot contains 3.00 × 1020 Mg2+ ions. Determine the mass percentage of hydrate in the sample.",
+   "hints": [
+    "The aliquot contains 𝑛 = (3.00 × 1020)/(6.02 × 1023) = 4.98339 × 10−4 mol magnesium ions."
+   ],
+   "solution": [
+    "The aliquot contains 𝑛 = (3.00 × 1020)/(6.02 × 1023) = 4.98339 × 10−4 mol magnesium ions.",
+    "The total amount is 𝑛(500.0/15.0) = 0.0166113 mol, equal to the original hydrate amount.",
+    "With 𝑀 = 24.31 + 32.06 + 64.00 + 7(18.02) = 246.51, the hydrate mass is 4.09485 g.",
+    "Its percentage is 100(4.09485/5.00) = 81.9%."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 81.9,
+    "tol": 0.005,
+    "units": "%."
+   },
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-40",
+   "node": "c-s1-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A pure metal oxide has mass 1.0196 g and contains 3.010 × 1022 atoms in total. Complete removal of its oxygen leaves 0.5396 g of metal, with no metal lost. Determine the relative atomic mass of the metal to two decimal places and the empirical formula of the oxide. The metal is one of Mg, Al or Ca.",
+   "hints": [
+    "The total atom amount is (3.010 × 1022)/(6.02 × 1023) = 0.05000 mol."
+   ],
+   "solution": [
+    "The total atom amount is (3.010 × 1022)/(6.02 × 1023) = 0.05000 mol.",
+    "Oxygen mass is 1.0196 − 0.5396 = 0.4800 g, corresponding to 0.03000 mol O atoms.",
+    "The metal amount is therefore 0.02000 mol, giving 𝐴𝑟 = 0.5396/0.02000 = 26.98, aluminum.",
+    "The atomic amount ratio is 0.02000 ∶ 0.03000 = 2 ∶ 3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝐴𝑟 = 26.98, identifying Al; empirical formula Al 2 O3.",
+    "accept": []
+   },
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-41",
+   "node": "c-s1-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A nominal preparation dissolves 2.50 g NaCl to 250.0 cm3, then dilutes a 10.00 cm3 aliquot to 100.0 cm3. In reality, only 98.0%of the weighed salt reaches the first flask, its solution volume is 252.0 cm3, and the pipette delivers 9.80 cm3. The last volume is accurate. Calculate the actual final concentration and its percentage difference from the nominal value.",
+   "hints": [
+    "The nominal concentration is (2.50/58.44)/0.2500 × (10.00/100.0) = 0.0171116 mol dm−3."
+   ],
+   "solution": [
+    "The nominal concentration is (2.50/58.44)/0.2500 × (10.00/100.0) = 0.0171116 mol dm−3.",
+    "The actual value is (2.50 × 0.980/58.44)/0.2520 × (9.80/100.0) = 0.0163035 mol dm−3.",
+    "The ratio actual/nominal is 0.980(250.0/252.0)(9.80/10.00) = 0.952778.",
+    "Thus the percentage change is 100(0.952778 − 1) = −4.72%."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "0.0163 mol dm−3, which is 4.72%below nominal.",
+    "accept": [
+     "0.0163 mol dm-3, which is 4.72%below nominal."
+    ]
+   },
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-42",
+   "node": "c-s1-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Dissolve 0.0400 mol K 2 SO4 and make up to 200.0 cm3. Remove half the well-mixed solution and replace it with water to the original volume, then repeat this operation once. Finally dilute 10.0 cm3 of the mixture to 100.0 cm3. Assuming complete dissociation throughout, what is the final [K+]?",
+   "hints": [
+    "Initially the potassium-ion amount is 2(0.0400) = 0.0800 mol, so [K+] = 0.400 mol dm−3."
+   ],
+   "solution": [
+    "Initially the potassium-ion amount is 2(0.0400) = 0.0800 mol, so [K+] = 0.400 mol dm−3.",
+    "Each half- volume replacement halves concentration.",
+    "After two replacements it is 0.400/4 = 0.100.",
+    "The final tenfold dilution gives 0.0100 mol dm−3."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "0.0200 mol dm−3",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "0.00500 mol dm−3",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "0.0400 mol dm−3",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "0.0100 mol dm−3",
+     "correct": true
+    }
+   ],
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-43",
+   "node": "c-s1-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Prepare 250.0 cm3 of solution with [Na+] = 0.100 and [Cl−] = 0.180 mol dm−3, using 0.500 mol dm−3 NaCl stock, 0.200 mol dm−3 MgCl2 stock and water. Assume complete dissociation and no reactions. Determine the volume of each stock required and the final [Mg2+].",
+   "hints": [
+    "The sodium target requires 0.100(0.2500) = 0.0250 mol NaCl, hence 𝑉 = 0.0250/0.500 = 0.0500 dm3."
+   ],
+   "solution": [
+    "The sodium target requires 0.100(0.2500) = 0.0250 mol NaCl, hence 𝑉 = 0.0250/0.500 = 0.0500 dm3.",
+    "The chloride target is 0.180(0.2500) = 0.0450 mol.",
+    "After NaCl supplies 0.0250 mol, the remaining 0.0200 mol requires 0.0100 mol MgCl 2, or 0.0500 dm3 stock.",
+    "Dilute the combined stocks to the final mark.",
+    "Magnesium concentration is 0.0100/0.2500 = 0.0400."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "50.0 cm3 of each stock; [Mg2+] = 0.0400 mol dm−3.",
+    "accept": [
+     "50.0 cm3 of each stock; [Mg2+] = 0.0400 mol dm-3."
+    ]
+   },
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-44",
+   "node": "c-s1-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A pure compound contains only C, H and O. An 8.812 g sample contains 6.02 × 1022 molecules and 3.200 g oxygen. The number of H atoms is twice the number of C atoms. Determine its molecular formula.",
+   "hints": [
+    "The molecular amount is 0.100 mol, so 𝑀 = 88.12 g mol−1."
+   ],
+   "solution": [
+    "The molecular amount is 0.100 mol, so 𝑀 = 88.12 g mol−1.",
+    "The oxygen amount is 3.200/16.00 = 0.2000 mol, giving two O atoms per molecule.",
+    "Write the remaining formula as C xH2 xO2.",
+    "Its molar mass obeys 12.01𝑥 + 1.01(2𝑥) + 32.00 = 88.12.",
+    "Thus 14.03𝑥 = 56.12, 𝑥 = 4, and the formula is C 4 H8 O2."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "C4 H8 O2.",
+    "accept": []
+   },
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-45",
+   "node": "c-s1-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A 10.1631 g sample consists only of MgSO 4 ⋅ H2 O and MgSO 4 ⋅ 7 H2 O. Heating removes all water and leaves 6.0185 g anhydrous MgSO 4, with no decomposition or other loss. Determine the mole percentages of the two hydrates and the mass percentage of the monohydrate.",
+   "hints": [
+    "Anhydrous MgSO 4 has molar mass 120.37."
+   ],
+   "solution": [
+    "Anhydrous MgSO 4 has molar mass 120.37.",
+    "Its amount is 6.0185/120.37 = 0.05000 mol.",
+    "Water lost is 4.1446 g, or 0.2300 mol.",
+    "If the hydrate amounts are 𝑥, 𝑦, then 𝑥 + 𝑦 = 0.05000 and 𝑥 + 7𝑦 = 0.2300.",
+    "Thus 𝑦 = 0.03000 and 𝑥 = 0.02000, giving mole percentages 60.0 and 40.0.",
+    "Monohydrate mass is 0.02000(138.39) = 2.7678 g, or 100(2.7678/10.1631) = 27.2%."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Monohydrate 40.0 mol%; heptahydrate 60.0 mol%; monohydrate 27.2%by mass.",
+    "accept": []
+   },
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-46",
+   "node": "c-s1-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A reagent is 94.0% MgSO4 ⋅ 7 H2 O by mass; its remaining material is inert and insoluble. A weighed sample is dissolved, filtered quantitatively and made up to 100.0 cm3. A 5.00 cm3 aliquot is then diluted to 250.0 cm3. What reagent mass is required to obtain final [Mg2+] = 0.00400 mol dm−3? Assuming complete dissociation, also find the total number of solute ions in the final flask.",
+   "hints": [
+    "The final flask must contain 0.00400(0.2500) = 0.00100 mol magnesium ions."
+   ],
+   "solution": [
+    "The final flask must contain 0.00400(0.2500) = 0.00100 mol magnesium ions.",
+    "This is the amount in 5.00 cm3 of the original stock, so that stock must contain 0.00100(100.0/5.00) = 0.0200 mol hydrate.",
+    "Pure hydrate mass is 0.0200(246.51) = 4.9302 g.",
+    "Correcting for purity gives 4.9302/0.940 = 5.24489 g.",
+    "The final flask contains 0.00100 mol each of magnesium and sulfate ions, or 0.00200𝑁𝐴 = 1.204 × 1021 ions."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Reagent mass 5.24 g; 1.20 × 1021 solute ions.",
+    "accept": [
+     "Reagent mass 5.24 g; 1.20 x 1021 solute ions.",
+     "Reagent mass 5.24 g; 1.20 * 1021 solute ions."
+    ]
+   },
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-47",
+   "node": "c-s1-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A 3.121 g gas mixture contains only CO and CO 2. Exactly 20.0%of its molecules are CO 2. How many oxygen atoms are present?",
+   "hints": [
+    "The mean molar mass per mole of gas molecules is 0.800(28.01) + 0.200(44.01) = 31.21 g mol−1."
+   ],
+   "solution": [
+    "The mean molar mass per mole of gas molecules is 0.800(28.01) + 0.200(44.01) = 31.21 g mol−1.",
+    "Thus the mixture contains 0.1000 mol molecules.",
+    "Each molecule contributes on average 0.800(1) + 0.200(2) = 1.200 oxygen atoms, giving 0.1200𝑁𝐴 = 7.224 × 1022 oxygen atoms.",
+    "A molecular percentage must not be used directly as a mass percentage."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "6.02 × 1022",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "7.22 × 1022",
+     "correct": true
+    },
+    {
+     "text": "1.20 × 1023",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "1.32 × 1023",
+     "why": "Not the best match for the stem; compare with the correct option."
+    }
+   ],
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-48",
+   "node": "c-s1-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A 60.0 cm3 mixture contains only H 2, CO and N 2. Add 40.0 cm3 oxygen and react completely: 2 H2 + O2 → 2 H2 O and 2 CO + O2 → 2 CO2. Nitrogen does not react. Measurements show that 21.0 cm3 oxygen is consumed and 18.0 cm3 carbon dioxide forms. All quoted gas volumes refer to the same temperature and pressure. Find the original component volumes and the final dry gas volume after all water is removed.",
+   "hints": [
+    "CO and carbon dioxide have a 1 ∶ 1 volume ratio, so CO initially occupies 18.0 cm3."
+   ],
+   "solution": [
+    "CO and carbon dioxide have a 1 ∶ 1 volume ratio, so CO initially occupies 18.0 cm3.",
+    "Both combustible gases consume half their own volume of oxygen: (𝑉H2 + 18.0)/2 = 21.0, giving 𝑉H2 = 24.0.",
+    "Nitrogen occupies 60.0 − 24.0 − 18.0 = 18.0 cm3.",
+    "After water removal, the gases are 18.0 carbon dioxide, 18.0 nitrogen and 40.0 − 21.0 = 19.0 oxygen, totalling 55.0 cm3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑉 (H2) = 24.0, 𝑉 (CO) = 18.0, 𝑉 (N2) = 18.0 cm3; final dry volume 55.0 cm3.",
+    "accept": []
+   },
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-49",
+   "node": "c-s1-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "An exact 0.500 mol dm−3 stock must be diluted by an overall factor of 2500 in exactly two stages, each using one complete pipette delivery into one volumetric flask. Pipettes have capacities/maximum uncertainties 5.00 ± 0.02, 10.00 ± 0.04, 20.00 ± 0.04 cm3. Flasks are 250.0 ± 0.15 or 500.0 ± 0.25 cm3; apparatus may be reused after suitable cleaning. Choose a sequence minimizing the final maximum percentage concentration uncertainty. State that uncertainty and the final concentration. Use additive fractional uncertainties for products and quotients.",
+   "hints": [
+    "The possible stage factors are 12.5, 25, 50, 100."
+   ],
+   "solution": [
+    "The possible stage factors are 12.5, 25, 50, 100.",
+    "A product of 2500 requires either 25 × 100 or 50 × 50.",
+    "The best factor-25 stage uses 20.00 → 500.0, with uncertainty 100(0.04/20.00 + 0.25/500.0) = 0.250%.",
+    "Factor 100 requires 5.00 → 500.0, giving 0.450%.",
+    "Their sum is 0.700%.",
+    "The best factor-50 stage uses 10.00 → 500.0, giving 0.450%per stage and 0.900%overall, so it is inferior."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "Use 5.00 → 500.0 cm3 and 20.00 → 500.0 cm3, in either order; 0.700%; 2.00 × 10−4 mol dm−3.",
+    "accept": [
+     "Use 5.00 → 500.0 cm3 and 20.00 → 500.0 cm3, in either order; 0.700%; 2.00 x 10−4 mol dm−3.",
+     "Use 5.00 → 500.0 cm3 and 20.00 → 500.0 cm3, in either order; 0.700%; 2.00 * 10−4 mol dm−3.",
+     "Use 5.00 → 500.0 cm3 and 20.00 → 500.0 cm3, in either order; 0.700%; 2.00 × 10-4 mol dm-3."
+    ]
+   },
+   "syllabus": "S1.4"
+  },
+  {
+   "id": "c-s1-4-50",
+   "node": "c-s1-4",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A 5.8198 g sample contains only MgCl 2 ⋅ xH2 O and anhydrous NaCl. It is dissolved and made up to 250.0 cm3. A 10.0 cm3 aliquot is diluted to 100.0 cm3; this final solution has [Mg2+] = 0.00800 and [Cl−] = 0.0280 mol dm−3. Assume complete dissociation. Determine 𝑥, the mass percentage of NaCl, and the number of water molecules of crystallization originally present in the sample. S1.5 | Ideal gases Shared 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 134",
+   "hints": [
+    "Undo the tenfold dilution: original concentrations are 0.0800 magnesium and 0.280 mol dm−3 chloride."
+   ],
+   "solution": [
+    "Undo the tenfold dilution: original concentrations are 0.0800 magnesium and 0.280 mol dm−3 chloride.",
+    "In 0.2500 dm3, these correspond to 0.0200 mol hydrate and 0.0700 mol chloride.",
+    "The hydrate supplies 0.0400 mol chloride, so NaCl supplies 0.0300 mol, with mass 1.7532 g.",
+    "The hydrate mass is 5.8198 − 1.7532 = 4.0666 g; its molar mass is 203.33.",
+    "Therefore 𝑥 = (203.33 − 95.21)/18.02 = 6.",
+    "The NaCl percentage is 100(1.7532/5.8198) = 30.1%."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑥 = 6; NaCl 30.1%by mass; 7.22 × 1022 water molecules of crystallization.",
+    "accept": [
+     "𝑥 = 6; NaCl 30.1%by mass; 7.22 x 1022 water molecules of crystallization.",
+     "𝑥 = 6; NaCl 30.1%by mass; 7.22 * 1022 water molecules of crystallization."
+    ]
+   },
    "syllabus": "S1.4"
   },
   {
@@ -6551,9 +9833,7 @@ window.CONTENT = {
    "solution": [
     "The gradient is (144 − 120)/(87 − 27) = 0.400 kPaper Celsius degree.",
     "Thus 𝑃 (0) = 120 − 0.400(27) = 109.2 kPaand the zero-pressure intercept is 0 − 109.2/0.400 = −273∘C.",
-    "The intercept is a model extrapolation, not a practical claim that the real gas remains gaseous to that temperature.",
-    "S2.1 solutions | The ionic model Question numbers link back to the practice section.",
-    "Each answer is followed by the essential chemical reasoning and working."
+    "The intercept is a model extrapolation, not a practical claim that the real gas remains gaseous to that temperature."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -6572,10 +9852,867 @@ window.CONTENT = {
      "correct": true
     },
     {
-     "text": "109 kPa; 0 ∘C S2.1 | The ionic model Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 94",
+     "text": "109 kPa; 0 ∘C",
      "why": "Not the best match for the stem; compare with the correct option."
     }
    ],
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-21",
+   "node": "c-s1-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A fixed mass of an ideal gas is heated from 27∘C to 127∘C at constant pressure. Initially its volume is 6.00 × 10−4 m3 and its density is 𝜌1. Which pair gives its final volume and density?",
+   "hints": [
+    "The absolute temperatures are 300 and 400 K."
+   ],
+   "solution": [
+    "The absolute temperatures are 300 and 400 K.",
+    "At fixed pressure and amount, 𝑉2/𝑉1 = 𝑇 2/𝑇1 = 4/3, so 𝑉2 = 8.00 × 10−4 m3.",
+    "Mass is unchanged and 𝜌 = 𝑚/𝑉 , hence 𝜌2/𝜌1 = 3/4.",
+    "Thus C is the only pair satisfying both relationships."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "8.00 × 10−4 m3; 4 3 𝜌1",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "2.82 × 10−3 m3; 27 127 𝜌1",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "8.00 × 10−4 m3; 3 4 𝜌1",
+     "correct": true
+    },
+    {
+     "text": "4.50 × 10−4 m3; 4 3 𝜌1",
+     "why": "Not the best match for the stem; compare with the correct option."
+    }
+   ],
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-22",
+   "node": "c-s1-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Two bulbs each have volume 1.50 × 10−3 m3. Bulb X contains ideal neon at 9.00 × 104 Pa and 300 K; bulb Y contains ideal helium at 1.20 × 105 Pa and 400 K. Calculate (a) 𝑁𝑋/𝑁𝑌 , where 𝑁 is the number of atoms, and (b) 𝑚𝑋/𝑚𝑌 .",
+   "hints": [
+    "For equal volumes, 𝑛𝑋/𝑛𝑌 = (𝑃𝑋/𝑇𝑋)/(𝑃𝑌 /𝑇𝑌 ) = (90000/300)/(120000/400) = 1."
+   ],
+   "solution": [
+    "For equal volumes, 𝑛𝑋/𝑛𝑌 = (𝑃𝑋/𝑇𝑋)/(𝑃𝑌 /𝑇𝑌 ) = (90000/300)/(120000/400) = 1.",
+    "Both gases are monatomic, so the atom-number ratio is also 1.",
+    "Their amounts are equal but their molar masses differ: 𝑚𝑋/𝑚𝑌 = 𝑀 (Ne)/𝑀 (He) = 20.18/4.00 = 5.045, or 5.05."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(a) 1.00; (b) 5.05.",
+    "accept": []
+   },
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-23",
+   "node": "c-s1-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A rigid container of volume 2.40 × 10−3 m3 contains ideal gas at 300 K. Its gauge reads 72.0 kPa above the surrounding atmospheric pressure of 99.0 kPa. Calculate the gas amount. Explain why using 72.0 kPa alone would give an incorrect result.",
+   "hints": [
+    "The absolute pressure is the atmospheric pressure plus the gauge reading: 𝑃 = (99.0 + 72.0) × 103 = 1.71 × 105 Pa."
+   ],
+   "solution": [
+    "The absolute pressure is the atmospheric pressure plus the gauge reading: 𝑃 = (99.0 + 72.0) × 103 = 1.71 × 105 Pa.",
+    "Therefore 𝑛 = 𝑃 𝑉 𝑅𝑇 = (1.71 × 105)(2.40 × 10−3) 8.31(300) = 0.164621 mol.",
+    "Gauge pressure omits the atmospheric contribution, so using it alone underestimates the amount."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "0.165 mol; the ideal gas equation requires absolute pressure.",
+    "accept": []
+   },
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-24",
+   "node": "c-s1-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Heating a fixed amount of ideal gas in a rigid vessel raises its temperature by 90.0 K. The pressure increases from 1.20 × 105 to 1.65 × 105 Pa. Determine the initial temperature in kelvin and in degrees Celsius.",
+   "hints": [
+    "For fixed 𝑛 and 𝑉 , 𝑃 /𝑇 is constant."
+   ],
+   "solution": [
+    "For fixed 𝑛 and 𝑉 , 𝑃 /𝑇 is constant.",
+    "If the initial temperature is 𝑇 , then 𝑇 + 90.0 𝑇 = 1.65 1.20 = 1.375.",
+    "Thus 0.375𝑇 = 90.0, giving 𝑇 = 240 K.",
+    "The book convention gives 𝜃 = 240 − 273 = −33.0∘C."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "240 K, or −33.0∘C.",
+    "accept": [
+     "240 K, or -33.0∘C."
+    ]
+   },
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-25",
+   "node": "c-s1-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "An ideal gas initially occupies 4.00 × 10−4 m3 at 300 K and 1.50 × 105 Pa. A freely moving piston maintains this pressure until the volume reaches a stop at 5.00 × 10−4 m3. The fixed gas sample is heated to 400 K. Calculate (a) the temperature when the piston reaches the stop and (b) the final pressure.",
+   "hints": [
+    "Before the stop, pressure is constant and 𝑉 /𝑇 is constant, so 𝑇stop = 300(5.00/4.00) = 375 K."
+   ],
+   "solution": [
+    "Before the stop, pressure is constant and 𝑉 /𝑇 is constant, so 𝑇stop = 300(5.00/4.00) = 375 K.",
+    "The piston then stops and the volume is fixed.",
+    "Heating from 375 to 400 K therefore gives 𝑃𝑓 = (1.50 × 105)(400/375) = 1.60 × 105 Pa."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(a) 375 K; (b) 1.60 × 105 Pa.",
+    "accept": [
+     "(a) 375 K; (b) 1.60 x 105 Pa.",
+     "(a) 375 K; (b) 1.60 * 105 Pa."
+    ]
+   },
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-26",
+   "node": "c-s1-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A real gas remains gaseous as it is cooled at fixed amount and volume. Its measured pressure becomes lower than the ideal-gas prediction, and this difference grows on further cooling. The particles’ own volume is still negligible compared with the vessel volume. Which explanation best accounts for the observation?",
+   "hints": [
+    "Intermolecular attractions pull particles towards the bulk gas and reduce their momentum transfer to the walls relative to the ideal model."
+   ],
+   "solution": [
+    "Intermolecular attractions pull particles towards the bulk gas and reduce their momentum transfer to the walls relative to the ideal model.",
+    "Their influence becomes more significant relative to particle kinetic energy on cooling.",
+    "Finite particle volume is explicitly negligible here, while changes in particle identity or loss of particles are not implied.",
+    "B gives the relevant limitation of the model."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "The particles have become massless as the temperature falls.",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "Attractive intermolecular forces reduce the pressure below the ideal prediction.",
+     "correct": true
+    },
+    {
+     "text": "Elastic collisions prevent the gas from exerting pressure.",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "Cooling necessarily removes gas particles from a sealed vessel.",
+     "why": "Not the best match for the stem; compare with the correct option."
+    }
+   ],
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-27",
+   "node": "c-s1-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "An experiment claims to follow one sealed sample of a non-reacting ideal gas through three states. The measurements are assumed accurate. State 𝑃 /Pa 𝑉 /m3 𝑇 /K 𝐴 1.00 × 105 2.00 × 10−3 300 𝐵 1.20 × 105 2.00 × 10−3 360 𝐶 1.50 × 105 3.00 × 10−3 450 Identify the pair of states consistent with unchanged gas amount. Determine the percentage change in amount between A and C, and state what this implies about the claim.",
+   "hints": [
+    "Since 𝑛 = 𝑃 𝑉 /(𝑅𝑇 ), compare 𝑃 𝑉 /𝑇."
+   ],
+   "solution": [
+    "Since 𝑛 = 𝑃 𝑉 /(𝑅𝑇 ), compare 𝑃 𝑉 /𝑇.",
+    "A gives 200/300 = 2/3 J K−1, B gives 240/360 = 2/3 J K−1, and C gives 450/450 = 1.00 J K−1.",
+    "Hence 𝑛𝐶/𝑛𝐴 = 1/(2/3) = 1.50.",
+    "With accurate readings, ideal behaviour and no chemical change, extra gas must have entered; all three states cannot describe a sealed sample of unchanged composition."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "A and B; a 50.0%increase from A to C, so the sealed-sample claim is inconsistent.",
+    "accept": []
+   },
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-28",
+   "node": "c-s1-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A syringe is connected to a pressure sensor by a tube of unknown fixed internal volume 𝑉𝑑. No gas escapes. At 300 K, the absolute pressure is 1.20 × 105 Pa when the syringe reads 40.0 cm3, and 2.00 × 105 Pa when it reads 20.0 cm3. Assume ideal behaviour throughout. Find (a) 𝑉𝑑 in m 3 and (b) the gas amount.",
+   "hints": [
+    "The gas occupies the syringe and tube together."
+   ],
+   "solution": [
+    "The gas occupies the syringe and tube together.",
+    "At constant temperature, (1.20 × 105)(40.0 × 10−6 + 𝑉𝑑) = (2.00 × 105)(20.0 × 10−6 + 𝑉𝑑).",
+    "Thus 0.800 = 8.00 × 104𝑉𝑑, giving 𝑉𝑑 = 1.00 × 10−5 m3.",
+    "At the first state the total volume is 5.00 × 10−5 m3, so 𝑛 = 6.00/[8.31(300)] = 2.40674 × 10−3 mol."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(a) 1.00 × 10−5 m3; (b) 2.41 × 10−3 mol.",
+    "accept": [
+     "(a) 1.00 x 10−5 m3; (b) 2.41 x 10−3 mol.",
+     "(a) 1.00 * 10−5 m3; (b) 2.41 * 10−3 mol.",
+     "(a) 1.00 × 10-5 m3; (b) 2.41 × 10-3 mol."
+    ]
+   },
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-29",
+   "node": "c-s1-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "An insoluble gas is collected over water at 298 K. The gas space has volume 2.50 × 10−4 m3 and total pressure 1.02 × 105 Pa. Water vapour contributes 3.20 × 103 Pa. For this ideal mixture, use 𝑃dry = 𝑃total − 𝑃water. Calculate (a) the amount of dry gas and (b) its volume after drying at 273 K and 1.00 × 105 Pa.",
+   "hints": [
+    "The dry-gas contribution is 𝑃dry = 102000 − 3200 = 98800 Pa."
+   ],
+   "solution": [
+    "The dry-gas contribution is 𝑃dry = 102000 − 3200 = 98800 Pa.",
+    "Hence 𝑛dry = 98800(2.50 × 10−4) 8.31(298) = 9.97424 × 10−3 mol.",
+    "Drying removes only water, so this amount is retained.",
+    "The final dry volume is 𝑉 = 𝑛𝑅𝑇 /𝑃 = (9.97424 × 10−3)(8.31)(273)/105 = 2.26279 × 10−4 m3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(a) 9.97 × 10−3 mol; (b) 2.26 × 10−4 m3.",
+    "accept": [
+     "(a) 9.97 x 10−3 mol; (b) 2.26 x 10−4 m3.",
+     "(a) 9.97 * 10−3 mol; (b) 2.26 * 10−4 m3.",
+     "(a) 9.97 × 10-3 mol; (b) 2.26 × 10-4 m3."
+    ]
+   },
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-30",
+   "node": "c-s1-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A 1.209 g sample contains only helium and neon. It behaves ideally and occupies 2.493 × 10−3 m3 at 300 K and 1.00 × 105 Pa. Determine the mole fraction of neon. The total amount is the sum of the two gas amounts.",
+   "hints": [
+    "The total amount is 𝑛 = 𝑃 𝑉 /(𝑅𝑇 ) = 249.3/2493 = 0.1000 mol, so the mixture’s average molar mass is 1.209/0.1000 = 12.09 g mol−1."
+   ],
+   "solution": [
+    "The total amount is 𝑛 = 𝑃 𝑉 /(𝑅𝑇 ) = 249.3/2493 = 0.1000 mol, so the mixture’s average molar mass is 1.209/0.1000 = 12.09 g mol−1.",
+    "If neon has mole fraction 𝑥, 12.09 = 20.18𝑥 + 4.00(1 − 𝑥).",
+    "Thus 16.18𝑥 = 8.09 and 𝑥 = 0.500.",
+    "This is a mole fraction, not a mass fraction."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "0.500, or 50.0%by amount.",
+    "accept": []
+   },
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-31",
+   "node": "c-s1-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A frictionless gas syringe initially contains 25.0 cm3 of air at 298 K. A reaction adds a non-reacting gaseous product to it over 60.0 s. The final gas space is 90.0 cm3 at 308 K. Absolute pressure remains 1.00 × 105 Pa. Assume ideal behaviour, no leaks and no gas dissolution. Find the mean rate of gas production in mol s −1.",
+   "hints": [
+    "The initial air remains present, so the amount produced is the final total amount minus the initial amount."
+   ],
+   "solution": [
+    "The initial air remains present, so the amount produced is the final total amount minus the initial amount.",
+    "Convert the volumes to 25.0 × 10−6 and 90.0 × 10−6 m3: Δ𝑛 Δ𝑡 = 105 8.31(60.0)( 90.0 × 10−6 308 − 25.0 × 10−6 298 ) = 4.17800 × 10−5 mol s−1.",
+    "Subtracting the volumes before correcting for their different temperatures would not give the correct amount change."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "4.18 × 10−5 mol s−1.",
+    "accept": [
+     "4.18 x 10−5 mol s−1.",
+     "4.18 * 10−5 mol s−1.",
+     "4.18 × 10-5 mol s-1."
+    ]
+   },
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-32",
+   "node": "c-s1-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "For two ideal gases X and Y at the same fixed temperature, plots of mass density 𝜌 against absolute pressure 𝑃 are straight lines through the origin. Their gradients have ratio 𝑠𝑋 ∶ 𝑠 𝑌 = 2 ∶ 5 . At a common pressure and this same temperature, which pair is correct? Here 𝑁 /𝑉 is the number of gas particles per unit volume.",
+   "hints": [
+    "Combining 𝑛 = 𝑚/𝑀 with 𝑃 𝑉 = 𝑛𝑅𝑇 gives 𝜌 = 𝑃 𝑀 /(𝑅𝑇 )."
+   ],
+   "solution": [
+    "Combining 𝑛 = 𝑚/𝑀 with 𝑃 𝑉 = 𝑛𝑅𝑇 gives 𝜌 = 𝑃 𝑀 /(𝑅𝑇 ).",
+    "Thus the density gradient is 𝑀 /(𝑅𝑇 ), and 𝑀𝑋/𝑀𝑌 = 𝑠 𝑋/𝑠𝑌 = 2/5.",
+    "Also 𝑁 /𝑉 = 𝑁 𝐴𝑃 /(𝑅𝑇 ), which is independent of molar mass.",
+    "The particle-number densities are equal, so D is correct."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "𝑀𝑋/𝑀𝑌 = 5/2; (𝑁 /𝑉 )𝑋/(𝑁 /𝑉 )𝑌 = 1",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "𝑀𝑋/𝑀𝑌 = 2/5; (𝑁 /𝑉 )𝑋/(𝑁 /𝑉 )𝑌 = 2/5",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "𝑀𝑋/𝑀𝑌 = 1; (𝑁 /𝑉 ) 𝑋/(𝑁 /𝑉 )𝑌 = 5/2",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "𝑀𝑋/𝑀𝑌 = 2/5; (𝑁 /𝑉 )𝑋/(𝑁 /𝑉 )𝑌 = 1",
+     "correct": true
+    }
+   ],
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-33",
+   "node": "c-s1-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "An ideal-gas sample is sealed in a rigid 2.00 × 10−3 m3 vessel. A sensor reads 1.20 × 105 Pa at 20.0∘C and 1.44 × 105 Pa at 80.0∘C. The sensor has a constant additive offset 𝑏: 𝑃read = 𝑃true + 𝑏. Determine 𝑏 and the gas amount.",
+   "hints": [
+    "With 𝑇 = 293 and 353 K, the model is 𝑃read = (𝑛𝑅/𝑉 )𝑇 + 𝑏."
+   ],
+   "solution": [
+    "With 𝑇 = 293 and 353 K, the model is 𝑃read = (𝑛𝑅/𝑉 )𝑇 + 𝑏.",
+    "The offset cancels when readings are subtracted, giving 𝑛𝑅/𝑉 = (144000 − 120000)/(353 − 293) = 400 Pa K−1.",
+    "Therefore 𝑏 = 120000 − 400(293) = 2800 Pa and 𝑛 = 400(2.00 × 10−3)/8.31 = 0.0962696 mol."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑏 = 2.80 × 103 Pa; 𝑛 = 0.0963 mol.",
+    "accept": [
+     "𝑏 = 2.80 x 103 Pa; 𝑛 = 0.0963 mol.",
+     "𝑏 = 2.80 * 103 Pa; 𝑛 = 0.0963 mol."
+    ]
+   },
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-34",
+   "node": "c-s1-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "A rigid cylinder of volume 5.00 × 10−3 m3 contains an ideal gas at 3.00 × 106 Pa. It supplies balloons, each requiring 1.00 × 10−3 m3 of gas at 1.00 × 105 Pa. The cylinder and filled balloons are all at 298 K. Gas transfer stops when cylinder pressure reaches 1.00 × 105 Pa. Neglect transfer losses and balloon membrane pressure. Calculate the maximum number of complete balloons.",
+   "hints": [
+    "Some gas must remain in the cylinder at the stopping pressure."
+   ],
+   "solution": [
+    "Some gas must remain in the cylinder at the stopping pressure.",
+    "Its usable amount is Δ𝑛 = (𝑃 𝑖 − 𝑃𝑓)𝑉𝑐/(𝑅𝑇 ), while each balloon needs 𝑛𝑏 = 𝑃𝑏𝑉𝑏/(𝑅𝑇 ).",
+    "Their ratio is Δ𝑛 𝑛𝑏 = (3.00 × 106 − 1.00 × 105)(5.00 × 10−3) (1.00 × 105)(1.00 × 10−3) = 145.",
+    "All factors use the same temperature, which cancels.",
+    "No fractional balloon needs discarding for these data."
+   ],
+   "misconceptions": [],
+   "format": "numeric",
+   "skill": "calculation",
+   "answer": {
+    "value": 145.0,
+    "tol": 0.005,
+    "units": "balloons."
+   },
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-35",
+   "node": "c-s1-5",
+   "difficulty": 2,
+   "minutes": 3,
+   "prompt": "Two bulbs, each of volume 1.00 × 10−3 m3, are connected by a tube of negligible volume. One bulb is maintained at 300 K and the other at 600 K. Together they contain 0.0900 mol of a non-reacting ideal gas. At steady conditions their pressures are equal. Calculate the common pressure and explain why using the arithmetic mean temperature with the total volume is incorrect.",
+   "hints": [
+    "Apply the gas equation separately and add amounts: 0.0900 = 𝑃 8.31( 1.00 × 10−3 300 + 1.00 × 10−3 600 ) ."
+   ],
+   "solution": [
+    "Apply the gas equation separately and add amounts: 0.0900 = 𝑃 8.31( 1.00 × 10−3 300 + 1.00 × 10−3 600 ) .",
+    "This gives 𝑃 = 149580 Pa.",
+    "At the same pressure and volume, the colder bulb contains twice the amount in the hotter bulb.",
+    "The arithmetic mean 450 K weights volumes equally but does not account for this unequal distribution of particles; the appropriate effective temperature here is 400 K."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "1.50 × 105 Pa; the amounts in the two bulbs are unequal.",
+    "accept": [
+     "1.50 x 105 Pa; the amounts in the two bulbs are unequal.",
+     "1.50 * 105 Pa; the amounts in the two bulbs are unequal."
+    ]
+   },
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-36",
+   "node": "c-s1-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "An ideal-gas mixture initially contains 2.00 mol of N 2, 3.00 mol of H 2 and 1.00 mol of Ar at 300 K. In a model process, 40.0%of the initial N 2 reacts according to N 2(g) +3 H2(g) →2 NH3(g). All NH 3 is then removed without removing other gases. The final gas occupies the original volume at 360 K. What is 𝑃𝑓/𝑃𝑖?",
+   "hints": [
+    "The reacting nitrogen amount is 0.400(2.00) = 0.800 mol, consuming 2.40 mol hydrogen."
+   ],
+   "solution": [
+    "The reacting nitrogen amount is 0.400(2.00) = 0.800 mol, consuming 2.40 mol hydrogen.",
+    "After removing ammonia, the amounts are 1.20 mol nitrogen, 0.600 mol hydrogen and 1.00 mol argon: 𝑛𝑓 = 2.80 mol, compared with 𝑛𝑖 = 6.00 mol.",
+    "At unchanged volume, 𝑃𝑓/𝑃𝑖 = (𝑛𝑓/𝑛𝑖)(𝑇𝑓/𝑇𝑖) = (2.80/6.00)(360/300) = 0.560, so A is correct."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "0.560",
+     "correct": true
+    },
+    {
+     "text": "0.467",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "0.880",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "1.20",
+     "why": "Not the best match for the stem; compare with the correct option."
+    }
+   ],
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-37",
+   "node": "c-s1-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Bulb A has volume 2.00 × 10−3 m3 and initially contains ideal gas at 8.00 × 104 Pa. Bulb B has volume 3.00 × 10−3 m3 and is initially evacuated. In each cycle, A is connected to B, the gas reaches uniform temperature and pressure, the connection is closed, and B alone is evacuated again. Temperature is constant and connecting-tube volume is negligible. Find (a) the minimum number of cycles needed to leave less than 1.00%of A’s original amount in A and (b) A’s pressure then.",
+   "hints": [
+    "After each expansion, the fraction retained in A is 𝑉𝐴/(𝑉𝐴 + 𝑉𝐵) = 2/5 = 0.400."
+   ],
+   "solution": [
+    "After each expansion, the fraction retained in A is 𝑉𝐴/(𝑉𝐴 + 𝑉𝐵) = 2/5 = 0.400.",
+    "Closing the connection and emptying B does not change A further.",
+    "Thus 𝑛𝑘/𝑛0 = (0.400)𝑘.",
+    "Five cycles leave 0.01024 = 1.024%, which is too much; six leave 0.004096 = 0.4096%.",
+    "With A’s volume and temperature fixed between cycles, 𝑃6 = 𝑃0(0.400)6 = (8.00 × 104)(0.004096) = 327.68 Pa."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(a) 6 cycles; (b) 328 Pa.",
+    "accept": []
+   },
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-38",
+   "node": "c-s1-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "Bulb A has volume 2.00 × 10−3 m3 and contains ideal gas at 1.80 × 105 Pa and 300 K. Bulb B contains the same gas at 9.00 × 104 Pa and 450 K, but its volume is unknown. The bulbs are connected without loss or reaction. Both finally reach 350 K and 1.20 × 105 Pa. Neglect tube volume. Determine B’s volume and its initial gas amount.",
+   "hints": [
+    "Conservation of total amount gives (1.80 × 105)(2.00 × 10−3) 300 + 9.00 × 104𝑉𝐵 450 = 1.20 × 105(2.00 × 10−3 + 𝑉𝐵) 350 , after cancelling 𝑅."
+   ],
+   "solution": [
+    "Conservation of total amount gives (1.80 × 105)(2.00 × 10−3) 300 + 9.00 × 104𝑉𝐵 450 = 1.20 × 105(2.00 × 10−3 + 𝑉𝐵) 350 , after cancelling 𝑅.",
+    "Hence 1.20 + 200𝑉𝐵 = 0.685714 + 342.857𝑉𝐵, so 𝑉𝐵 = 3.60 × 10−3 m3.",
+    "Initially 𝑛𝐵,𝑖 = (9.00 × 104)(3.60 × 10−3)/[8.31(450)] = 0.0866426 mol."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑉𝐵 = 3.60 × 10−3 m3; 𝑛𝐵,𝑖 = 0.0866 mol.",
+    "accept": [
+     "𝑉𝐵 = 3.60 x 10−3 m3; 𝑛𝐵,𝑖 = 0.0866 mol.",
+     "𝑉𝐵 = 3.60 * 10−3 m3; 𝑛𝐵,𝑖 = 0.0866 mol.",
+     "𝑉𝐵 = 3.60 × 10-3 m3; 𝑛𝐵,𝑖 = 0.0866 mol."
+    ]
+   },
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-39",
+   "node": "c-s1-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A rigid 1.00 × 10−3 m3 flask initially contains residual air at 1.50 × 104 Pa and 300 K. Exactly 1.040 g of a pure non-reacting gas is added without losing air. At 375 K, the total pressure is 1.20 × 105 Pa. Treat both gases as ideal and use 𝑃total = 𝑃air + 𝑃added. Find (a) the added gas’s molar mass and (b) the percentage error if all final pressure were incorrectly attributed to the added gas.",
+   "hints": [
+    "The air amount and flask volume are unchanged, so its final contribution is 𝑃air = 15000(375/300) = 18750 Pa."
+   ],
+   "solution": [
+    "The air amount and flask volume are unchanged, so its final contribution is 𝑃air = 15000(375/300) = 18750 Pa.",
+    "Thus the added gas contributes 101250 Pa.",
+    "Its molar mass is 𝑀 = 𝑚𝑅𝑇 𝑃added𝑉 = 1.040(8.31)(375) 101250(1.00 × 10−3)= 32.0089 g mol−1.",
+    "Ignoring air gives 𝑀wrong = 27.0075 g mol−1.",
+    "Its fractional underestimate is 1 − 𝑀wrong/𝑀 = 1 − 101250/120000 = 0.15625, or 15.6%."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(a) 32.0 g mol−1; (b) 15.6%too low.",
+    "accept": [
+     "(a) 32.0 g mol-1; (b) 15.6%too low."
+    ]
+   },
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-40",
+   "node": "c-s1-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "An ideal mixture of helium and carbon dioxide occupies 3.00 × 10−3 m3 at 300 K and 1.50 × 105 Pa. An absorbent removes all the carbon dioxide without affecting helium. The dry remaining gas occupies the same volume at 330 K and 6.60 × 104 Pa. Absorbent volume is negligible. Determine (a) the original carbon dioxide mole fraction and (b) the original mass of each gas.",
+   "hints": [
+    "Initially 𝑛𝑖 = (1.50 × 105)(3.00 × 10−3)/[8.31(300)] = 0.180505 mol."
+   ],
+   "solution": [
+    "Initially 𝑛𝑖 = (1.50 × 105)(3.00 × 10−3)/[8.31(300)] = 0.180505 mol.",
+    "The remaining amount is pure helium: 𝑛He = (6.60 × 104)(3.00 × 10−3)/[8.31(330)] = 0.0722022 mol.",
+    "Thus 𝑛CO2 = 0.108303 mol and 𝑥CO2 = 0.108303/0.180505 = 0.600.",
+    "The masses are 0.108303(44.01) = 4.76643 g and 0.0722022(4.00) = 0.288809 g."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(a) 0.600; (b) 4.77 g of CO 2 and 0.289 g of He.",
+    "accept": []
+   },
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-41",
+   "node": "c-s1-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A hydrocarbon contains 85.6% carbon and 14.4% hydrogen by mass. A 0.809 g gas sample occupies 4.00 × 10−4 m3 at 320 K and 9.60 × 104 Pa. Assume ideal behaviour. Determine its empirical formula, molar mass and molecular formula.",
+   "hints": [
+    "For a 100 g sample, the mole ratio is C ∶ H = (85.6/12.01) ∶ (14.4/1.01) = 7.127 ∶ 14.257, approximately 1 ∶ 2, giving CH 2."
+   ],
+   "solution": [
+    "For a 100 g sample, the mole ratio is C ∶ H = (85.6/12.01) ∶ (14.4/1.01) = 7.127 ∶ 14.257, approximately 1 ∶ 2, giving CH 2.",
+    "The gas data give 𝑀 = 𝑚𝑅𝑇 𝑃 𝑉 = 0.809(8.31)(320) (9.60 × 104)(4.00 × 10−4)= 56.0233 g mol−1.",
+    "The empirical-formula mass is 12.01 + 2(1.01) = 14.03, and 56.0233/14.03 = 3.993, consistent with four empirical units.",
+    "Hence the molecular formula is C 4 H8."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "CH2; 56.0 g mol−1; C 4 H8.",
+    "accept": [
+     "CH2; 56.0 g mol-1; C 4 H8."
+    ]
+   },
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-42",
+   "node": "c-s1-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "An ideal gas of known mass fills a flask and its neck at one uniform pressure. The flask contains 3 4 of the total gas-space volume at 400 K; the neck contains 1 4 at 300 K. A student calculates the molar mass using the total volume and assumes 400 K throughout. What is 𝑀calculated/𝑀true?",
+   "hints": [
+    "The true amount is the sum in the two regions: 𝑛true = (𝑃 𝑉 /𝑅)[(3/4)/400 + (1/4)/300]."
+   ],
+   "solution": [
+    "The true amount is the sum in the two regions: 𝑛true = (𝑃 𝑉 /𝑅)[(3/4)/400 + (1/4)/300].",
+    "The student’s amount is 𝑛calculated = 𝑃 𝑉 /(400𝑅).",
+    "Since 𝑀 = 𝑚/𝑛 , 𝑀calculated 𝑀true = 𝑛true 𝑛calculated = 3 4 + 1 4 400 300 = 13 12.",
+    "The colder neck holds more particles than the student’s uniform-temperature model allows, so the calculated molar mass is too high.",
+    "C is correct."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "12/13",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "1",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "13/12",
+     "correct": true
+    },
+    {
+     "text": "4/3",
+     "why": "Not the best match for the stem; compare with the correct option."
+    }
+   ],
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-43",
+   "node": "c-s1-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A rigid flask is filled separately with pure helium and an unknown ideal gas at the same conditions: 𝑃 = (100.0 ± 0.5)kPa, 𝑉 = (5.00 ± 0.01) × 10−4 m3 and 𝑇 = (300 ± 1) K. The total masses are (41.223 ± 0.001)g with helium and (42.025 ± 0.001)g with the unknown gas. The flask’s mass is unchanged. Determine (a) the unknown molar mass and (b) its maximum absolute uncertainty to two significant figures. Treat 𝑀 (He) = 4.00 g mol−1 and 𝑅 as exact; use the book’s uncertainty rules.",
+   "hints": [
+    "The amounts in the two fillings are equal, so the mass difference is Δ𝑚 = 𝑛(𝑀𝑋 − 𝑀He)."
+   ],
+   "solution": [
+    "The amounts in the two fillings are equal, so the mass difference is Δ𝑚 = 𝑛(𝑀𝑋 − 𝑀He).",
+    "The flask mass cancels.",
+    "Here Δ𝑚 = 0.802 g, hence 𝑀𝑋 = 4.00 + Δ𝑚𝑅𝑇 𝑃 𝑉 = 4.00 + 39.98772 = 43.98772 g mol−1.",
+    "The maximum uncertainty in the mass difference is 0.001 + 0.001 = 0.002 g.",
+    "Only the calculated term 𝐷 = 𝑀𝑋 − 4.00 carries uncertainty: 𝛿𝐷 𝐷 = 0.002 0.802+ 1 300 + 0.5 100.0+ 0.01 5.00 = 0.0128271.",
+    "Thus 𝛿𝑀𝑋 = 𝛿𝐷 = 39.98772(0.0128271) = 0.512926 g mol−1, or 0.51 g mol−1."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(a) 44.0 g mol−1; (b) 0.51 g mol−1.",
+    "accept": [
+     "(a) 44.0 g mol-1; (b) 0.51 g mol-1."
+    ]
+   },
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-44",
+   "node": "c-s1-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A model vessel initially contains only ideal hydrogen and oxygen at 300 K, 1.50 × 105 Pa and 1.00 × 10−3 m3. They react completely according to 2 H 2(g) +O2(g) →2 H2 O. All water is removed, with no loss of any unreacted gas. The dry remainder is identified as oxygen and has pressure 3.25 × 104 Pa at 325 K in the original volume. Find (a) the initial hydrogen mole fraction and (b) the mass of water formed.",
+   "hints": [
+    "Initially 𝑛𝑖 = 150/[8.31(300)] = 0.0601685 mol."
+   ],
+   "solution": [
+    "Initially 𝑛𝑖 = 150/[8.31(300)] = 0.0601685 mol.",
+    "The remaining oxygen amount is 𝑛𝑟 = 32.5/[8.31(325)] = 0.0120337 mol.",
+    "Let the initial hydrogen amount be ℎ; then initial oxygen is 𝑛𝑖 − ℎ.",
+    "Since all hydrogen reacts, oxygen remaining is 𝑛𝑖 − ℎ − ℎ/2 = 𝑛 𝑖 − 1.5ℎ.",
+    "Hence ℎ = (𝑛𝑖 − 𝑛𝑟)/1.5 = 0.0320899 mol, giving 𝑥H2 = ℎ/𝑛 𝑖 = 0.533333.",
+    "Water forms in a 1 ∶ 1 mole ratio with hydrogen, so its mass is 0.0320899(18.02) = 0.578259 g."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(a) 0.533; (b) 0.578 g.",
+    "accept": []
+   },
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-45",
+   "node": "c-s1-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A rigid 5.00 × 10−3 m3 vessel contains 0.0100 mol of a gaseous hydrocarbon C xHy and 0.0800 mol of oxygen. Complete combustion occurs according to CxHy + (x + y/4)O2 → xCO2 + (y/2)H2 O. At 450 K, all products are gaseous and the total pressure is 7.479 × 104 Pa. Water and carbon dioxide are then completely removed without loss of oxygen. At 300 K, the remaining oxygen pressure is 1.4958 × 104 Pa in the same gas-space volume. Treat all gases as ideal. Determine 𝑥, 𝑦 and the hydrocarbon formula.",
+   "hints": [
+    "The hot product mixture contains 𝑛hot = (74790)(0.00500)/[8.31(450)] = 0.1000 mol."
+   ],
+   "solution": [
+    "The hot product mixture contains 𝑛hot = (74790)(0.00500)/[8.31(450)] = 0.1000 mol.",
+    "After combustion its components sum to 0.0100𝑥 + 0.00500𝑦 + {0.0800 − 0.0100(𝑥 + 𝑦/4)} = 0.0800 + 0.00250𝑦.",
+    "Thus 0.1000 = 0.0800 + 0.00250𝑦 , giving 𝑦 = 8 .",
+    "The remaining oxygen amount is (14958)(0.00500)/[8.31(300)] = 0.0300 mol; therefore 0.0500 mol was consumed.",
+    "Hence 0.0100(𝑥 + 𝑦/4) = 0.0500, so 𝑥 + 2 = 5 and 𝑥 = 3 .",
+    "The formula is C 3 H8, and the positive remaining oxygen amount confirms oxygen was in excess."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑥 = 3, 𝑦 = 8 ; C 3 H8.",
+    "accept": []
+   },
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-46",
+   "node": "c-s1-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A closed rigid vessel has gas-space volume 1.00×10−3 m3 and contains 0.500 g of a pure volatile substance with unknown molar mass 𝑀. No other substance is present, and liquid volume is negligible. At 300 K, liquid remains and the saturated vapour pressure is 8.00×103 Pa. At 350 K, all the substance is gaseous and its measured pressure is strictly below the saturated vapour pressure of 2.20 × 104 Pa. Treat the vapour as ideal. When liquid remains, the vapour is saturated; without liquid, pressure is (𝑚/𝑀 )𝑅𝑇 /𝑉. Deduce the allowed interval for 𝑀, giving the two boundary values to five significant figures.",
+   "hints": [
+    "At 300 K, some mass is still liquid."
+   ],
+   "solution": [
+    "At 300 K, some mass is still liquid.",
+    "If all 0.500 g were gaseous, its pressure would therefore exceed the saturation value: 0.500(8.31)(300) 𝑀 (1.00 × 10−3) > 8000, 𝑀 < 155.8125 g mol−1.",
+    "At 350 K, all of it is gaseous and its pressure is strictly below saturation: 0.500(8.31)(350) 𝑀 (1.00 × 10−3) < 22000, 𝑀 > 66.1022727 g mol−1.",
+    "Combining the strict inequalities gives the stated interval.",
+    "The phase observations bound the molar mass but do not determine one unique value."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "66.102 < 𝑀 /(g mol−1) < 155.81, with boundaries rounded to five significant figures.",
+    "accept": [
+     "66.102 < 𝑀 /(g mol-1) < 155.81, with boundaries rounded to five significant figures."
+    ]
+   },
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-47",
+   "node": "c-s1-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "In an ideal-gas model, 40.0% of an initial pure sample of N 2 O4 dissociates according to N2 O4(g) →2 NO2(g). Some of the well-mixed gas is then removed until pressure returns to its orig- inal value at the original temperature and volume. Assume no further reaction and no preferential removal of either species. What fractions of (i) the gas particles present just after dissociation and (ii) the nitrogen atoms present just after dissociation have been removed?",
+   "hints": [
+    "For an original amount 𝑛0, dissociation leaves 0.600𝑛0 of N2 O4 and forms 0.800𝑛0 of NO2, giving 1.400𝑛0 gas particles in mole units."
+   ],
+   "solution": [
+    "For an original amount 𝑛0, dissociation leaves 0.600𝑛0 of N2 O4 and forms 0.800𝑛0 of NO2, giving 1.400𝑛0 gas particles in mole units.",
+    "Restoring the original 𝑃 , 𝑇 , 𝑉 requires the total amount to return to 𝑛0.",
+    "The removed fraction of post-dissociation particles is (1.400 − 1.000)/1.400 = 2/7.",
+    "Non-preferential removal takes the same fraction of each species and therefore the same fraction of nitrogen atoms.",
+    "Both fractions are 2/7; D is correct."
+   ],
+   "misconceptions": [],
+   "format": "mcq",
+   "skill": "concept",
+   "choices": [
+    {
+     "text": "2/5; 2/5",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "2/7; 1/5",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "1/5; 2/7",
+     "why": "Not the best match for the stem; compare with the correct option."
+    },
+    {
+     "text": "2/7; 2/7",
+     "correct": true
+    }
+   ],
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-48",
+   "node": "c-s1-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A rigid vessel of volume 1.00 × 10−3 m3 contains a pure ideal gas. During slow heating from 300 to 450 K, gas is allowed to leave so that its absolute pressure stays at 1.00 × 105 Pa. The mass that leaves is 0.534 g. There is no inward flow, reaction or condensation, and the gas is uniform in temperature. Calculate (a) its molar mass and (b) the additional mass that would leave on further heating to 600 K at the same pressure and volume.",
+   "hints": [
+    "At fixed pressure and volume, 𝑛 = 𝑃 𝑉 /(𝑅𝑇 )."
+   ],
+   "solution": [
+    "At fixed pressure and volume, 𝑛 = 𝑃 𝑉 /(𝑅𝑇 ).",
+    "The amount lost during the first heating stage is Δ𝑛1 = 𝑃 𝑉 𝑅 ( 1 300 − 1 450) .",
+    "Hence 𝑀 = 0.534/Δ𝑛1 = 39.93786 g mol−1.",
+    "The ratio of amounts lost in the two stages is Δ𝑛2 Δ𝑛1 = 1/450 − 1/600 1/300 − 1/450= 1 2.",
+    "The gas composition is unchanged, so the second lost mass is 0.534/2 = 0.267 g.",
+    "Equal temperature increments do not release equal amounts."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "(a) 39.9 g mol−1; (b) 0.267 g.",
+    "accept": [
+     "(a) 39.9 g mol-1; (b) 0.267 g."
+    ]
+   },
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-49",
+   "node": "c-s1-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A 2.881 g ideal-gas mixture contains only He, N 2 and CO 2. It occupies 2.493 × 10−3 m3 at 300 K and 1.50 × 105 Pa. All CO 2 is selectively removed without loss of either other gas. The remainder occupies the same gas-space volume at 400 K and 1.60 × 105 Pa. Find the original amount and mole fraction of each component. Assume the removal introduces no additional gas.",
+   "hints": [
+    "The total initial amount is 𝑛𝑖 = (1.50 × 105)(2.493 × 10−3)/[8.31(300)] = 0.1500 mol."
+   ],
+   "solution": [
+    "The total initial amount is 𝑛𝑖 = (1.50 × 105)(2.493 × 10−3)/[8.31(300)] = 0.1500 mol.",
+    "The remainder is 𝑛𝑟 = (1.60 × 105)(2.493 × 10−3)/[8.31(400)] = 0.1200 mol.",
+    "Thus 𝑛CO2 = 0.0300 mol.",
+    "If ℎ and 𝑎 are the original amounts of He and N 2, ℎ + 𝑎 = 0.1200, 4.00ℎ + 28.02𝑎 + 44.01(0.0300) = 2.881.",
+    "Substitution gives 𝑎 = 0.0449917 mol and ℎ = 0.0750083 mol.",
+    "Divide each component amount by 0.1500 mol to obta in the stated mole fractions."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "He: 0.0750 mol, 𝑥 = 0.500; N 2: 0.0450 mol, 𝑥 = 0.300; CO 2: 0.0300 mol, 𝑥 = 0.200.",
+    "accept": []
+   },
+   "syllabus": "S1.5"
+  },
+  {
+   "id": "c-s1-5-50",
+   "node": "c-s1-5",
+   "difficulty": 3,
+   "minutes": 5,
+   "prompt": "A fixed ideal-gas sample at 300 K occupies an unknown rigid bulb of volume 𝑉0 and an adjustable additional volume 𝑣. A sensor reads 𝑃read = 𝑃 + 𝑏 , where 𝑃 is the true absolute pressure and 𝑏 is an unknown constant offset. The readings are 𝑣/m3 0 1.00 × 10 −3 3.00 × 10−3 𝑃read/Pa 1.55 × 105 1.05 × 105 6.50 × 104 Assume no leak, reaction or other gas space. Determine 𝑉0, 𝑏 and the gas amount. Show how the pressure differences can eliminate the sensor offset. S2.1 | The ionic model Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 143",
+   "hints": [
+    "Write 𝐾 = 𝑛𝑅𝑇 and 𝑎 = 1.00 × 10−3 m3."
+   ],
+   "solution": [
+    "Write 𝐾 = 𝑛𝑅𝑇 and 𝑎 = 1.00 × 10−3 m3.",
+    "Then 𝑃read = 𝐾/(𝑉0 + 𝑣) + 𝑏.",
+    "Differences eliminate 𝑏: 50000 = 𝐾𝑎 𝑉0(𝑉0 + 𝑎), 40000 = 2𝐾𝑎 (𝑉0 + 𝑎)(𝑉0 + 3𝑎).",
+    "Dividing gives 50000/40000 = (𝑉0 + 3𝑎)/(2𝑉0) = 1.25.",
+    "Hence 2.5𝑉0 = 𝑉 0 + 3𝑎, so 𝑉0 = 2𝑎 = 2.00 × 10−3 m3.",
+    "The first difference then gives 𝐾 = 300 Pa m3."
+   ],
+   "misconceptions": [],
+   "format": "short",
+   "skill": "calculation",
+   "answer": {
+    "text": "𝑉0 = 2.00 × 10−3 m3; 𝑏 = 5.00 × 103 Pa; 𝑛 = 0.120 mol.",
+    "accept": [
+     "𝑉0 = 2.00 x 10−3 m3; 𝑏 = 5.00 x 103 Pa; 𝑛 = 0.120 mol.",
+     "𝑉0 = 2.00 * 10−3 m3; 𝑏 = 5.00 * 103 Pa; 𝑛 = 0.120 mol.",
+     "𝑉0 = 2.00 × 10-3 m3; 𝑏 = 5.00 × 103 Pa; 𝑛 = 0.120 mol."
+    ]
+   },
    "syllabus": "S1.5"
   },
   {
@@ -7078,7 +11215,7 @@ window.CONTENT = {
    "node": "c-s2-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "In M3(PO4)2, each metal ion has 26 electrons. What is the atomic number of M? S2.2 | The covalent model Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 97",
+   "prompt": "In M3(PO4)2, each metal ion has 26 electrons. What is the atomic number of M? S2.2 | The covalent model Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 146",
    "hints": [
     "Two phosphate ions contribute −6, so each of the three metal ions has charge 2+."
    ],
@@ -7635,7 +11772,7 @@ window.CONTENT = {
    "node": "c-s2-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Hydrogenating one isolated C=C bond releases 120 kJ mol−1. Hydrogenating benzene completely to cyclohexane releases 208 kJ mol−1. Estimate benzene’s stabilization relative to a hypothetical ring with three isolated C=C bonds. S2.3 | The metallic model Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 100",
+   "prompt": "Hydrogenating one isolated C=C bond releases 120 kJ mol−1. Hydrogenating benzene completely to cyclohexane releases 208 kJ mol−1. Estimate benzene’s stabilization relative to a hypothetical ring with three isolated C=C bonds. S2.3 | The metallic model Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 149",
    "hints": [
     "The hypothetical ring would release 3(120) = 360 kJ mol−1."
    ],
@@ -8226,7 +12363,7 @@ window.CONTENT = {
      "why": "Not the best match for the stem; compare with the correct option."
     },
     {
-     "text": "M and X: stationary charged particles S2.4 | From models to materials Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 103",
+     "text": "M and X: stationary charged particles S2.4 | From models to materials Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 152",
      "why": "Not the best match for the stem; compare with the correct option."
     }
    ],
@@ -8762,7 +12899,7 @@ window.CONTENT = {
    "node": "c-s2-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "An interior polyester repeat has formula C8 H12 O4. It is formed from one diol molecule C4 H10 O2 and one dicarboxylic acid molecule, with loss of two waters. Find the acid’s molecular formula. S3.1 | The periodic table: Classification of elements Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 106",
+   "prompt": "An interior polyester repeat has formula C8 H12 O4. It is formed from one diol molecule C4 H10 O2 and one dicarboxylic acid molecule, with loss of two waters. Find the acid’s molecular formula. S3.1 | The periodic table: Classification of elements Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 155",
    "hints": [
     "Restore the eliminated atoms: repeat +2 H2 O gives C8 H16 O6."
    ],
@@ -9315,7 +13452,7 @@ window.CONTENT = {
    "node": "c-s3-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A first-row transition metal forms a 3+ ion with configuration [Ar]3𝑑5. What is the metal’s atomic number? S3.2 | Functional groups: Classification of organic compounds Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 109",
+   "prompt": "A first-row transition metal forms a 3+ ion with configuration [Ar]3𝑑5. What is the metal’s atomic number? S3.2 | Functional groups: Classification of organic compounds Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 158",
    "hints": [
     "The ion has 18+5 = 23 electrons."
    ],
@@ -9875,7 +14012,7 @@ window.CONTENT = {
      "why": "Not the best match for the stem; compare with the correct option."
     },
     {
-     "text": "CH3 CH2 OCH2 CHO R1.1 | Measuring enthalpy changes Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 112",
+     "text": "CH3 CH2 OCH2 CHO R1.1 | Measuring enthalpy changes Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 161",
      "why": "Not the best match for the stem; compare with the correct option."
     }
    ],
@@ -10403,7 +14540,7 @@ window.CONTENT = {
    "node": "c-r1-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 1.60 g sample contains NaOH and an inert impurity. Complete dissolution gives 100 g of solution and raises its temperature by 3.00 K. The cup heat capacity is 45.0 J K−1. Use 𝑐 = 4.18 J g −1 K−1, 𝑀 (NaOH) = 40.00 g mol−1, and Δ𝐻sol = −44.5 kJ mol−1. The impurity causes no heat change. Find the mass percentage of NaOH. R1.2 | Energy cycles in reactions Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 115",
+   "prompt": "A 1.60 g sample contains NaOH and an inert impurity. Complete dissolution gives 100 g of solution and raises its temperature by 3.00 K. The cup heat capacity is 45.0 J K−1. Use 𝑐 = 4.18 J g −1 K−1, 𝑀 (NaOH) = 40.00 g mol−1, and Δ𝐻sol = −44.5 kJ mol−1. The impurity causes no heat change. Find the mass percentage of NaOH. R1.2 | Energy cycles in reactions Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 164",
    "hints": [
     "The liquid and cup absorb [100(4.18) + 45.0](3.00) = 1389 J."
    ],
@@ -10946,7 +15083,7 @@ window.CONTENT = {
    "node": "c-r1-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 0.100 molmixture of methane and hydrogen releases 60.0 kJon complete combustion. Use combustion enthalpy magnitudes 890 and 286 kJ mol−1 for methane and hydrogen, respectively. Find methane’s mole percentage. R1.3 | Energy from fuels Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 118",
+   "prompt": "A 0.100 molmixture of methane and hydrogen releases 60.0 kJon complete combustion. Use combustion enthalpy magnitudes 890 and 286 kJ mol−1 for methane and hydrogen, respectively. Find methane’s mole percentage. R1.3 | Energy from fuels Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 167",
    "hints": [
     "Let methane’s amount be 𝑥 mol, so hydrogen’s is 0.100 − 𝑥."
    ],
@@ -11515,7 +15652,7 @@ window.CONTENT = {
      "why": "Not the best match for the stem; compare with the correct option."
     },
     {
-     "text": "H; 0.100 kg MJ−1. R1.4 | Entropy and spontaneity HL only 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 121",
+     "text": "H; 0.100 kg MJ−1. R1.4 | Entropy and spontaneity HL only 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 170",
      "correct": true
     }
    ],
@@ -12038,7 +16175,7 @@ window.CONTENT = {
    "node": "c-r1-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "At 300 K, A ⇌ B has 𝐾1 = 4.00 and B ⇌ C has 𝐾2 = 0.500. For the combined reaction A ⇌ C a mixture has 𝑄 = 10.0. Find Δ𝐺 in kJ mol−1. Use 𝑅 = 8.31 J mol−1 K−1. R2.1 | How much? The amount of chemical change Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 124",
+   "prompt": "At 300 K, A ⇌ B has 𝐾1 = 4.00 and B ⇌ C has 𝐾2 = 0.500. For the combined reaction A ⇌ C a mixture has 𝑄 = 10.0. Find Δ𝐺 in kJ mol−1. Use 𝑅 = 8.31 J mol−1 K−1. R2.1 | How much? The amount of chemical change Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 173",
    "hints": [
     "Adding the reactions multiplies their equilibrium constants: 𝐾 = 4.00(0.500) = 2.00 ."
    ],
@@ -12570,7 +16707,7 @@ window.CONTENT = {
    "node": "c-r2-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Add 5.585 g of Fe to 250 cm3 of 0.300 mol dm−3 CuSO4. The reaction Fe + Cu2+ → Fe2+ + Cu goes to completion with the limiting reagent. All copper and unreacted iron are collected dry, with no oxidation or other solid present. Use 𝑀 (Fe) = 55.85 and 𝑀 (Cu) = 63.55 g mol−1. Find the collected solid mass. R2.2 | How fast? The rate of chemical change Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 127",
+   "prompt": "Add 5.585 g of Fe to 250 cm3 of 0.300 mol dm−3 CuSO4. The reaction Fe + Cu2+ → Fe2+ + Cu goes to completion with the limiting reagent. All copper and unreacted iron are collected dry, with no oxidation or other solid present. Use 𝑀 (Fe) = 55.85 and 𝑀 (Cu) = 63.55 g mol−1. Find the collected solid mass. R2.2 | How fast? The rate of chemical change Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 176",
    "hints": [
     "There are 0.100 molFe and 0.0750 molcopper ions, so 0.0750 molCu forms and 0.0250 molFe remains."
    ],
@@ -13134,7 +17271,7 @@ window.CONTENT = {
    "node": "c-r2-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "At 298 K, an alternative catalytic pathway has activation energy 30.0 kJ mol−1 instead of 50.0 kJ mol−1, but its Arrhenius factor is only 0.0100 times the original. Find 𝑘cat/𝑘original for the two pathways. Use 𝑅 = 8.31 J mol−1 K−1. R2.3 | How far? The extent of chemical change Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 130",
+   "prompt": "At 298 K, an alternative catalytic pathway has activation energy 30.0 kJ mol−1 instead of 50.0 kJ mol−1, but its Arrhenius factor is only 0.0100 times the original. Find 𝑘cat/𝑘original for the two pathways. Use 𝑅 = 8.31 J mol−1 K−1. R2.3 | How far? The extent of chemical change Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 179",
    "hints": [
     "Divide the two Arrhenius expressions: 𝑘cat/𝑘original = (𝐴cat/𝐴original) exp[(𝐸original − 𝐸cat)/(𝑅𝑇 )]."
    ],
@@ -13695,7 +17832,7 @@ window.CONTENT = {
    "node": "c-r2-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "At 350 K, A(aq) ⇌ B(aq) has Δ𝐺∘ = −4.00 kJ mol−1. A fixed-volume mixture starts with [A] = 0.300 and [B] = 0.900 mol dm−3. Find the final equilibrium B concentration. Use 𝑅 = 8.31 J mol−1 K−1. R3.1 | Proton transfer reactions Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 133",
+   "prompt": "At 350 K, A(aq) ⇌ B(aq) has Δ𝐺∘ = −4.00 kJ mol−1. A fixed-volume mixture starts with [A] = 0.300 and [B] = 0.900 mol dm−3. Find the final equilibrium B concentration. Use 𝑅 = 8.31 J mol−1 K−1. R3.1 | Proton transfer reactions Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 182",
    "hints": [
     "Calculate 𝐾 = exp[4000/(8.31 × 350)]."
    ],
@@ -14234,7 +18371,7 @@ window.CONTENT = {
    "node": "c-r3-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "At 298 K, 25.0 cm3 of 0.100 mol dm−3 HA is exactly neutralized by 25.0 cm3 of 0.100 mol dm−3 NaOH. Given 𝐾a = 1.60 × 10 −5, calculate the equivalence-point pH. Assume additive volumes and small hydrolysis. R3.2 | Electron transfer reactions Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 136",
+   "prompt": "At 298 K, 25.0 cm3 of 0.100 mol dm−3 HA is exactly neutralized by 25.0 cm3 of 0.100 mol dm−3 NaOH. Given 𝐾a = 1.60 × 10 −5, calculate the equivalence-point pH. Assume additive volumes and small hydrolysis. R3.2 | Electron transfer reactions Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 185",
    "hints": [
     "The salt concentration is 0.00250/0.0500 = 0.0500 mol dm−3."
    ],
@@ -14773,7 +18910,7 @@ window.CONTENT = {
    "node": "c-r3-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A standard reaction transfers two electrons and has 𝐸∘ cell = +0.450 V. All coeﬀicients in its equation are multiplied by three. Give the new 𝐸∘ cell and Δ𝐺∘ per mole of the newly written reaction. R3.3 | Electron sharing reactions Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 139",
+   "prompt": "A standard reaction transfers two electrons and has 𝐸∘ cell = +0.450 V. All coeﬀicients in its equation are multiplied by three. Give the new 𝐸∘ cell and Δ𝐺∘ per mole of the newly written reaction. R3.3 | Electron sharing reactions Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 188",
    "hints": [
     "Cell potential is not multiplied when an equation is scaled."
    ],
@@ -15292,7 +19429,7 @@ window.CONTENT = {
    "node": "c-r3-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Use bond enthalpies C–H 439, Cl–Cl 243, H–Cl 431, and C–Cl 351 kJ mol −1. Calculate the total enthalpy change for the two propagation steps that convert methane and chlorine into chloromethane and HCl. R3.4 | Electron-pair sharing reactions Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 142",
+   "prompt": "Use bond enthalpies C–H 439, Cl–Cl 243, H–Cl 431, and C–Cl 351 kJ mol −1. Calculate the total enthalpy change for the two propagation steps that convert methane and chlorine into chloromethane and HCl. R3.4 | Electron-pair sharing reactions Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 191",
    "hints": [
     "Hydrogen abstraction breaks C–H and forms H–Cl, giving 439 − 431 = +8 kJ mol −1."
    ],
