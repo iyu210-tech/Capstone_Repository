@@ -5255,7 +5255,7 @@ window.CONTENT = {
    "node": "c-s1-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 30.0 g dry mixture contains A, B and C. In 50.0 g hot water, A and B dissolve completely while 4.00 g C is removed by filtration. Cooling to equilibrium yields 14.0 g pure A crystals and a mother liquor saturated with A; all B remains dissolved. A has hot/cold solubilities 60.0/10.0, and B has 50.0/20.0, in grams per 100 g water. Solubilities are independent, and there are no losses. Infer the original masses of A and B. For a fresh identical sample, find the water-mass interval that dissolves A and B hot, keeps B dissolved cold and recovers at least 80.0%of A. Give the maximum attainable recovery within that interval. S1.2 | The nuclear atom Shared + HL 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 111",
+   "prompt": "A 30.0 g dry mixture contains A, B and C. In 50.0 g hot water, A and B dissolve completely while 4.00 g C is removed by filtration. Cooling to equilibrium yields 14.0 g pure A crystals and a mother liquor saturated with A; all B remains dissolved. A has hot/cold solubilities 60.0/10.0, and B has 50.0/20.0, in grams per 100 g water. Solubilities are independent, and there are no losses. Infer the original masses of A and B. For a fresh identical sample, find the water-mass interval that dissolves A and B hot, keeps B dissolved cold and recovers at least 80.0%of A. Give the maximum attainable recovery within that interval.",
    "hints": [
     "After cooling, the 50.0 g water retains 5.00 g A, so the original A mass is 14.0 + 5.00 = 19.0 g."
    ],
@@ -6574,7 +6574,7 @@ window.CONTENT = {
    "node": "c-s1-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A prepared magnesium sample gives singly charged isotope peaks at 𝑚/𝑧 = 24, 25, 26, with unknown intensities. Its relative atomic mass is 25.20. A separation removes exactly half of its isotope-24 atoms, and no other atoms. A new isotope spectrum gives relative atomic mass 25.35. Use integer isotope masses. Determine the original peak-intensity ratio 24 ∶ 25 ∶ 26 in simplest whole numbers and the percentage of all original atoms retained. S1.3 | Electron configurations Shared + HL 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 119",
+   "prompt": "A prepared magnesium sample gives singly charged isotope peaks at 𝑚/𝑧 = 24, 25, 26, with unknown intensities. Its relative atomic mass is 25.20. A separation removes exactly half of its isotope-24 atoms, and no other atoms. A new isotope spectrum gives relative atomic mass 25.35. Use integer isotope masses. Determine the original peak-intensity ratio 24 ∶ 25 ∶ 26 in simplest whole numbers and the percentage of all original atoms retained.",
    "hints": [
     "Let the original isotope-24 and isotope-25 fractions be 𝑎 and 𝑏; the isotope-26 fraction is 1 − 𝑎 − 𝑏."
    ],
@@ -7941,7 +7941,7 @@ window.CONTENT = {
    "node": "c-s1-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "In a simplified atomic model, an unknown period-3 element has its first four successive ionization energies in the approximate ratio 1.00 ∶ 3.15 ∶ 4.75 ∶ 20.0 . Its neutral ground-state emission series converges at 207 nm. Another series ends at an excited state and converges to the same ionization limit at 400 nm. Identify the element and write the configuration of its 2+ ion. Calculate the wavelength for the excited-to-ground transition and the approximate third ionization energy in kJ mol −1. S1.4 | Counting particles by mass: The mole Shared 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 127",
+   "prompt": "In a simplified atomic model, an unknown period-3 element has its first four successive ionization energies in the approximate ratio 1.00 ∶ 3.15 ∶ 4.75 ∶ 20.0 . Its neutral ground-state emission series converges at 207 nm. Another series ends at an excited state and converges to the same ionization limit at 400 nm. Identify the element and write the configuration of its 2+ ion. Calculate the wavelength for the excited-to-ground transition and the approximate third ionization energy in kJ mol −1.",
    "hints": [
     "The largest jump occurs after three removals, identifying three valence electrons and group 13."
    ],
@@ -9305,7 +9305,7 @@ window.CONTENT = {
    "node": "c-s1-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 5.8198 g sample contains only MgCl 2 ⋅ xH2 O and anhydrous NaCl. It is dissolved and made up to 250.0 cm3. A 10.0 cm3 aliquot is diluted to 100.0 cm3; this final solution has [Mg2+] = 0.00800 and [Cl−] = 0.0280 mol dm−3. Assume complete dissociation. Determine 𝑥, the mass percentage of NaCl, and the number of water molecules of crystallization originally present in the sample. S1.5 | Ideal gases Shared 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 134",
+   "prompt": "A 5.8198 g sample contains only MgCl 2 ⋅ xH2 O and anhydrous NaCl. It is dissolved and made up to 250.0 cm3. A 10.0 cm3 aliquot is diluted to 100.0 cm3; this final solution has [Mg2+] = 0.00800 and [Cl−] = 0.0280 mol dm−3. Assume complete dissociation. Determine 𝑥, the mass percentage of NaCl, and the number of water molecules of crystallization originally present in the sample.",
    "hints": [
     "Undo the tenfold dilution: original concentrations are 0.0800 magnesium and 0.280 mol dm−3 chloride."
    ],
@@ -10690,7 +10690,7 @@ window.CONTENT = {
    "node": "c-s1-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A fixed ideal-gas sample at 300 K occupies an unknown rigid bulb of volume 𝑉0 and an adjustable additional volume 𝑣. A sensor reads 𝑃read = 𝑃 + 𝑏 , where 𝑃 is the true absolute pressure and 𝑏 is an unknown constant offset. The readings are 𝑣/m3 0 1.00 × 10 −3 3.00 × 10−3 𝑃read/Pa 1.55 × 105 1.05 × 105 6.50 × 104 Assume no leak, reaction or other gas space. Determine 𝑉0, 𝑏 and the gas amount. Show how the pressure differences can eliminate the sensor offset. S2.1 | The ionic model Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 143",
+   "prompt": "A fixed ideal-gas sample at 300 K occupies an unknown rigid bulb of volume 𝑉0 and an adjustable additional volume 𝑣. A sensor reads 𝑃read = 𝑃 + 𝑏 , where 𝑃 is the true absolute pressure and 𝑏 is an unknown constant offset. The readings are 𝑣/m3 0 1.00 × 10 −3 3.00 × 10−3 𝑃read/Pa 1.55 × 105 1.05 × 105 6.50 × 104 Assume no leak, reaction or other gas space. Determine 𝑉0, 𝑏 and the gas amount. Show how the pressure differences can eliminate the sensor offset.",
    "hints": [
     "Write 𝐾 = 𝑛𝑅𝑇 and 𝑎 = 1.00 × 10−3 m3."
    ],
@@ -11215,7 +11215,7 @@ window.CONTENT = {
    "node": "c-s2-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "In M3(PO4)2, each metal ion has 26 electrons. What is the atomic number of M? S2.2 | The covalent model Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 146",
+   "prompt": "In M3(PO4)2, each metal ion has 26 electrons. What is the atomic number of M?",
    "hints": [
     "Two phosphate ions contribute −6, so each of the three metal ions has charge 2+."
    ],
@@ -11772,7 +11772,7 @@ window.CONTENT = {
    "node": "c-s2-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Hydrogenating one isolated C=C bond releases 120 kJ mol−1. Hydrogenating benzene completely to cyclohexane releases 208 kJ mol−1. Estimate benzene’s stabilization relative to a hypothetical ring with three isolated C=C bonds. S2.3 | The metallic model Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 149",
+   "prompt": "Hydrogenating one isolated C=C bond releases 120 kJ mol−1. Hydrogenating benzene completely to cyclohexane releases 208 kJ mol−1. Estimate benzene’s stabilization relative to a hypothetical ring with three isolated C=C bonds.",
    "hints": [
     "The hypothetical ring would release 3(120) = 360 kJ mol−1."
    ],
@@ -12363,7 +12363,7 @@ window.CONTENT = {
      "why": "Not the best match for the stem; compare with the correct option."
     },
     {
-     "text": "M and X: stationary charged particles S2.4 | From models to materials Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 152",
+     "text": "M and X: stationary charged particles",
      "why": "Not the best match for the stem; compare with the correct option."
     }
    ],
@@ -12899,7 +12899,7 @@ window.CONTENT = {
    "node": "c-s2-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "An interior polyester repeat has formula C8 H12 O4. It is formed from one diol molecule C4 H10 O2 and one dicarboxylic acid molecule, with loss of two waters. Find the acid’s molecular formula. S3.1 | The periodic table: Classification of elements Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 155",
+   "prompt": "An interior polyester repeat has formula C8 H12 O4. It is formed from one diol molecule C4 H10 O2 and one dicarboxylic acid molecule, with loss of two waters. Find the acid’s molecular formula.",
    "hints": [
     "Restore the eliminated atoms: repeat +2 H2 O gives C8 H16 O6."
    ],
@@ -13452,7 +13452,7 @@ window.CONTENT = {
    "node": "c-s3-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A first-row transition metal forms a 3+ ion with configuration [Ar]3𝑑5. What is the metal’s atomic number? S3.2 | Functional groups: Classification of organic compounds Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 158",
+   "prompt": "A first-row transition metal forms a 3+ ion with configuration [Ar]3𝑑5. What is the metal’s atomic number?",
    "hints": [
     "The ion has 18+5 = 23 electrons."
    ],
@@ -14012,7 +14012,7 @@ window.CONTENT = {
      "why": "Not the best match for the stem; compare with the correct option."
     },
     {
-     "text": "CH3 CH2 OCH2 CHO R1.1 | Measuring enthalpy changes Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 161",
+     "text": "CH3 CH2 OCH2 CHO",
      "why": "Not the best match for the stem; compare with the correct option."
     }
    ],
@@ -14540,7 +14540,7 @@ window.CONTENT = {
    "node": "c-r1-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 1.60 g sample contains NaOH and an inert impurity. Complete dissolution gives 100 g of solution and raises its temperature by 3.00 K. The cup heat capacity is 45.0 J K−1. Use 𝑐 = 4.18 J g −1 K−1, 𝑀 (NaOH) = 40.00 g mol−1, and Δ𝐻sol = −44.5 kJ mol−1. The impurity causes no heat change. Find the mass percentage of NaOH. R1.2 | Energy cycles in reactions Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 164",
+   "prompt": "A 1.60 g sample contains NaOH and an inert impurity. Complete dissolution gives 100 g of solution and raises its temperature by 3.00 K. The cup heat capacity is 45.0 J K−1. Use 𝑐 = 4.18 J g −1 K−1, 𝑀 (NaOH) = 40.00 g mol−1, and Δ𝐻sol = −44.5 kJ mol−1. The impurity causes no heat change. Find the mass percentage of NaOH.",
    "hints": [
     "The liquid and cup absorb [100(4.18) + 45.0](3.00) = 1389 J."
    ],
@@ -15083,7 +15083,7 @@ window.CONTENT = {
    "node": "c-r1-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 0.100 molmixture of methane and hydrogen releases 60.0 kJon complete combustion. Use combustion enthalpy magnitudes 890 and 286 kJ mol−1 for methane and hydrogen, respectively. Find methane’s mole percentage. R1.3 | Energy from fuels Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 167",
+   "prompt": "A 0.100 molmixture of methane and hydrogen releases 60.0 kJon complete combustion. Use combustion enthalpy magnitudes 890 and 286 kJ mol−1 for methane and hydrogen, respectively. Find methane’s mole percentage.",
    "hints": [
     "Let methane’s amount be 𝑥 mol, so hydrogen’s is 0.100 − 𝑥."
    ],
@@ -15652,7 +15652,7 @@ window.CONTENT = {
      "why": "Not the best match for the stem; compare with the correct option."
     },
     {
-     "text": "H; 0.100 kg MJ−1. R1.4 | Entropy and spontaneity HL only 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 170",
+     "text": "H; 0.100 kg MJ−1.",
      "correct": true
     }
    ],
@@ -16175,7 +16175,7 @@ window.CONTENT = {
    "node": "c-r1-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "At 300 K, A ⇌ B has 𝐾1 = 4.00 and B ⇌ C has 𝐾2 = 0.500. For the combined reaction A ⇌ C a mixture has 𝑄 = 10.0. Find Δ𝐺 in kJ mol−1. Use 𝑅 = 8.31 J mol−1 K−1. R2.1 | How much? The amount of chemical change Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 173",
+   "prompt": "At 300 K, A ⇌ B has 𝐾1 = 4.00 and B ⇌ C has 𝐾2 = 0.500. For the combined reaction A ⇌ C a mixture has 𝑄 = 10.0. Find Δ𝐺 in kJ mol−1. Use 𝑅 = 8.31 J mol−1 K−1.",
    "hints": [
     "Adding the reactions multiplies their equilibrium constants: 𝐾 = 4.00(0.500) = 2.00 ."
    ],
@@ -16707,7 +16707,7 @@ window.CONTENT = {
    "node": "c-r2-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Add 5.585 g of Fe to 250 cm3 of 0.300 mol dm−3 CuSO4. The reaction Fe + Cu2+ → Fe2+ + Cu goes to completion with the limiting reagent. All copper and unreacted iron are collected dry, with no oxidation or other solid present. Use 𝑀 (Fe) = 55.85 and 𝑀 (Cu) = 63.55 g mol−1. Find the collected solid mass. R2.2 | How fast? The rate of chemical change Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 176",
+   "prompt": "Add 5.585 g of Fe to 250 cm3 of 0.300 mol dm−3 CuSO4. The reaction Fe + Cu2+ → Fe2+ + Cu goes to completion with the limiting reagent. All copper and unreacted iron are collected dry, with no oxidation or other solid present. Use 𝑀 (Fe) = 55.85 and 𝑀 (Cu) = 63.55 g mol−1. Find the collected solid mass.",
    "hints": [
     "There are 0.100 molFe and 0.0750 molcopper ions, so 0.0750 molCu forms and 0.0250 molFe remains."
    ],
@@ -17271,7 +17271,7 @@ window.CONTENT = {
    "node": "c-r2-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "At 298 K, an alternative catalytic pathway has activation energy 30.0 kJ mol−1 instead of 50.0 kJ mol−1, but its Arrhenius factor is only 0.0100 times the original. Find 𝑘cat/𝑘original for the two pathways. Use 𝑅 = 8.31 J mol−1 K−1. R2.3 | How far? The extent of chemical change Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 179",
+   "prompt": "At 298 K, an alternative catalytic pathway has activation energy 30.0 kJ mol−1 instead of 50.0 kJ mol−1, but its Arrhenius factor is only 0.0100 times the original. Find 𝑘cat/𝑘original for the two pathways. Use 𝑅 = 8.31 J mol−1 K−1.",
    "hints": [
     "Divide the two Arrhenius expressions: 𝑘cat/𝑘original = (𝐴cat/𝐴original) exp[(𝐸original − 𝐸cat)/(𝑅𝑇 )]."
    ],
@@ -17832,7 +17832,7 @@ window.CONTENT = {
    "node": "c-r2-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "At 350 K, A(aq) ⇌ B(aq) has Δ𝐺∘ = −4.00 kJ mol−1. A fixed-volume mixture starts with [A] = 0.300 and [B] = 0.900 mol dm−3. Find the final equilibrium B concentration. Use 𝑅 = 8.31 J mol−1 K−1. R3.1 | Proton transfer reactions Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 182",
+   "prompt": "At 350 K, A(aq) ⇌ B(aq) has Δ𝐺∘ = −4.00 kJ mol−1. A fixed-volume mixture starts with [A] = 0.300 and [B] = 0.900 mol dm−3. Find the final equilibrium B concentration. Use 𝑅 = 8.31 J mol−1 K−1.",
    "hints": [
     "Calculate 𝐾 = exp[4000/(8.31 × 350)]."
    ],
@@ -18371,7 +18371,7 @@ window.CONTENT = {
    "node": "c-r3-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "At 298 K, 25.0 cm3 of 0.100 mol dm−3 HA is exactly neutralized by 25.0 cm3 of 0.100 mol dm−3 NaOH. Given 𝐾a = 1.60 × 10 −5, calculate the equivalence-point pH. Assume additive volumes and small hydrolysis. R3.2 | Electron transfer reactions Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 185",
+   "prompt": "At 298 K, 25.0 cm3 of 0.100 mol dm−3 HA is exactly neutralized by 25.0 cm3 of 0.100 mol dm−3 NaOH. Given 𝐾a = 1.60 × 10 −5, calculate the equivalence-point pH. Assume additive volumes and small hydrolysis.",
    "hints": [
     "The salt concentration is 0.00250/0.0500 = 0.0500 mol dm−3."
    ],
@@ -18910,7 +18910,7 @@ window.CONTENT = {
    "node": "c-r3-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A standard reaction transfers two electrons and has 𝐸∘ cell = +0.450 V. All coeﬀicients in its equation are multiplied by three. Give the new 𝐸∘ cell and Δ𝐺∘ per mole of the newly written reaction. R3.3 | Electron sharing reactions Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 188",
+   "prompt": "A standard reaction transfers two electrons and has 𝐸∘ cell = +0.450 V. All coeﬀicients in its equation are multiplied by three. Give the new 𝐸∘ cell and Δ𝐺∘ per mole of the newly written reaction.",
    "hints": [
     "Cell potential is not multiplied when an equation is scaled."
    ],
@@ -19429,7 +19429,7 @@ window.CONTENT = {
    "node": "c-r3-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Use bond enthalpies C–H 439, Cl–Cl 243, H–Cl 431, and C–Cl 351 kJ mol −1. Calculate the total enthalpy change for the two propagation steps that convert methane and chlorine into chloromethane and HCl. R3.4 | Electron-pair sharing reactions Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 191",
+   "prompt": "Use bond enthalpies C–H 439, Cl–Cl 243, H–Cl 431, and C–Cl 351 kJ mol −1. Calculate the total enthalpy change for the two propagation steps that convert methane and chlorine into chloromethane and HCl.",
    "hints": [
     "Hydrogen abstraction breaks C–H and forms H–Cl, giving 439 − 431 = +8 kJ mol −1."
    ],
@@ -20683,7 +20683,7 @@ window.CONTENT = {
    "node": "m-1-1",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Calculate (4.1 × 10−6) − (8 × 10−7). Give scientific notation. MATHEMATICS AA HL Questions / 1.1 SL",
+   "prompt": "Calculate (4.1 × 10−6) − (8 × 10−7). Give scientific notation.",
    "hints": [
     "Express the second number as 0.8 × 10−6."
    ],
@@ -20928,7 +20928,7 @@ window.CONTENT = {
    "node": "m-1-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Evaluate 8.5 × 1011 − 8.2 × 1011 6 × 10−4 (2 × 10−7). Give scientific notation. MATHEMATICS AA HL Questions / 1.2 SL 1.2 SL | Arithmetic patterns 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 242",
+   "prompt": "Evaluate 8.5 × 1011 − 8.2 × 1011 6 × 10−4 (2 × 10−7). Give scientific notation.",
    "hints": [
     "The subtraction gives 0.3 × 1011."
    ],
@@ -21151,7 +21151,7 @@ window.CONTENT = {
    "node": "m-1-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "An arithmetic sequence has 𝑢2 = 14 and 𝑢7 = 39. Find 𝑆10. MATHEMATICS AA HL Questions / 1.2 SL",
+   "prompt": "An arithmetic sequence has 𝑢2 = 14 and 𝑢7 = 39. Find 𝑆10.",
    "hints": [
     "𝑑 = (39 − (14))/(7 − 2) = 5, and 𝑢1 = 14 − (2 − 1)(5) = 9."
    ],
@@ -21377,7 +21377,7 @@ window.CONTENT = {
    "node": "m-1-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "An arithmetic sequence has 𝑢3 = 20 and nonzero difference 𝑑. Its terms 𝑢2, 𝑢5, 𝑢14 form a geometric sequence of positive numbers. Find 𝑑. MATHEMATICS AA HL Questions / 1.3 SL 1.3 SL | Geometric patterns 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 244",
+   "prompt": "An arithmetic sequence has 𝑢3 = 20 and nonzero difference 𝑑. Its terms 𝑢2, 𝑢5, 𝑢14 form a geometric sequence of positive numbers. Find 𝑑.",
    "hints": [
     "The three terms are 20 − 𝑑, 20 + 2𝑑, 20 + 11𝑑."
    ],
@@ -21622,7 +21622,7 @@ window.CONTENT = {
    "node": "m-1-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "The first term of a geometric sequence is 3 and its ratio is 2. Its first 𝑛 terms sum to 93. Find 𝑛. MATHEMATICS AA HL Questions / 1.3 SL",
+   "prompt": "The first term of a geometric sequence is 3 and its ratio is 2. Its first 𝑛 terms sum to 93. Find 𝑛.",
    "hints": [
     "𝑆𝑛 = 3(2𝑛 − 1)/(2 − 1) = 93."
    ],
@@ -21830,7 +21830,7 @@ window.CONTENT = {
    "node": "m-1-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A geometric sequence has positive ratio 𝑟 ≠ 1 . Its partial sums satisfy 𝑆3 = 28 and 𝑆6 = 63 2 . Find (𝑢1, 𝑟). MATHEMATICS AA HL Questions / 1.4 SL 1.4 SL | Growth of money and depreciation 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 247",
+   "prompt": "A geometric sequence has positive ratio 𝑟 ≠ 1 . Its partial sums satisfy 𝑆3 = 28 and 𝑆6 = 63 2 . Find (𝑢1, 𝑟).",
    "hints": [
     "2 ) The next 3 terms are 𝑟3 times the first 3, so 𝑆6 = 𝑆 3(1 + 𝑟3)."
    ],
@@ -21987,7 +21987,7 @@ window.CONTENT = {
    "node": "m-1-4",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A balance of 3000 earns nominal annual interest of 4.8%, compounded 4 times per year. Find its balance after 2 years, to the nearest 0.01, with no cash flows. MATHEMATICS AA HL Questions / 1.4 SL",
+   "prompt": "A balance of 3000 earns nominal annual interest of 4.8%, compounded 4 times per year. Find its balance after 2 years, to the nearest 0.01, with no cash flows.",
    "hints": [
     "The rate per period is 24 5 /(100⋅4) =3 250 , and there are 8 periods."
    ],
@@ -22142,7 +22142,7 @@ window.CONTENT = {
    "node": "m-1-4",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "An investment starts at 12000 currency units and grows by 4% annually for 6 years. Inflation is 5% annually. Find its final purchasing power in units at the initial price level, rounded to the nearest whole unit. MATHEMATICS AA HL Questions / 1.4 SL",
+   "prompt": "An investment starts at 12000 currency units and grows by 4% annually for 6 years. Inflation is 5% annually. Find its final purchasing power in units at the initial price level, rounded to the nearest whole unit.",
    "hints": [
     "Nominal growth multiplies the balance by (1 + 4/100)6, while prices multiply by (1 + 5/100)6."
    ],
@@ -22278,7 +22278,7 @@ window.CONTENT = {
    "node": "m-1-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A loan of 9000 currency units charges 0.8% interest per month. It is repaid by 18 equal payments, one at the end of each month, with the first payment after one month. Find the payment to the nearest 0.01. MATHEMATICS AA HL Questions / 1.5 SL 1.5 SL | Integer powers and logarithm notation 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 250",
+   "prompt": "A loan of 9000 currency units charges 0.8% interest per month. It is repaid by 18 equal payments, one at the end of each month, with the first payment after one month. Find the payment to the nearest 0.01.",
    "hints": [
     "If the payment is 𝑅, its discounted values sum to 𝑅 ∑ 18 𝑗=1(126 125 )−𝑗 = 9000."
    ],
@@ -22476,7 +22476,7 @@ window.CONTENT = {
    "node": "m-1-5",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "For 𝑥 > 0, simplify (2𝑥−2)3 4𝑥−9 . MATHEMATICS AA HL Questions / 1.5 SL",
+   "prompt": "For 𝑥 > 0, simplify (2𝑥−2)3 4𝑥−9 .",
    "hints": [
     "The numerical factor is 23/4 = 2."
    ],
@@ -22722,7 +22722,7 @@ window.CONTENT = {
    "node": "m-1-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Solve log 10(ln 𝑥) = 1 for real 𝑥. Give an exact expression. MATHEMATICS AA HL Questions / 1.6 SL 1.6 SL | Direct algebraic reasoning 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 252",
+   "prompt": "Solve log 10(ln 𝑥) = 1 for real 𝑥. Give an exact expression.",
    "hints": [
     "Undo the outer logarithm first: ln 𝑥 = 10."
    ],
@@ -22924,7 +22924,7 @@ window.CONTENT = {
    "node": "m-1-6",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "For 𝑥 ≠ 3, −5, 1 𝑥 + (−3)− 1 𝑥 + (5)≡ 𝑐 (𝑥 + (−3))(𝑥 + (5)). Find 𝑐. MATHEMATICS AA HL Questions / 1.6 SL",
+   "prompt": "For 𝑥 ≠ 3, −5, 1 𝑥 + (−3)− 1 𝑥 + (5)≡ 𝑐 (𝑥 + (−3))(𝑥 + (5)). Find 𝑐.",
    "hints": [
     "The combined numerator is (𝑥 + (5)) − (𝑥 + (−3)) = 8."
    ],
@@ -23040,7 +23040,7 @@ window.CONTENT = {
    "node": "m-1-6",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Which expression is equal to (𝑥 + 5)(𝑥 − 5)for every real 𝑥? A. 𝑥2 − 5 B. 𝑥2 − 25 C. 𝑥2 + 25 D. (𝑥 − 5) 2 MATHEMATICS AA HL Questions / 1.6 SL",
+   "prompt": "Which expression is equal to (𝑥 + 5)(𝑥 − 5)for every real 𝑥? A. 𝑥2 − 5 B. 𝑥2 − 25 C. 𝑥2 + 25 D. (𝑥 − 5) 2",
    "hints": [
     "Multiply out: 𝑥2 − 5𝑥 + 5𝑥 − 25 = 𝑥 2 − 25."
    ],
@@ -23187,7 +23187,7 @@ window.CONTENT = {
    "node": "m-1-6",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For every 𝑥 ≠ 2, 𝑥2 + 𝑎𝑥 + 𝑏 𝑥 + (−2) ≡ 𝑥 + (7). Find (𝑎, 𝑏). MATHEMATICS AA HL Questions / 1.7 SL 1.7 SL | Rational powers and logarithmic equations 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 255",
+   "prompt": "For every 𝑥 ≠ 2, 𝑥2 + 𝑎𝑥 + 𝑏 𝑥 + (−2) ≡ 𝑥 + (7). Find (𝑎, 𝑏).",
    "hints": [
     "Multiplication by the nonzero denominator gives 𝑥2 + 𝑎𝑥 + 𝑏 ≡ (𝑥 + (−2))(𝑥 + (7)) = 𝑥2 + (5)𝑥 + (−14)."
    ],
@@ -23418,7 +23418,7 @@ window.CONTENT = {
    "node": "m-1-7",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Solve log 2(𝑥 − 6) +log2(𝑥 + 6) = 6 for real 𝑥. MATHEMATICS AA HL Questions / 1.7 SL",
+   "prompt": "Solve log 2(𝑥 − 6) +log2(𝑥 + 6) = 6 for real 𝑥.",
    "hints": [
     "The domain is 𝑥 > 6."
    ],
@@ -23649,7 +23649,7 @@ window.CONTENT = {
    "node": "m-1-7",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Solve log 5(log4 𝑥) +log5(log4 𝑥 − 4) = 1 for real 𝑥. MATHEMATICS AA HL Questions / 1.8 SL 1.8 SL | Infinite geometric sums 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 258",
+   "prompt": "Solve log 5(log4 𝑥) +log5(log4 𝑥 − 4) = 1 for real 𝑥.",
    "hints": [
     "Let 𝑢 = log4 𝑥, with 𝑢 > 4 ."
    ],
@@ -23828,7 +23828,7 @@ window.CONTENT = {
    "node": "m-1-8",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A convergent geometric series has first term 12 and sum 9. Find its common ratio. MATHEMATICS AA HL Questions / 1.8 SL",
+   "prompt": "A convergent geometric series has first term 12 and sum 9. Find its common ratio.",
    "hints": [
     "3 𝑆∞ = 𝑎/(1 − 𝑟)gives 9 = 12/(1 − 𝑟)."
    ],
@@ -24102,7 +24102,7 @@ window.CONTENT = {
    "node": "m-1-8",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "An infinite geometric series has first term 5 and ratio 1 4 . Find the smallest positive integer 𝑛 for which the error after summing the first 𝑛 terms is less than 1 100 . MATHEMATICS AA HL Questions / 1.9 SL 1.9 SL | Binomial coefficients 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 261",
+   "prompt": "An infinite geometric series has first term 5 and ratio 1 4 . Find the smallest positive integer 𝑛 for which the error after summing the first 𝑛 terms is less than 1 100 .",
    "hints": [
     "The omitted tail is 𝐸𝑛 = 5(1 4 )𝑛/[1 − 1 4 ]."
    ],
@@ -24328,7 +24328,7 @@ window.CONTENT = {
    "node": "m-1-9",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find the coeﬀicient of 𝑥2 in (4 + (−2)𝑥)5. MATHEMATICS AA HL Questions / 1.9 SL",
+   "prompt": "Find the coeﬀicient of 𝑥2 in (4 + (−2)𝑥)5.",
    "hints": [
     "The required term is (5 2)43(−2𝑥)2."
    ],
@@ -24552,7 +24552,7 @@ window.CONTENT = {
    "node": "m-1-9",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find the coeﬀicient of 𝑥3 in (1 + (3)𝑥)2(1 + (−1)𝑥)4. MATHEMATICS AA HL Questions / 1.10 AHL 1.10 AHL | Counting and generalized expansions 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 263",
+   "prompt": "Find the coeﬀicient of 𝑥3 in (1 + (3)𝑥)2(1 + (−1)𝑥)4.",
    "hints": [
     "Pair terms whose degrees add to 3."
    ],
@@ -24755,7 +24755,7 @@ window.CONTENT = {
    "node": "m-1-10",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Six distinct books include A and B. How many shelf arrangements put A and B next to each other? MATHEMATICS AA HL Questions / 1.10 AHL",
+   "prompt": "Six distinct books include A and B. How many shelf arrangements put A and B next to each other?",
    "hints": [
     "Treat A and B as one block."
    ],
@@ -25012,7 +25012,7 @@ window.CONTENT = {
    "node": "m-1-10",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For |𝑥| < 1 2 , find the coeﬀicient of 𝑥3 in (1 + (2)𝑥)− 3 2 (1 + (1)𝑥)2. MATHEMATICS AA HL Questions / 1.11 AHL 1.11 AHL | Partial fractions 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 266",
+   "prompt": "For |𝑥| < 1 2 , find the coeﬀicient of 𝑥3 in (1 + (2)𝑥)− 3 2 (1 + (1)𝑥)2.",
    "hints": [
     "2 Use [𝑥𝑗](1 + (2)𝑥)− 3 2 = (− 3 2 𝑗 )(2)𝑗."
    ],
@@ -25256,7 +25256,7 @@ window.CONTENT = {
    "node": "m-1-11",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Write 8𝑥 + 10 (2𝑥 − 3)(3𝑥 + 1)= 𝐴 2𝑥 − 3 + 𝐵 3𝑥 + 1 for valid 𝑥. Give (𝐴, 𝐵). MATHEMATICS AA HL Questions / 1.11 AHL",
+   "prompt": "Write 8𝑥 + 10 (2𝑥 − 3)(3𝑥 + 1)= 𝐴 2𝑥 − 3 + 𝐵 3𝑥 + 1 for valid 𝑥. Give (𝐴, 𝐵).",
    "hints": [
     "Equating numerators gives 8𝑥 + 10 = 𝐴(3𝑥 + 1) + 𝐵(2𝑥 − 3)."
    ],
@@ -25495,7 +25495,7 @@ window.CONTENT = {
    "node": "m-1-11",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Let 𝐹 (𝑥) = 𝑝𝑥 + 𝑞 (𝑥 − (2))(𝑥 − (5))= 𝐴 𝑥 − (2)+ 𝐵 𝑥 − (5). Given 𝐹 (0) =6 5 and 𝐴 = 2𝐵, find (𝑝, 𝑞). MATHEMATICS AA HL Questions / 1.12 AHL 1.12 AHL | Cartesian complex numbers 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 269",
+   "prompt": "Let 𝐹 (𝑥) = 𝑝𝑥 + 𝑞 (𝑥 − (2))(𝑥 − (5))= 𝐴 𝑥 − (2)+ 𝐵 𝑥 − (5). Given 𝐹 (0) =6 5 and 𝐴 = 2𝐵, find (𝑝, 𝑞).",
    "hints": [
     "At zero, 𝑞/(10) =6 5 , so 𝑞 = 12."
    ],
@@ -25735,7 +25735,7 @@ window.CONTENT = {
    "node": "m-1-12",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Write 6 + 𝑖 2 − 3𝑖 in Cartesian form. MATHEMATICS AA HL Questions / 1.12 AHL",
+   "prompt": "Write 6 + 𝑖 2 − 3𝑖 in Cartesian form.",
    "hints": [
     "13 + 20𝑖 13 Multiply by the conjugate 2 + 3𝑖."
    ],
@@ -25977,7 +25977,7 @@ window.CONTENT = {
    "node": "m-1-12",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A complex number 𝑧 satisfies |𝑧 − (−6)| = |𝑧 − (−2)|, |𝑧| = 5 and Im 𝑧 > 0. Find 𝑧. MATHEMATICS AA HL Questions / 1.13 AHL 1.13 AHL | Polar and exponential complex forms 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 272",
+   "prompt": "A complex number 𝑧 satisfies |𝑧 − (−6)| = |𝑧 − (−2)|, |𝑧| = 5 and Im 𝑧 > 0. Find 𝑧.",
    "hints": [
     "Writing 𝑧 = 𝑢 + 𝑖𝑣 and squaring the first condition gives (𝑢 − (−6))2 = (𝑢 − (−2))2, hence 𝑢 = −4."
    ],
@@ -26211,7 +26211,7 @@ window.CONTENT = {
    "node": "m-1-13",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Calculate (5𝑒𝑖(−2𝜋 3 )) ÷ (2𝑒𝑖(𝜋 2 )). Give Euler form with principal argument. MATHEMATICS AA HL Questions / 1.13 AHL",
+   "prompt": "Calculate (5𝑒𝑖(−2𝜋 3 )) ÷ (2𝑒𝑖(𝜋 2 )). Give Euler form with principal argument.",
    "hints": [
     "2 𝑒𝑖(5𝜋 6 ) Divide the moduli to obtain 5 2 and subtract the arguments to obtain − 7𝜋 6 ."
    ],
@@ -26442,7 +26442,7 @@ window.CONTENT = {
    "node": "m-1-13",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Positive real numbers 𝑎 < 𝑏 satisfy (𝑎 + 𝑖)(𝑏 + 𝑖) = √ 85𝑒𝑖(arctan(6 7 )). Find (𝑎, 𝑏). MATHEMATICS AA HL Questions / 1.14 AHL 1.14 AHL | Complex powers and polynomial roots 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 275",
+   "prompt": "Positive real numbers 𝑎 < 𝑏 satisfy (𝑎 + 𝑖)(𝑏 + 𝑖) = √ 85𝑒𝑖(arctan(6 7 )). Find (𝑎, 𝑏).",
    "hints": [
     "The polar number is 7 + 6𝑖."
    ],
@@ -26669,7 +26669,7 @@ window.CONTENT = {
    "node": "m-1-14",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find all complex solutions of 𝑧2 = −9. A formula using an integer index is acceptable. MATHEMATICS AA HL Questions / 1.14 AHL",
+   "prompt": "Find all complex solutions of 𝑧2 = −9. A formula using an integer index is acceptable.",
    "hints": [
     "Each root has modulus | − 9|1/2 = 3."
    ],
@@ -26898,7 +26898,7 @@ window.CONTENT = {
    "node": "m-1-14",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "How many complex numbers satisfy both 𝑧18 = 1 and 𝑧12 = 1? MATHEMATICS AA HL Questions / 1.15 AHL 1.15 AHL | Induction, contradiction and counterexamples 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 278",
+   "prompt": "How many complex numbers satisfy both 𝑧18 = 1 and 𝑧12 = 1?",
    "hints": [
     "Division gives 𝑧6 = 1."
    ],
@@ -27035,7 +27035,7 @@ window.CONTENT = {
    "node": "m-1-15",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "Assume √ 11 = 𝑎/𝑏 with coprime positive integers 𝑎, 𝑏. The resulting argument shows that both 𝑎 and 𝑏 are divisible by 11. Which assumption is contradicted? A. 𝑎 and 𝑏 are integers. B. 𝑏 is nonzero. C. 𝑎 and 𝑏 were chosen coprime. D. 𝑎 and 𝑏 are positive. MATHEMATICS AA HL Questions / 1.15 AHL",
+   "prompt": "Assume √ 11 = 𝑎/𝑏 with coprime positive integers 𝑎, 𝑏. The resulting argument shows that both 𝑎 and 𝑏 are divisible by 11. Which assumption is contradicted? A. 𝑎 and 𝑏 are integers. B. 𝑏 is nonzero. C. 𝑎 and 𝑏 were chosen coprime. D. 𝑎 and 𝑏 are positive.",
    "hints": [
     "Squaring gives 𝑎2 = 11𝑏2."
    ],
@@ -27199,7 +27199,7 @@ window.CONTENT = {
    "node": "m-1-15",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A conjecture 𝑃 (𝑛)has been verified for 𝑛 = 1, … , 100. Which extra result would complete a proof by induction for every positive integer 𝑛? A. 𝑃 (101)is true. B. 𝑃 (1000)is true. C. 𝑃 (𝑘) ⇒ 𝑃 (𝑘 + 1)for every integer 𝑘 ≥ 1. D. The formula gives integer values. MATHEMATICS AA HL Questions / 1.15 AHL",
+   "prompt": "A conjecture 𝑃 (𝑛)has been verified for 𝑛 = 1, … , 100. Which extra result would complete a proof by induction for every positive integer 𝑛? A. 𝑃 (101)is true. B. 𝑃 (1000)is true. C. 𝑃 (𝑘) ⇒ 𝑃 (𝑘 + 1)for every integer 𝑘 ≥ 1. D. The formula gives integer values.",
    "hints": [
     "The checks include the base case 𝑃 (1)."
    ],
@@ -27371,7 +27371,7 @@ window.CONTENT = {
    "node": "m-1-15",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A proof of infinitely many primes assumes a finite list of all primes 𝑝1, … , 𝑝𝑛 and defines 𝑁 = 𝑝 1𝑝2 ⋯ 𝑝𝑛 + 1. Which conclusion supplies the contradiction? A. 𝑁 itself must be prime. B. 𝑁 has a prime factor outside the list. C. Every listed prime divides 𝑁. D. 𝑁 has no prime factor. MATHEMATICS AA HL Questions / 1.16 AHL 1.16 AHL | Linear systems 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 281",
+   "prompt": "A proof of infinitely many primes assumes a finite list of all primes 𝑝1, … , 𝑝𝑛 and defines 𝑁 = 𝑝 1𝑝2 ⋯ 𝑝𝑛 + 1. Which conclusion supplies the contradiction? A. 𝑁 itself must be prime. B. 𝑁 has a prime factor outside the list. C. Every listed prime divides 𝑁. D. 𝑁 has no prime factor.",
    "hints": [
     "Because 𝑁 > 1 , it has a prime factor."
    ],
@@ -27651,7 +27651,7 @@ window.CONTENT = {
    "node": "m-1-16",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "How many real solutions does this system have? 𝑥 + 𝑦 + 𝑧 = 3; 2𝑥 + 2𝑦 + 2𝑧 = 6; 𝑥 − 𝑦 = 1. A. No solutions B. Exactly one solution C. Exactly two solutions D. Infinitely many solutions MATHEMATICS AA HL Questions / 1.16 AHL",
+   "prompt": "How many real solutions does this system have? 𝑥 + 𝑦 + 𝑧 = 3; 2𝑥 + 2𝑦 + 2𝑧 = 6; 𝑥 − 𝑦 = 1. A. No solutions B. Exactly one solution C. Exactly two solutions D. Infinitely many solutions",
    "hints": [
     "The second equation is twice the first."
    ],
@@ -27865,7 +27865,7 @@ window.CONTENT = {
    "node": "m-1-16",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Solve 𝑥 − 𝑦 + 2𝑧 = 2; 3𝑥 − 2𝑦 + 𝑧 = 7; 7𝑥 − 5𝑦 + 4𝑧 = 16. Give the general solution (𝑥, 𝑦, 𝑧)in terms of 𝑡 = 𝑧. MATHEMATICS AA HL Questions / 2.1 SL 2.1 SL | Straight lines 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 284",
+   "prompt": "Solve 𝑥 − 𝑦 + 2𝑧 = 2; 3𝑥 − 2𝑦 + 𝑧 = 7; 7𝑥 − 5𝑦 + 4𝑧 = 16. Give the general solution (𝑥, 𝑦, 𝑧)in terms of 𝑡 = 𝑧.",
    "hints": [
     "The third equation equals (1)times the first plus (2)times the second, so it adds no restriction."
    ],
@@ -28084,7 +28084,7 @@ window.CONTENT = {
    "node": "m-2-1",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A line perpendicular to 𝑦 = 5𝑥 + 7 passes through (4, 5). Find its 𝑦-intercept. MATHEMATICS AA HL Questions / 2.1 SL",
+   "prompt": "A line perpendicular to 𝑦 = 5𝑥 + 7 passes through (4, 5). Find its 𝑦-intercept.",
    "hints": [
     "5 The perpendicular gradient is −1/5."
    ],
@@ -28310,7 +28310,7 @@ window.CONTENT = {
    "node": "m-2-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The line 𝑦 = −4𝑥 + 𝑐, with 𝑐 > 0, forms a triangle with the positive coordinate axes of area 25 2 . Find 𝑐. MATHEMATICS AA HL Questions / 2.2 SL 2.2 SL | Function language 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 286",
+   "prompt": "The line 𝑦 = −4𝑥 + 𝑐, with 𝑐 > 0, forms a triangle with the positive coordinate axes of area 25 2 . Find 𝑐.",
    "hints": [
     "The intercept lengths are 𝑐/4 and 𝑐."
    ],
@@ -28535,7 +28535,7 @@ window.CONTENT = {
    "node": "m-2-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find the real domain of 𝑔(𝑥) =√(𝑥 − 1)(7 − 𝑥). MATHEMATICS AA HL Questions / 2.2 SL",
+   "prompt": "Find the real domain of 𝑔(𝑥) =√(𝑥 − 1)(7 − 𝑥).",
    "hints": [
     "The product must be non-negative."
    ],
@@ -28760,7 +28760,7 @@ window.CONTENT = {
    "node": "m-2-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "𝑓(𝑥) = 4 + 1 𝑥 + 3 on 4 < 𝑥 ≤ 8. Give its range. MATHEMATICS AA HL Questions / 2.3 SL 2.3 SL | Reading and representing graphs 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 289",
+   "prompt": "𝑓(𝑥) = 4 + 1 𝑥 + 3 on 4 < 𝑥 ≤ 8. Give its range.",
    "hints": [
     "11 , 29 7 ) The function decreases throughout the domain."
    ],
@@ -28805,7 +28805,7 @@ window.CONTENT = {
    "node": "m-2-3",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "The graph below shows 𝑦 = 𝑓(𝑥). What is the minimum value of 𝑓(𝑥)? 4 3 2 1 0 1 2 3 4 5 x 0 2 4 6 8 10 f(x) MATHEMATICS AA HL Questions / 2.3 SL",
+   "prompt": "The graph below shows 𝑦 = 𝑓(𝑥). What is the minimum value of 𝑓(𝑥)? 4 3 2 1 0 1 2 3 4 5 x 0 2 4 6 8 10 f(x)",
    "hints": [
     "The lowest point of the graph is (0, 3), so the minimum output is 3."
    ],
@@ -29021,7 +29021,7 @@ window.CONTENT = {
    "node": "m-2-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Tables give 𝑓(2) = 5, 𝑓(3) = 8, 𝑔(2) = 3 and 𝑔(3) = 8. Which of the inputs 2 and 3 is a zero of 𝑓 − 𝑔 ? MATHEMATICS AA HL Questions / 2.3 SL",
+   "prompt": "Tables give 𝑓(2) = 5, 𝑓(3) = 8, 𝑔(2) = 3 and 𝑔(3) = 8. Which of the inputs 2 and 3 is a zero of 𝑓 − 𝑔 ?",
    "hints": [
     "A zero of 𝑓 − 𝑔 occurs where the two outputs agree."
    ],
@@ -29204,7 +29204,7 @@ window.CONTENT = {
    "node": "m-2-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A graph consists of the straight segments joining (−3, 0), (−1, 4), (1, −2), (4, 4)in that order, with no extension beyond the endpoints. How many distinct intersections does it have with 𝑦 = −2? MATHEMATICS AA HL Questions / 2.4 SL 2.4 SL | Graph features and intersections 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 292",
+   "prompt": "A graph consists of the straight segments joining (−3, 0), (−1, 4), (1, −2), (4, 4)in that order, with no extension beyond the endpoints. How many distinct intersections does it have with 𝑦 = −2?",
    "hints": [
     "Check each segment, retaining endpoints but counting a shared vertex only once."
    ],
@@ -29430,7 +29430,7 @@ window.CONTENT = {
    "node": "m-2-4",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Give the vertical and horizontal asymptotes of 𝑦 = 5 + 6 𝑥 − 4. MATHEMATICS AA HL Questions / 2.4 SL",
+   "prompt": "Give the vertical and horizontal asymptotes of 𝑦 = 5 + 6 𝑥 − 4.",
    "hints": [
     "The denominator vanishes at 𝑥 = 4."
    ],
@@ -29657,7 +29657,7 @@ window.CONTENT = {
    "node": "m-2-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For which real values of 𝑘 does 𝑦 = (𝑥2 − 4)2 meet 𝑦 = 𝑘 at four distinct points? MATHEMATICS AA HL Questions / 2.5 SL 2.5 SL | Composition and inversion 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 295",
+   "prompt": "For which real values of 𝑘 does 𝑦 = (𝑥2 − 4)2 meet 𝑦 = 𝑘 at four distinct points?",
    "hints": [
     "The intersections satisfy 𝑥2 = 4 ± √ 𝑘."
    ],
@@ -29879,7 +29879,7 @@ window.CONTENT = {
    "node": "m-2-5",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "𝑓(𝑥) = 𝑥2 + 5 and 𝑔(𝑥) = 5𝑥 + 4. Give (𝑓 ∘ 𝑔)(𝑥)in expanded form. MATHEMATICS AA HL Questions / 2.5 SL",
+   "prompt": "𝑓(𝑥) = 𝑥2 + 5 and 𝑔(𝑥) = 5𝑥 + 4. Give (𝑓 ∘ 𝑔)(𝑥)in expanded form.",
    "hints": [
     "Substitute 𝑔(𝑥)into 𝑓: (𝑓 ∘ 𝑔)(𝑥) = (5𝑥 + 4)2 + 5 = 25𝑥2 + 40𝑥 + 21."
    ],
@@ -30107,7 +30107,7 @@ window.CONTENT = {
    "node": "m-2-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "𝑓(𝑥) = 𝑥2 − 4. A function 𝑔 has 𝑔(𝑥) ≥ 0 and satisfies (𝑓 ∘ 𝑔)(𝑥) = 𝑥2 + 3 for all real 𝑥. Find 𝑔(𝑥). MATHEMATICS AA HL Questions / 2.6 SL 2.6 SL | Quadratic representations 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 297",
+   "prompt": "𝑓(𝑥) = 𝑥2 − 4. A function 𝑔 has 𝑔(𝑥) ≥ 0 and satisfies (𝑓 ∘ 𝑔)(𝑥) = 𝑥2 + 3 for all real 𝑥. Find 𝑔(𝑥).",
    "hints": [
     "𝑥2 + 7 The identity gives 𝑔(𝑥)2 − 4 = 𝑥 2 + 3, hence 𝑔(𝑥)2 = 𝑥 2 + 7."
    ],
@@ -30343,7 +30343,7 @@ window.CONTENT = {
    "node": "m-2-6",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Write 𝑥2 − 10𝑥 + 26 in the form (𝑥 − ℎ)2 + 𝑘. Give (ℎ, 𝑘). MATHEMATICS AA HL Questions / 2.6 SL",
+   "prompt": "Write 𝑥2 − 10𝑥 + 26 in the form (𝑥 − ℎ)2 + 𝑘. Give (ℎ, 𝑘).",
    "hints": [
     "Half the coeﬀicient of 𝑥 is −5."
    ],
@@ -30571,7 +30571,7 @@ window.CONTENT = {
    "node": "m-2-6",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The two roots of 𝑥2 − 8𝑥 + 𝑐 = 0 differ by 10. Find 𝑐. MATHEMATICS AA HL Questions / 2.7 SL 2.7 SL | Quadratic equations and inequalities 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 299",
+   "prompt": "The two roots of 𝑥2 − 8𝑥 + 𝑐 = 0 differ by 10. Find 𝑐.",
    "hints": [
     "The roots have sum 8, so their midpoint is 4."
    ],
@@ -30802,7 +30802,7 @@ window.CONTENT = {
    "node": "m-2-7",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Solve 𝑥2 − 7𝑥 + 6 ≤ 0. MATHEMATICS AA HL Questions / 2.7 SL",
+   "prompt": "Solve 𝑥2 − 7𝑥 + 6 ≤ 0.",
    "hints": [
     "The roots are 1 and 6."
    ],
@@ -31033,7 +31033,7 @@ window.CONTENT = {
    "node": "m-2-7",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find all real 𝑘 for which 𝑥2 − 8𝑥 + 𝑘 = 0 has two distinct positive roots. MATHEMATICS AA HL Questions / 2.8 SL 2.8 SL | Reciprocal and linear rational graphs 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 302",
+   "prompt": "Find all real 𝑘 for which 𝑥2 − 8𝑥 + 𝑘 = 0 has two distinct positive roots.",
    "hints": [
     "The root sum is 8 > 0 ."
    ],
@@ -31277,7 +31277,7 @@ window.CONTENT = {
    "node": "m-2-8",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "The point (5, 3)lies on 𝑦 = 1 + 𝑘 𝑥 − 3. Find 𝑘. MATHEMATICS AA HL Questions / 2.8 SL",
+   "prompt": "The point (5, 3)lies on 𝑦 = 1 + 𝑘 𝑥 − 3. Find 𝑘.",
    "hints": [
     "Substitute the point: 3 = 1 + 𝑘/2."
    ],
@@ -31479,7 +31479,7 @@ window.CONTENT = {
    "node": "m-2-8",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find the 𝑥-coordinate where 𝑦 = 4𝑥 + 3 𝑥 − 5 meets the horizontal line at twice its horizontal-asymptote height. MATHEMATICS AA HL Questions / 2.9 SL 2.9 SL | Exponential and logarithmic models 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 305",
+   "prompt": "Find the 𝑥-coordinate where 𝑦 = 4𝑥 + 3 𝑥 − 5 meets the horizontal line at twice its horizontal-asymptote height.",
    "hints": [
     "4 The horizontal asymptote is 𝑦 = 4 , so solve (4𝑥 + 3)/(𝑥 − 5) = 8."
    ],
@@ -31701,7 +31701,7 @@ window.CONTENT = {
    "node": "m-2-9",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "𝑓(𝑥) = 𝑎𝑏𝑥 with 𝑎, 𝑏 > 0. Given 𝑓(0) = 5 and 𝑓(2) = 125, find 𝑏. MATHEMATICS AA HL Questions / 2.9 SL",
+   "prompt": "𝑓(𝑥) = 𝑎𝑏𝑥 with 𝑎, 𝑏 > 0. Given 𝑓(0) = 5 and 𝑓(2) = 125, find 𝑏.",
    "hints": [
     "At 𝑥 = 0, 𝑎 = 5."
    ],
@@ -31922,7 +31922,7 @@ window.CONTENT = {
    "node": "m-2-9",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A model is 𝑓(𝑥) = 𝑎ln 𝑥 + 𝑏. It satisfies 𝑓(1) = 5 and 𝑓(𝑒) = 9. Find the exact 𝑥 for which 𝑓(𝑥) = 21. MATHEMATICS AA HL Questions / 2.10 SL 2.10 SL | Analytic and numerical equations 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 307",
+   "prompt": "A model is 𝑓(𝑥) = 𝑎ln 𝑥 + 𝑏. It satisfies 𝑓(1) = 5 and 𝑓(𝑒) = 9. Find the exact 𝑥 for which 𝑓(𝑥) = 21.",
    "hints": [
     "𝑓(1)gives 𝑏 = 5 , and 𝑓(𝑒)gives 𝑎 = 4."
    ],
@@ -32145,7 +32145,7 @@ window.CONTENT = {
    "node": "m-2-10",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Solve 6 𝑥 − 5 = 1 over the reals. MATHEMATICS AA HL Questions / 2.10 SL",
+   "prompt": "Solve 6 𝑥 − 5 = 1 over the reals.",
    "hints": [
     "The domain excludes 𝑥 = 5."
    ],
@@ -32371,7 +32371,7 @@ window.CONTENT = {
    "node": "m-2-10",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Solve √𝑥 + 3 = 𝑥 − 4 over the reals. MATHEMATICS AA HL Questions / 2.11 SL 2.11 SL | Basic graph transformations 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 310",
+   "prompt": "Solve √𝑥 + 3 = 𝑥 − 4 over the reals.",
    "hints": [
     "29 2 + 9 2 The right side must be non-negative, so 𝑥 ≥ 4 ."
    ],
@@ -32638,7 +32638,7 @@ window.CONTENT = {
    "node": "m-2-11",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Start with 𝑦 = 𝑥 2. Translate right 1, stretch vertically by factor 2, then translate up 3. Give the resulting equation. MATHEMATICS AA HL Questions / 2.11 SL",
+   "prompt": "Start with 𝑦 = 𝑥 2. Translate right 1, stretch vertically by factor 2, then translate up 3. Give the resulting equation.",
    "hints": [
     "2 + 3 The successive equations are 𝑦 = (𝑥 − 1)2, then 𝑦 = 2(𝑥 − 1)2, then 𝑦 = 2(𝑥 − 1)2 + 3."
    ],
@@ -32847,7 +32847,7 @@ window.CONTENT = {
    "node": "m-2-11",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Under 𝑦 = 𝑎𝑓(𝑥) + 𝑏, points (1, 2)and (3, 5)on the original graph become (1, 11)and (3, 23). Find the ordered pair (𝑎, 𝑏). MATHEMATICS AA HL Questions / 2.12 AHL 2.12 AHL | Polynomial structure 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 312",
+   "prompt": "Under 𝑦 = 𝑎𝑓(𝑥) + 𝑏, points (1, 2)and (3, 5)on the original graph become (1, 11)and (3, 23). Find the ordered pair (𝑎, 𝑏).",
    "hints": [
     "The outputs give 2𝑎 + 𝑏 = 11 and 5𝑎 + 𝑏 = 23."
    ],
@@ -33066,7 +33066,7 @@ window.CONTENT = {
    "node": "m-2-12",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "The roots of 𝑥3 − 3𝑥2 − 34𝑥 + 120 = 0 are 𝛼, 𝛽, 𝛾. Find 𝛼2 + 𝛽2 + 𝛾 2. MATHEMATICS AA HL Questions / 2.12 AHL",
+   "prompt": "The roots of 𝑥3 − 3𝑥2 − 34𝑥 + 120 = 0 are 𝛼, 𝛽, 𝛾. Find 𝛼2 + 𝛽2 + 𝛾 2.",
    "hints": [
     "Vieta gives 𝛼 + 𝛽 + 𝛾 = 3 and 𝛼𝛽 + 𝛽𝛾 + 𝛾𝛼 = −34 ."
    ],
@@ -33299,7 +33299,7 @@ window.CONTENT = {
    "node": "m-2-12",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The nonzero roots of 𝑥3 − 12𝑥2 + 47𝑥 − 60 = 0 are 𝛼, 𝛽, 𝛾. Find 1/𝛼 + 1/𝛽 + 1/𝛾. MATHEMATICS AA HL Questions / 2.13 AHL 2.13 AHL | Further rational functions 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 315",
+   "prompt": "The nonzero roots of 𝑥3 − 12𝑥2 + 47𝑥 − 60 = 0 are 𝛼, 𝛽, 𝛾. Find 1/𝛼 + 1/𝛽 + 1/𝛾.",
    "hints": [
     "60 Use 1 𝛼 + 1 𝛽 + 1 𝛾 = 𝛼𝛽 + 𝛽𝛾 + 𝛾𝛼 𝛼𝛽𝛾 ."
    ],
@@ -33534,7 +33534,7 @@ window.CONTENT = {
    "node": "m-2-13",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "The graph of 𝑦 = 𝑥2 + 2𝑥 − 24 𝑥 − 4 has a hole. Give the hole coordinates. MATHEMATICS AA HL Questions / 2.13 AHL",
+   "prompt": "The graph of 𝑦 = 𝑥2 + 2𝑥 − 24 𝑥 − 4 has a hole. Give the hole coordinates.",
    "hints": [
     "Cancel 𝑥 − 4 to obtain 𝑦 = 𝑥 + 6 for 𝑥 ≠ 4."
    ],
@@ -33777,7 +33777,7 @@ window.CONTENT = {
    "node": "m-2-13",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find the range of 𝑓(𝑥) = 𝑥 +16 𝑥 , 𝑥 ≠ 0. MATHEMATICS AA HL Questions / 2.14 AHL 2.14 AHL | Symmetry and restricted inverses 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 318",
+   "prompt": "Find the range of 𝑓(𝑥) = 𝑥 +16 𝑥 , 𝑥 ≠ 0.",
    "hints": [
     "Set 𝑦 = 𝑥 + 16/𝑥, giving 𝑥2 − 𝑦𝑥 + 16 = 0."
    ],
@@ -33994,7 +33994,7 @@ window.CONTENT = {
    "node": "m-2-14",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A function has period 6 and 𝑓(1) = 5. Find 𝑓(25). MATHEMATICS AA HL Questions / 2.14 AHL",
+   "prompt": "A function has period 6 and 𝑓(1) = 5. Find 𝑓(25).",
    "hints": [
     "Since 25 = 1 + 4(6), applying periodicity four times gives 𝑓(25) = 𝑓(1) = 5."
    ],
@@ -34214,7 +34214,7 @@ window.CONTENT = {
    "node": "m-2-14",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "𝑓 is odd with period 10 and 𝑓(1) = 5. Find 𝑓(19). MATHEMATICS AA HL Questions / 2.15 AHL 2.15 AHL | Comparing functions 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 320",
+   "prompt": "𝑓 is odd with period 10 and 𝑓(1) = 5. Find 𝑓(19).",
    "hints": [
     "Because 19 = −1 + 2(10), periodicity gives 𝑓(19) = 𝑓(−1)."
    ],
@@ -34456,7 +34456,7 @@ window.CONTENT = {
    "node": "m-2-15",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Solve (𝑥 − 1)(𝑥 − 4)(𝑥 − 6) ≥ 0. MATHEMATICS AA HL Questions / 2.15 AHL",
+   "prompt": "Solve (𝑥 − 1)(𝑥 − 4)(𝑥 − 6) ≥ 0.",
    "hints": [
     "The three simple roots are 1 < 4 < 6 ."
    ],
@@ -34701,7 +34701,7 @@ window.CONTENT = {
    "node": "m-2-15",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Solve ln (𝑥 − 3) >ln(4 − 𝑥). MATHEMATICS AA HL Questions / 2.16 AHL 2.16 AHL | Further transformations and modulus 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 323",
+   "prompt": "Solve ln (𝑥 − 3) >ln(4 − 𝑥).",
    "hints": [
     "2 , 4) The logs require 3 < 𝑥 < 4."
    ],
@@ -34933,7 +34933,7 @@ window.CONTENT = {
    "node": "m-2-16",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Solve |5𝑥 − 4| ≤ 6. MATHEMATICS AA HL Questions / 2.16 AHL",
+   "prompt": "Solve |5𝑥 − 4| ≤ 6.",
    "hints": [
     "5 , 2] The inequality is −6 ≤ 5𝑥 − 4 ≤ 6."
    ],
@@ -35163,7 +35163,7 @@ window.CONTENT = {
    "node": "m-2-16",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Solve |𝑥 − 3| + |𝑥 − 7| = 4. MATHEMATICS AA HL Questions / 3.1 SL 3.1 SL | Coordinates and solids 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 325",
+   "prompt": "Solve |𝑥 − 3| + |𝑥 − 7| = 4.",
    "hints": [
     "The left side is the sum of distances from 𝑥 to 3 and 7."
    ],
@@ -35408,7 +35408,7 @@ window.CONTENT = {
    "node": "m-3-1",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A cuboid has horizontal base edges 3 cm and 4 cm and height 3 cm. Find the angle between a space diagonal and the base plane, in degrees to three significant figures. MATHEMATICS AA HL Questions / 3.1 SL",
+   "prompt": "A cuboid has horizontal base edges 3 cm and 4 cm and height 3 cm. Find the angle between a space diagonal and the base plane, in degrees to three significant figures.",
    "hints": [
     "The horizontal projection has length √ 32 + 42 = 5."
    ],
@@ -35617,7 +35617,7 @@ window.CONTENT = {
    "node": "m-3-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A right square pyramid has base side 2 cm and height 2 cm. Let 𝜃 be the angle at the apex between the edges joining it to two adjacent base vertices. Find cos 𝜃 exactly. MATHEMATICS AA HL Questions / 3.2 SL 3.2 SL | Triangle calculations 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 328",
+   "prompt": "A right square pyramid has base side 2 cm and height 2 cm. Let 𝜃 be the angle at the apex between the edges joining it to two adjacent base vertices. Find cos 𝜃 exactly.",
    "hints": [
     "3 Each sloping edge has 𝐿2 = 2 2 + 12 + 12 = 6 ."
    ],
@@ -35835,7 +35835,7 @@ window.CONTENT = {
    "node": "m-3-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "In triangle 𝐴𝐵𝐶, 𝑎 = 4, 𝐴 = 𝜋 6 , and 𝐵 = 𝜋 3 , with 𝑎, 𝑏 opposite 𝐴, 𝐵. Find 𝑏 exactly. MATHEMATICS AA HL Questions / 3.2 SL",
+   "prompt": "In triangle 𝐴𝐵𝐶, 𝑎 = 4, 𝐴 = 𝜋 6 , and 𝐵 = 𝜋 3 , with 𝑎, 𝑏 opposite 𝐴, 𝐵. Find 𝑏 exactly.",
    "hints": [
     "√ 3 𝑏 = 𝑎 sin 𝐵/sin 𝐴 = 4 sin(𝜋 3 )/sin(𝜋 6 ) = 4 √ 3."
    ],
@@ -36060,7 +36060,7 @@ window.CONTENT = {
    "node": "m-3-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A triangle has sides 13 and 10 enclosing an obtuse angle 𝐶. Its area is 25. Find the opposite side exactly. MATHEMATICS AA HL Questions / 3.3 SL 3.3 SL | Navigation and sight lines 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 330",
+   "prompt": "A triangle has sides 13 and 10 enclosing an obtuse angle 𝐶. Its area is 25. Find the opposite side exactly.",
    "hints": [
     "509 The area gives sin 𝐶 = 5 13 ."
    ],
@@ -36260,7 +36260,7 @@ window.CONTENT = {
    "node": "m-3-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A destination is 12 km east and 5 km south of the start. Find its bearing from the start, to the nearest 0.1∘. MATHEMATICS AA HL Questions / 3.3 SL",
+   "prompt": "A destination is 12 km east and 5 km south of the start. Find its bearing from the start, to the nearest 0.1∘.",
    "hints": [
     "Use east and north components (12, −5), measuring clockwise from north."
    ],
@@ -36510,7 +36510,7 @@ window.CONTENT = {
    "node": "m-3-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Two ground-level observers lie on the same side of a tower along a horizontal line through its foot. They are 6 m apart. The nearer observer sees elevation 𝜋 3 , the farther 𝜋 4 . Find the exact tower height. MATHEMATICS AA HL Questions / 3.4 SL 3.4 SL | Radians and sectors 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 333",
+   "prompt": "Two ground-level observers lie on the same side of a tower along a horizontal line through its foot. They are 6 m apart. The nearer observer sees elevation 𝜋 3 , the farther 𝜋 4 . Find the exact tower height.",
    "hints": [
     "√ 3 + 9 m For height ℎ, the horizontal distances are ℎcot(𝜋 3 )and ℎcot(𝜋 4 )."
    ],
@@ -36758,7 +36758,7 @@ window.CONTENT = {
    "node": "m-3-4",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A chord of a circle of radius 4 cm subtends angle 𝜋 3 at the centre. Find the exact area between the chord and its minor arc. MATHEMATICS AA HL Questions / 3.4 SL",
+   "prompt": "A chord of a circle of radius 4 cm subtends angle 𝜋 3 at the centre. Find the exact area between the chord and its minor arc.",
    "hints": [
     "√ 3 + 8𝜋 3 cm2 Subtract the triangle from the sector: 𝐴 = 1 2 (4)2[(𝜋 3 ) −sin(𝜋 3 )] = −4 √ 3 + 8𝜋 3 ."
    ],
@@ -36966,7 +36966,7 @@ window.CONTENT = {
    "node": "m-3-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A minor sector has central angle 0 < 𝜃 < 𝜋 , perimeter 22 cm, and area 28 cm2. Find its radius. MATHEMATICS AA HL Questions / 3.5 SL 3.5 SL | Unit circle and ambiguous triangles 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 335",
+   "prompt": "A minor sector has central angle 0 < 𝜃 < 𝜋 , perimeter 22 cm, and area 28 cm2. Find its radius.",
    "hints": [
     "Eliminate 𝜃 from 2𝑟 + 𝑟𝜃 = 22 and 1 2 𝑟2𝜃 = 28: 𝑟2 − 11𝑟 + 28 = 0."
    ],
@@ -37220,7 +37220,7 @@ window.CONTENT = {
    "node": "m-3-5",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "In triangle 𝐴𝐵𝐶, 𝐴 = 𝜋/6 , 𝑎 = 5 , and 𝑏 = 12 , where 𝑎, 𝑏 are opposite 𝐴, 𝐵. How many different triangles satisfy the data? MATHEMATICS AA HL Questions / 3.5 SL",
+   "prompt": "In triangle 𝐴𝐵𝐶, 𝐴 = 𝜋/6 , 𝑎 = 5 , and 𝑏 = 12 , where 𝑎, 𝑏 are opposite 𝐴, 𝐵. How many different triangles satisfy the data?",
    "hints": [
     "sin 𝐵 = 6 5 > 1, so no triangle exists."
    ],
@@ -37423,7 +37423,7 @@ window.CONTENT = {
    "node": "m-3-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "In triangle 𝐴𝐵𝐶, 𝐴 = 𝜋/6, 𝑎 = 17, and 𝑏 = 30, with 𝑎, 𝑏, 𝑐 opposite 𝐴, 𝐵, 𝐶. Two triangles are possible. Find the smaller possible value of 𝑐 exactly. MATHEMATICS AA HL Questions / 3.6 SL 3.6 SL | Basic trigonometric identities 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 338",
+   "prompt": "In triangle 𝐴𝐵𝐶, 𝐴 = 𝜋/6, 𝑎 = 17, and 𝑏 = 30, with 𝑎, 𝑏, 𝑐 opposite 𝐴, 𝐵, 𝐶. Two triangles are possible. Find the smaller possible value of 𝑐 exactly.",
    "hints": [
     "√ 3 The cosine rule gives 𝑐2 − 30 √ 3 𝑐 + 611 = 0."
    ],
@@ -37644,7 +37644,7 @@ window.CONTENT = {
    "node": "m-3-6",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Given tan 𝜃 = 3 2 , find cos (2𝜃)exactly. MATHEMATICS AA HL Questions / 3.6 SL",
+   "prompt": "Given tan 𝜃 = 3 2 , find cos (2𝜃)exactly.",
    "hints": [
     "13 Divide the double-angle identity by cos 2 𝜃: cos 2𝜃 = 1−tan2 𝜃 1+tan2 𝜃 = − 5 13 ."
    ],
@@ -37872,7 +37872,7 @@ window.CONTENT = {
    "node": "m-3-6",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Given sin (2𝜃) =5 13 , find sin 6 𝜃 + cos6 𝜃 exactly. MATHEMATICS AA HL Questions / 3.7 SL 3.7 SL | Trigonometric graphs and models 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 341",
+   "prompt": "Given sin (2𝜃) =5 13 , find sin 6 𝜃 + cos6 𝜃 exactly.",
    "hints": [
     "676 Put 𝑎 = sin2 𝜃, 𝑏 = cos2 𝜃."
    ],
@@ -38123,7 +38123,7 @@ window.CONTENT = {
    "node": "m-3-7",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "For 𝑡 ≥ 0, a platform has height ℎ(𝑡) = 7 − 4 cos (𝜋𝑡 6 )metres, with 𝑡 in seconds. Find the first time it reaches 9 m. MATHEMATICS AA HL Questions / 3.7 SL",
+   "prompt": "For 𝑡 ≥ 0, a platform has height ℎ(𝑡) = 7 − 4 cos (𝜋𝑡 6 )metres, with 𝑡 in seconds. Find the first time it reaches 9 m.",
    "hints": [
     "Set the height equal to 9: cos (𝜋 6 𝑡) = −1 2 ."
    ],
@@ -38332,7 +38332,7 @@ window.CONTENT = {
    "node": "m-3-7",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A water depth is ℎ(𝑡) = 7 + 3 sin(2𝜋𝑡/10)metres, with 𝑡 in hours. During 0 ≤ 𝑡 ≤ 10 , for how many hours is ℎ(𝑡) > 9? Give three significant figures. MATHEMATICS AA HL Questions / 3.8 SL 3.8 SL | Trigonometric equations 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 344",
+   "prompt": "A water depth is ℎ(𝑡) = 7 + 3 sin(2𝜋𝑡/10)metres, with 𝑡 in hours. During 0 ≤ 𝑡 ≤ 10 , for how many hours is ℎ(𝑡) > 9? Give three significant figures.",
    "hints": [
     "The condition is sin (2𝜋𝑡/10) >2 3 ."
    ],
@@ -38560,7 +38560,7 @@ window.CONTENT = {
    "node": "m-3-8",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Solve sin 2 (𝑥) − 3 sin (𝑥) + 2 = 0 for 0 ≤ 𝑥 < 2𝜋. Give all solutions. MATHEMATICS AA HL Questions / 3.8 SL",
+   "prompt": "Solve sin 2 (𝑥) − 3 sin (𝑥) + 2 = 0 for 0 ≤ 𝑥 < 2𝜋. Give all solutions.",
    "hints": [
     "2 } Set 𝑢 = sin 𝑥."
    ],
@@ -38784,7 +38784,7 @@ window.CONTENT = {
    "node": "m-3-8",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "How many distinct real solutions satisfy sin (4𝑥) =cos(1𝑥)for 0 ≤ 𝑥 < 2𝜋? MATHEMATICS AA HL Questions / 3.9 AHL 3.9 AHL | Reciprocal and inverse trigonometry 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 347",
+   "prompt": "How many distinct real solutions satisfy sin (4𝑥) =cos(1𝑥)for 0 ≤ 𝑥 < 2𝜋?",
    "hints": [
     "Rewrite the cosine as sin (𝜋/2 − 1𝑥)."
    ],
@@ -39009,7 +39009,7 @@ window.CONTENT = {
    "node": "m-3-9",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Evaluate arcsin(sin(7𝜋 6 ))exactly. MATHEMATICS AA HL Questions / 3.9 AHL",
+   "prompt": "Evaluate arcsin(sin(7𝜋 6 ))exactly.",
    "hints": [
     "6 First sin (7𝜋 6 ) = −1 2 ."
    ],
@@ -39243,7 +39243,7 @@ window.CONTENT = {
    "node": "m-3-9",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Solve arccos 𝑥 = 5 arcsin 𝑥 over the reals. Give the exact value of 𝑥. MATHEMATICS AA HL Questions / 3.10 AHL 3.10 AHL | Angle addition 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 349",
+   "prompt": "Solve arccos 𝑥 = 5 arcsin 𝑥 over the reals. Give the exact value of 𝑥.",
    "hints": [
     "√ 2 4 + √ 6 4 For −1 ≤ 𝑥 ≤ 1 , arccos 𝑥 + arcsin 𝑥 = 𝜋/2 ."
    ],
@@ -39469,7 +39469,7 @@ window.CONTENT = {
    "node": "m-3-10",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Angles 𝛼, 𝛽 are acute, with sin 𝛼 = 7 25 and cos 𝛽 = 3 5 . Find cos (𝛼 − 𝛽)exactly. MATHEMATICS AA HL Questions / 3.10 AHL",
+   "prompt": "Angles 𝛼, 𝛽 are acute, with sin 𝛼 = 7 25 and cos 𝛽 = 3 5 . Find cos (𝛼 − 𝛽)exactly.",
    "hints": [
     "5 The missing ratios are cos 𝛼 = 24 25 and sin 𝛽 = 4 5 ."
    ],
@@ -39701,7 +39701,7 @@ window.CONTENT = {
    "node": "m-3-10",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find the exact maximum of 8 sin 𝑥 + 15 cos 𝑥 on 𝜋 3 ≤ 𝑥 ≤ 𝜋 2 . MATHEMATICS AA HL Questions / 3.11 AHL 3.11 AHL | Trigonometric symmetry 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 352",
+   "prompt": "Find the exact maximum of 8 sin 𝑥 + 15 cos 𝑥 on 𝜋 3 ≤ 𝑥 ≤ 𝜋 2 .",
    "hints": [
     "√ 3 + 15 2 Write the expression as √ 289 cos(𝑥 − 𝛼)."
    ],
@@ -39932,7 +39932,7 @@ window.CONTENT = {
    "node": "m-3-11",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find the constant 𝑘 for which 1 sin(𝜋 + 𝑥) + 4 cos(𝜋/2 − 𝑥) + 5 sin(2𝜋 − 𝑥) ≡ 𝑘sin 𝑥. MATHEMATICS AA HL Questions / 3.11 AHL",
+   "prompt": "Find the constant 𝑘 for which 1 sin(𝜋 + 𝑥) + 4 cos(𝜋/2 − 𝑥) + 5 sin(2𝜋 − 𝑥) ≡ 𝑘sin 𝑥.",
    "hints": [
     "The three terms become −1 sin 𝑥, +4 sin 𝑥, and −5 sin 𝑥."
    ],
@@ -40169,7 +40169,7 @@ window.CONTENT = {
    "node": "m-3-11",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find the unique 𝜙 ∈ (0, 𝜋/2)for which 𝑓(𝑥) = 8 sin(𝑥 + 𝜙) + 15 cos(𝑥 + 𝜙)is an even function on ℝ. MATHEMATICS AA HL Questions / 3.12 AHL 3.12 AHL | Vector representation and reasoning 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 355",
+   "prompt": "Find the unique 𝜙 ∈ (0, 𝜋/2)for which 𝑓(𝑥) = 8 sin(𝑥 + 𝜙) + 15 cos(𝑥 + 𝜙)is an even function on ℝ.",
    "hints": [
     "15 ) After expansion, the coeﬀicient of sin 𝑥 is 8 cos 𝜙 − 15 sin 𝜙."
    ],
@@ -40407,7 +40407,7 @@ window.CONTENT = {
    "node": "m-3-12",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Point 𝑃 divides the segment from 𝐴 (3, −1, 4)to 𝐵 (−3, 5, 10)internally in the ratio 𝐴𝑃 ∶ 𝑃 𝐵 = 1 ∶ 1 . Find 𝑃 . MATHEMATICS AA HL Questions / 3.12 AHL",
+   "prompt": "Point 𝑃 divides the segment from 𝐴 (3, −1, 4)to 𝐵 (−3, 5, 10)internally in the ratio 𝐴𝑃 ∶ 𝑃 𝐵 = 1 ∶ 1 . Find 𝑃 .",
    "hints": [
     "⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗𝐴𝑃 = 1 2 ⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗𝐴𝐵."
    ],
@@ -40639,7 +40639,7 @@ window.CONTENT = {
    "node": "m-3-12",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "In a trapezium, take 𝐴 as origin and let 𝐵 = b, 𝐷 = d, and 𝐶 = 4 b + d, where b, d are independent. The diagonals meet at 𝐺. Find 𝜆 such that ⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗𝐴𝐺 = 𝜆⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗𝐴𝐶. MATHEMATICS AA HL Questions / 3.13 AHL 3.13 AHL | Scalar products 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 358",
+   "prompt": "In a trapezium, take 𝐴 as origin and let 𝐵 = b, 𝐷 = d, and 𝐶 = 4 b + d, where b, d are independent. The diagonals meet at 𝐺. Find 𝜆 such that ⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗𝐴𝐺 = 𝜆⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗⃗𝐴𝐶.",
    "hints": [
     "5 On 𝐴𝐶, 𝐺 = 𝜆(4 b + d)."
    ],
@@ -40866,7 +40866,7 @@ window.CONTENT = {
    "node": "m-3-13",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find the angle between vectors (1, 2, 3)and (−2, 1, 0), in degrees to three significant figures. MATHEMATICS AA HL Questions / 3.13 AHL",
+   "prompt": "Find the angle between vectors (1, 2, 3)and (−2, 1, 0), in degrees to three significant figures.",
    "hints": [
     "cos 𝜃 = (a ⋅ b)/(|a||b|) = 0."
    ],
@@ -41099,7 +41099,7 @@ window.CONTENT = {
    "node": "m-3-13",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A vector v = (𝑥, 𝑦, 𝑧)satisfies v ⋅ (1, 1, 1) = 0, v ⋅ (1, −1, 0) = 2, and |v| = √ 26, with 𝑧 > 0. Find v. MATHEMATICS AA HL Questions / 3.14 AHL 3.14 AHL | Lines and motion 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 360",
+   "prompt": "A vector v = (𝑥, 𝑦, 𝑧)satisfies v ⋅ (1, 1, 1) = 0, v ⋅ (1, −1, 0) = 2, and |v| = √ 26, with 𝑧 > 0. Find v.",
    "hints": [
     "The two dot conditions give 𝑥 = 𝑠 + 1 , 𝑦 = 𝑠 − 1 , and 𝑧 = −2𝑠 ."
    ],
@@ -41364,7 +41364,7 @@ window.CONTENT = {
    "node": "m-3-14",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Two lines have direction vectors (1, 0, 0)and (1, 1, 0). Find their smaller angle in degrees, to three significant figures. MATHEMATICS AA HL Questions / 3.14 AHL",
+   "prompt": "Two lines have direction vectors (1, 0, 0)and (1, 1, 0). Find their smaller angle in degrees, to three significant figures.",
    "hints": [
     "Use the absolute dot product for the smaller angle: cos 𝜃 = √ 2 2 ."
    ],
@@ -41570,7 +41570,7 @@ window.CONTENT = {
    "node": "m-3-14",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Two particles have positions r𝐴(𝑡) = (𝑡, 2𝑡, 0)and r𝐵(𝑡) = (10 − 𝑡, 0, 1), in metres, for 𝑡 ≥ 0 seconds. Find their smallest separation exactly. MATHEMATICS AA HL Questions / 3.15 AHL 3.15 AHL | Relationships between lines 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 363",
+   "prompt": "Two particles have positions r𝐴(𝑡) = (𝑡, 2𝑡, 0)and r𝐵(𝑡) = (10 − 𝑡, 0, 1), in metres, for 𝑡 ≥ 0 seconds. Find their smallest separation exactly.",
    "hints": [
     "51 m The squared separation is (2𝑡 − 10)2 + 4𝑡2 + 12 = 8(𝑡 −5 2 )2 + 51."
    ],
@@ -41660,7 +41660,7 @@ window.CONTENT = {
    "node": "m-3-15",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "Classify r = 𝜆(1, 0, 0)and r = (2, 3, 0) + 𝜇(0, 1, 0). A. Coincident B. Parallel and distinct C. Intersecting D. Skew MATHEMATICS AA HL Questions / 3.15 AHL",
+   "prompt": "Classify r = 𝜆(1, 0, 0)and r = (2, 3, 0) + 𝜇(0, 1, 0). A. Coincident B. Parallel and distinct C. Intersecting D. Skew",
    "hints": [
     "The directions are not parallel."
    ],
@@ -41851,7 +41851,7 @@ window.CONTENT = {
    "node": "m-3-15",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find 𝑘 so that r = (0, 1, 3) + 𝜆 (2, 1, −1)and r = (3, 5, 𝑘) + 𝜇 (1, −2, 3)intersect. MATHEMATICS AA HL Questions / 3.15 AHL",
+   "prompt": "Find 𝑘 so that r = (0, 1, 3) + 𝜆 (2, 1, −1)and r = (3, 5, 𝑘) + 𝜇 (1, −2, 3)intersect.",
    "hints": [
     "The 𝑥- and 𝑦-equations give 𝜆 = 2, 𝜇 = 1."
    ],
@@ -42033,7 +42033,7 @@ window.CONTENT = {
    "node": "m-3-15",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Particle 𝐴 starts at time 0 with position r𝐴(𝑡) = (−11, −3, 8) + 𝑡 (2, 1, −1). Particle 𝐵, after it starts, follows r𝐵(𝑠) = (0, 4, 1) + 𝑠 (1, −1, 1), where 𝑠 is time since its own start. All units are metres and seconds. How long should 𝐵 delay its start so they collide? MATHEMATICS AA HL Questions / 3.16 AHL 3.16 AHL | Vector products and area 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 366",
+   "prompt": "Particle 𝐴 starts at time 0 with position r𝐴(𝑡) = (−11, −3, 8) + 𝑡 (2, 1, −1). Particle 𝐵, after it starts, follows r𝐵(𝑠) = (0, 4, 1) + 𝑠 (1, −1, 1), where 𝑠 is time since its own start. All units are metres and seconds. How long should 𝐵 delay its start so they collide?",
    "hints": [
     "Solving the path-intersection equations gives 𝑡 = 6 for 𝐴 and 𝑠 = 1 for 𝐵."
    ],
@@ -42272,7 +42272,7 @@ window.CONTENT = {
    "node": "m-3-16",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find the exact area of triangle 𝐴𝐵𝐶 with 𝐴 (3, 0, −1), 𝐵 (6, 1, −1), and 𝐶 (3, 2, 1). MATHEMATICS AA HL Questions / 3.16 AHL",
+   "prompt": "Find the exact area of triangle 𝐴𝐵𝐶 with 𝐴 (3, 0, −1), 𝐵 (6, 1, −1), and 𝐶 (3, 2, 1).",
    "hints": [
     "19 The edge vectors are (3, 1, 0)and (0, 2, 2), with cross product (2, −6, 6)."
    ],
@@ -42499,7 +42499,7 @@ window.CONTENT = {
    "node": "m-3-16",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Triangle 𝐴𝐵𝐶 has 𝐴 = (0, 0, 0), 𝐵 = (𝑡, 1, 0), and 𝐶 = (1, 𝑡, 3), where 𝑡 > 0. Its area is 3 √ 6 2 . Find 𝑡. MATHEMATICS AA HL Questions / 3.17 AHL 3.17 AHL | Plane equations 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 369",
+   "prompt": "Triangle 𝐴𝐵𝐶 has 𝐴 = (0, 0, 0), 𝐵 = (𝑡, 1, 0), and 𝐶 = (1, 𝑡, 3), where 𝑡 > 0. Its area is 3 √ 6 2 . Find 𝑡.",
    "hints": [
     "The cross product is (3, −3𝑡, 𝑡2 −1)."
    ],
@@ -42753,7 +42753,7 @@ window.CONTENT = {
    "node": "m-3-17",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find a Cartesian equation of the plane through (0, 0, 1), (1, 0, 2), and (0, 2, 0). MATHEMATICS AA HL Questions / 3.17 AHL",
+   "prompt": "Find a Cartesian equation of the plane through (0, 0, 1), (1, 0, 2), and (0, 2, 0).",
    "hints": [
     "Two in-plane directions are (1, 0, 1)and (0, 2, −1)."
    ],
@@ -42970,7 +42970,7 @@ window.CONTENT = {
    "node": "m-3-17",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find a Cartesian equation of the plane containing the entire intersection line of 𝑥 + 𝑦 + 𝑧 = 1 and 𝑥 − 𝑦 + 2𝑧 = 0, and passing through (1, 0, −1). MATHEMATICS AA HL Questions / 3.18 AHL 3.18 AHL | Intersections and spatial angles 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 372",
+   "prompt": "Find a Cartesian equation of the plane containing the entire intersection line of 𝑥 + 𝑦 + 𝑧 = 1 and 𝑥 − 𝑦 + 2𝑧 = 0, and passing through (1, 0, −1).",
    "hints": [
     "Use the plane family (𝑥 + 𝑦 + 𝑧 − 1) + 𝜆(𝑥 − 𝑦 + 2𝑧) = 0."
    ],
@@ -43202,7 +43202,7 @@ window.CONTENT = {
    "node": "m-3-18",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Describe the common intersection of 𝑥 + 𝑦 + 𝑧 = 1, 2𝑥 − 𝑦 + 𝑧 = 0, and 3𝑥 + 2𝑧 = 4. A. One point B. A common line C. One plane D. No common point MATHEMATICS AA HL Questions / 3.18 AHL",
+   "prompt": "Describe the common intersection of 𝑥 + 𝑦 + 𝑧 = 1, 2𝑥 − 𝑦 + 𝑧 = 0, and 3𝑥 + 2𝑧 = 4. A. One point B. A common line C. One plane D. No common point",
    "hints": [
     "Adding the first two equations requires 3𝑥+ 2𝑧 = 1, contradicting the third equation 3𝑥+ 2𝑧 = 4."
    ],
@@ -43437,7 +43437,7 @@ window.CONTENT = {
    "node": "m-3-18",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Let 𝐿 be the intersection of 𝑥 + 𝑦 + 𝑧 = 2 and 𝑥 − 𝑦 + 𝑧 = 0. Find the acute angle, in radians, between 𝐿 and the plane 𝑥 + 𝑦 = 4. MATHEMATICS AA HL Questions / 4.1 SL 4.1 SL | Data quality and sampling 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 375",
+   "prompt": "Let 𝐿 be the intersection of 𝑥 + 𝑦 + 𝑧 = 2 and 𝑥 − 𝑦 + 𝑧 = 0. Find the acute angle, in radians, between 𝐿 and the plane 𝑥 + 𝑦 = 4.",
    "hints": [
     "6 The first two planes give 𝑦 = 1 and 𝑥 + 𝑧 = 1 , so 𝐿 has direction (1, 0, −1)."
    ],
@@ -43553,7 +43553,7 @@ window.CONTENT = {
    "node": "m-4-1",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "From a randomly chosen starting position, a researcher selects every 15 th name on a list. Name the method. A. Systematic B. Convenience C. Quota D. Stratified MATHEMATICS AA HL Questions / 4.1 SL",
+   "prompt": "From a randomly chosen starting position, a researcher selects every 15 th name on a list. Name the method. A. Systematic B. Convenience C. Quota D. Stratified",
    "hints": [
     "A fixed interval after a random start defines systematic sampling."
    ],
@@ -43668,7 +43668,7 @@ window.CONTENT = {
    "node": "m-4-1",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A fitness survey is emailed to all staff; only 12% respond. Which statement is best? A. Sending to everyone guarantees an unbiased result B. Response patterns may bias the results C. A low response rate makes every answer false D. The responses are automatically a simple random sample MATHEMATICS AA HL Questions / 4.1 SL",
+   "prompt": "A fitness survey is emailed to all staff; only 12% respond. Which statement is best? A. Sending to everyone guarantees an unbiased result B. Response patterns may bias the results C. A low response rate makes every answer false D. The responses are automatically a simple random sample",
    "hints": [
     "If willingness to respond is related to fitness, the respondents may not represent all staff."
    ],
@@ -43784,7 +43784,7 @@ window.CONTENT = {
    "node": "m-4-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Two surveys target 30 students per year group. Survey A randomly selects from each full year list; B approaches volunteers until targets are filled. Which comparison is correct? A. Both are simple random B. A is quota; B is stratified random C. A is stratified random; B is quota D. Both are systematic MATHEMATICS AA HL Questions / 4.1 SL",
+   "prompt": "Two surveys target 30 students per year group. Survey A randomly selects from each full year list; B approaches volunteers until targets are filled. Which comparison is correct? A. Both are simple random B. A is quota; B is stratified random C. A is stratified random; B is quota D. Both are systematic",
    "hints": [
     "Both divide into groups, but random selection within each group distinguishes A from B."
    ],
@@ -43899,7 +43899,7 @@ window.CONTENT = {
    "node": "m-4-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "In a spending survey, high-spending households are more likely to omit their spending response. What is a plausible effect of using complete cases only? A. The mean must be unbiased B. The estimated mean must be too high C. The median must equal the population mean D. The estimated mean may be too low MATHEMATICS AA HL Questions / 4.2 SL 4.2 SL | Statistical displays 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 377",
+   "prompt": "In a spending survey, high-spending households are more likely to omit their spending response. What is a plausible effect of using complete cases only? A. The mean must be unbiased B. The estimated mean must be too high C. The median must equal the population mean D. The estimated mean may be too low",
    "hints": [
     "Complete cases under-represent high spenders, which can pull the estimated mean downward."
    ],
@@ -43966,7 +43966,7 @@ window.CONTENT = {
    "node": "m-4-2",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "How many observations are represented in the histogram below? 0 10 20 30 x 0 1 2 3 4 5 6 7 8 9 10 Frequency MATHEMATICS AA HL Questions / 4.2 SL",
+   "prompt": "How many observations are represented in the histogram below? 0 10 20 30 x 0 1 2 3 4 5 6 7 8 9 10 Frequency",
    "hints": [
     "Add the three frequencies: 5 + 9 + 7 = 21."
    ],
@@ -44094,7 +44094,7 @@ window.CONTENT = {
    "node": "m-4-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "There are 60 observations. A cumulative-frequency graph joins (10, 12)to (30, 40)by a straight segment. Estimate the median using cumulative frequency 𝑁 /2. Give 3 decimal places. MATHEMATICS AA HL Questions / 4.2 SL",
+   "prompt": "There are 60 observations. A cumulative-frequency graph joins (10, 12)to (30, 40)by a straight segment. Estimate the median using cumulative frequency 𝑁 /2. Give 3 decimal places.",
    "hints": [
     "The median cumulative frequency is 30."
    ],
@@ -44338,7 +44338,7 @@ window.CONTENT = {
    "node": "m-4-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Equal-width histogram classes [0, 10), [10, 20), [20, 30]have frequencies 6, 𝑘, 8. The proportion below 20 is 9 13 . Find 𝑘. MATHEMATICS AA HL Questions / 4.3 SL 4.3 SL | Location and spread 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 379",
+   "prompt": "Equal-width histogram classes [0, 10), [10, 20), [20, 30]have frequencies 6, 𝑘, 8. The proportion below 20 is 9 13 . Find 𝑘.",
    "hints": [
     "The cumulative proportion is (6 + 𝑘)/(14 + 𝑘) =9 13 ."
    ],
@@ -44576,7 +44576,7 @@ window.CONTENT = {
    "node": "m-4-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A variable has standard deviation 3. Find the standard deviation of 𝑌 = −2𝑋 + 5 . MATHEMATICS AA HL Questions / 4.3 SL",
+   "prompt": "A variable has standard deviation 3. Find the standard deviation of 𝑌 = −2𝑋 + 5 .",
    "hints": [
     "Adding 5 does not change spread; multiplication by −2 multiplies standard deviation by | − 2| = 2 ."
    ],
@@ -44779,7 +44779,7 @@ window.CONTENT = {
    "node": "m-4-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The population data are 4, 4, 𝑡, where 𝑡 > 4. The population variance is 8 9 . Find 𝑡. MATHEMATICS AA HL Questions / 4.4 SL 4.4 SL | Correlation and predicting y 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 381",
+   "prompt": "The population data are 4, 4, 𝑡, where 𝑡 > 4. The population variance is 8 9 . Find 𝑡.",
    "hints": [
     "The mean is (8 + 𝑡)/3."
    ],
@@ -44918,7 +44918,7 @@ window.CONTENT = {
    "node": "m-4-4",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "The regression line of 𝑦 on 𝑥 is ̂ 𝑦 = 4 + 3𝑥. Predict 𝑦 at 𝑥 = 6. MATHEMATICS AA HL Questions / 4.4 SL",
+   "prompt": "The regression line of 𝑦 on 𝑥 is ̂ 𝑦 = 4 + 3𝑥. Predict 𝑦 at 𝑥 = 6.",
    "hints": [
     "Substitute the predictor: ̂ 𝑦 = 4 + 3(6) = 22."
    ],
@@ -45051,7 +45051,7 @@ window.CONTENT = {
    "node": "m-4-4",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A regression uses 𝑥-values from 6 to 16. A prediction is made at 𝑥 = 20. What is this? A. Interpolation B. Extrapolation C. Proof of causation D. An exact observation MATHEMATICS AA HL Questions / 4.4 SL",
+   "prompt": "A regression uses 𝑥-values from 6 to 16. A prediction is made at 𝑥 = 20. What is this? A. Interpolation B. Extrapolation C. Proof of causation D. An exact observation",
    "hints": [
     "The target 20 lies outside the observed predictor range [6, 16]."
    ],
@@ -45233,7 +45233,7 @@ window.CONTENT = {
    "node": "m-4-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The regression is ̂ 𝑦 = 7 + 6𝑥. New variables are 𝑢 = 4𝑥 + 3 and 𝑣 = 5𝑦 + 4 . Give the gradient of the regression of 𝑣 on 𝑢. MATHEMATICS AA HL Questions / 4.5 SL 4.5 SL | Probability foundations 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 383",
+   "prompt": "The regression is ̂ 𝑦 = 7 + 6𝑥. New variables are 𝑢 = 4𝑥 + 3 and 𝑣 = 5𝑦 + 4 . Give the gradient of the regression of 𝑣 on 𝑢.",
    "hints": [
     "2 Substitute 𝑥 = (𝑢 − 3)/4 and 𝑣 = 5 ̂ 𝑦 + 4."
    ],
@@ -45450,7 +45450,7 @@ window.CONTENT = {
    "node": "m-4-5",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Two independent fair six-sided dice are rolled. Find the probability that their sum is 8. MATHEMATICS AA HL Questions / 4.5 SL",
+   "prompt": "Two independent fair six-sided dice are rolled. Find the probability that their sum is 8.",
    "hints": [
     "36 There are 36 equally likely ordered outcomes."
    ],
@@ -45669,7 +45669,7 @@ window.CONTENT = {
    "node": "m-4-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "An event occurs 17 times in 70 trials and 24 times in a further 100 trials. Estimate its probability from all trials combined. MATHEMATICS AA HL Questions / 4.6 SL 4.6 SL | Combining events 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 386",
+   "prompt": "An event occurs 17 times in 70 trials and 24 times in a further 100 trials. Estimate its probability from all trials combined.",
    "hints": [
     "170 Pool counts before dividing: the event occurs 41 times in 170 trials, giving 41 170 ."
    ],
@@ -45906,7 +45906,7 @@ window.CONTENT = {
    "node": "m-4-6",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A bag holds 2 red and 3 blue counters. Two draws are made with replacement. Find the probability of one red and one blue, in either order. MATHEMATICS AA HL Questions / 4.6 SL",
+   "prompt": "A bag holds 2 red and 3 blue counters. Two draws are made with replacement. Find the probability of one red and one blue, in either order.",
    "hints": [
     "25 The two disjoint orders are RB and BR."
    ],
@@ -46102,7 +46102,7 @@ window.CONTENT = {
    "node": "m-4-6",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A machine uses mode A with probability 4 5 . Its success probability is 3/4 in mode A and 1/3 in mode B. Find the overall success probability. MATHEMATICS AA HL Questions / 4.7 SL 4.7 SL | Discrete distributions and expectation 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 388",
+   "prompt": "A machine uses mode A with probability 4 5 . Its success probability is 3/4 in mode A and 1/3 in mode B. Find the overall success probability.",
    "hints": [
     "3 Add the probabilities of the two disjoint success paths: 4 5 (3/4) + (1 −4 5 )(1/3) =2 3 ."
    ],
@@ -46317,7 +46317,7 @@ window.CONTENT = {
    "node": "m-4-7",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A game pays a prize of 25 units with probability 2 5 and zero otherwise. What entry price makes the expected net gain zero? MATHEMATICS AA HL Questions / 4.7 SL",
+   "prompt": "A game pays a prize of 25 units with probability 2 5 and zero otherwise. What entry price makes the expected net gain zero?",
    "hints": [
     "The expected prize is 25 × 2 5 = 10."
    ],
@@ -46536,7 +46536,7 @@ window.CONTENT = {
    "node": "m-4-7",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A bag holds 5 red and 4 blue counters. Two are drawn without replacement. A game pays 30 units for two reds, 8 for one of each colour, and zero for two blues. The entry fee is 5. Find the expected net gain. MATHEMATICS AA HL Questions / 4.8 SL 4.8 SL | Binomial models 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 390",
+   "prompt": "A bag holds 5 red and 4 blue counters. Two are drawn without replacement. A game pays 30 units for two reds, 8 for one of each colour, and zero for two blues. The entry fee is 5. Find the expected net gain.",
    "hints": [
     "9 𝑃 (𝑅𝑅) =5 18 and 𝑃 (one of each ) = 5 9 ."
    ],
@@ -46733,7 +46733,7 @@ window.CONTENT = {
    "node": "m-4-8",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "𝑋 ∼ Bin(12, 0.4). Find 𝑃 (𝑋 = 4)to 3 decimal places. MATHEMATICS AA HL Questions / 4.8 SL",
+   "prompt": "𝑋 ∼ Bin(12, 0.4). Find 𝑃 (𝑋 = 4)to 3 decimal places.",
    "hints": [
     "𝑃 (𝑋 = 4) = (12 4 )(0.4)4(0.6)8 ≈ 0.213."
    ],
@@ -46970,7 +46970,7 @@ window.CONTENT = {
    "node": "m-4-8",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Independent trials each succeed with probability 0.20. Find the smallest number of trials for which the probability of at least one success is at least 0.94. MATHEMATICS AA HL Questions / 4.9 SL 4.9 SL | Normal models with known parameters 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 392",
+   "prompt": "Independent trials each succeed with probability 0.20. Find the smallest number of trials for which the probability of at least one success is at least 0.94.",
    "hints": [
     "Require 1 − (0.80)𝑛 ≥ 0.94, so 𝑛 ≥ ln(0.06)/ln(0.80) = 12.60808."
    ],
@@ -47192,7 +47192,7 @@ window.CONTENT = {
    "node": "m-4-9",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "𝑋 ∼ 𝑁 (130, 64). Find 𝑃 (𝑋 > 134)to 3 decimal places. MATHEMATICS AA HL Questions / 4.9 SL",
+   "prompt": "𝑋 ∼ 𝑁 (130, 64). Find 𝑃 (𝑋 > 134)to 3 decimal places.",
    "hints": [
     "Standardize to 𝑧 = (134 − 130)/8 = 0.5."
    ],
@@ -47411,7 +47411,7 @@ window.CONTENT = {
    "node": "m-4-9",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "𝑋 ∼ 𝑁 (80, 36). Given 𝑋 > 80, find the probability that 𝑋 > 89, to 3 decimal places. MATHEMATICS AA HL Questions / 4.10 SL 4.10 SL | Predicting x from y 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 394",
+   "prompt": "𝑋 ∼ 𝑁 (80, 36). Given 𝑋 > 80, find the probability that 𝑋 > 89, to 3 decimal places.",
    "hints": [
     "Since {𝑋 > 89} ⊂ {𝑋 > 80}, the conditional probability is 𝑃 (𝑋 > 89)/𝑃 (𝑋 > 80) = [1 − Φ(1.5)]/0.5 ≈ 0.134."
    ],
@@ -47566,7 +47566,7 @@ window.CONTENT = {
    "node": "m-4-10",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Use data (𝑥, 𝑦) = (2, 1), (4, 2), (4, 3), (7, 4), (8, 5). Fit the regression of 𝑥 on 𝑦 and predict 𝑥 at 𝑦 = 3.5, to 3 decimal places. MATHEMATICS AA HL Questions / 4.10 SL",
+   "prompt": "Use data (𝑥, 𝑦) = (2, 1), (4, 2), (4, 3), (7, 4), (8, 5). Fit the regression of 𝑥 on 𝑦 and predict 𝑥 at 𝑦 = 3.5, to 3 decimal places.",
    "hints": [
     "Using 𝑦 as the predictor gives slope 1.5 and intercept 0.5."
    ],
@@ -47863,7 +47863,7 @@ window.CONTENT = {
    "node": "m-4-10",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The regressions are ̂ 𝑦 = 1 +3 2 𝑥 and ̂ 𝑥 =8 3 + 1 3 𝑦. At 𝑦 = 16, how much larger is the prediction obtained by reversing the first line than the correct x-on-y prediction? MATHEMATICS AA HL Questions / 4.11 SL 4.11 SL | Conditional probability and independence 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 396",
+   "prompt": "The regressions are ̂ 𝑦 = 1 +3 2 𝑥 and ̂ 𝑥 =8 3 + 1 3 𝑦. At 𝑦 = 16, how much larger is the prediction obtained by reversing the first line than the correct x-on-y prediction?",
    "hints": [
     "The correct prediction is 8 3 + 16/3 = 8 ."
    ],
@@ -48043,7 +48043,7 @@ window.CONTENT = {
    "node": "m-4-11",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "𝑃 (𝐴) =2 5 , 𝑃 (𝐵) = 1/2 and 𝑃 (𝐴 ∩ 𝐵) =1 5 . Find 𝑃 (𝐴 ∩ 𝐵 ∣ 𝐴 ∪ 𝐵). MATHEMATICS AA HL Questions / 4.11 SL",
+   "prompt": "𝑃 (𝐴) =2 5 , 𝑃 (𝐵) = 1/2 and 𝑃 (𝐴 ∩ 𝐵) =1 5 . Find 𝑃 (𝐴 ∩ 𝐵 ∣ 𝐴 ∪ 𝐵).",
    "hints": [
     "7 The union probability is 2 5 + 1/2 − 1 5 = 7 10 ."
    ],
@@ -48313,7 +48313,7 @@ window.CONTENT = {
    "node": "m-4-11",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "𝐴 and 𝐵 are independent. Given 𝑃 (𝐴) =4 5 and 𝑃 (𝐴 ∣ 𝐴 ∪ 𝐵) =20 23 , find 𝑃 (𝐵). MATHEMATICS AA HL Questions / 4.12 SL 4.12 SL | Standardization and unknown parameters 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 399",
+   "prompt": "𝐴 and 𝐵 are independent. Given 𝑃 (𝐴) =4 5 and 𝑃 (𝐴 ∣ 𝐴 ∪ 𝐵) =20 23 , find 𝑃 (𝐵).",
    "hints": [
     "5 Write 𝑝 = 𝑃 (𝐵)."
    ],
@@ -48530,7 +48530,7 @@ window.CONTENT = {
    "node": "m-4-12",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "𝑋 is normal with mean 45. Given 𝑃 (𝑋 < 56) = 0.975, find its standard deviation to 3 decimal places. MATHEMATICS AA HL Questions / 4.12 SL",
+   "prompt": "𝑋 is normal with mean 45. Given 𝑃 (𝑋 < 56) = 0.975, find its standard deviation to 3 decimal places.",
    "hints": [
     "The standard-normal percentile is 𝑧 = 1.9599640."
    ],
@@ -48759,7 +48759,7 @@ window.CONTENT = {
    "node": "m-4-12",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A normal distribution has a central interval from 50 to 78 containing probability 0.95, with equal tail probabilities. Find its standard deviation to 3 decimal places. MATHEMATICS AA HL Questions / 4.13 AHL 4.13 AHL | Bayesian updating 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 401",
+   "prompt": "A normal distribution has a central interval from 50 to 78 containing probability 0.95, with equal tail probabilities. Find its standard deviation to 3 decimal places.",
    "hints": [
     "The mean is the midpoint 64."
    ],
@@ -48980,7 +48980,7 @@ window.CONTENT = {
    "node": "m-4-13",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Sources A,B,C are chosen with probabilities 1/4, 1/4, 1/2. Their success probabilities are 2 5 , 1 2 , 3 5 . Given success, find the probability source C was used. MATHEMATICS AA HL Questions / 4.13 AHL",
+   "prompt": "Sources A,B,C are chosen with probabilities 1/4, 1/4, 1/2. Their success probabilities are 2 5 , 1 2 , 3 5 . Given success, find the probability source C was used.",
    "hints": [
     "7 Total success probability is (1/4)(2 5 ) + (1/4)(1 2 ) + (1/2)(3 5 ) = 21 40 ."
    ],
@@ -49203,7 +49203,7 @@ window.CONTENT = {
    "node": "m-4-13",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "𝑃 (+ ∣ 𝐴) = 3/4, 𝑃 (+ ∣ 𝐴𝑐) = 1/4 and 𝑃 (𝐴 ∣ +) =9 11 . Find 𝑃 (𝐴). MATHEMATICS AA HL Questions / 4.14 AHL 4.14 AHL | Moments and continuous distributions 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 404",
+   "prompt": "𝑃 (+ ∣ 𝐴) = 3/4, 𝑃 (+ ∣ 𝐴𝑐) = 1/4 and 𝑃 (𝐴 ∣ +) =9 11 . Find 𝑃 (𝐴).",
    "hints": [
     "5 Let 𝑝 = 𝑃 (𝐴)."
    ],
@@ -49425,7 +49425,7 @@ window.CONTENT = {
    "node": "m-4-14",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "𝑓(𝑥) =1 8 𝑥 on [0, 4]and zero elsewhere. Find Var (𝑋). MATHEMATICS AA HL Questions / 4.14 AHL",
+   "prompt": "𝑓(𝑥) =1 8 𝑥 on [0, 4]and zero elsewhere. Find Var (𝑋).",
    "hints": [
     "9 Integration gives 𝐸(𝑋) =8 3 and 𝐸(𝑋2) = 8."
    ],
@@ -49651,7 +49651,7 @@ window.CONTENT = {
    "node": "m-4-14",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "𝑓(𝑥) = 𝑎 + 𝑏𝑥on [0, 4]and zero elsewhere is a density with 𝐸(𝑋) =7 3 . Find 𝑃 (𝑋 > 1). MATHEMATICS AA HL Questions / 5.1 SL 5.1 SL | Limits and the meaning of a derivative 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 407",
+   "prompt": "𝑓(𝑥) = 𝑎 + 𝑏𝑥on [0, 4]and zero elsewhere is a density with 𝐸(𝑋) =7 3 . Find 𝑃 (𝑋 > 1).",
    "hints": [
     "32 Normalization and the mean give 4𝑎 + 8𝑏 = 1 and 8𝑎 + 64 3 𝑏 = 7 3 ."
    ],
@@ -49812,7 +49812,7 @@ window.CONTENT = {
    "node": "m-5-1",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Near 𝑥 = 1 , sampled pairs (𝑥, 𝑓(𝑥))are (99 100 , 499 100 ), (999 1000 , 4999 1000 ), (1001 1000 , 5001 1000 ), (101 100 , 501 100 ). The assigned value is 𝑓(1) = 9. Estimate lim 𝑥→1 𝑓(𝑥). MATHEMATICS AA HL Questions / 5.1 SL",
+   "prompt": "Near 𝑥 = 1 , sampled pairs (𝑥, 𝑓(𝑥))are (99 100 , 499 100 ), (999 1000 , 4999 1000 ), (1001 1000 , 5001 1000 ), (101 100 , 501 100 ). The assigned value is 𝑓(1) = 9. Estimate lim 𝑥→1 𝑓(𝑥).",
    "hints": [
     "From either side the sampled outputs approach 5."
    ],
@@ -49945,7 +49945,7 @@ window.CONTENT = {
    "node": "m-5-1",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "As 𝑥 approaches 3 from the left, 𝑓(𝑥)approaches −3; from the right it approaches 3. What is the two-sided limit? A. −3 B. 3 C. 0 D. It does not exist MATHEMATICS AA HL Questions / 5.1 SL",
+   "prompt": "As 𝑥 approaches 3 from the left, 𝑓(𝑥)approaches −3; from the right it approaches 3. What is the two-sided limit? A. −3 B. 3 C. 0 D. It does not exist",
    "hints": [
     "A two-sided limit requires the two one-sided values to agree."
    ],
@@ -50100,7 +50100,7 @@ window.CONTENT = {
    "node": "m-5-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A mass model uses grams and seconds. Secant rates approach 3500 grams per second. Express the instantaneous rate in kilograms per second. MATHEMATICS AA HL Questions / 5.1 SL",
+   "prompt": "A mass model uses grams and seconds. Secant rates approach 3500 grams per second. Express the instantaneous rate in kilograms per second.",
    "hints": [
     "2 A kilogram contains 1000 grams."
    ],
@@ -50402,7 +50402,7 @@ window.CONTENT = {
    "node": "m-5-1",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A function satisfies 𝑓(2 + ℎ) = 9 + 5ℎ − 3ℎ2 for every ℎ with |ℎ| ≤ 0.1. Find 𝑓(2), 𝑓′(2), and the secant gradient from 𝑥 = 2 to 𝑥 = 2.1. MATHEMATICS AA HL Questions / 5.1 SL",
+   "prompt": "A function satisfies 𝑓(2 + ℎ) = 9 + 5ℎ − 3ℎ2 for every ℎ with |ℎ| ≤ 0.1. Find 𝑓(2), 𝑓′(2), and the secant gradient from 𝑥 = 2 to 𝑥 = 2.1.",
    "hints": [
     "Setting ℎ = 0 gives 9."
    ],
@@ -50685,7 +50685,7 @@ window.CONTENT = {
    "node": "m-5-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For 𝑥 < 2 , 𝑓(𝑥) = 𝑥2. For 𝑥 > 2 , 𝑓(𝑥) = 𝑎𝑥 + 𝑏. Choose 𝑎, 𝑏, and the value 𝑓(2), so that the graph joins continuously with the same limiting tangent gradient on both sides. MATHEMATICS AA HL Questions / 5.1 SL",
+   "prompt": "For 𝑥 < 2 , 𝑓(𝑥) = 𝑥2. For 𝑥 > 2 , 𝑓(𝑥) = 𝑎𝑥 + 𝑏. Choose 𝑎, 𝑏, and the value 𝑓(2), so that the graph joins continuously with the same limiting tangent gradient on both sides.",
    "hints": [
     "The left value tends to 4 and its gradient tends to 2(2) = 4."
    ],
@@ -50808,7 +50808,7 @@ window.CONTENT = {
    "node": "m-5-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A differentiable signal 𝑉 (𝑡)satisfies 𝑉 (4) = 3 and 𝑉 ′(4) = −2. A display uses 𝑋 = 𝑎𝑡 + 𝑏 and 𝑌 = 5𝑉 − 1 , with 𝑎 > 0 . At 𝑡 = 4 the displayed point is (10, 14)and its tangent gradient is −5/2. Determine 𝑎, 𝑏, then estimate displayed 𝑌 when 𝑋 = 10.08. MATHEMATICS AA HL Questions / 5.2 SL 5.2 SL | Increasing and decreasing behaviour 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 414",
+   "prompt": "A differentiable signal 𝑉 (𝑡)satisfies 𝑉 (4) = 3 and 𝑉 ′(4) = −2. A display uses 𝑋 = 𝑎𝑡 + 𝑏 and 𝑌 = 5𝑉 − 1 , with 𝑎 > 0 . At 𝑡 = 4 the displayed point is (10, 14)and its tangent gradient is −5/2. Determine 𝑎, 𝑏, then estimate displayed 𝑌 when 𝑋 = 10.08.",
    "hints": [
     "The displayed gradient is 5𝑉 ′(4)/𝑎 = −10/𝑎."
    ],
@@ -51058,7 +51058,7 @@ window.CONTENT = {
    "node": "m-5-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "For real 𝑥, 𝑓 ′(𝑥) =𝑥 − 5 𝑥2 + 9. Find where 𝑓 ′(𝑥) < 0. MATHEMATICS AA HL Questions / 5.2 SL",
+   "prompt": "For real 𝑥, 𝑓 ′(𝑥) =𝑥 − 5 𝑥2 + 9. Find where 𝑓 ′(𝑥) < 0.",
    "hints": [
     "The denominator 𝑥2 + 9 is always positive."
    ],
@@ -51297,7 +51297,7 @@ window.CONTENT = {
    "node": "m-5-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "On −3 ≤ 𝑥 ≤ 5 , a function has 𝑓 ′(𝑥) = 𝑘 − 𝑥2. Find the smallest 𝑘 making 𝑓 ′(𝑥) ≥ 0 throughout this interval. MATHEMATICS AA HL Questions / 5.2 SL",
+   "prompt": "On −3 ≤ 𝑥 ≤ 5 , a function has 𝑓 ′(𝑥) = 𝑘 − 𝑥2. Find the smallest 𝑘 making 𝑓 ′(𝑥) ≥ 0 throughout this interval.",
    "hints": [
     "We need 𝑘 ≥ 𝑥2 everywhere."
    ],
@@ -51653,7 +51653,7 @@ window.CONTENT = {
    "node": "m-5-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "On 0 < 𝑥 < 2𝜋, 𝑓′(𝑥) =cos 𝑥 − 1 2 . Find where 𝑓′(𝑥) < 0. MATHEMATICS AA HL Questions / 5.2 SL",
+   "prompt": "On 0 < 𝑥 < 2𝜋, 𝑓′(𝑥) =cos 𝑥 − 1 2 . Find where 𝑓′(𝑥) < 0.",
    "hints": [
     "The boundary equation cos 𝑥 = 1/2 has solutions 𝜋/3 and 5𝜋/3 in the stated interval."
    ],
@@ -51982,7 +51982,7 @@ window.CONTENT = {
    "node": "m-5-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Let 𝑓′(𝑥) = −(𝑥 − 𝑎)2(𝑥 + 1)2, with real 𝑎. A student states that 𝑓 is decreasing only on the intervals separated by 𝑎 and −1. Is 𝑓 actually strictly decreasing on ℝ? Justify without assuming 𝑎 ≠ −1. MATHEMATICS AA HL Questions / 5.2 SL",
+   "prompt": "Let 𝑓′(𝑥) = −(𝑥 − 𝑎)2(𝑥 + 1)2, with real 𝑎. A student states that 𝑓 is decreasing only on the intervals separated by 𝑎 and −1. Is 𝑓 actually strictly decreasing on ℝ? Justify without assuming 𝑎 ≠ −1.",
    "hints": [
     "The derivative is nonpositive everywhere and is zero at at most two isolated inputs."
    ],
@@ -52006,7 +52006,7 @@ window.CONTENT = {
    "node": "m-5-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A function has 𝑓′(𝑥) = (𝑥 − 𝑎)(𝑥 − 𝑏), with 𝑎 < 𝑏. Its gradient is negative throughout (1, 3), positive throughout (4, ∞), and 𝑎 + 𝑏 = 4. Determine all possible ordered pairs (𝑎, 𝑏). MATHEMATICS AA HL Questions / 5.3 SL 5.3 SL | Differentiating integer powers 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 421",
+   "prompt": "A function has 𝑓′(𝑥) = (𝑥 − 𝑎)(𝑥 − 𝑏), with 𝑎 < 𝑏. Its gradient is negative throughout (1, 3), positive throughout (4, ∞), and 𝑎 + 𝑏 = 4. Determine all possible ordered pairs (𝑎, 𝑏).",
    "hints": [
     "Negativity throughout (1, 3)means the root interval contains it: 𝑎 ≤ 1 and 𝑏 ≥ 3 ."
    ],
@@ -52231,7 +52231,7 @@ window.CONTENT = {
    "node": "m-5-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Let 𝑓(𝑥) = 𝑎𝑥5 + 10𝑥 + 2. If 𝑓 ′(1) = 0, find 𝑎. MATHEMATICS AA HL Questions / 5.3 SL",
+   "prompt": "Let 𝑓(𝑥) = 𝑎𝑥5 + 10𝑥 + 2. If 𝑓 ′(1) = 0, find 𝑎.",
    "hints": [
     "Differentiation gives 𝑓 ′(𝑥) = 5𝑎𝑥4 + 10."
    ],
@@ -52478,7 +52478,7 @@ window.CONTENT = {
    "node": "m-5-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For 𝑓(𝑥) = 𝑥3 + 𝑎𝑥2 + 𝑏𝑥, the equation 𝑓 ′(𝑥) = 0 has the single repeated root 𝑥 = 3. Find (𝑎, 𝑏). MATHEMATICS AA HL Questions / 5.3 SL",
+   "prompt": "For 𝑓(𝑥) = 𝑥3 + 𝑎𝑥2 + 𝑏𝑥, the equation 𝑓 ′(𝑥) = 0 has the single repeated root 𝑥 = 3. Find (𝑎, 𝑏).",
    "hints": [
     "The derivative is 3𝑥2 + 2𝑎𝑥 + 𝑏."
    ],
@@ -52833,7 +52833,7 @@ window.CONTENT = {
    "node": "m-5-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Let 𝑓(𝑥) = 𝑥3 − 6𝑥2 + 9𝑥. Find every real 𝑥 where the gradient equals −3. MATHEMATICS AA HL Questions / 5.3 SL",
+   "prompt": "Let 𝑓(𝑥) = 𝑥3 − 6𝑥2 + 9𝑥. Find every real 𝑥 where the gradient equals −3.",
    "hints": [
     "The derivative is 3𝑥2 − 12𝑥 + 9."
    ],
@@ -53189,7 +53189,7 @@ window.CONTENT = {
    "node": "m-5-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For 𝑥 > 0 , 𝑓(𝑥) = 𝑥3 + 𝑝𝑥 + 𝑞/𝑥. The equation 𝑓′(𝑥) = 0, after multiplication by 𝑥2, has a repeated root in 𝑢 = 𝑥2 at 𝑢 = 4. Find 𝑝, 𝑞 and the positive input with zero gradient. MATHEMATICS AA HL Questions / 5.4 SL 5.4 SL | Tangents and normals 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 426",
+   "prompt": "For 𝑥 > 0 , 𝑓(𝑥) = 𝑥3 + 𝑝𝑥 + 𝑞/𝑥. The equation 𝑓′(𝑥) = 0, after multiplication by 𝑥2, has a repeated root in 𝑢 = 𝑥2 at 𝑢 = 4. Find 𝑝, 𝑞 and the positive input with zero gradient.",
    "hints": [
     "The derivative is 3𝑥2 + 𝑝 − 𝑞/𝑥2, so its equation becomes 3𝑢2 + 𝑝𝑢 − 𝑞 = 0."
    ],
@@ -53423,7 +53423,7 @@ window.CONTENT = {
    "node": "m-5-4",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find the equation of the tangent to 𝑦 = 𝑥3 − 4𝑥 at 𝑥 = 3. MATHEMATICS AA HL Questions / 5.4 SL",
+   "prompt": "Find the equation of the tangent to 𝑦 = 𝑥3 − 4𝑥 at 𝑥 = 3.",
    "hints": [
     "At the point, 𝑦 = 15 and the tangent gradient is 23."
    ],
@@ -53651,7 +53651,7 @@ window.CONTENT = {
    "node": "m-5-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A line is tangent to both 𝑦 = 𝑥2 and 𝑦 = −(𝑥 − 5)2 + 12. Find all possible gradients of the line. MATHEMATICS AA HL Questions / 5.4 SL",
+   "prompt": "A line is tangent to both 𝑦 = 𝑥2 and 𝑦 = −(𝑥 − 5)2 + 12. Find all possible gradients of the line.",
    "hints": [
     "A tangent of gradient 𝑚 to 𝑥2 has intercept −𝑚2/4."
    ],
@@ -54013,7 +54013,7 @@ window.CONTENT = {
    "node": "m-5-4",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find the intersection of the tangents to 𝑦 = 𝑥2 at 𝑥 = 1 and 𝑥 = 3. MATHEMATICS AA HL Questions / 5.4 SL",
+   "prompt": "Find the intersection of the tangents to 𝑦 = 𝑥2 at 𝑥 = 1 and 𝑥 = 3.",
    "hints": [
     "The tangent equations are 𝑦 = 2𝑥 − 1 and 𝑦 = 6𝑥 − 9."
    ],
@@ -54379,7 +54379,7 @@ window.CONTENT = {
    "node": "m-5-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The curve 𝑦 = 𝑎𝑥2 + 𝑏𝑥 + 𝑐has tangent 𝑦 = 4𝑥 − 1 at 𝑥 = 1. Its normal at 𝑥 = 2 is parallel to 𝑦 = −𝑥/6. Determine the curve and the normal at 𝑥 = 2. MATHEMATICS AA HL Questions / 5.5 SL 5.5 SL | Antiderivatives and numerical integrals 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 432",
+   "prompt": "The curve 𝑦 = 𝑎𝑥2 + 𝑏𝑥 + 𝑐has tangent 𝑦 = 4𝑥 − 1 at 𝑥 = 1. Its normal at 𝑥 = 2 is parallel to 𝑦 = −𝑥/6. Determine the curve and the normal at 𝑥 = 2.",
    "hints": [
     "6 (𝑥 − 2)."
    ],
@@ -54609,7 +54609,7 @@ window.CONTENT = {
    "node": "m-5-5",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "If 𝑓 ′(𝑥) = 9𝑥2 + 2 and 𝑓(1) = −2, find 𝑓(3). MATHEMATICS AA HL Questions / 5.5 SL",
+   "prompt": "If 𝑓 ′(𝑥) = 9𝑥2 + 2 and 𝑓(1) = −2, find 𝑓(3).",
    "hints": [
     "Write 𝑓(𝑥) = 3𝑥3 + 2𝑥 + 𝐶."
    ],
@@ -54836,7 +54836,7 @@ window.CONTENT = {
    "node": "m-5-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The area under 𝑦 = 𝑒−𝑥2 from 𝑥 = 0 to 𝑥 = 𝑢, where 𝑢 > 0, is 7 10 . Find 𝑢 to three significant figures. MATHEMATICS AA HL Questions / 5.5 SL",
+   "prompt": "The area under 𝑦 = 𝑒−𝑥2 from 𝑥 = 0 to 𝑥 = 𝑢, where 𝑢 > 0, is 7 10 . Find 𝑢 to three significant figures.",
    "hints": [
     "Solve ∫ 𝑢 0 𝑒−𝑥2 𝑑𝑥 = 7 10 numerically."
    ],
@@ -55180,7 +55180,7 @@ window.CONTENT = {
    "node": "m-5-5",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "For 𝑓′(𝑥) = √ 1 + 𝑥2 and 𝑓(−1) = −2, find 𝑓(2)to three significant figures. Explain whether 𝑓 increases or decreases over this interval. MATHEMATICS AA HL Questions / 5.5 SL",
+   "prompt": "For 𝑓′(𝑥) = √ 1 + 𝑥2 and 𝑓(−1) = −2, find 𝑓(2)to three significant figures. Explain whether 𝑓 increases or decreases over this interval.",
    "hints": [
     "The change is ∫ 2 −1 √ 1 + 𝑥2 𝑑𝑥 ≈ 4.105679290, so 𝑓(2) ≈ 2.105679290."
    ],
@@ -55484,7 +55484,7 @@ window.CONTENT = {
    "node": "m-5-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A vertical line 𝑥 = 𝑎 divides the region under 𝑦 = √ 1 + 𝑥4 on [0, 2] into equal areas. Find 𝑎 to three significant figures, and determine whether it lies to the left or right of 1. MATHEMATICS AA HL Questions / 5.5 SL",
+   "prompt": "A vertical line 𝑥 = 𝑎 divides the region under 𝑦 = √ 1 + 𝑥4 on [0, 2] into equal areas. Find 𝑎 to three significant figures, and determine whether it lies to the left or right of 1.",
    "hints": [
     "Solve ∫ 𝑎 0 √ 1 + 𝑥4 𝑑𝑥 = 1 2 ∫ 2 0 √ 1 + 𝑥4 𝑑𝑥."
    ],
@@ -55530,7 +55530,7 @@ window.CONTENT = {
    "node": "m-5-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A detector records a signal at rate 𝑟(𝑡) = 𝐴𝑒−𝑡2 , where 𝐴 > 0 is unknown. Its total recorded amount from 𝑡 = 0 to 𝑡 = 3 is 50 units. Find 𝐴 and the time when 45 units have accumulated. Give both to three significant figures. MATHEMATICS AA HL Questions / 5.6 SL 5.6 SL | Differentiation rules 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 438",
+   "prompt": "A detector records a signal at rate 𝑟(𝑡) = 𝐴𝑒−𝑡2 , where 𝐴 > 0 is unknown. Its total recorded amount from 𝑡 = 0 to 𝑡 = 3 is 50 units. Find 𝐴 and the time when 45 units have accumulated. Give both to three significant figures.",
    "hints": [
     "First 𝐴∫ 3 0 𝑒−𝑡2 𝑑𝑡 = 50, giving 𝐴 ≈ 56.4202."
    ],
@@ -55756,7 +55756,7 @@ window.CONTENT = {
    "node": "m-5-6",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Let 𝑓(𝑥) = (2𝑥2 + 3)2. Find 𝑓 ′(2). MATHEMATICS AA HL Questions / 5.6 SL",
+   "prompt": "Let 𝑓(𝑥) = (2𝑥2 + 3)2. Find 𝑓 ′(2).",
    "hints": [
     "The inner derivative is 4𝑥."
    ],
@@ -55983,7 +55983,7 @@ window.CONTENT = {
    "node": "m-5-6",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Near 𝑥 = 1, let 𝑓(𝑥) =ln( 𝑥2 + 2 𝑥 + 3 ). Find 𝑓 ′(1). MATHEMATICS AA HL Questions / 5.6 SL",
+   "prompt": "Near 𝑥 = 1, let 𝑓(𝑥) =ln( 𝑥2 + 2 𝑥 + 3 ). Find 𝑓 ′(1).",
    "hints": [
     "12 Use logarithm laws to write 𝑓(𝑥) =ln(𝑥2 + 2) −ln(𝑥 + 3)."
    ],
@@ -56327,7 +56327,7 @@ window.CONTENT = {
    "node": "m-5-6",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "For 𝑥 < 1, differentiate 𝑓(𝑥) = 𝑥2√ 1 − 𝑥, giving a single fraction. MATHEMATICS AA HL Questions / 5.6 SL",
+   "prompt": "For 𝑥 < 1, differentiate 𝑓(𝑥) = 𝑥2√ 1 − 𝑥, giving a single fraction.",
    "hints": [
     "2 √ 1−𝑥 ."
    ],
@@ -56687,7 +56687,7 @@ window.CONTENT = {
    "node": "m-5-6",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Let 𝑓(𝑥) = 𝐴𝑒𝑘𝑥/(1 + 𝑥)for 𝑥 > −1 , with 𝐴 > 0. Given 𝑓(0) = 2 and 𝑓′(1) = 3𝑓(1), find 𝐴, 𝑘, then simplify 𝑓′(0). MATHEMATICS AA HL Questions / 5.7 SL 5.7 SL | Second derivatives and graphs 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 444",
+   "prompt": "Let 𝑓(𝑥) = 𝐴𝑒𝑘𝑥/(1 + 𝑥)for 𝑥 > −1 , with 𝐴 > 0. Given 𝑓(0) = 2 and 𝑓′(1) = 3𝑓(1), find 𝐴, 𝑘, then simplify 𝑓′(0).",
    "hints": [
     "2 ; 𝑓 ′(0) = 5."
    ],
@@ -56823,7 +56823,7 @@ window.CONTENT = {
    "node": "m-5-7",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "On an interval around 𝑥 = −4, 𝑓 ″(𝑥) = 2. Which description follows? A. Concave up B. Concave down C. Necessarily a local maximum D. Necessarily a point of inflexion MATHEMATICS AA HL Questions / 5.7 SL",
+   "prompt": "On an interval around 𝑥 = −4, 𝑓 ″(𝑥) = 2. Which description follows? A. Concave up B. Concave down C. Necessarily a local maximum D. Necessarily a point of inflexion",
    "hints": [
     "The second derivative is positive throughout the interval."
    ],
@@ -56958,7 +56958,7 @@ window.CONTENT = {
    "node": "m-5-7",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Throughout an interval, 𝑓 ′(𝑥)has the sign of 4 and 𝑓 ″(𝑥)has the sign of −1. Which description is correct? A. Increasing and concave up B. Increasing and concave down C. Decreasing and concave up D. Decreasing and concave down MATHEMATICS AA HL Questions / 5.7 SL",
+   "prompt": "Throughout an interval, 𝑓 ′(𝑥)has the sign of 4 and 𝑓 ″(𝑥)has the sign of −1. Which description is correct? A. Increasing and concave up B. Increasing and concave down C. Decreasing and concave up D. Decreasing and concave down",
    "hints": [
     "The sign of 𝑓 ′ gives increase, while the sign of 𝑓 ″ gives downward concavity."
    ],
@@ -57146,7 +57146,7 @@ window.CONTENT = {
    "node": "m-5-7",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For 𝑓(𝑥) = 𝑥4 + 𝑏𝑥2, find the smallest 𝑏 such that 𝑓 ″(𝑥) ≥ 10 for every real 𝑥. MATHEMATICS AA HL Questions / 5.7 SL",
+   "prompt": "For 𝑓(𝑥) = 𝑥4 + 𝑏𝑥2, find the smallest 𝑏 such that 𝑓 ″(𝑥) ≥ 10 for every real 𝑥.",
    "hints": [
     "Here 𝑓 ″(𝑥) = 12𝑥2 + 2𝑏, whose minimum is 2𝑏 at 𝑥 = 0."
    ],
@@ -57468,7 +57468,7 @@ window.CONTENT = {
    "node": "m-5-7",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "On an interval, 𝑓′(𝑥) < 0 and 𝑓″(𝑥) > 0. Let 𝑔(𝑥) = 7 − 2𝑓(𝑥). State the signs of 𝑔′, 𝑔″ and describe the graph of 𝑔. MATHEMATICS AA HL Questions / 5.7 SL",
+   "prompt": "On an interval, 𝑓′(𝑥) < 0 and 𝑓″(𝑥) > 0. Let 𝑔(𝑥) = 7 − 2𝑓(𝑥). State the signs of 𝑔′, 𝑔″ and describe the graph of 𝑔.",
    "hints": [
     "Both derivatives are multiplied by −2: 𝑔′ = −2𝑓′ and 𝑔″ = −2𝑓″."
    ],
@@ -57796,7 +57796,7 @@ window.CONTENT = {
    "node": "m-5-7",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Let 𝑓(𝑥) = 𝑒𝑥 + 𝑎𝑒−𝑥, with real 𝑎. Determine the values of 𝑎 for which 𝑓″(𝑥) > 0 for every real 𝑥. When 𝑎 < 0, find the input where the second derivative changes sign. MATHEMATICS AA HL Questions / 5.7 SL",
+   "prompt": "Let 𝑓(𝑥) = 𝑒𝑥 + 𝑎𝑒−𝑥, with real 𝑎. Determine the values of 𝑎 for which 𝑓″(𝑥) > 0 for every real 𝑥. When 𝑎 < 0, find the input where the second derivative changes sign.",
    "hints": [
     "2 ln(−𝑎)."
    ],
@@ -57847,7 +57847,7 @@ window.CONTENT = {
    "node": "m-5-7",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Let 𝑓(𝑥) = 𝑥4 + 𝑎𝑥3 + 𝑏𝑥2 + 𝑐𝑥 + 𝑑. Its second derivative is negative exactly on an interval of length 4 whose midpoint is 1. The tangent at 𝑥 = 0 is 𝑦 = 3𝑥 − 2. Find 𝑓(𝑥). MATHEMATICS AA HL Questions / 5.8 SL 5.8 SL | Extrema, inflexions and optimization 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 451",
+   "prompt": "Let 𝑓(𝑥) = 𝑥4 + 𝑎𝑥3 + 𝑏𝑥2 + 𝑐𝑥 + 𝑑. Its second derivative is negative exactly on an interval of length 4 whose midpoint is 1. The tangent at 𝑥 = 0 is 𝑦 = 3𝑥 − 2. Find 𝑓(𝑥).",
    "hints": [
     "The curvature interval has endpoints −1 and 3."
    ],
@@ -58031,7 +58031,7 @@ window.CONTENT = {
    "node": "m-5-8",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find all 𝑥-coordinates of points of inflexion of 𝑓(𝑥) = 𝑥4 − 4𝑥3. MATHEMATICS AA HL Questions / 5.8 SL",
+   "prompt": "Find all 𝑥-coordinates of points of inflexion of 𝑓(𝑥) = 𝑥4 − 4𝑥3.",
    "hints": [
     "The second derivative is 6𝑥(2𝑥 − 4)."
    ],
@@ -58308,7 +58308,7 @@ window.CONTENT = {
    "node": "m-5-8",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For 𝑓(𝑥) = 𝑥3 − 3𝑎𝑥, where 𝑎 > 0, the vertical distance between the local maximum and local minimum is 256. Find 𝑎. MATHEMATICS AA HL Questions / 5.8 SL",
+   "prompt": "For 𝑓(𝑥) = 𝑥3 − 3𝑎𝑥, where 𝑎 > 0, the vertical distance between the local maximum and local minimum is 256. Find 𝑎.",
    "hints": [
     "Stationary points satisfy 𝑥 = ±√𝑎."
    ],
@@ -58649,7 +58649,7 @@ window.CONTENT = {
    "node": "m-5-8",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "For 𝑓(𝑥) = 𝑥3 + 𝑎𝑥2 + 𝑏𝑥, the point with 𝑥 = 1 is a stationary point of inflexion. Find (𝑎, 𝑏). MATHEMATICS AA HL Questions / 5.8 SL",
+   "prompt": "For 𝑓(𝑥) = 𝑥3 + 𝑎𝑥2 + 𝑏𝑥, the point with 𝑥 = 1 is a stationary point of inflexion. Find (𝑎, 𝑏).",
    "hints": [
     "The conditions are 𝑓′(1) = 3 + 2𝑎 + 𝑏 = 0 and 𝑓′′(1) = 6 + 2𝑎 = 0."
    ],
@@ -58977,7 +58977,7 @@ window.CONTENT = {
    "node": "m-5-8",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For 𝑏 ≥ 1 , find the absolute minimum and maximum of 𝑓(𝑥) = 𝑥 + 4/𝑥on [1, 𝑏]. Give the extremal values as piecewise expressions in 𝑏. MATHEMATICS AA HL Questions / 5.8 SL",
+   "prompt": "For 𝑏 ≥ 1 , find the absolute minimum and maximum of 𝑓(𝑥) = 𝑥 + 4/𝑥on [1, 𝑏]. Give the extremal values as piecewise expressions in 𝑏.",
    "hints": [
     "for 𝑏 ≥ 4."
    ],
@@ -59052,7 +59052,7 @@ window.CONTENT = {
    "node": "m-5-8",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find every real 𝑎 for which 𝑓(𝑥) = 𝑥4 − 4𝑥3 + 𝑎𝑥2 has exactly two distinct stationary points. Classify both points for each such 𝑎. MATHEMATICS AA HL Questions / 5.9 SL 5.9 SL | Motion in one dimension 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 458",
+   "prompt": "Find every real 𝑎 for which 𝑓(𝑥) = 𝑥4 − 4𝑥3 + 𝑎𝑥2 has exactly two distinct stationary points. Classify both points for each such 𝑎.",
    "hints": [
     "stationary inflexion at 𝑥 = 3/2."
    ],
@@ -59252,7 +59252,7 @@ window.CONTENT = {
    "node": "m-5-9",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A particle has velocity 𝑣(𝑡) = 𝑡 − 3 metres per second for 0 ≤ 𝑡 ≤ 4 . Find its displacement over this interval, in metres. MATHEMATICS AA HL Questions / 5.9 SL",
+   "prompt": "A particle has velocity 𝑣(𝑡) = 𝑡 − 3 metres per second for 0 ≤ 𝑡 ≤ 4 . Find its displacement over this interval, in metres.",
    "hints": [
     "Displacement is the signed integral ∫ 4 0 (𝑡 − 3) 𝑑𝑡 = [𝑡2 2 − 3𝑡]4 0 = −4 metres."
    ],
@@ -59495,7 +59495,7 @@ window.CONTENT = {
    "node": "m-5-9",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A particle has acceleration 𝑎(𝑡) = 6𝑡 − 24 metres per second squared, with 𝑠(0) = 0 and 𝑠(4) = 52 metres. Find the first positive time at which it is at rest. MATHEMATICS AA HL Questions / 5.9 SL",
+   "prompt": "A particle has acceleration 𝑎(𝑡) = 6𝑡 − 24 metres per second squared, with 𝑠(0) = 0 and 𝑠(4) = 52 metres. Find the first positive time at which it is at rest.",
    "hints": [
     "Integrating gives 𝑣 = 3𝑡2 − 24𝑡 + 𝐶 and 𝑠 = 𝑡 3 − 12𝑡2 + 𝐶𝑡."
    ],
@@ -59788,7 +59788,7 @@ window.CONTENT = {
    "node": "m-5-9",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A particle starts at the origin with position 𝑠(𝑡) = 𝑡(𝑡 − 3)2 metres for 𝑡 ≥ 0 . Find its first positive return time and its total distance up to that time. MATHEMATICS AA HL Questions / 5.9 SL",
+   "prompt": "A particle starts at the origin with position 𝑠(𝑡) = 𝑡(𝑡 − 3)2 metres for 𝑡 ≥ 0 . Find its first positive return time and its total distance up to that time.",
    "hints": [
     "The next zero of 𝑠 is 𝑡 = 3."
    ],
@@ -60111,7 +60111,7 @@ window.CONTENT = {
    "node": "m-5-9",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A particle has velocity 𝑣(𝑡) = 𝑡2 − 2𝑎𝑡 + 3 m s −1 on 0 ≤ 𝑡 ≤ 4 . Find all real 𝑎 for which it never moves in the negative direction. Being instantaneously at rest is allowed. MATHEMATICS AA HL Questions / 5.9 SL",
+   "prompt": "A particle has velocity 𝑣(𝑡) = 𝑡2 − 2𝑎𝑡 + 3 m s −1 on 0 ≤ 𝑡 ≤ 4 . Find all real 𝑎 for which it never moves in the negative direction. Being instantaneously at rest is allowed.",
    "hints": [
     "√ 3."
    ],
@@ -60237,7 +60237,7 @@ window.CONTENT = {
    "node": "m-5-9",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Two particles start at the origin with positions 𝑠𝐴(𝑡) = 𝑢𝑡 − 𝑡2 and 𝑠𝐵(𝑡) = 6𝑡 − 𝑡2/2 metres, where 𝑢 > 6 and 𝑡 ≥ 0 seconds. Their next meeting occurs strictly after A reverses direction and strictly before B reverses. Find the possible values of 𝑢 and the greatest separation before that meeting. MATHEMATICS AA HL Questions / 5.10 SL 5.10 SL | Standard integrals and reverse chain rule 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 464",
+   "prompt": "Two particles start at the origin with positions 𝑠𝐴(𝑡) = 𝑢𝑡 − 𝑡2 and 𝑠𝐵(𝑡) = 6𝑡 − 𝑡2/2 metres, where 𝑢 > 6 and 𝑡 ≥ 0 seconds. Their next meeting occurs strictly after A reverses direction and strictly before B reverses. Find the possible values of 𝑢 and the greatest separation before that meeting.",
    "hints": [
     "2 (𝑢 − 6)2 m."
    ],
@@ -60469,7 +60469,7 @@ window.CONTENT = {
    "node": "m-5-10",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find ∫ 3𝑥 √ 𝑥2 + 1 𝑑𝑥. MATHEMATICS AA HL Questions / 5.10 SL",
+   "prompt": "Find ∫ 3𝑥 √ 𝑥2 + 1 𝑑𝑥.",
    "hints": [
     "3 2 + 𝐶 Set 𝑢 = 𝑥2 + 1, so 𝑑𝑢 = 2𝑥 𝑑𝑥."
    ],
@@ -60696,7 +60696,7 @@ window.CONTENT = {
    "node": "m-5-10",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find 𝑢 > 0 such that ∫ 𝑢 0 2𝑥 1 + 𝑥2 𝑑𝑥 = ln 17. MATHEMATICS AA HL Questions / 5.10 SL",
+   "prompt": "Find 𝑢 > 0 such that ∫ 𝑢 0 2𝑥 1 + 𝑥2 𝑑𝑥 = ln 17.",
    "hints": [
     "The integral is [ln(1 + 𝑥2)]𝑢 0 = ln(1 + 𝑢2)."
    ],
@@ -61004,7 +61004,7 @@ window.CONTENT = {
    "node": "m-5-10",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Evaluate ∫ 𝜋/6 0 cos(3𝑥) 𝑑𝑥exactly. MATHEMATICS AA HL Questions / 5.10 SL",
+   "prompt": "Evaluate ∫ 𝜋/6 0 cos(3𝑥) 𝑑𝑥exactly.",
    "hints": [
     "An antiderivative is sin (3𝑥)/3."
    ],
@@ -61289,7 +61289,7 @@ window.CONTENT = {
    "node": "m-5-10",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find every 𝑎 ∈ [0, 𝜋/2] satisfying ∫ 𝑎 0 cos(2𝑥) 𝑑𝑥 = 1/4. MATHEMATICS AA HL Questions / 5.10 SL",
+   "prompt": "Find every 𝑎 ∈ [0, 𝜋/2] satisfying ∫ 𝑎 0 cos(2𝑥) 𝑑𝑥 = 1/4.",
    "hints": [
     "The integral is 1 2 sin(2𝑎)."
    ],
@@ -61406,7 +61406,7 @@ window.CONTENT = {
    "node": "m-5-10",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "An antiderivative of (𝑥 − 1)2𝑒−𝑥 has the form (𝐴𝑥2 + 𝐵𝑥 + 𝐶)𝑒−𝑥. Determine 𝐴, 𝐵, 𝐶, then evaluate ∫ 1 0 (𝑥 − 1)2𝑒−𝑥 𝑑𝑥 exactly. MATHEMATICS AA HL Questions / 5.11 SL 5.11 SL | Definite integrals and enclosed areas 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 470",
+   "prompt": "An antiderivative of (𝑥 − 1)2𝑒−𝑥 has the form (𝐴𝑥2 + 𝐵𝑥 + 𝐶)𝑒−𝑥. Determine 𝐴, 𝐵, 𝐶, then evaluate ∫ 1 0 (𝑥 − 1)2𝑒−𝑥 𝑑𝑥 exactly.",
    "hints": [
     "Differentiating the proposed expression gives 𝑒−𝑥[−𝐴𝑥2 + (2𝐴 − 𝐵)𝑥 + 𝐵 − 𝐶]."
    ],
@@ -61632,7 +61632,7 @@ window.CONTENT = {
    "node": "m-5-11",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find the area between 𝑦 = 𝑥 − 2 and the 𝑥-axis for 0 ≤ 𝑥 ≤ 7 . MATHEMATICS AA HL Questions / 5.11 SL",
+   "prompt": "Find the area between 𝑦 = 𝑥 − 2 and the 𝑥-axis for 0 ≤ 𝑥 ≤ 7 .",
    "hints": [
     "2 The curve crosses the axis at 2."
    ],
@@ -61857,7 +61857,7 @@ window.CONTENT = {
    "node": "m-5-11",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Given ∫ 3 1 𝑓(𝑥) 𝑑𝑥 = 5 and ∫ 5 1 𝑓(𝑥) 𝑑𝑥 = 8, find ∫ 3 5 (−2𝑓(𝑥) + 1) 𝑑𝑥. MATHEMATICS AA HL Questions / 5.11 SL",
+   "prompt": "Given ∫ 3 1 𝑓(𝑥) 𝑑𝑥 = 5 and ∫ 5 1 𝑓(𝑥) 𝑑𝑥 = 8, find ∫ 3 5 (−2𝑓(𝑥) + 1) 𝑑𝑥.",
    "hints": [
     "First ∫ 3 5 𝑓 = ∫ 3 1 𝑓 − ∫ 5 1 𝑓 = −3 ."
    ],
@@ -62185,7 +62185,7 @@ window.CONTENT = {
    "node": "m-5-11",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find the area enclosed by 𝑦 = 𝑥3 and 𝑦 = 2𝑥2. MATHEMATICS AA HL Questions / 5.11 SL",
+   "prompt": "Find the area enclosed by 𝑦 = 𝑥3 and 𝑦 = 2𝑥2.",
    "hints": [
     "Intersections satisfy 𝑥2(𝑥 − 2) = 0, giving bounds 0 and 2."
    ],
@@ -62518,7 +62518,7 @@ window.CONTENT = {
    "node": "m-5-11",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The line 𝑦 = 𝑚𝑥 + 1 and parabola 𝑦 = 𝑥 2 enclose an area 𝐴(𝑚). Find 𝐴(𝑚)for real 𝑚, then find its least possible value. MATHEMATICS AA HL Questions / 5.11 SL",
+   "prompt": "The line 𝑦 = 𝑚𝑥 + 1 and parabola 𝑦 = 𝑥 2 enclose an area 𝐴(𝑚). Find 𝐴(𝑚)for real 𝑚, then find its least possible value.",
    "hints": [
     "The roots of 𝑥2 − 𝑚𝑥 − 1 = 0 are separated by 𝑑 = √ 𝑚2 + 4."
    ],
@@ -62567,7 +62567,7 @@ window.CONTENT = {
    "node": "m-5-11",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For 𝑘 ≥ 0, let 𝐴(𝑘)be the total area between 𝑦 = 𝑥2 and 𝑦 = 𝑘 on [0, 2]. Find the value of 𝑘 minimizing 𝐴(𝑘), and the minimum area. MATHEMATICS AA HL Questions / 5.12 AHL 5.12 AHL | First principles and higher derivatives 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 477",
+   "prompt": "For 𝑘 ≥ 0, let 𝐴(𝑘)be the total area between 𝑦 = 𝑥2 and 𝑦 = 𝑘 on [0, 2]. Find the value of 𝑘 minimizing 𝐴(𝑘), and the minimum area.",
    "hints": [
     "For 0 ≤ 𝑘 ≤ 4 , split at √ 𝑘: 𝐴 = ∫ √ 𝑘 0 (𝑘−𝑥2)𝑑𝑥+∫ 2√ 𝑘(𝑥2−𝑘)𝑑𝑥 = 8/3−2𝑘+4𝑘3/2/3."
    ],
@@ -62747,7 +62747,7 @@ window.CONTENT = {
    "node": "m-5-12",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "For 𝑓(𝑥) = 𝑥7, find 𝑓 (4)(1). MATHEMATICS AA HL Questions / 5.12 AHL",
+   "prompt": "For 𝑓(𝑥) = 𝑥7, find 𝑓 (4)(1).",
    "hints": [
     "After 4 differentiations, 𝑓 (4)(𝑥) = 840𝑥3."
    ],
@@ -63014,7 +63014,7 @@ window.CONTENT = {
    "node": "m-5-12",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For 𝑓(𝑥) = 1/(𝑥 + 3), write 𝑓 (6)(𝑥) = 𝐶/(𝑥 + 3)7. Find 𝐶. MATHEMATICS AA HL Questions / 5.12 AHL",
+   "prompt": "For 𝑓(𝑥) = 1/(𝑥 + 3), write 𝑓 (6)(𝑥) = 𝐶/(𝑥 + 3)7. Find 𝐶.",
    "hints": [
     "Each differentiation multiplies the coeﬀicient by the next negative integer."
    ],
@@ -63366,7 +63366,7 @@ window.CONTENT = {
    "node": "m-5-12",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A polynomial 𝑝 of degree at most 4 satisfies 𝑝(0) = −1, 𝑝′(0) = 2, 𝑝′′(0) = 6, 𝑝(3)(0) = −12, and 𝑝(4)(0) = 24. Find 𝑝(𝑥). MATHEMATICS AA HL Questions / 5.12 AHL",
+   "prompt": "A polynomial 𝑝 of degree at most 4 satisfies 𝑝(0) = −1, 𝑝′(0) = 2, 𝑝′′(0) = 6, 𝑝(3)(0) = −12, and 𝑝(4)(0) = 24. Find 𝑝(𝑥).",
    "hints": [
     "Write 𝑝 = 𝑎𝑥4 + 𝑏𝑥3 + 𝑐𝑥2 + 𝑑𝑥 + 𝑒."
    ],
@@ -63683,7 +63683,7 @@ window.CONTENT = {
    "node": "m-5-12",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Determine whether lim 𝑥→+∞ 𝑥2 1 + 𝑥2 sin 𝑥 exists. Support your answer using two explicit sequences of inputs. MATHEMATICS AA HL Questions / 5.12 AHL",
+   "prompt": "Determine whether lim 𝑥→+∞ 𝑥2 1 + 𝑥2 sin 𝑥 exists. Support your answer using two explicit sequences of inputs.",
    "hints": [
     "Along 𝑥𝑛 = 𝜋/2 + 2𝑛𝜋, the sine is 1 and the expression tends to 1."
    ],
@@ -63731,7 +63731,7 @@ window.CONTENT = {
    "node": "m-5-12",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A cubic polynomial 𝑝 satisfies 𝑝(0) = 7 and, for all real 𝑥 and nonzero ℎ, 𝑝(𝑥 + ℎ) − 𝑝(𝑥) ℎ = 6𝑥2 + 𝐴𝑥ℎ + 𝐵ℎ2 + 10𝑥 + 𝐶ℎ − 4. Find 𝐴, 𝐵, 𝐶 and 𝑝(𝑥). MATHEMATICS AA HL Questions / 5.13 AHL 5.13 AHL | Indeterminate limits 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 483",
+   "prompt": "A cubic polynomial 𝑝 satisfies 𝑝(0) = 7 and, for all real 𝑥 and nonzero ℎ, 𝑝(𝑥 + ℎ) − 𝑝(𝑥) ℎ = 6𝑥2 + 𝐴𝑥ℎ + 𝐵ℎ2 + 10𝑥 + 𝐶ℎ − 4. Find 𝐴, 𝐵, 𝐶 and 𝑝(𝑥).",
    "hints": [
     "Write 𝑝 = 𝑎𝑥 3 + 𝑏𝑥2 + 𝑐𝑥 + 𝑑 ."
    ],
@@ -63958,7 +63958,7 @@ window.CONTENT = {
    "node": "m-5-13",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Evaluate lim 𝑥→0 𝑒4𝑥 − 1 − 4𝑥 𝑥2 . MATHEMATICS AA HL Questions / 5.13 AHL",
+   "prompt": "Evaluate lim 𝑥→0 𝑒4𝑥 − 1 − 4𝑥 𝑥2 .",
    "hints": [
     "The first differentiated quotient is (4𝑒4𝑥 − 4)/(2𝑥), still 0/0."
    ],
@@ -64182,7 +64182,7 @@ window.CONTENT = {
    "node": "m-5-13",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Evaluate lim 𝑥→0 𝑒4𝑥 − 1 − 4𝑥 1 − cos(1𝑥). MATHEMATICS AA HL Questions / 5.13 AHL",
+   "prompt": "Evaluate lim 𝑥→0 𝑒4𝑥 − 1 − 4𝑥 1 − cos(1𝑥).",
    "hints": [
     "The numerator starts with (4𝑥)2/2 and the denominator with (1𝑥)2/2."
    ],
@@ -64481,7 +64481,7 @@ window.CONTENT = {
    "node": "m-5-13",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Evaluate lim 𝑥→+∞ [ln(2𝑥 + 1) −ln 𝑥]. MATHEMATICS AA HL Questions / 5.13 AHL",
+   "prompt": "Evaluate lim 𝑥→+∞ [ln(2𝑥 + 1) −ln 𝑥].",
    "hints": [
     "Although each logarithm diverges, their difference equals ln ((2𝑥 + 1)/𝑥) =ln(2 + 1/𝑥)."
    ],
@@ -64787,7 +64787,7 @@ window.CONTENT = {
    "node": "m-5-13",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Evaluate lim 𝑥→+∞ (1 + 3 𝑥) 2𝑥 . MATHEMATICS AA HL Questions / 5.13 AHL",
+   "prompt": "Evaluate lim 𝑥→+∞ (1 + 3 𝑥) 2𝑥 .",
    "hints": [
     "The logarithm is 2𝑥ln(1 + 3/𝑥) = 6 ln(1 + 𝑢)/𝑢, where 𝑢 = 3/𝑥 → 0 +."
    ],
@@ -64887,7 +64887,7 @@ window.CONTENT = {
    "node": "m-5-13",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find all real 𝑎, 𝑏 for which lim 𝑥→0 ln(1 + 𝑥) −sin 𝑥 + 𝑎𝑥2 + 𝑏𝑥3 𝑥4 is finite, and evaluate that limit. MATHEMATICS AA HL Questions / 5.14 AHL 5.14 AHL | Implicit differentiation and related rates 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 490",
+   "prompt": "Find all real 𝑎, 𝑏 for which lim 𝑥→0 ln(1 + 𝑥) −sin 𝑥 + 𝑎𝑥2 + 𝑏𝑥3 𝑥4 is finite, and evaluate that limit.",
    "hints": [
     "Subtract the standard expansions to obtain ln (1 + 𝑥) −sin 𝑥 = −𝑥2/2 + 𝑥3/2 − 𝑥4/4 + 𝑂(𝑥5)."
    ],
@@ -65127,7 +65127,7 @@ window.CONTENT = {
    "node": "m-5-14",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "The curve 𝑥𝑦 + 𝑦2 = 15 passes through (2, 3). Find 𝑑𝑦/𝑑𝑥 there. MATHEMATICS AA HL Questions / 5.14 AHL",
+   "prompt": "The curve 𝑥𝑦 + 𝑦2 = 15 passes through (2, 3). Find 𝑑𝑦/𝑑𝑥 there.",
    "hints": [
     "8 Differentiation gives 𝑦 + (𝑥 + 2𝑦)𝑦′ = 0."
    ],
@@ -65357,7 +65357,7 @@ window.CONTENT = {
    "node": "m-5-14",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A cylinder is inscribed in a sphere of radius 6 cm. Its height ℎ cannot exceed 6 cm. Find its greatest possible volume, in cubic centimetres. MATHEMATICS AA HL Questions / 5.14 AHL",
+   "prompt": "A cylinder is inscribed in a sphere of radius 6 cm. Its height ℎ cannot exceed 6 cm. Find its greatest possible volume, in cubic centimetres.",
    "hints": [
     "The radius relation gives 𝑉 = 𝜋ℎ(36 − ℎ2/4)."
    ],
@@ -65705,7 +65705,7 @@ window.CONTENT = {
    "node": "m-5-14",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A point moves on the upper semicircle 𝑥2 + 𝑦2 = 4 with constant 𝑑𝑥/𝑑𝑡 = 3. At ( √ 3, 1), find 𝑑𝑦/𝑑𝑡 and 𝑑2𝑦/𝑑𝑡2. MATHEMATICS AA HL Questions / 5.14 AHL",
+   "prompt": "A point moves on the upper semicircle 𝑥2 + 𝑦2 = 4 with constant 𝑑𝑥/𝑑𝑡 = 3. At ( √ 3, 1), find 𝑑𝑦/𝑑𝑡 and 𝑑2𝑦/𝑑𝑡2.",
    "hints": [
     "√ 3, ̈ 𝑦 = −36 ."
    ],
@@ -66019,7 +66019,7 @@ window.CONTENT = {
    "node": "m-5-14",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find both tangents to 𝑥2 + 𝑥𝑦 + 𝑦2 = 3 that are parallel to 𝑦 = 𝑥. Then find the perpendicular distance between them. MATHEMATICS AA HL Questions / 5.14 AHL",
+   "prompt": "Find both tangents to 𝑥2 + 𝑥𝑦 + 𝑦2 = 3 that are parallel to 𝑦 = 𝑥. Then find the perpendicular distance between them.",
    "hints": [
     "√ 3; distance 2 √ 6."
    ],
@@ -66120,7 +66120,7 @@ window.CONTENT = {
    "node": "m-5-14",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Two points have coordinates 𝑃 = (𝑡, 𝑡2)and 𝑄 = (2𝑡, 1), for 𝑡 ≥ 0. Find the time and distance of closest approach. Find the second time derivative of their separation at that time. MATHEMATICS AA HL Questions / 5.15 AHL 5.15 AHL | Further derivative and integral families 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 496",
+   "prompt": "Two points have coordinates 𝑃 = (𝑡, 𝑡2)and 𝑄 = (2𝑡, 1), for 𝑡 ≥ 0. Find the time and distance of closest approach. Find the second time derivative of their separation at that time.",
    "hints": [
     "√ 2, 𝐷 = √ 3/2, 𝐷′′ = 4/ √ 3."
    ],
@@ -66350,7 +66350,7 @@ window.CONTENT = {
    "node": "m-5-15",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Evaluate ∫ 𝜋/8 0 sec2(2𝑥) 𝑑𝑥exactly. MATHEMATICS AA HL Questions / 5.15 AHL",
+   "prompt": "Evaluate ∫ 𝜋/8 0 sec2(2𝑥) 𝑑𝑥exactly.",
    "hints": [
     "2 An antiderivative is 1 2 tan(2𝑥)."
    ],
@@ -66579,7 +66579,7 @@ window.CONTENT = {
    "node": "m-5-15",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For 𝑥 > 1, 𝑓 ′(𝑥) = 1/(𝑥2 − 1)and 𝑓(2) = 0. Find 𝑓(3)exactly. MATHEMATICS AA HL Questions / 5.15 AHL",
+   "prompt": "For 𝑥 > 1, 𝑓 ′(𝑥) = 1/(𝑥2 − 1)and 𝑓(2) = 0. Find 𝑓(3)exactly.",
    "hints": [
     "2 ) 2 Partial fractions give an antiderivative 1 2 ln((𝑥−1)/(𝑥+1))."
    ],
@@ -66887,7 +66887,7 @@ window.CONTENT = {
    "node": "m-5-15",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "On an interval where the integrand is defined, find ∫ sec 𝑥tan 𝑥 sec 𝑥 + 2 𝑑𝑥. MATHEMATICS AA HL Questions / 5.15 AHL",
+   "prompt": "On an interval where the integrand is defined, find ∫ sec 𝑥tan 𝑥 sec 𝑥 + 2 𝑑𝑥.",
    "hints": [
     "Choose 𝑢 = sec 𝑥 + 2."
    ],
@@ -67184,7 +67184,7 @@ window.CONTENT = {
    "node": "m-5-15",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Let 𝐹 (𝑥) = 𝑎ln(𝑥2 + 1) + 𝑏arctan 𝑥. Given that 𝐹 ′(𝑥) = (3𝑥 + 2)/(𝑥2 + 1), find 𝑎, 𝑏, then the global minimum of 𝐹 . MATHEMATICS AA HL Questions / 5.15 AHL",
+   "prompt": "Let 𝐹 (𝑥) = 𝑎ln(𝑥2 + 1) + 𝑏arctan 𝑥. Given that 𝐹 ′(𝑥) = (3𝑥 + 2)/(𝑥2 + 1), find 𝑎, 𝑏, then the global minimum of 𝐹 .",
    "hints": [
     "2 ln(13/9) − 2 arctan(2/3), at 𝑥 = −2/3."
    ],
@@ -67314,7 +67314,7 @@ window.CONTENT = {
    "node": "m-5-15",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For 𝑎 > 0, let 𝐽 (𝑎) = ∫ 1 0 𝑑𝑥 (𝑥 + 𝑎)(𝑥 + 𝑎 + 1). Find 𝐽 (𝑎), then determine 𝑎 if 𝐽 (𝑎) =ln(9/8). Evaluate lim𝑎→∞ 𝑎2𝐽 (𝑎). MATHEMATICS AA HL Questions / 5.16 AHL 5.16 AHL | Substitution and integration by parts 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 503",
+   "prompt": "For 𝑎 > 0, let 𝐽 (𝑎) = ∫ 1 0 𝑑𝑥 (𝑥 + 𝑎)(𝑥 + 𝑎 + 1). Find 𝐽 (𝑎), then determine 𝑎 if 𝐽 (𝑎) =ln(9/8). Evaluate lim𝑎→∞ 𝑎2𝐽 (𝑎).",
    "hints": [
     "𝑎(𝑎+2); 𝑎 = 2; limit 1."
    ],
@@ -67547,7 +67547,7 @@ window.CONTENT = {
    "node": "m-5-16",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Evaluate ∫ 𝜋/4 0 𝑥sin(4𝑥) 𝑑𝑥exactly. MATHEMATICS AA HL Questions / 5.16 AHL",
+   "prompt": "Evaluate ∫ 𝜋/4 0 𝑥sin(4𝑥) 𝑑𝑥exactly.",
    "hints": [
     "16 By parts, an antiderivative is −𝑥cos(4𝑥)/4 +sin(4𝑥)/16."
    ],
@@ -67776,7 +67776,7 @@ window.CONTENT = {
    "node": "m-5-16",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Evaluate ∫ 𝜋 0 𝑒3𝑥 sin 𝑥 𝑑𝑥 exactly. MATHEMATICS AA HL Questions / 5.16 AHL",
+   "prompt": "Evaluate ∫ 𝜋 0 𝑒3𝑥 sin 𝑥 𝑑𝑥 exactly.",
    "hints": [
     "10 + 𝑒3𝜋 10 Writing 𝐼 = ∫ 𝑒3𝑥 sin 𝑥 𝑑𝑥, two integrations by parts give (10)𝐼 = 𝑒3𝑥(3 sin 𝑥 − cos 𝑥)."
    ],
@@ -68063,7 +68063,7 @@ window.CONTENT = {
    "node": "m-5-16",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Using 𝑥 = sin 𝜃, evaluate ∫ 1/2 0 𝑥2 √ 1 − 𝑥2 𝑑𝑥 exactly. MATHEMATICS AA HL Questions / 5.16 AHL",
+   "prompt": "Using 𝑥 = sin 𝜃, evaluate ∫ 1/2 0 𝑥2 √ 1 − 𝑥2 𝑑𝑥 exactly.",
    "hints": [
     "√ 3/8."
    ],
@@ -68365,7 +68365,7 @@ window.CONTENT = {
    "node": "m-5-16",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Using 𝑥 = 2 sin 𝜃, evaluate ∫ √ 3 0 √ 4 − 𝑥2 𝑥 + 2 𝑑𝑥 exactly. MATHEMATICS AA HL Questions / 5.16 AHL",
+   "prompt": "Using 𝑥 = 2 sin 𝜃, evaluate ∫ √ 3 0 √ 4 − 𝑥2 𝑥 + 2 𝑑𝑥 exactly.",
    "hints": [
     "The limits become 0 and 𝜋/3, and the transformed integrand is 2 cos2 𝜃/(1 +sin 𝜃)."
    ],
@@ -68512,7 +68512,7 @@ window.CONTENT = {
    "node": "m-5-16",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find an exact expression for 𝐹 (𝑎) =∫ 𝑎 0 𝑥ln(1 + 𝑥)𝑑𝑥, where 𝑎 > 0. Show that 𝐹 (𝑎) = 1 has only one positive solution, and determine it to four decimal places. MATHEMATICS AA HL Questions / 5.17 AHL 5.17 AHL | Areas with respect to y and solid volumes 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 510",
+   "prompt": "Find an exact expression for 𝐹 (𝑎) =∫ 𝑎 0 𝑥ln(1 + 𝑥)𝑑𝑥, where 𝑎 > 0. Show that 𝐹 (𝑎) = 1 has only one positive solution, and determine it to four decimal places.",
    "hints": [
     "2 ln(1 + 𝑎) −𝑎2 4 + 𝑎 2 ; 𝑎 ≈ 1.6601."
    ],
@@ -68745,7 +68745,7 @@ window.CONTENT = {
    "node": "m-5-17",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "The region between 𝑥 = 0 and 𝑥 = 3𝑦2, with 0 ≤ 𝑦 ≤ 2 , is rotated about the 𝑦-axis. Find its volume. MATHEMATICS AA HL Questions / 5.17 AHL",
+   "prompt": "The region between 𝑥 = 0 and 𝑥 = 3𝑦2, with 0 ≤ 𝑦 ≤ 2 , is rotated about the 𝑦-axis. Find its volume.",
    "hints": [
     "5 The radius at height 𝑦 is 3𝑦2."
    ],
@@ -68983,7 +68983,7 @@ window.CONTENT = {
    "node": "m-5-17",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The region 0 ≤ 𝑥 ≤ 1 , 0 ≤ 𝑦 ≤ 𝑥 4 gives volumes 𝑉𝑥, 𝑉𝑦 when rotated about the 𝑥- and 𝑦-axes, respectively. Find 𝑉𝑥/𝑉𝑦. MATHEMATICS AA HL Questions / 5.17 AHL",
+   "prompt": "The region 0 ≤ 𝑥 ≤ 1 , 0 ≤ 𝑦 ≤ 𝑥 4 gives volumes 𝑉𝑥, 𝑉𝑦 when rotated about the 𝑥- and 𝑦-axes, respectively. Find 𝑉𝑥/𝑉𝑦.",
    "hints": [
     "3 About the 𝑥-axis, 𝑉𝑥 = 𝜋 ∫ 1 0 𝑥8 𝑑𝑥 = 𝜋/9."
    ],
@@ -69330,7 +69330,7 @@ window.CONTENT = {
    "node": "m-5-17",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "For the region 0 ≤ 𝑥 ≤ 1, 𝑥2 ≤ 𝑦 ≤ 1 , find its area and its volume when rotated about the 𝑦-axis. MATHEMATICS AA HL Questions / 5.17 AHL",
+   "prompt": "For the region 0 ≤ 𝑥 ≤ 1, 𝑥2 ≤ 𝑦 ≤ 1 , find its area and its volume when rotated about the 𝑦-axis.",
    "hints": [
     "The area is ∫ 1 0 (1 − 𝑥2)𝑑𝑥 = 2/3."
    ],
@@ -69624,7 +69624,7 @@ window.CONTENT = {
    "node": "m-5-17",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The region under 𝑦 = 𝑥(2 − 𝑥)and above the 𝑥-axis, for 0 ≤ 𝑥 ≤ 2 , is rotated separately about both axes. Find 𝑉𝑥 and 𝑉𝑦. MATHEMATICS AA HL Questions / 5.17 AHL",
+   "prompt": "The region under 𝑦 = 𝑥(2 − 𝑥)and above the 𝑥-axis, for 0 ≤ 𝑥 ≤ 2 , is rotated separately about both axes. Find 𝑉𝑥 and 𝑉𝑦.",
    "hints": [
     "About 𝑥, integrate 𝜋∫ 2 0 𝑥2(2 − 𝑥)2𝑑𝑥 = 16𝜋/15."
    ],
@@ -69696,7 +69696,7 @@ window.CONTENT = {
    "node": "m-5-17",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Let 𝑓 be continuously differentiable and strictly increasing on [0, 𝑎], with 𝑓(0) = 0. The region 0 ≤ 𝑥 ≤ 𝑎, 0 ≤ 𝑦 ≤ 𝑓(𝑥) is rotated about the 𝑦-axis. Use horizontal washers, then 𝑦 = 𝑓(𝑥)and integration by parts, to show 𝑉 = 2𝜋 ∫ 𝑎 0 𝑥𝑓(𝑥)𝑑𝑥. Apply the identity to 𝑓(𝑥) =ln(1 + 𝑥), 𝑎 = 1. MATHEMATICS AA HL Questions / 5.18 AHL 5.18 AHL | First-order differential equations 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 517",
+   "prompt": "Let 𝑓 be continuously differentiable and strictly increasing on [0, 𝑎], with 𝑓(0) = 0. The region 0 ≤ 𝑥 ≤ 𝑎, 0 ≤ 𝑦 ≤ 𝑓(𝑥) is rotated about the 𝑦-axis. Use horizontal washers, then 𝑦 = 𝑓(𝑥)and integration by parts, to show 𝑉 = 2𝜋 ∫ 𝑎 0 𝑥𝑓(𝑥)𝑑𝑥. Apply the identity to 𝑓(𝑥) =ln(1 + 𝑥), 𝑎 = 1.",
    "hints": [
     "𝑎 0 𝑥𝑓(𝑥)𝑑𝑥; in the stated example, 𝑉 = 𝜋/2 ."
    ],
@@ -69925,7 +69925,7 @@ window.CONTENT = {
    "node": "m-5-18",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Use Euler’s method with step ℎ = 1 2 to estimate 𝑦(1)for 𝑦′ = 𝑥 − 𝑦2, 𝑦(0) = 1. Give an exact value for the Euler estimate. MATHEMATICS AA HL Questions / 5.18 AHL",
+   "prompt": "Use Euler’s method with step ℎ = 1 2 to estimate 𝑦(1)for 𝑦′ = 𝑥 − 𝑦2, 𝑦(0) = 1. Give an exact value for the Euler estimate.",
    "hints": [
     "8 The first step gives 𝑦1 = 1 − 1 2 = 1 2 at 𝑥1 = 1 2 ."
    ],
@@ -70165,7 +70165,7 @@ window.CONTENT = {
    "node": "m-5-18",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For 𝑥 > 0, 𝑦′ + (3/𝑥)𝑦 = 𝑥2 and 𝑦(1) = 0. Find 𝑦(2). MATHEMATICS AA HL Questions / 5.18 AHL",
+   "prompt": "For 𝑥 > 0, 𝑦′ + (3/𝑥)𝑦 = 𝑥2 and 𝑦(1) = 0. Find 𝑦(2).",
    "hints": [
     "16 The integrating factor is 𝑥3, giving (𝑥3𝑦)′ = 𝑥 5."
    ],
@@ -70505,7 +70505,7 @@ window.CONTENT = {
    "node": "m-5-18",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Solve 𝑦′ + 2𝑥 1 + 𝑥2 𝑦 = 2𝑥 1 + 𝑥2 , with 𝑦(0) = 3. MATHEMATICS AA HL Questions / 5.18 AHL",
+   "prompt": "Solve 𝑦′ + 2𝑥 1 + 𝑥2 𝑦 = 2𝑥 1 + 𝑥2 , with 𝑦(0) = 3.",
    "hints": [
     "The integrating factor is 𝑒∫2𝑥/(1+𝑥2 )𝑑𝑥 = 1 + 𝑥 2."
    ],
@@ -70848,7 +70848,7 @@ window.CONTENT = {
    "node": "m-5-18",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Solve 𝑦′ = (1 − 𝑦)2, 𝑦(0) = 0, for 𝑥 ≥ 0. Find when 𝑦 = 0.99, decide whether 𝑦 = 1 is reached in finite time, and evaluate ∫ 𝑇 0 [1 − 𝑦(𝑥)]𝑑𝑥. MATHEMATICS AA HL Questions / 5.18 AHL",
+   "prompt": "Solve 𝑦′ = (1 − 𝑦)2, 𝑦(0) = 0, for 𝑥 ≥ 0. Find when 𝑦 = 0.99, decide whether 𝑦 = 1 is reached in finite time, and evaluate ∫ 𝑇 0 [1 − 𝑦(𝑥)]𝑑𝑥.",
    "hints": [
     "Separation gives 1/(1 − 𝑦) = 𝑥 + 𝐶."
    ],
@@ -70928,7 +70928,7 @@ window.CONTENT = {
    "node": "m-5-18",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Solve 𝑦′ = (1 + 𝑦2)/(1 + 𝑥2), 𝑦(0) = 1. State the maximal interval containing zero, evaluate lim 𝑥→1−(1 − 𝑥)𝑦, and find the area under the solution from 𝑥 = 0 to 𝑥 = 1/2. MATHEMATICS AA HL Questions / 5.19 AHL 5.19 AHL | Maclaurin expansions 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 524",
+   "prompt": "Solve 𝑦′ = (1 + 𝑦2)/(1 + 𝑥2), 𝑦(0) = 1. State the maximal interval containing zero, evaluate lim 𝑥→1−(1 − 𝑥)𝑦, and find the area under the solution from 𝑥 = 0 to 𝑥 = 1/2.",
    "hints": [
     "Separation gives arctan 𝑦 = arctan 𝑥 + 𝜋/4 on the branch through zero."
    ],
@@ -71166,7 +71166,7 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find the coeﬀicient of 𝑥4 in the Maclaurin expansion of 1√𝑥+1 . MATHEMATICS AA HL Questions / 5.19 AHL",
+   "prompt": "Find the coeﬀicient of 𝑥4 in the Maclaurin expansion of 1√𝑥+1 .",
    "hints": [
     "128 Use the coeﬀicient (−1/2 4 ) = (−1/2)(−3/2)(−5/2)(−7/2)/4!."
    ],
@@ -71397,7 +71397,7 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The function 𝑦 satisfies 𝑦′ = 2 + 3𝑥𝑦and 𝑦(0) = 4. Find the coeﬀicient of 𝑥6 in its Maclaurin expansion. MATHEMATICS AA HL Questions / 5.19 AHL",
+   "prompt": "The function 𝑦 satisfies 𝑦′ = 2 + 3𝑥𝑦and 𝑦(0) = 4. Find the coeﬀicient of 𝑥6 in its Maclaurin expansion.",
    "hints": [
     "4 Write 𝑦 = ∑ 𝑎𝑛𝑥𝑛."
    ],
@@ -71736,7 +71736,7 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Use a Maclaurin expansion to evaluate lim 𝑥→0 ln(1 + 𝑥) − 𝑥 + 𝑥2/2 𝑥3 . MATHEMATICS AA HL Questions / 5.19 AHL",
+   "prompt": "Use a Maclaurin expansion to evaluate lim 𝑥→0 ln(1 + 𝑥) − 𝑥 + 𝑥2/2 𝑥3 .",
    "hints": [
     "The logarithmic series gives ln (1 + 𝑥) − 𝑥 + 𝑥2/2 = 𝑥 3/3 + 𝑂(𝑥4)."
    ],
@@ -72035,7 +72035,7 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The function satisfies 𝑦′ = 1 + 𝑦2, 𝑦(0) = 1. Without solving the equation exactly, find its Maclaurin polynomial of degree 4. MATHEMATICS AA HL Questions / 5.19 AHL",
+   "prompt": "The function satisfies 𝑦′ = 1 + 𝑦2, 𝑦(0) = 1. Without solving the equation exactly, find its Maclaurin polynomial of degree 4.",
    "hints": [
     "Write 𝑦 = 1 + 𝑎𝑥 + 𝑏𝑥2 + 𝑐𝑥3 + 𝑑𝑥4 + ⋯."
    ],
@@ -73945,7 +73945,7 @@ window.CONTENT = {
    "node": "p-a-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A projectile is launched at 𝑡 = 0 from 𝑥 = 0 , at an unknown height above level ground. It passes through an observation plane at (𝑥, 𝑦) = (10.0, 8.00)m, then 1.20 s later through a second plane at (30.0, 12.0)m. Take 𝑦 = 0 at the ground and neglect air resistance. Find the launch height, both launch-velocity components, and the horizontal position where the projectile reaches the ground. A.2 | Forces and momentum Shared 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 116",
+   "prompt": "A projectile is launched at 𝑡 = 0 from 𝑥 = 0 , at an unknown height above level ground. It passes through an observation plane at (𝑥, 𝑦) = (10.0, 8.00)m, then 1.20 s later through a second plane at (30.0, 12.0)m. Take 𝑦 = 0 at the ground and neglect air resistance. Find the launch height, both launch-velocity components, and the horizontal position where the projectile reaches the ground.",
    "hints": [
     "Horizontal velocity is constant, so 𝑢𝑥 = (30.0 − 10.0)/1.20 = 16.6667 m s−1."
    ],
@@ -75353,7 +75353,7 @@ window.CONTENT = {
    "node": "p-a-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 12.0 kg crate rests on a horizontal floor with 𝜇𝑠 = 0.600 and 𝜇𝑘 = 0.400. A force 𝐹 pulls at an adjustable angle 𝜃 above the horizontal, where 0 ≤ 𝜃 < 90 ∘. Find the angle that minimizes the limiting force required to start sliding, and that minimum force. Using this limiting force and angle, find the acceleration immediately after sliding begins. The crate remains in contact with the floor. You may use cos 𝜃 + 𝜇 sin 𝜃 = √1 + 𝜇2 cos(𝜃 −tan−1 𝜇). A.3 | Work, energy and power Shared 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 124",
+   "prompt": "A 12.0 kg crate rests on a horizontal floor with 𝜇𝑠 = 0.600 and 𝜇𝑘 = 0.400. A force 𝐹 pulls at an adjustable angle 𝜃 above the horizontal, where 0 ≤ 𝜃 < 90 ∘. Find the angle that minimizes the limiting force required to start sliding, and that minimum force. Using this limiting force and angle, find the acceleration immediately after sliding begins. The crate remains in contact with the floor. You may use cos 𝜃 + 𝜇 sin 𝜃 = √1 + 𝜇2 cos(𝜃 −tan−1 𝜇).",
    "hints": [
     "Vertical equilibrium gives 𝑁 = 𝑚𝑔 − 𝐹 sin 𝜃."
    ],
@@ -76715,7 +76715,7 @@ window.CONTENT = {
    "node": "p-a-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A block is attached to a horizontal ideal spring of stiffness 100 N m−1. The block starts from rest at extension 𝑥 = +0.102 m. The spring is unstrained at 𝑥 = 0 . Kinetic friction is a constant 2.00 N; maximum static friction is 2.50 N. Determine the position where the block eventually remains at rest and the total energy dissipated. Check at each turning point whether the spring can restart the motion. A.4 | Rigid body mechanics HL only 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 131",
+   "prompt": "A block is attached to a horizontal ideal spring of stiffness 100 N m−1. The block starts from rest at extension 𝑥 = +0.102 m. The spring is unstrained at 𝑥 = 0 . Kinetic friction is a constant 2.00 N; maximum static friction is 2.50 N. Determine the position where the block eventually remains at rest and the total energy dissipated. Check at each turning point whether the spring can restart the motion.",
    "hints": [
     "The initial spring force is 10.2 N > 2.50 N, so motion begins."
    ],
@@ -78090,7 +78090,7 @@ window.CONTENT = {
    "node": "p-a-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A uniform rod of mass 1.20 kg and length 0.800 m hangs vertically downward from a frictionless pivot at its upper end. Its moment of inertia about the pivot is 𝐼 = 1 3 𝑀 𝐿2. A 0.100 kg lump of putty moving horizontally at 8.00 m s−1 strikes the lower end and sticks. The collision is brief enough to neglect gravitational angular impulse. Neglect air resistance during the subsequent swing. Use 𝐿 = 𝑚𝑣𝑟 for the incident putty. Find the angular speed immediately after impact and the greatest angle the rod subsequently makes with the downward vertical. Explain which conservation law applies at each stage. A.5 | Galilean and special relativity HL only 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 139",
+   "prompt": "A uniform rod of mass 1.20 kg and length 0.800 m hangs vertically downward from a frictionless pivot at its upper end. Its moment of inertia about the pivot is 𝐼 = 1 3 𝑀 𝐿2. A 0.100 kg lump of putty moving horizontally at 8.00 m s−1 strikes the lower end and sticks. The collision is brief enough to neglect gravitational angular impulse. Neglect air resistance during the subsequent swing. Use 𝐿 = 𝑚𝑣𝑟 for the incident putty. Find the angular speed immediately after impact and the greatest angle the rod subsequently makes with the downward vertical. Explain which conservation law applies at each stage.",
    "hints": [
     "During impact, angular momentum about the pivot is conserved."
    ],
@@ -79475,7 +79475,7 @@ window.CONTENT = {
    "node": "p-a-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Muon counts are measured at two detector planes separated by 1500 m along the muons’ direction of travel in the laboratory. After correction for detector eﬀiciency and geometry, 0.400 of the muons crossing the first plane also cross the second. Assume all selected muons have the same constant speed, no additional muons are produced between the planes, and decay is the only loss. Their proper mean lifetime is 𝜏0 = 2.20 𝜇s. A muon’s survival probability after proper elapsed time Δ𝜏 is 𝑃 = 𝑒 −Δ𝜏/𝜏 0 . Infer the muon speed, the laboratory flight time and the detector-plane separation in the muon rest frame. Calculate the survival fraction that would be predicted at this speed if time dilation were omitted. B.1 | Thermal energy transfers Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 148",
+   "prompt": "Muon counts are measured at two detector planes separated by 1500 m along the muons’ direction of travel in the laboratory. After correction for detector eﬀiciency and geometry, 0.400 of the muons crossing the first plane also cross the second. Assume all selected muons have the same constant speed, no additional muons are produced between the planes, and decay is the only loss. Their proper mean lifetime is 𝜏0 = 2.20 𝜇s. A muon’s survival probability after proper elapsed time Δ𝜏 is 𝑃 = 𝑒 −Δ𝜏/𝜏 0 . Infer the muon speed, the laboratory flight time and the detector-plane separation in the muon rest frame. Calculate the survival fraction that would be predicted at this speed if time dilation were omitted.",
    "hints": [
     "time dilation 0.0863."
    ],
@@ -80028,7 +80028,7 @@ window.CONTENT = {
      "why": "Not the best match for the stem; compare with the correct option."
     },
     {
-     "text": "1/2 B.2 | Greenhouse effect Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 151",
+     "text": "1/2",
      "correct": true
     }
    ],
@@ -80543,7 +80543,7 @@ window.CONTENT = {
    "node": "p-b-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A model uses 𝑇 = [(1 − 𝛼)𝑆/(4𝜀𝜎)] 1/4. The relative uncertainty in 𝑆 is 2.00%, 𝛼 = 0.300 ± 0.020, and 𝜀 = 0.900 ± 0.030. Treat 𝜎 as exact and use first-order sums of fractional uncertainties. Find the percentage uncertainty in 𝑇. B.3 | Gas laws Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 154",
+   "prompt": "A model uses 𝑇 = [(1 − 𝛼)𝑆/(4𝜀𝜎)] 1/4. The relative uncertainty in 𝑆 is 2.00%, 𝛼 = 0.300 ± 0.020, and 𝜀 = 0.900 ± 0.030. Treat 𝜎 as exact and use first-order sums of fractional uncertainties. Find the percentage uncertainty in 𝑇.",
    "hints": [
     "The absolute uncertainty in 1 − 𝛼 is 0.020."
    ],
@@ -81070,7 +81070,7 @@ window.CONTENT = {
    "node": "p-b-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "An experiment uses 𝑚 = 3𝑘 𝐵𝑇 /𝑣2 rms to infer molecular mass. The measured temperature has relative uncertainty 1.00%. A speed measurement is modelled as 𝑣rms = 𝑑/𝑡, with relative uncertainties 2.00% in 𝑑 and 1.00%in 𝑡. Using sums of fractional uncertainties, find the percentage uncertainty in 𝑚. B.4 | Thermodynamics HL only 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 157",
+   "prompt": "An experiment uses 𝑚 = 3𝑘 𝐵𝑇 /𝑣2 rms to infer molecular mass. The measured temperature has relative uncertainty 1.00%. A speed measurement is modelled as 𝑣rms = 𝑑/𝑡, with relative uncertainties 2.00% in 𝑑 and 1.00%in 𝑡. Using sums of fractional uncertainties, find the percentage uncertainty in 𝑚.",
    "hints": [
     "First Δ𝑣/𝑣 = Δ𝑑/𝑑 + Δ𝑡/𝑡 = 3.00%."
    ],
@@ -81615,7 +81615,7 @@ window.CONTENT = {
      "why": "Not the best match for the stem; compare with the correct option."
     },
     {
-     "text": "75.0% B.5 | Current and circuits Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 160",
+     "text": "75.0%",
      "why": "Not the best match for the stem; compare with the correct option."
     }
    ],
@@ -82158,7 +82158,7 @@ window.CONTENT = {
      "why": "Not the best match for the stem; compare with the correct option."
     },
     {
-     "text": "5/2 C.1 | Simple harmonic motion Shared + AHL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 163",
+     "text": "5/2",
      "why": "Not the best match for the stem; compare with the correct option."
     }
    ],
@@ -82697,7 +82697,7 @@ window.CONTENT = {
      "why": "Not the best match for the stem; compare with the correct option."
     },
     {
-     "text": "11𝜋/6 C.2 | Wave model Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 166",
+     "text": "11𝜋/6",
      "why": "Not the best match for the stem; compare with the correct option."
     }
    ],
@@ -83227,7 +83227,7 @@ window.CONTENT = {
    "node": "p-c-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "At a fixed point, a sinusoidal wave first crosses equilibrium upwards at 𝑡 = 0 . Its next downward crossing is at 0.150 s. A snapshot spans 1.80 m from the first crest to the fourth consecutive crest. Find the wave speed. C.3 | Wave phenomena Shared + AHL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 169",
+   "prompt": "At a fixed point, a sinusoidal wave first crosses equilibrium upwards at 𝑡 = 0 . Its next downward crossing is at 0.150 s. A snapshot spans 1.80 m from the first crest to the fourth consecutive crest. Find the wave speed.",
    "hints": [
     "Opposite equilibrium crossings are separated by half a period, so 𝑇 = 0.300 s."
    ],
@@ -83766,7 +83766,7 @@ window.CONTENT = {
    "node": "p-c-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A laser gives a second-order grating maximum at 30.0∘. A second laser gives a first-order maximum at 18.0∘ with the same grating. If the first laser’s wavelength is 500 nm, find the second wavelength. C.4 | Standing waves and resonance Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 172",
+   "prompt": "A laser gives a second-order grating maximum at 30.0∘. A second laser gives a first-order maximum at 18.0∘ with the same grating. If the first laser’s wavelength is 500 nm, find the second wavelength.",
    "hints": [
     "The first measurement gives 𝑑 = 2(500 nm)/sin 30.0∘ = 2000 nm."
    ],
@@ -84308,7 +84308,7 @@ window.CONTENT = {
    "node": "p-c-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A pipe closed at one end is 0.850 mlong when the sound speed is 340 m s−1. Its length is then increased while the sound speed becomes 360 m s−1. By how much must its length increase so that its new fifth-harmonic frequency equals its original third-harmonic frequency? C.5 | Doppler effect Shared + AHL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 175",
+   "prompt": "A pipe closed at one end is 0.850 mlong when the sound speed is 340 m s−1. Its length is then increased while the sound speed becomes 360 m s−1. By how much must its length increase so that its new fifth-harmonic frequency equals its original third-harmonic frequency?",
    "hints": [
     "The original frequency is 𝑓 = 3(340)/(4 × 0.850) = 300 Hz."
    ],
@@ -84866,7 +84866,7 @@ window.CONTENT = {
    "node": "p-c-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A source moving directly towards a stationary detector emits 800 Hz. The detector measures 880 Hz and sound travels at 352 m s−1. Find the distance the source moves during one emitted period. D.1 | Gravitational fields Shared + AHL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 178",
+   "prompt": "A source moving directly towards a stationary detector emits 800 Hz. The detector measures 880 Hz and sound travels at 352 m s−1. Find the distance the source moves during one emitted period.",
    "hints": [
     "The emitted period is 𝑇 = 1/800 s."
    ],
@@ -85442,7 +85442,7 @@ window.CONTENT = {
      "why": "Not the best match for the stem; compare with the correct option."
     },
     {
-     "text": "𝐾/4 and 𝐸/4 D.2 | Electric and magnetic fields Shared + AHL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 181",
+     "text": "𝐾/4 and 𝐸/4",
      "why": "Not the best match for the stem; compare with the correct option."
     }
    ],
@@ -85988,7 +85988,7 @@ window.CONTENT = {
    "node": "p-d-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Point charges +2.00 nCand +8.00 nCare 0.600 mapart. Find the electric potential at the point between them where the resultant electric field is zero. D.3 | Motion in electromagnetic fields Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 184",
+   "prompt": "Point charges +2.00 nCand +8.00 nCare 0.600 mapart. Find the electric potential at the point between them where the resultant electric field is zero.",
    "hints": [
     "Balance the field magnitudes: 2/𝑥2 = 8/(0.600−𝑥)2, so 𝑥 = 0.200 m from the smaller charge."
    ],
@@ -86555,7 +86555,7 @@ window.CONTENT = {
    "node": "p-d-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Two long parallel wires are 0.500 mapart and carry currents 4.00 Aand 9.00 A in the same direction. A third parallel wire lies between them and carries current in that direction. Find its distance from the 4.00 Awire when its net magnetic force is zero. D.4 | Induction HL only 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 187",
+   "prompt": "Two long parallel wires are 0.500 mapart and carry currents 4.00 Aand 9.00 A in the same direction. A third parallel wire lies between them and carries current in that direction. Find its distance from the 4.00 Awire when its net magnetic force is zero.",
    "hints": [
     "The third wire is attracted towards each outer wire."
    ],
@@ -87101,7 +87101,7 @@ window.CONTENT = {
    "node": "p-d-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 40-turn rectangular coil moves rightwards at 0.600 m s−1 across a straight boundary between fields 0.200 Tinto the page on the left and 0.300 Tout of the page on the right. The side parallel to the boundary is 0.100 mlong. Find the emf magnitude while the coil straddles the boundary. E.1 | Structure of the atom Shared + AHL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 190",
+   "prompt": "A 40-turn rectangular coil moves rightwards at 0.600 m s−1 across a straight boundary between fields 0.200 Tinto the page on the left and 0.300 Tout of the page on the right. The side parallel to the boundary is 0.100 mlong. Find the emf magnitude while the coil straddles the boundary.",
    "hints": [
     "Rightward motion removes inward flux and adds outward flux, so the signed flux-change rates add."
    ],
@@ -87665,7 +87665,7 @@ window.CONTENT = {
      "correct": true
     },
     {
-     "text": "S and T only. E.2 | Quantum physics HL only 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 193",
+     "text": "S and T only.",
      "why": "Not the best match for the stem; compare with the correct option."
     }
    ],
@@ -88204,7 +88204,7 @@ window.CONTENT = {
    "node": "p-e-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Light of wavelength 250 nmejects electrons from a metal of work function 2.00 eV. The fastest electrons pass through a 20.0 nmslit. Treat them non-relativistically and use 𝑎sin 𝜃 = 𝜆 𝑒. Find the first-minimum angle in radians. E.3 | Radioactive decay Shared + AHL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 196",
+   "prompt": "Light of wavelength 250 nmejects electrons from a metal of work function 2.00 eV. The fastest electrons pass through a 20.0 nmslit. Treat them non-relativistically and use 𝑎sin 𝜃 = 𝜆 𝑒. Find the first-minimum angle in radians.",
    "hints": [
     "The photon has energy 4.97250 eV, so 𝐾max = 2.97250 eV."
    ],
@@ -88765,7 +88765,7 @@ window.CONTENT = {
    "node": "p-e-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A stationary nucleus with 𝐴 = 210 decays into an alpha particle and a daughter with 𝐴 = 206, with no gamma emission. The mass defect is 0.00600𝑢. Treat the product masses as 4𝑢 and 206𝑢and their motion as non-relativistic. Find the alpha kinetic energy in MeV. E.4 | Fission Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 199",
+   "prompt": "A stationary nucleus with 𝐴 = 210 decays into an alpha particle and a daughter with 𝐴 = 206, with no gamma emission. The mass defect is 0.00600𝑢. Treat the product masses as 4𝑢 and 206𝑢and their motion as non-relativistic. Find the alpha kinetic energy in MeV.",
    "hints": [
     "The released energy is 𝑄 = 0.00600 × 931.5 = 5.589 MeV."
    ],
@@ -89330,7 +89330,7 @@ window.CONTENT = {
    "node": "p-e-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Just after shutdown, a 1.00 GWthermal reactor has decay heat equal to 3.00%of its previous power. In a simplified model this residual power halves every 2.00 h. At 8.00 h, what coolant mass-flow rate removes all the heat with a 20.0 Ktemperature rise? Use 𝑐𝑝 = 4200 J kg−1 K−1. E.5 | Fusion and stars Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 202",
+   "prompt": "Just after shutdown, a 1.00 GWthermal reactor has decay heat equal to 3.00%of its previous power. In a simplified model this residual power halves every 2.00 h. At 8.00 h, what coolant mass-flow rate removes all the heat with a 20.0 Ktemperature rise? Use 𝑐𝑝 = 4200 J kg−1 K−1.",
    "hints": [
     "The initial residual power is 0.0300(1.00×109) = 3.00×107 W."
    ],

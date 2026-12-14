@@ -74,6 +74,24 @@ def fix_title(title: str) -> str:
     return re.sub(r"\s+", " ", t).strip()
 
 
+# Catalogue section headers glued onto the previous question during extraction.
+_CATALOGUE_BANNER = re.compile(
+    r"(?:"
+    r"\s*MATHEMATICS AA HL Questions / \d+\.\d+\s+(?:SL|AHL)"
+    r"(?:\s+\d+\.\d+\s+(?:SL|AHL)\s*\|\s*.+?\s+\d+\s+questions\s+\d+\s+easy\s*/\s*\d+\s+medium\s*/\s*\d+\s+hard\s+Solutions:\s*p\.\s*\d+)?"
+    r"|"
+    r"\s*(?:[A-E]\.\d+|[SR]\d\.\d+)\s*\|\s*.+?\s+"
+    r"(?:Shared(?:\s*\+\s*(?:HL|AHL))?|HL only)"
+    r"\s+\d+\s+questions\s+\d+\s+easy\s*/\s*\d+\s+medium\s*/\s*\d+\s+hard\s+Solutions:\s*p\.\s*\d+"
+    r")\s*$",
+    re.IGNORECASE,
+)
+
+
+def strip_catalogue_banner(text: str) -> str:
+    return _CATALOGUE_BANNER.sub("", text).strip()
+
+
 def clean_prompt(text: str) -> str:
     t = text.strip()
     t = re.sub(r"\n+", " ", t)
@@ -95,7 +113,7 @@ def clean_prompt(text: str) -> str:
     t = re.sub(r"\b(g|kg|mg|mol|cm3|dm3|kJ|J)of\b", r"\1 of", t)
     for a, b in TITLE_FIXES:
         t = t.replace(a, b)
-    return t.strip()
+    return strip_catalogue_banner(t)
 
 
 def strip_page_noise(text: str) -> str:

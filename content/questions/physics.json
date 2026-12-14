@@ -1331,7 +1331,7 @@
     "node": "p-a-1",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "A projectile is launched at 𝑡 = 0 from 𝑥 = 0 , at an unknown height above level ground. It passes through an observation plane at (𝑥, 𝑦) = (10.0, 8.00)m, then 1.20 s later through a second plane at (30.0, 12.0)m. Take 𝑦 = 0 at the ground and neglect air resistance. Find the launch height, both launch-velocity components, and the horizontal position where the projectile reaches the ground. A.2 | Forces and momentum Shared 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 116",
+    "prompt": "A projectile is launched at 𝑡 = 0 from 𝑥 = 0 , at an unknown height above level ground. It passes through an observation plane at (𝑥, 𝑦) = (10.0, 8.00)m, then 1.20 s later through a second plane at (30.0, 12.0)m. Take 𝑦 = 0 at the ground and neglect air resistance. Find the launch height, both launch-velocity components, and the horizontal position where the projectile reaches the ground.",
     "hints": [
       "Horizontal velocity is constant, so 𝑢𝑥 = (30.0 − 10.0)/1.20 = 16.6667 m s−1."
     ],
@@ -2689,7 +2689,7 @@
     "node": "p-a-2",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "A 12.0 kg crate rests on a horizontal floor with 𝜇𝑠 = 0.600 and 𝜇𝑘 = 0.400. A force 𝐹 pulls at an adjustable angle 𝜃 above the horizontal, where 0 ≤ 𝜃 < 90 ∘. Find the angle that minimizes the limiting force required to start sliding, and that minimum force. Using this limiting force and angle, find the acceleration immediately after sliding begins. The crate remains in contact with the floor. You may use cos 𝜃 + 𝜇 sin 𝜃 = √1 + 𝜇2 cos(𝜃 −tan−1 𝜇). A.3 | Work, energy and power Shared 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 124",
+    "prompt": "A 12.0 kg crate rests on a horizontal floor with 𝜇𝑠 = 0.600 and 𝜇𝑘 = 0.400. A force 𝐹 pulls at an adjustable angle 𝜃 above the horizontal, where 0 ≤ 𝜃 < 90 ∘. Find the angle that minimizes the limiting force required to start sliding, and that minimum force. Using this limiting force and angle, find the acceleration immediately after sliding begins. The crate remains in contact with the floor. You may use cos 𝜃 + 𝜇 sin 𝜃 = √1 + 𝜇2 cos(𝜃 −tan−1 𝜇).",
     "hints": [
       "Vertical equilibrium gives 𝑁 = 𝑚𝑔 − 𝐹 sin 𝜃."
     ],
@@ -4001,7 +4001,7 @@
     "node": "p-a-3",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "A block is attached to a horizontal ideal spring of stiffness 100 N m−1. The block starts from rest at extension 𝑥 = +0.102 m. The spring is unstrained at 𝑥 = 0 . Kinetic friction is a constant 2.00 N; maximum static friction is 2.50 N. Determine the position where the block eventually remains at rest and the total energy dissipated. Check at each turning point whether the spring can restart the motion. A.4 | Rigid body mechanics HL only 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 131",
+    "prompt": "A block is attached to a horizontal ideal spring of stiffness 100 N m−1. The block starts from rest at extension 𝑥 = +0.102 m. The spring is unstrained at 𝑥 = 0 . Kinetic friction is a constant 2.00 N; maximum static friction is 2.50 N. Determine the position where the block eventually remains at rest and the total energy dissipated. Check at each turning point whether the spring can restart the motion.",
     "hints": [
       "The initial spring force is 10.2 N > 2.50 N, so motion begins."
     ],
@@ -5326,7 +5326,7 @@
     "node": "p-a-4",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "A uniform rod of mass 1.20 kg and length 0.800 m hangs vertically downward from a frictionless pivot at its upper end. Its moment of inertia about the pivot is 𝐼 = 1 3 𝑀 𝐿2. A 0.100 kg lump of putty moving horizontally at 8.00 m s−1 strikes the lower end and sticks. The collision is brief enough to neglect gravitational angular impulse. Neglect air resistance during the subsequent swing. Use 𝐿 = 𝑚𝑣𝑟 for the incident putty. Find the angular speed immediately after impact and the greatest angle the rod subsequently makes with the downward vertical. Explain which conservation law applies at each stage. A.5 | Galilean and special relativity HL only 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 139",
+    "prompt": "A uniform rod of mass 1.20 kg and length 0.800 m hangs vertically downward from a frictionless pivot at its upper end. Its moment of inertia about the pivot is 𝐼 = 1 3 𝑀 𝐿2. A 0.100 kg lump of putty moving horizontally at 8.00 m s−1 strikes the lower end and sticks. The collision is brief enough to neglect gravitational angular impulse. Neglect air resistance during the subsequent swing. Use 𝐿 = 𝑚𝑣𝑟 for the incident putty. Find the angular speed immediately after impact and the greatest angle the rod subsequently makes with the downward vertical. Explain which conservation law applies at each stage.",
     "hints": [
       "During impact, angular momentum about the pivot is conserved."
     ],
@@ -6661,7 +6661,7 @@
     "node": "p-a-5",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "Muon counts are measured at two detector planes separated by 1500 m along the muons’ direction of travel in the laboratory. After correction for detector eﬀiciency and geometry, 0.400 of the muons crossing the first plane also cross the second. Assume all selected muons have the same constant speed, no additional muons are produced between the planes, and decay is the only loss. Their proper mean lifetime is 𝜏0 = 2.20 𝜇s. A muon’s survival probability after proper elapsed time Δ𝜏 is 𝑃 = 𝑒 −Δ𝜏/𝜏 0 . Infer the muon speed, the laboratory flight time and the detector-plane separation in the muon rest frame. Calculate the survival fraction that would be predicted at this speed if time dilation were omitted. B.1 | Thermal energy transfers Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 148",
+    "prompt": "Muon counts are measured at two detector planes separated by 1500 m along the muons’ direction of travel in the laboratory. After correction for detector eﬀiciency and geometry, 0.400 of the muons crossing the first plane also cross the second. Assume all selected muons have the same constant speed, no additional muons are produced between the planes, and decay is the only loss. Their proper mean lifetime is 𝜏0 = 2.20 𝜇s. A muon’s survival probability after proper elapsed time Δ𝜏 is 𝑃 = 𝑒 −Δ𝜏/𝜏 0 . Infer the muon speed, the laboratory flight time and the detector-plane separation in the muon rest frame. Calculate the survival fraction that would be predicted at this speed if time dilation were omitted.",
     "hints": [
       "time dilation 0.0863."
     ],
@@ -7194,7 +7194,7 @@
         "why": "Not the best match for the stem; compare with the correct option."
       },
       {
-        "text": "1/2 B.2 | Greenhouse effect Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 151",
+        "text": "1/2",
         "correct": true
       }
     ]
@@ -7689,7 +7689,7 @@
     "node": "p-b-2",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "A model uses 𝑇 = [(1 − 𝛼)𝑆/(4𝜀𝜎)] 1/4. The relative uncertainty in 𝑆 is 2.00%, 𝛼 = 0.300 ± 0.020, and 𝜀 = 0.900 ± 0.030. Treat 𝜎 as exact and use first-order sums of fractional uncertainties. Find the percentage uncertainty in 𝑇. B.3 | Gas laws Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 154",
+    "prompt": "A model uses 𝑇 = [(1 − 𝛼)𝑆/(4𝜀𝜎)] 1/4. The relative uncertainty in 𝑆 is 2.00%, 𝛼 = 0.300 ± 0.020, and 𝜀 = 0.900 ± 0.030. Treat 𝜎 as exact and use first-order sums of fractional uncertainties. Find the percentage uncertainty in 𝑇.",
     "hints": [
       "The absolute uncertainty in 1 − 𝛼 is 0.020."
     ],
@@ -8196,7 +8196,7 @@
     "node": "p-b-3",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "An experiment uses 𝑚 = 3𝑘 𝐵𝑇 /𝑣2 rms to infer molecular mass. The measured temperature has relative uncertainty 1.00%. A speed measurement is modelled as 𝑣rms = 𝑑/𝑡, with relative uncertainties 2.00% in 𝑑 and 1.00%in 𝑡. Using sums of fractional uncertainties, find the percentage uncertainty in 𝑚. B.4 | Thermodynamics HL only 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 157",
+    "prompt": "An experiment uses 𝑚 = 3𝑘 𝐵𝑇 /𝑣2 rms to infer molecular mass. The measured temperature has relative uncertainty 1.00%. A speed measurement is modelled as 𝑣rms = 𝑑/𝑡, with relative uncertainties 2.00% in 𝑑 and 1.00%in 𝑡. Using sums of fractional uncertainties, find the percentage uncertainty in 𝑚.",
     "hints": [
       "First Δ𝑣/𝑣 = Δ𝑑/𝑑 + Δ𝑡/𝑡 = 3.00%."
     ],
@@ -8721,7 +8721,7 @@
         "why": "Not the best match for the stem; compare with the correct option."
       },
       {
-        "text": "75.0% B.5 | Current and circuits Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 160",
+        "text": "75.0%",
         "why": "Not the best match for the stem; compare with the correct option."
       }
     ]
@@ -9244,7 +9244,7 @@
         "why": "Not the best match for the stem; compare with the correct option."
       },
       {
-        "text": "5/2 C.1 | Simple harmonic motion Shared + AHL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 163",
+        "text": "5/2",
         "why": "Not the best match for the stem; compare with the correct option."
       }
     ]
@@ -9763,7 +9763,7 @@
         "why": "Not the best match for the stem; compare with the correct option."
       },
       {
-        "text": "11𝜋/6 C.2 | Wave model Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 166",
+        "text": "11𝜋/6",
         "why": "Not the best match for the stem; compare with the correct option."
       }
     ]
@@ -10273,7 +10273,7 @@
     "node": "p-c-2",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "At a fixed point, a sinusoidal wave first crosses equilibrium upwards at 𝑡 = 0 . Its next downward crossing is at 0.150 s. A snapshot spans 1.80 m from the first crest to the fourth consecutive crest. Find the wave speed. C.3 | Wave phenomena Shared + AHL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 169",
+    "prompt": "At a fixed point, a sinusoidal wave first crosses equilibrium upwards at 𝑡 = 0 . Its next downward crossing is at 0.150 s. A snapshot spans 1.80 m from the first crest to the fourth consecutive crest. Find the wave speed.",
     "hints": [
       "Opposite equilibrium crossings are separated by half a period, so 𝑇 = 0.300 s."
     ],
@@ -10792,7 +10792,7 @@
     "node": "p-c-3",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "A laser gives a second-order grating maximum at 30.0∘. A second laser gives a first-order maximum at 18.0∘ with the same grating. If the first laser’s wavelength is 500 nm, find the second wavelength. C.4 | Standing waves and resonance Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 172",
+    "prompt": "A laser gives a second-order grating maximum at 30.0∘. A second laser gives a first-order maximum at 18.0∘ with the same grating. If the first laser’s wavelength is 500 nm, find the second wavelength.",
     "hints": [
       "The first measurement gives 𝑑 = 2(500 nm)/sin 30.0∘ = 2000 nm."
     ],
@@ -11314,7 +11314,7 @@
     "node": "p-c-4",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "A pipe closed at one end is 0.850 mlong when the sound speed is 340 m s−1. Its length is then increased while the sound speed becomes 360 m s−1. By how much must its length increase so that its new fifth-harmonic frequency equals its original third-harmonic frequency? C.5 | Doppler effect Shared + AHL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 175",
+    "prompt": "A pipe closed at one end is 0.850 mlong when the sound speed is 340 m s−1. Its length is then increased while the sound speed becomes 360 m s−1. By how much must its length increase so that its new fifth-harmonic frequency equals its original third-harmonic frequency?",
     "hints": [
       "The original frequency is 𝑓 = 3(340)/(4 × 0.850) = 300 Hz."
     ],
@@ -11852,7 +11852,7 @@
     "node": "p-c-5",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "A source moving directly towards a stationary detector emits 800 Hz. The detector measures 880 Hz and sound travels at 352 m s−1. Find the distance the source moves during one emitted period. D.1 | Gravitational fields Shared + AHL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 178",
+    "prompt": "A source moving directly towards a stationary detector emits 800 Hz. The detector measures 880 Hz and sound travels at 352 m s−1. Find the distance the source moves during one emitted period.",
     "hints": [
       "The emitted period is 𝑇 = 1/800 s."
     ],
@@ -12408,7 +12408,7 @@
         "why": "Not the best match for the stem; compare with the correct option."
       },
       {
-        "text": "𝐾/4 and 𝐸/4 D.2 | Electric and magnetic fields Shared + AHL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 181",
+        "text": "𝐾/4 and 𝐸/4",
         "why": "Not the best match for the stem; compare with the correct option."
       }
     ]
@@ -12934,7 +12934,7 @@
     "node": "p-d-2",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "Point charges +2.00 nCand +8.00 nCare 0.600 mapart. Find the electric potential at the point between them where the resultant electric field is zero. D.3 | Motion in electromagnetic fields Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 184",
+    "prompt": "Point charges +2.00 nCand +8.00 nCare 0.600 mapart. Find the electric potential at the point between them where the resultant electric field is zero.",
     "hints": [
       "Balance the field magnitudes: 2/𝑥2 = 8/(0.600−𝑥)2, so 𝑥 = 0.200 m from the smaller charge."
     ],
@@ -13481,7 +13481,7 @@
     "node": "p-d-3",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "Two long parallel wires are 0.500 mapart and carry currents 4.00 Aand 9.00 A in the same direction. A third parallel wire lies between them and carries current in that direction. Find its distance from the 4.00 Awire when its net magnetic force is zero. D.4 | Induction HL only 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 187",
+    "prompt": "Two long parallel wires are 0.500 mapart and carry currents 4.00 Aand 9.00 A in the same direction. A third parallel wire lies between them and carries current in that direction. Find its distance from the 4.00 Awire when its net magnetic force is zero.",
     "hints": [
       "The third wire is attracted towards each outer wire."
     ],
@@ -14007,7 +14007,7 @@
     "node": "p-d-4",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "A 40-turn rectangular coil moves rightwards at 0.600 m s−1 across a straight boundary between fields 0.200 Tinto the page on the left and 0.300 Tout of the page on the right. The side parallel to the boundary is 0.100 mlong. Find the emf magnitude while the coil straddles the boundary. E.1 | Structure of the atom Shared + AHL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 190",
+    "prompt": "A 40-turn rectangular coil moves rightwards at 0.600 m s−1 across a straight boundary between fields 0.200 Tinto the page on the left and 0.300 Tout of the page on the right. The side parallel to the boundary is 0.100 mlong. Find the emf magnitude while the coil straddles the boundary.",
     "hints": [
       "Rightward motion removes inward flux and adds outward flux, so the signed flux-change rates add."
     ],
@@ -14551,7 +14551,7 @@
         "correct": true
       },
       {
-        "text": "S and T only. E.2 | Quantum physics HL only 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 193",
+        "text": "S and T only.",
         "why": "Not the best match for the stem; compare with the correct option."
       }
     ]
@@ -15070,7 +15070,7 @@
     "node": "p-e-2",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "Light of wavelength 250 nmejects electrons from a metal of work function 2.00 eV. The fastest electrons pass through a 20.0 nmslit. Treat them non-relativistically and use 𝑎sin 𝜃 = 𝜆 𝑒. Find the first-minimum angle in radians. E.3 | Radioactive decay Shared + AHL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 196",
+    "prompt": "Light of wavelength 250 nmejects electrons from a metal of work function 2.00 eV. The fastest electrons pass through a 20.0 nmslit. Treat them non-relativistically and use 𝑎sin 𝜃 = 𝜆 𝑒. Find the first-minimum angle in radians.",
     "hints": [
       "The photon has energy 4.97250 eV, so 𝐾max = 2.97250 eV."
     ],
@@ -15611,7 +15611,7 @@
     "node": "p-e-3",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "A stationary nucleus with 𝐴 = 210 decays into an alpha particle and a daughter with 𝐴 = 206, with no gamma emission. The mass defect is 0.00600𝑢. Treat the product masses as 4𝑢 and 206𝑢and their motion as non-relativistic. Find the alpha kinetic energy in MeV. E.4 | Fission Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 199",
+    "prompt": "A stationary nucleus with 𝐴 = 210 decays into an alpha particle and a daughter with 𝐴 = 206, with no gamma emission. The mass defect is 0.00600𝑢. Treat the product masses as 4𝑢 and 206𝑢and their motion as non-relativistic. Find the alpha kinetic energy in MeV.",
     "hints": [
       "The released energy is 𝑄 = 0.00600 × 931.5 = 5.589 MeV."
     ],
@@ -16156,7 +16156,7 @@
     "node": "p-e-4",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "Just after shutdown, a 1.00 GWthermal reactor has decay heat equal to 3.00%of its previous power. In a simplified model this residual power halves every 2.00 h. At 8.00 h, what coolant mass-flow rate removes all the heat with a 20.0 Ktemperature rise? Use 𝑐𝑝 = 4200 J kg−1 K−1. E.5 | Fusion and stars Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 202",
+    "prompt": "Just after shutdown, a 1.00 GWthermal reactor has decay heat equal to 3.00%of its previous power. In a simplified model this residual power halves every 2.00 h. At 8.00 h, what coolant mass-flow rate removes all the heat with a 20.0 Ktemperature rise? Use 𝑐𝑝 = 4200 J kg−1 K−1.",
     "hints": [
       "The initial residual power is 0.0300(1.00×109) = 3.00×107 W."
     ],

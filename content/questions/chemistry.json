@@ -1302,7 +1302,7 @@
     "node": "c-s1-1",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "A 30.0 g dry mixture contains A, B and C. In 50.0 g hot water, A and B dissolve completely while 4.00 g C is removed by filtration. Cooling to equilibrium yields 14.0 g pure A crystals and a mother liquor saturated with A; all B remains dissolved. A has hot/cold solubilities 60.0/10.0, and B has 50.0/20.0, in grams per 100 g water. Solubilities are independent, and there are no losses. Infer the original masses of A and B. For a fresh identical sample, find the water-mass interval that dissolves A and B hot, keeps B dissolved cold and recovers at least 80.0%of A. Give the maximum attainable recovery within that interval. S1.2 | The nuclear atom Shared + HL 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 111",
+    "prompt": "A 30.0 g dry mixture contains A, B and C. In 50.0 g hot water, A and B dissolve completely while 4.00 g C is removed by filtration. Cooling to equilibrium yields 14.0 g pure A crystals and a mother liquor saturated with A; all B remains dissolved. A has hot/cold solubilities 60.0/10.0, and B has 50.0/20.0, in grams per 100 g water. Solubilities are independent, and there are no losses. Infer the original masses of A and B. For a fresh identical sample, find the water-mass interval that dissolves A and B hot, keeps B dissolved cold and recovers at least 80.0%of A. Give the maximum attainable recovery within that interval.",
     "hints": [
       "After cooling, the 50.0 g water retains 5.00 g A, so the original A mass is 14.0 + 5.00 = 19.0 g."
     ],
@@ -2571,7 +2571,7 @@
     "node": "c-s1-2",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "A prepared magnesium sample gives singly charged isotope peaks at 𝑚/𝑧 = 24, 25, 26, with unknown intensities. Its relative atomic mass is 25.20. A separation removes exactly half of its isotope-24 atoms, and no other atoms. A new isotope spectrum gives relative atomic mass 25.35. Use integer isotope masses. Determine the original peak-intensity ratio 24 ∶ 25 ∶ 26 in simplest whole numbers and the percentage of all original atoms retained. S1.3 | Electron configurations Shared + HL 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 119",
+    "prompt": "A prepared magnesium sample gives singly charged isotope peaks at 𝑚/𝑧 = 24, 25, 26, with unknown intensities. Its relative atomic mass is 25.20. A separation removes exactly half of its isotope-24 atoms, and no other atoms. A new isotope spectrum gives relative atomic mass 25.35. Use integer isotope masses. Determine the original peak-intensity ratio 24 ∶ 25 ∶ 26 in simplest whole numbers and the percentage of all original atoms retained.",
     "hints": [
       "Let the original isotope-24 and isotope-25 fractions be 𝑎 and 𝑏; the isotope-26 fraction is 1 − 𝑎 − 𝑏."
     ],
@@ -3888,7 +3888,7 @@
     "node": "c-s1-3",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "In a simplified atomic model, an unknown period-3 element has its first four successive ionization energies in the approximate ratio 1.00 ∶ 3.15 ∶ 4.75 ∶ 20.0 . Its neutral ground-state emission series converges at 207 nm. Another series ends at an excited state and converges to the same ionization limit at 400 nm. Identify the element and write the configuration of its 2+ ion. Calculate the wavelength for the excited-to-ground transition and the approximate third ionization energy in kJ mol −1. S1.4 | Counting particles by mass: The mole Shared 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 127",
+    "prompt": "In a simplified atomic model, an unknown period-3 element has its first four successive ionization energies in the approximate ratio 1.00 ∶ 3.15 ∶ 4.75 ∶ 20.0 . Its neutral ground-state emission series converges at 207 nm. Another series ends at an excited state and converges to the same ionization limit at 400 nm. Identify the element and write the configuration of its 2+ ion. Calculate the wavelength for the excited-to-ground transition and the approximate third ionization energy in kJ mol −1.",
     "hints": [
       "The largest jump occurs after three removals, identifying three valence electrons and group 13."
     ],
@@ -5202,7 +5202,7 @@
     "node": "c-s1-4",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "A 5.8198 g sample contains only MgCl 2 ⋅ xH2 O and anhydrous NaCl. It is dissolved and made up to 250.0 cm3. A 10.0 cm3 aliquot is diluted to 100.0 cm3; this final solution has [Mg2+] = 0.00800 and [Cl−] = 0.0280 mol dm−3. Assume complete dissociation. Determine 𝑥, the mass percentage of NaCl, and the number of water molecules of crystallization originally present in the sample. S1.5 | Ideal gases Shared 50 questions 6 easy / 23 medium / 21 hard Solutions: p. 134",
+    "prompt": "A 5.8198 g sample contains only MgCl 2 ⋅ xH2 O and anhydrous NaCl. It is dissolved and made up to 250.0 cm3. A 10.0 cm3 aliquot is diluted to 100.0 cm3; this final solution has [Mg2+] = 0.00800 and [Cl−] = 0.0280 mol dm−3. Assume complete dissociation. Determine 𝑥, the mass percentage of NaCl, and the number of water molecules of crystallization originally present in the sample.",
     "hints": [
       "Undo the tenfold dilution: original concentrations are 0.0800 magnesium and 0.280 mol dm−3 chloride."
     ],
@@ -6537,7 +6537,7 @@
     "node": "c-s1-5",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "A fixed ideal-gas sample at 300 K occupies an unknown rigid bulb of volume 𝑉0 and an adjustable additional volume 𝑣. A sensor reads 𝑃read = 𝑃 + 𝑏 , where 𝑃 is the true absolute pressure and 𝑏 is an unknown constant offset. The readings are 𝑣/m3 0 1.00 × 10 −3 3.00 × 10−3 𝑃read/Pa 1.55 × 105 1.05 × 105 6.50 × 104 Assume no leak, reaction or other gas space. Determine 𝑉0, 𝑏 and the gas amount. Show how the pressure differences can eliminate the sensor offset. S2.1 | The ionic model Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 143",
+    "prompt": "A fixed ideal-gas sample at 300 K occupies an unknown rigid bulb of volume 𝑉0 and an adjustable additional volume 𝑣. A sensor reads 𝑃read = 𝑃 + 𝑏 , where 𝑃 is the true absolute pressure and 𝑏 is an unknown constant offset. The readings are 𝑣/m3 0 1.00 × 10 −3 3.00 × 10−3 𝑃read/Pa 1.55 × 105 1.05 × 105 6.50 × 104 Assume no leak, reaction or other gas space. Determine 𝑉0, 𝑏 and the gas amount. Show how the pressure differences can eliminate the sensor offset.",
     "hints": [
       "Write 𝐾 = 𝑛𝑅𝑇 and 𝑎 = 1.00 × 10−3 m3."
     ],
@@ -7042,7 +7042,7 @@
     "node": "c-s2-1",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "In M3(PO4)2, each metal ion has 26 electrons. What is the atomic number of M? S2.2 | The covalent model Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 146",
+    "prompt": "In M3(PO4)2, each metal ion has 26 electrons. What is the atomic number of M?",
     "hints": [
       "Two phosphate ions contribute −6, so each of the three metal ions has charge 2+."
     ],
@@ -7579,7 +7579,7 @@
     "node": "c-s2-2",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "Hydrogenating one isolated C=C bond releases 120 kJ mol−1. Hydrogenating benzene completely to cyclohexane releases 208 kJ mol−1. Estimate benzene’s stabilization relative to a hypothetical ring with three isolated C=C bonds. S2.3 | The metallic model Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 149",
+    "prompt": "Hydrogenating one isolated C=C bond releases 120 kJ mol−1. Hydrogenating benzene completely to cyclohexane releases 208 kJ mol−1. Estimate benzene’s stabilization relative to a hypothetical ring with three isolated C=C bonds.",
     "hints": [
       "The hypothetical ring would release 3(120) = 360 kJ mol−1."
     ],
@@ -8150,7 +8150,7 @@
         "why": "Not the best match for the stem; compare with the correct option."
       },
       {
-        "text": "M and X: stationary charged particles S2.4 | From models to materials Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 152",
+        "text": "M and X: stationary charged particles",
         "why": "Not the best match for the stem; compare with the correct option."
       }
     ]
@@ -8666,7 +8666,7 @@
     "node": "c-s2-4",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "An interior polyester repeat has formula C8 H12 O4. It is formed from one diol molecule C4 H10 O2 and one dicarboxylic acid molecule, with loss of two waters. Find the acid’s molecular formula. S3.1 | The periodic table: Classification of elements Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 155",
+    "prompt": "An interior polyester repeat has formula C8 H12 O4. It is formed from one diol molecule C4 H10 O2 and one dicarboxylic acid molecule, with loss of two waters. Find the acid’s molecular formula.",
     "hints": [
       "Restore the eliminated atoms: repeat +2 H2 O gives C8 H16 O6."
     ],
@@ -9199,7 +9199,7 @@
     "node": "c-s3-1",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "A first-row transition metal forms a 3+ ion with configuration [Ar]3𝑑5. What is the metal’s atomic number? S3.2 | Functional groups: Classification of organic compounds Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 158",
+    "prompt": "A first-row transition metal forms a 3+ ion with configuration [Ar]3𝑑5. What is the metal’s atomic number?",
     "hints": [
       "The ion has 18+5 = 23 electrons."
     ],
@@ -9739,7 +9739,7 @@
         "why": "Not the best match for the stem; compare with the correct option."
       },
       {
-        "text": "CH3 CH2 OCH2 CHO R1.1 | Measuring enthalpy changes Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 161",
+        "text": "CH3 CH2 OCH2 CHO",
         "why": "Not the best match for the stem; compare with the correct option."
       }
     ]
@@ -10247,7 +10247,7 @@
     "node": "c-r1-1",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "A 1.60 g sample contains NaOH and an inert impurity. Complete dissolution gives 100 g of solution and raises its temperature by 3.00 K. The cup heat capacity is 45.0 J K−1. Use 𝑐 = 4.18 J g −1 K−1, 𝑀 (NaOH) = 40.00 g mol−1, and Δ𝐻sol = −44.5 kJ mol−1. The impurity causes no heat change. Find the mass percentage of NaOH. R1.2 | Energy cycles in reactions Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 164",
+    "prompt": "A 1.60 g sample contains NaOH and an inert impurity. Complete dissolution gives 100 g of solution and raises its temperature by 3.00 K. The cup heat capacity is 45.0 J K−1. Use 𝑐 = 4.18 J g −1 K−1, 𝑀 (NaOH) = 40.00 g mol−1, and Δ𝐻sol = −44.5 kJ mol−1. The impurity causes no heat change. Find the mass percentage of NaOH.",
     "hints": [
       "The liquid and cup absorb [100(4.18) + 45.0](3.00) = 1389 J."
     ],
@@ -10770,7 +10770,7 @@
     "node": "c-r1-2",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "A 0.100 molmixture of methane and hydrogen releases 60.0 kJon complete combustion. Use combustion enthalpy magnitudes 890 and 286 kJ mol−1 for methane and hydrogen, respectively. Find methane’s mole percentage. R1.3 | Energy from fuels Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 167",
+    "prompt": "A 0.100 molmixture of methane and hydrogen releases 60.0 kJon complete combustion. Use combustion enthalpy magnitudes 890 and 286 kJ mol−1 for methane and hydrogen, respectively. Find methane’s mole percentage.",
     "hints": [
       "Let methane’s amount be 𝑥 mol, so hydrogen’s is 0.100 − 𝑥."
     ],
@@ -11319,7 +11319,7 @@
         "why": "Not the best match for the stem; compare with the correct option."
       },
       {
-        "text": "H; 0.100 kg MJ−1. R1.4 | Entropy and spontaneity HL only 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 170",
+        "text": "H; 0.100 kg MJ−1.",
         "correct": true
       }
     ]
@@ -11822,7 +11822,7 @@
     "node": "c-r1-4",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "At 300 K, A ⇌ B has 𝐾1 = 4.00 and B ⇌ C has 𝐾2 = 0.500. For the combined reaction A ⇌ C a mixture has 𝑄 = 10.0. Find Δ𝐺 in kJ mol−1. Use 𝑅 = 8.31 J mol−1 K−1. R2.1 | How much? The amount of chemical change Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 173",
+    "prompt": "At 300 K, A ⇌ B has 𝐾1 = 4.00 and B ⇌ C has 𝐾2 = 0.500. For the combined reaction A ⇌ C a mixture has 𝑄 = 10.0. Find Δ𝐺 in kJ mol−1. Use 𝑅 = 8.31 J mol−1 K−1.",
     "hints": [
       "Adding the reactions multiplies their equilibrium constants: 𝐾 = 4.00(0.500) = 2.00 ."
     ],
@@ -12334,7 +12334,7 @@
     "node": "c-r2-1",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "Add 5.585 g of Fe to 250 cm3 of 0.300 mol dm−3 CuSO4. The reaction Fe + Cu2+ → Fe2+ + Cu goes to completion with the limiting reagent. All copper and unreacted iron are collected dry, with no oxidation or other solid present. Use 𝑀 (Fe) = 55.85 and 𝑀 (Cu) = 63.55 g mol−1. Find the collected solid mass. R2.2 | How fast? The rate of chemical change Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 176",
+    "prompt": "Add 5.585 g of Fe to 250 cm3 of 0.300 mol dm−3 CuSO4. The reaction Fe + Cu2+ → Fe2+ + Cu goes to completion with the limiting reagent. All copper and unreacted iron are collected dry, with no oxidation or other solid present. Use 𝑀 (Fe) = 55.85 and 𝑀 (Cu) = 63.55 g mol−1. Find the collected solid mass.",
     "hints": [
       "There are 0.100 molFe and 0.0750 molcopper ions, so 0.0750 molCu forms and 0.0250 molFe remains."
     ],
@@ -12878,7 +12878,7 @@
     "node": "c-r2-2",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "At 298 K, an alternative catalytic pathway has activation energy 30.0 kJ mol−1 instead of 50.0 kJ mol−1, but its Arrhenius factor is only 0.0100 times the original. Find 𝑘cat/𝑘original for the two pathways. Use 𝑅 = 8.31 J mol−1 K−1. R2.3 | How far? The extent of chemical change Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 179",
+    "prompt": "At 298 K, an alternative catalytic pathway has activation energy 30.0 kJ mol−1 instead of 50.0 kJ mol−1, but its Arrhenius factor is only 0.0100 times the original. Find 𝑘cat/𝑘original for the two pathways. Use 𝑅 = 8.31 J mol−1 K−1.",
     "hints": [
       "Divide the two Arrhenius expressions: 𝑘cat/𝑘original = (𝐴cat/𝐴original) exp[(𝐸original − 𝐸cat)/(𝑅𝑇 )]."
     ],
@@ -13419,7 +13419,7 @@
     "node": "c-r2-3",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "At 350 K, A(aq) ⇌ B(aq) has Δ𝐺∘ = −4.00 kJ mol−1. A fixed-volume mixture starts with [A] = 0.300 and [B] = 0.900 mol dm−3. Find the final equilibrium B concentration. Use 𝑅 = 8.31 J mol−1 K−1. R3.1 | Proton transfer reactions Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 182",
+    "prompt": "At 350 K, A(aq) ⇌ B(aq) has Δ𝐺∘ = −4.00 kJ mol−1. A fixed-volume mixture starts with [A] = 0.300 and [B] = 0.900 mol dm−3. Find the final equilibrium B concentration. Use 𝑅 = 8.31 J mol−1 K−1.",
     "hints": [
       "Calculate 𝐾 = exp[4000/(8.31 × 350)]."
     ],
@@ -13938,7 +13938,7 @@
     "node": "c-r3-1",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "At 298 K, 25.0 cm3 of 0.100 mol dm−3 HA is exactly neutralized by 25.0 cm3 of 0.100 mol dm−3 NaOH. Given 𝐾a = 1.60 × 10 −5, calculate the equivalence-point pH. Assume additive volumes and small hydrolysis. R3.2 | Electron transfer reactions Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 185",
+    "prompt": "At 298 K, 25.0 cm3 of 0.100 mol dm−3 HA is exactly neutralized by 25.0 cm3 of 0.100 mol dm−3 NaOH. Given 𝐾a = 1.60 × 10 −5, calculate the equivalence-point pH. Assume additive volumes and small hydrolysis.",
     "hints": [
       "The salt concentration is 0.00250/0.0500 = 0.0500 mol dm−3."
     ],
@@ -14457,7 +14457,7 @@
     "node": "c-r3-2",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "A standard reaction transfers two electrons and has 𝐸∘ cell = +0.450 V. All coeﬀicients in its equation are multiplied by three. Give the new 𝐸∘ cell and Δ𝐺∘ per mole of the newly written reaction. R3.3 | Electron sharing reactions Shared 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 188",
+    "prompt": "A standard reaction transfers two electrons and has 𝐸∘ cell = +0.450 V. All coeﬀicients in its equation are multiplied by three. Give the new 𝐸∘ cell and Δ𝐺∘ per mole of the newly written reaction.",
     "hints": [
       "Cell potential is not multiplied when an equation is scaled."
     ],
@@ -14956,7 +14956,7 @@
     "node": "c-r3-3",
     "difficulty": 3,
     "minutes": 5,
-    "prompt": "Use bond enthalpies C–H 439, Cl–Cl 243, H–Cl 431, and C–Cl 351 kJ mol −1. Calculate the total enthalpy change for the two propagation steps that convert methane and chlorine into chloromethane and HCl. R3.4 | Electron-pair sharing reactions Shared + HL 20 questions 6 easy / 8 medium / 6 hard Solutions: p. 191",
+    "prompt": "Use bond enthalpies C–H 439, Cl–Cl 243, H–Cl 431, and C–Cl 351 kJ mol −1. Calculate the total enthalpy change for the two propagation steps that convert methane and chlorine into chloromethane and HCl.",
     "hints": [
       "Hydrogen abstraction breaks C–H and forms H–Cl, giving 439 − 431 = +8 kJ mol −1."
     ],
