@@ -801,7 +801,8 @@ textarea { width: 100%; resize: vertical; }
   overflow: hidden;
 }
 .map-svg { width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; }
-.map-svg:active { cursor: grabbing; }
+.map-svg.is-panning,
+.map-svg.is-panning .mnode { cursor: grabbing; }
 .map-zooms { position: absolute; top: .6rem; right: .6rem; display: flex; flex-direction: column; gap: .3rem; }
 .map-zoom {
   width: 34px; height: 34px; border-radius: 8px; border: 1px solid var(--border);

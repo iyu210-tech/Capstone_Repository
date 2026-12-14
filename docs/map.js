@@ -551,11 +551,20 @@
     }, { passive: false });
 
     var pointers = {}, drag = null, moved = false;
+    // A click on a topic wobbles. Anything shorter than this stays a click.
+    var DRAG_SLOP = 8, NODE_SLOP = 16;
     svgEl.addEventListener("pointerdown", function (e) {
       pointers[e.pointerId] = { x: e.clientX, y: e.clientY };
       moved = false;
+      svgEl.classList.remove("is-panning");
       var ids = Object.keys(pointers);
-      if (ids.length === 1) drag = { x: e.clientX, y: e.clientY, vx: view.x, vy: view.y };
+      var onNode = !!(e.target.closest && e.target.closest(".mnode"));
+      if (ids.length === 1) {
+        drag = {
+          x: e.clientX, y: e.clientY, vx: view.x, vy: view.y,
+          slop: onNode ? NODE_SLOP : DRAG_SLOP
+        };
+      }
       if (ids.length === 2) {
         var a = pointers[ids[0]], b = pointers[ids[1]];
         drag = { pinch: Math.hypot(a.x - b.x, a.y - b.y), k: view.k };
@@ -570,18 +579,35 @@
         var d = Math.hypot(a.x - b.x, a.y - b.y);
         zoomAt((drag.k * d / drag.pinch) / view.k, (a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top);
         moved = true;
+        svgEl.classList.add("is-panning");
       } else if (ids.length === 1 && !drag.pinch) {
         var dx = e.clientX - drag.x, dy = e.clientY - drag.y;
-        if (Math.abs(dx) + Math.abs(dy) > 4) {
-          if (!moved) svgEl.setPointerCapture(e.pointerId);
+        var dist = Math.hypot(dx, dy);
+        var slop = drag.slop || DRAG_SLOP;
+        if (dist <= slop) return;
+        if (!moved) {
+          try { svgEl.setPointerCapture(e.pointerId); } catch (err) { /* not a real pointer */ }
           moved = true;
+          svgEl.classList.add("is-panning");
+          // A click may already have recentered the topic. Drag from here,
+          // not from where the pointer first went down, so that recenter stays.
+          drag.vx = view.x;
+          drag.vy = view.y;
+          drag.x = e.clientX;
+          drag.y = e.clientY;
+          return;
         }
-        if (moved) { view.x = drag.vx + dx; view.y = drag.vy + dy; apply(); }
+        view.x = drag.vx + (e.clientX - drag.x);
+        view.y = drag.vy + (e.clientY - drag.y);
+        apply();
       }
     });
     function up(e) {
       delete pointers[e.pointerId];
-      if (!Object.keys(pointers).length) drag = null;
+      if (!Object.keys(pointers).length) {
+        drag = null;
+        svgEl.classList.remove("is-panning");
+      }
     }
     svgEl.addEventListener("pointerup", up);
     svgEl.addEventListener("pointercancel", up);
