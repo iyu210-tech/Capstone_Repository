@@ -387,7 +387,7 @@
 
       function paintTopics() {
         topics.innerHTML = "";
-        var q = filter.q.trim().toLowerCase();
+        var q = D.fold(filter.q).trim();
         var shown = 0;
         D.subjects.forEach(function (s) {
           if (filter.subject && s.id !== filter.subject) return;

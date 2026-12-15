@@ -94,7 +94,7 @@
 
     function paintTopics() {
       topics.innerHTML = "";
-      var q = filter.trim().toLowerCase();
+      var q = D.fold(filter).trim();
       D.subjects.forEach(function (s) {
         var nodes = D.nodesOf(s.id).filter(function (n) {
           if (!q) return true;

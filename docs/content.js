@@ -111,7 +111,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 1,
    "spec": "current",
-   "summary": "Scientific notation Calculate with powers of ten and report a normalized coeﬀicient.",
+   "summary": "Scientific notation Calculate with powers of ten and report a normalized coefficient.",
    "tags": [
     "scientific",
     "notation"
@@ -189,7 +189,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 2,
    "spec": "current",
-   "summary": "Direct algebraic reasoning Use exact numerical and algebraic deduction; distinguish equality from iden- tity and check transformations.",
+   "summary": "Direct algebraic reasoning Use exact numerical and algebraic deduction; distinguish equality from identity and check transformations.",
    "tags": [
     "direct",
     "algebraic",
@@ -222,7 +222,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 2,
    "spec": "current",
-   "summary": "Infinite geometric sums Recognize convergence, evaluate an infinite sum and combine related geomet- ric series.",
+   "summary": "Infinite geometric sums Recognize convergence, evaluate an infinite sum and combine related geometric series.",
    "tags": [
     "infinite",
     "geometric",
@@ -233,12 +233,12 @@ window.CONTENT = {
    "id": "m-1-9",
    "subject": "math",
    "cluster": "num",
-   "title": "Binomial coeﬀicients",
+   "title": "Binomial coefficients",
    "syllabus": "1.9",
    "level": "SL",
    "difficulty": 2,
    "spec": "current",
-   "summary": "Binomial coeﬀicients Use Pascal coeﬀicients and combinations to extract terms from positive-integer powers.",
+   "summary": "Binomial coefficients Use Pascal coefficients and combinations to extract terms from positive-integer powers.",
    "tags": [
     "binomial",
     "icients"
@@ -375,14 +375,14 @@ window.CONTENT = {
    "id": "m-2-2",
    "subject": "math",
    "cluster": "fun",
-   "title": "F unction language",
+   "title": "Function language",
    "syllabus": "2.2",
    "level": "SL",
    "difficulty": 2,
    "spec": "current",
-   "summary": "F unction language Identify inputs, outputs, domain and range; interpret a function as a model and its inverse as a reversed mapping.",
+   "summary": "Function language Identify inputs, outputs, domain and range; interpret a function as a model and its inverse as a reversed mapping.",
    "tags": [
-    "unction",
+    "function",
     "language"
    ]
   },
@@ -442,7 +442,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 2,
    "spec": "current",
-   "summary": "Quadratic representations Move among expanded, factorized and vertex forms; interpret each represen- tation geometrically.",
+   "summary": "Quadratic representations Move among expanded, factorized and vertex forms; interpret each representation geometrically.",
    "tags": [
     "quadratic",
     "representations"
@@ -506,7 +506,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 2,
    "spec": "current",
-   "summary": "Analytic and numerical equations Solve equations by algebra or graphing technology; interpret numerical solu- tions in a model.",
+   "summary": "Analytic and numerical equations Solve equations by algebra or graphing technology; interpret numerical solutions in a model.",
    "tags": [
     "analytic",
     "numerical",
@@ -600,7 +600,7 @@ window.CONTENT = {
    "level": "AHL",
    "difficulty": 3,
    "spec": "current",
-   "summary": "Further transformations and modulus Interpret absolute values of inputs or outputs, reciprocal and squared outputs, and aﬀine input changes; solve modulus conditions.",
+   "summary": "Further transformations and modulus Interpret absolute values of inputs or outputs, reciprocal and squared outputs, and affine input changes; solve modulus conditions.",
    "tags": [
     "further",
     "transformations",
@@ -626,14 +626,14 @@ window.CONTENT = {
    "id": "m-3-2",
    "subject": "math",
    "cluster": "geo",
-   "title": "T riangle calculations",
+   "title": "Triangle calculations",
    "syllabus": "3.2",
    "level": "SL",
    "difficulty": 2,
    "spec": "current",
-   "summary": "T riangle calculations Choose a right-triangle ratio, sine rule, cosine rule, or sine-area formula to recover a missing measurement.",
+   "summary": "Triangle calculations Choose a right-triangle ratio, sine rule, cosine rule, or sine-area formula to recover a missing measurement.",
    "tags": [
-    "riangle",
+    "triangle",
     "calculations"
    ]
   },
@@ -677,7 +677,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 3,
    "spec": "current",
-   "summary": "Unit circle and ambiguous triangles Use exact circular values and quadrant signs; identify when sine-rule informa- tion permits two different triangles.",
+   "summary": "Unit circle and ambiguous triangles Use exact circular values and quadrant signs; identify when sine-rule information permits two different triangles.",
    "tags": [
     "unit",
     "circle",
@@ -782,14 +782,14 @@ window.CONTENT = {
    "id": "m-3-12",
    "subject": "math",
    "cluster": "geo",
-   "title": "V ector representation and reasoning",
+   "title": "Vector representation and reasoning",
    "syllabus": "3.12",
    "level": "AHL",
    "difficulty": 3,
    "spec": "current",
-   "summary": "V ector representation and reasoning Use components, magnitudes, unit vectors, scalar multiples, positions, and displacements; complete geometric arguments with vectors.",
+   "summary": "Vector representation and reasoning Use components, magnitudes, unit vectors, scalar multiples, positions, and displacements; complete geometric arguments with vectors.",
    "tags": [
-    "ector",
+    "vector",
     "representation",
     "reasoning"
    ]
@@ -803,7 +803,7 @@ window.CONTENT = {
    "level": "AHL",
    "difficulty": 2,
    "spec": "current",
-   "summary": "Scalar products Calculate angles and test perpendicularity or parallelism through the dot prod- uct and its algebraic properties.",
+   "summary": "Scalar products Calculate angles and test perpendicularity or parallelism through the dot product and its algebraic properties.",
    "tags": [
     "scalar",
     "products"
@@ -818,7 +818,7 @@ window.CONTENT = {
    "level": "AHL",
    "difficulty": 3,
    "spec": "current",
-   "summary": "Lines and motion Convert vector, parametric, and Cartesian line descriptions; use direction vec- tors for line angles and constant-velocity motion.",
+   "summary": "Lines and motion Convert vector, parametric, and Cartesian line descriptions; use direction vectors for line angles and constant-velocity motion.",
    "tags": [
     "lines",
     "motion"
@@ -844,14 +844,14 @@ window.CONTENT = {
    "id": "m-3-16",
    "subject": "math",
    "cluster": "geo",
-   "title": "V ector products and area",
+   "title": "Vector products and area",
    "syllabus": "3.16",
    "level": "AHL",
    "difficulty": 2,
    "spec": "current",
-   "summary": "V ector products and area Compute oriented cross products; use their properties to find normals and triangle or parallelogram areas.",
+   "summary": "Vector products and area Compute oriented cross products; use their properties to find normals and triangle or parallelogram areas.",
    "tags": [
-    "ector",
+    "vector",
     "products",
     "area"
    ]
@@ -896,7 +896,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 1,
    "spec": "current",
-   "summary": "Data quality and sampling Distinguish populations and samples, discrete and continuous variables; eval- uate bias, missing data, recording errors, outliers and random, convenience, systematic, quota or stratified sampling.",
+   "summary": "Data quality and sampling Distinguish populations and samples, discrete and continuous variables; evaluate bias, missing data, recording errors, outliers and random, convenience, systematic, quota or stratified sampling.",
    "tags": [
     "data",
     "quality",
@@ -912,7 +912,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 1,
    "spec": "current",
-   "summary": "Statistical displays Read frequency tables, equal-width histograms, cumulative frequencies and box plots; obtain percentiles and compare distributions using symmetry, me- dians, quartiles, range and IQR.",
+   "summary": "Statistical displays Read frequency tables, equal-width histograms, cumulative frequencies and box plots; obtain percentiles and compare distributions using symmetry, medians, quartiles, range and IQR.",
    "tags": [
     "statistical",
     "displays"
@@ -927,7 +927,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 2,
    "spec": "current",
-   "summary": "Location and spread Calculate mean, median, mode, modal class, variance and standard devi- ation; estimate grouped means; specify quartile conventions and interpret transformed data.",
+   "summary": "Location and spread Calculate mean, median, mode, modal class, variance and standard deviation; estimate grouped means; specify quartile conventions and interpret transformed data.",
    "tags": [
     "location",
     "spread"
@@ -1036,7 +1036,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 1,
    "spec": "current",
-   "summary": "Predicting x from y Use the regression of x on y for the appropriate direction of prediction; distin- guish it from rearranging a y-on-x regression.",
+   "summary": "Predicting x from y Use the regression of x on y for the appropriate direction of prediction; distinguish it from rearranging a y-on-x regression.",
    "tags": [
     "predicting",
     "from"
@@ -1098,7 +1098,7 @@ window.CONTENT = {
    "level": "AHL",
    "difficulty": 3,
    "spec": "current",
-   "summary": "Moments and continuous distributions Use discrete and continuous moments, density normalization, piecewise den- sities, medians and modes; calculate variance and the effect of aﬀine transfor- mations.",
+   "summary": "Moments and continuous distributions Use discrete and continuous moments, density normalization, piecewise densities, medians and modes; calculate variance and the effect of affine transformations.",
    "tags": [
     "moments",
     "continuous",
@@ -1157,14 +1157,14 @@ window.CONTENT = {
    "id": "m-5-4",
    "subject": "math",
    "cluster": "cal",
-   "title": "T angents and normals",
+   "title": "Tangents and normals",
    "syllabus": "5.4",
    "level": "SL",
    "difficulty": 2,
    "spec": "current",
-   "summary": "T angents and normals Find tangent and normal gradients, equations and intercepts at specified points.",
+   "summary": "Tangents and normals Find tangent and normal gradients, equations and intercepts at specified points.",
    "tags": [
-    "angents",
+    "tangents",
     "normals"
    ]
   },
@@ -1177,7 +1177,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 2,
    "spec": "current",
-   "summary": "Antiderivatives and numerical integrals Recover a function from its derivative and a condition; evaluate definite inte- grals and positive areas with technology.",
+   "summary": "Antiderivatives and numerical integrals Recover a function from its derivative and a condition; evaluate definite integrals and positive areas with technology.",
    "tags": [
     "antiderivatives",
     "numerical",
@@ -1193,7 +1193,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 3,
    "spec": "current",
-   "summary": "Differentiation rules Differentiate rational powers, sine, cosine, exponential and logarithmic func- tions; apply chain, product and quotient rules.",
+   "summary": "Differentiation rules Differentiate rational powers, sine, cosine, exponential and logarithmic functions; apply chain, product and quotient rules.",
    "tags": [
     "differentiation",
     "rules"
@@ -1240,7 +1240,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 3,
    "spec": "current",
-   "summary": "Motion in one dimension Connect displacement, velocity, speed and acceleration; distinguish signed dis- placement from total distance.",
+   "summary": "Motion in one dimension Connect displacement, velocity, speed and acceleration; distinguish signed displacement from total distance.",
    "tags": [
     "motion",
     "dimension"
@@ -1339,7 +1339,7 @@ window.CONTENT = {
    "level": "AHL",
    "difficulty": 3,
    "spec": "current",
-   "summary": "Further derivative and integral families Use tangent, secant, cosecant, cotangent, general-base exponentials and loga- rithms, and inverse trigonometric functions; integrate using partial fractions.",
+   "summary": "Further derivative and integral families Use tangent, secant, cosecant, cotangent, general-base exponentials and logarithms, and inverse trigonometric functions; integrate using partial fractions.",
    "tags": [
     "further",
     "derivative",
@@ -1406,7 +1406,7 @@ window.CONTENT = {
    "level": "AHL",
    "difficulty": 4,
    "spec": "current",
-   "summary": "Maclaurin expansions Expand exponential, trigonometric, inverse-trigonometric, logarithmic and bi- nomial expressions; obtain further series by substitution, products, calculus or differential equations.",
+   "summary": "Maclaurin expansions Expand exponential, trigonometric, inverse-trigonometric, logarithmic and binomial expressions; obtain further series by substitution, products, calculus or differential equations.",
    "tags": [
     "maclaurin",
     "expansions"
@@ -1421,7 +1421,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 2,
    "spec": "current",
-   "summary": "Kinematics Position, distance and displacement; instantaneous and average motion; gradients and graph areas; constant and changing acceler- ation; projectiles in two dimensions; qualitative fluid resistance.",
+   "summary": "Kinematics Position, distance and displacement; instantaneous and average motion; gradients and graph areas; constant and changing acceleration; projectiles in two dimensions; qualitative fluid resistance.",
    "tags": [
     "kinematics"
    ]
@@ -1450,7 +1450,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 2,
    "spec": "current",
-   "summary": "Work, energy and power Work and energy transfers; kinetic, gravitational and elastic en- ergy; conservation and dissipation; power, eﬀiciency, Sankey dia- grams and fuel energy density.",
+   "summary": "Work, energy and power Work and energy transfers; kinetic, gravitational and elastic energy; conservation and dissipation; power, efficiency, Sankey diagrams and fuel energy density.",
    "tags": [
     "work",
     "energy",
@@ -1543,7 +1543,7 @@ window.CONTENT = {
    "level": "AHL",
    "difficulty": 4,
    "spec": "current",
-   "summary": "Thermodynamics First-law signs and work; closed and isolated systems; entropy and microstates; reversible and irreversible processes; gas paths and heat-engine cycles; the Carnot eﬀiciency limit.",
+   "summary": "Thermodynamics First-law signs and work; closed and isolated systems; entropy and microstates; reversible and irreversible processes; gas paths and heat-engine cycles; the Carnot efficiency limit.",
    "tags": [
     "thermodynamics"
    ]
@@ -1572,7 +1572,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 3,
    "spec": "current",
-   "summary": "Model springs and small-angle pendulums; in- terpret energy changes. At AHL, use phase, displacement and ve- locity equations to reconstruct motion and calculate energy quan- titatively.",
+   "summary": "Model springs and small-angle pendulums; in- terpret energy changes. At AHL, use phase, displacement and velocity equations to reconstruct motion and calculate energy quantitatively.",
    "tags": [
     "simple",
     "harmonic",
@@ -1588,7 +1588,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 1,
    "spec": "current",
-   "summary": "Distin- guish transverse and longitudinal waves, sound, mechanical and electromagnetic waves, and locate radiation with in the electromag- netic spectrum.",
+   "summary": "Distinguish transverse and longitudinal waves, sound, mechanical and electromagnetic waves, and locate radiation with in the electromagnetic spectrum.",
    "tags": [
     "wave",
     "model"
@@ -1603,7 +1603,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 4,
    "spec": "current",
-   "summary": "Apply superpo- sition, coherence and Young fringes. At AHL, analyse single-slit envelopes, missing orders and diffraction gratings.",
+   "summary": "Apply superposition, coherence and Young fringes. At AHL, analyse single-slit envelopes, missing orders and diffraction gratings.",
    "tags": [
     "wave",
     "phenomena"
@@ -1618,7 +1618,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 3,
    "spec": "current",
-   "summary": "Use fixed, free, open and closed bound- aries to calculate permitted harmonics. Interpret resonance, its ap- plications and hazards, and the effects of light, critical and heavy damping.",
+   "summary": "Use fixed, free, open and closed bound- aries to calculate permitted harmonics. Interpret resonance, its applications and hazards, and the effects of light, critical and heavy damping.",
    "tags": [
     "standing",
     "waves",
@@ -1664,7 +1664,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 3,
    "spec": "current",
-   "summary": "At AHL, combine scalar potentials and relate potential gradients, equipotentials, work and interac- tion energy.",
+   "summary": "At AHL, combine scalar potentials and relate potential gradients, equipotentials, work and interaction energy.",
    "tags": [
     "electric",
     "magnetic",
@@ -1696,7 +1696,7 @@ window.CONTENT = {
    "level": "AHL",
    "difficulty": 4,
    "spec": "current",
-   "summary": "Analyse moving rods, translating rectangular coils and rotating generators, includ- ing rotation-frequency effects and qualitative self-induction.",
+   "summary": "Analyse moving rods, translating rectangular coils and rotating generators, including rotation-frequency effects and qualitative self-induction.",
    "tags": [
     "induction"
    ]
@@ -1725,7 +1725,7 @@ window.CONTENT = {
    "level": "AHL",
    "difficulty": 3,
    "spec": "current",
-   "summary": "Quantum physics Link photoelectric data to photons; use matter-wave diffraction, de Broglie momentum and Compton scattering with energy con- servation.",
+   "summary": "Quantum physics Link photoelectric data to photons; use matter-wave diffraction, de Broglie momentum and Compton scattering with energy conservation.",
    "tags": [
     "quantum",
     "physics"
@@ -1755,7 +1755,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 2,
    "spec": "current",
-   "summary": "Fission Balance fission reactions; calculate released energy and chain be- haviour; connect reactor components, fuel use, eﬀiciency and radioactive-product management.",
+   "summary": "Fission Balance fission reactions; calculate released energy and chain be- haviour; connect reactor components, fuel use, efficiency and radioactive-product management.",
    "tags": [
     "fission"
    ]
@@ -1801,7 +1801,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 2,
    "spec": "current",
-   "summary": "Use isotope proportions to ex- plain average atomic masses and reconstruct unknown composi- tions. At HL, extract isotope identities and abundances from mass spectra, combining graphical evidence with particle and mixture accounting.",
+   "summary": "Use isotope proportions to explain average atomic masses and reconstruct unknown compositions. At HL, extract isotope identities and abundances from mass spectra, combining graphical evidence with particle and mixture accounting.",
    "tags": [
     "nuclear",
     "atom"
@@ -1831,7 +1831,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 2,
    "spec": "current",
-   "summary": "Deter- mine empirical and molecular formulas from analytical data, plan solution preparation and dilution, and connect gaseous volume ra- tios with balanced reactions under matched conditions.",
+   "summary": "Determine empirical and molecular formulas from analytical data, plan solution preparation and dilution, and connect gaseous volume ratios with balanced reactions under matched conditions.",
    "tags": [
     "counting",
     "particles",
@@ -1893,7 +1893,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 2,
    "spec": "current",
-   "summary": "Com- pare bonding trends using charge, size and electron density, eval- uate simple models against data, and consider the contribution of transition metals’ d-electrons.",
+   "summary": "Compare bonding trends using charge, size and electron density, evaluate simple models against data, and consider the contribution of transition metals’ d-electrons.",
    "tags": [
     "metallic",
     "model"
@@ -1924,7 +1924,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 3,
    "spec": "current",
-   "summary": "Examine ionization-energy exceptions and transition- element chemistry through ion configurations, characteristic prop- erties and the relationship between absorbed light, observed colour and energy.",
+   "summary": "Examine ionization-energy exceptions and transition- element chemistry through ion configurations, characteristic properties and the relationship between absorbed light, observed colour and energy.",
    "tags": [
     "periodic",
     "table",
@@ -1941,7 +1941,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 4,
    "spec": "current",
-   "summary": "Analyse stereoisomerism and opti- cal behaviour, then combine mass fragments, infrared bands and proton NMR signals, integration and splitting to identify compact organic structures.",
+   "summary": "Analyse stereoisomerism and optical behaviour, then combine mass fragments, infrared bands and proton NMR signals, integration and splitting to identify compact organic structures.",
    "tags": [
     "functional",
     "groups",
@@ -1975,7 +1975,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 3,
    "spec": "current",
-   "summary": "Use formation and combustion data with the ap- propriate stoichiometric factors, distinguish standard states, and interpret Born–Haber cycles involving singly or doubly charged ions and explicit lattice-enthalpy conventions.",
+   "summary": "Use formation and combustion data with the appropriate stoichiometric factors, distinguish standard states, and interpret Born–Haber cycles involving singly or doubly charged ions and explicit lattice-enthalpy conventions.",
    "tags": [
     "energy",
     "cycles",
@@ -2007,7 +2007,7 @@ window.CONTENT = {
    "level": "AHL",
    "difficulty": 4,
    "spec": "current",
-   "summary": "Combine enthalpy, entropy and temperature to evaluate Gibbs energy and feasibility; distinguish thermodynamic direc- tion from reaction speed. Connect non-standard composition, re- action quotient and equilibrium constants, including inverse and temperature-threshold problems.",
+   "summary": "Combine enthalpy, entropy and temperature to evaluate Gibbs energy and feasibility; distinguish thermodynamic direction from reaction speed. Connect non-standard composition, re- action quotient and equilibrium constants, including inverse and temperature-threshold problems.",
    "tags": [
     "entropy",
     "spontaneity"
@@ -2039,7 +2039,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 3,
    "spec": "current",
-   "summary": "Interpret multistep mechanisms and energy profiles; infer rate laws, reaction orders and rate-constant units from evidence, and extract activation energy and frequency factors from Arrhe- nius data.",
+   "summary": "Interpret multistep mechanisms and energy profiles; infer rate laws, reaction orders and rate-constant units from evidence, and extract activation energy and frequency factors from Arrhenius data.",
    "tags": [
     "fast",
     "rate",
@@ -2056,7 +2056,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 3,
    "spec": "current",
-   "summary": "Use concentration expressions, reaction quotients and Gibbs energy to predict direction and determine composition. Solve inverse equi- librium problems, apply justified small-conversion approximations and track conserved reacting amounts.",
+   "summary": "Use concentration expressions, reaction quotients and Gibbs energy to predict direction and determine composition. Solve inverse equilibrium problems, apply justified small-conversion approximations and track conserved reacting amounts.",
    "tags": [
     "extent",
     "chemical",
@@ -2072,7 +2072,7 @@ window.CONTENT = {
    "level": "SL",
    "difficulty": 4,
    "spec": "current",
-   "summary": "Ex- tend to weak-acid and weak-base equilibria, salt hydrolysis, in- dicators, titration curves and buffers, including the assumptions behind quantitative pH calculations.",
+   "summary": "Extend to weak-acid and weak-base equilibria, salt hydrolysis, in- dicators, titration curves and buffers, including the assumptions behind quantitative pH calculations.",
    "tags": [
     "proton",
     "transfer",
@@ -7569,7 +7569,7 @@ window.CONTENT = {
    "node": "c-s1-1",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A mixture contains ethanol and water. Their normal boiling temperatures are 78∘C and 100∘C, respec- tively. Which component is enriched in the first distillate collected?",
+   "prompt": "A mixture contains ethanol and water. Their normal boiling temperatures are 78∘C and 100∘C, respectively. Which component is enriched in the first distillate collected?",
    "hints": [
     "Ethanol is the more volatile component because it has the lower boiling temperature."
    ],
@@ -7736,7 +7736,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Water dissolves the salt while leaving the sand undissolved.",
-    "Filtration removes the sand, and evapora- tion then removes water from the salt-containing filtrate."
+    "Filtration removes the sand, and evaporation then removes water from the salt-containing filtrate."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -8446,7 +8446,7 @@ window.CONTENT = {
    "node": "c-s1-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A dry mixture contains three stable, non-volatile solids A, B and C. A dissolves in water but not ethanol; B dissolves in either solvent; C dissolves in neither. No reactions occur and suﬀicient solvent is available. Design an ordered procedure to recover all three as separate dry solids. Explain why adding water first is less useful for the initial separation.",
+   "prompt": "A dry mixture contains three stable, non-volatile solids A, B and C. A dissolves in water but not ethanol; B dissolves in either solvent; C dissolves in neither. No reactions occur and sufficient solvent is available. Design an ordered procedure to recover all three as separate dry solids. Explain why adding water first is less useful for the initial separation.",
    "hints": [
     "filtration."
    ],
@@ -8496,7 +8496,7 @@ window.CONTENT = {
    "node": "c-s1-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A gas sample changes from 20∘C to 40∘C, while half its particles are removed. Compare the final and initial mean particle translational kinetic energies and the sums of all particle translational kinetic ener- gies. Use absolute temperature, and take each sum as particle number multiplied by mean translational kinetic energy.",
+   "prompt": "A gas sample changes from 20∘C to 40∘C, while half its particles are removed. Compare the final and initial mean particle translational kinetic energies and the sums of all particle translational kinetic energies. Use absolute temperature, and take each sum as particle number multiplied by mean translational kinetic energy.",
    "hints": [
     "The absolute temperatures are 293 and 313 K."
    ],
@@ -8504,7 +8504,7 @@ window.CONTENT = {
     "The absolute temperatures are 293 and 313 K.",
     "The mean-energy ratio is 313/293 = 1.0683, or 1.07.",
     "Since only half the particles remain, the total-energy ratio is (1/2)(313/293) = 0.534.",
-    "Celsius tempera- tures cannot be used directly in an energy ratio."
+    "Celsius temperatures cannot be used directly in an energy ratio."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -9357,7 +9357,7 @@ window.CONTENT = {
    "node": "c-s1-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "An enriched krypton sample gives singly charged peaks at 𝑚/𝑧 = 78, 80, 82, 84, 86, with relative inten- sities 2, 4, 8, 100, 6. The largest peak has been assigned intensity 100. A total of 5.40 × 105 isotope ions is detected, with intensity proportional to ion count. Determine the number of isotope-84 ions and the percentage abundance of isotope 86.",
+   "prompt": "An enriched krypton sample gives singly charged peaks at 𝑚/𝑧 = 78, 80, 82, 84, 86, with relative intensities 2, 4, 8, 100, 6. The largest peak has been assigned intensity 100. A total of 5.40 × 105 isotope ions is detected, with intensity proportional to ion count. Determine the number of isotope-84 ions and the percentage abundance of isotope 86.",
    "hints": [
     "The intensity sum is 120, so the largest peak represents 100/120, not all, of the detected ions."
    ],
@@ -9716,7 +9716,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The initial mean halfway between 63 and 65 implies equal isotope amounts.",
-    "The total amoun- t is 6.40/64.0 = 0.100 mol, so each isotope contributes 0.0500 mol.",
+    "The total amount is 6.40/64.0 = 0.100 mol, so each isotope contributes 0.0500 mol.",
     "The removed amount is 0.630/63.0 = 0.0100 mol.",
     "The remainder has 0.0400 mol isotope 63 and 0.0500 mol isotope 65.",
     "Thus 𝑓65 = 0.0500/0.0900 = 0.555556, and its mean molar mass is 5.770/0.0900 = 64.1111 g mol−1."
@@ -11715,10 +11715,10 @@ window.CONTENT = {
    "minutes": 3,
    "prompt": "For N2(g) + 3 H 2(g) → 2 NH 3(g), 30.0 cm3 of hydrogen reacts completely with excess nitrogen. All volumes are measured at the same temperature and pressure, and all gases are ideal. What volume of ammonia forms?",
    "hints": [
-    "Under the stated conditions gas volumes follow the mole coeﬀicients."
+    "Under the stated conditions gas volumes follow the mole coefficients."
    ],
    "solution": [
-    "Under the stated conditions gas volumes follow the mole coeﬀicients.",
+    "Under the stated conditions gas volumes follow the mole coefficients.",
     "The hydrogen-to-ammonia ratio is 3 ∶ 2, giving 𝑉 (NH3) = 30.0(2/3) = 20.0 cm3."
    ],
    "misconceptions": [],
@@ -11959,7 +11959,7 @@ window.CONTENT = {
    "solution": [
     "Compare amounts of oxygen atoms, rather than amounts of compounds.",
     "The four samples contain respectively 0.100, 2(0.0600) = 0.120, 3(0.0400) = 0.120, and 12(0.0150) = 0.180 mol oxygen atoms.",
-    "Multiplication by the same A vogadro constant preserves this order."
+    "Multiplication by the same Avogadro constant preserves this order."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -12067,7 +12067,7 @@ window.CONTENT = {
    "node": "c-s1-4",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A 0.800 mol dm−3 stock must be diluted to 0.0640 mol dm−3 using one complete pipette transfer and one volumetric flask. A vailable pipettes deliver 10.0, 20.0 or 25.0 cm3; available flasks hold 100.0, 250.0 or 500.0 cm3. Select the pipette and flask, and state how the flask should be filled.",
+   "prompt": "A 0.800 mol dm−3 stock must be diluted to 0.0640 mol dm−3 using one complete pipette transfer and one volumetric flask. Available pipettes deliver 10.0, 20.0 or 25.0 cm3; available flasks hold 100.0, 250.0 or 500.0 cm3. Select the pipette and flask, and state how the flask should be filled.",
    "hints": [
     "Preserving solute amount gives 𝑉pipette/𝑉flask = 0.0640/0.800 = 0.0800."
    ],
@@ -12838,7 +12838,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Low pressure separates the particles so their own volume matters less.",
-    "High temperature makes inter- molecular attractions less influential relative to their kinetic energy."
+    "High temperature makes intermolecular attractions less influential relative to their kinetic energy."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -13111,7 +13111,7 @@ window.CONTENT = {
    "node": "c-s1-5",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A real gas condenses when suﬀiciently cooled. Which ideal-gas assumption is most directly challenged by the particles becoming bound together in a liquid?",
+   "prompt": "A real gas condenses when sufficiently cooled. Which ideal-gas assumption is most directly challenged by the particles becoming bound together in a liquid?",
    "hints": [
     "Condensation demonstrates that attractive interactions can keep particles close together."
    ],
@@ -13169,7 +13169,7 @@ window.CONTENT = {
    "node": "c-s1-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The graph shows measurements for a fixed ideal-gas sample in a rigid 2.00 × 10−3 m3 vessel. The sample mass is 2.31 g. Use the graph to determine its molar mass. 250 300 350 T emperature / K 80 96 112 Pressure / kPa (250, 80) (300, 96) (350, 112)",
+   "prompt": "The graph shows measurements for a fixed ideal-gas sample in a rigid 2.00 × 10−3 m3 vessel. The sample mass is 2.31 g. Use the graph to determine its molar mass. 250 300 350 Temperature / K 80 96 112 Pressure / kPa (250, 80) (300, 96) (350, 112)",
    "hints": [
     "The gradient is (112 − 80)/(350 − 250) = 0.320 kPa K−1 = 320 Pa K−1."
    ],
@@ -14059,7 +14059,7 @@ window.CONTENT = {
    "node": "c-s1-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "In an ideal-gas model, 40.0% of an initial pure sample of N 2 O4 dissociates according to N2 O4(g) →2 NO2(g). Some of the well-mixed gas is then removed until pressure returns to its orig- inal value at the original temperature and volume. Assume no further reaction and no preferential removal of either species. What fractions of (i) the gas particles present just after dissociation and (ii) the nitrogen atoms present just after dissociation have been removed?",
+   "prompt": "In an ideal-gas model, 40.0% of an initial pure sample of N 2 O4 dissociates according to N2 O4(g) →2 NO2(g). Some of the well-mixed gas is then removed until pressure returns to its original value at the original temperature and volume. Assume no further reaction and no preferential removal of either species. What fractions of (i) the gas particles present just after dissociation and (ii) the nitrogen atoms present just after dissociation have been removed?",
    "hints": [
     "For an original amount 𝑛0, dissociation leaves 0.600𝑛0 of N2 O4 and forms 0.800𝑛0 of NO2, giving 1.400𝑛0 gas particles in mole units."
    ],
@@ -15497,7 +15497,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The larger positive centres have a lower charge density and attract the electron sea less strongly.",
-    "Potas- sium is largest in this comparison, so its bonding is predicted to be weakest."
+    "Potassium is largest in this comparison, so its bonding is predicted to be weakest."
    ],
    "misconceptions": [],
    "format": "short",
@@ -15617,7 +15617,7 @@ window.CONTENT = {
    "node": "c-s2-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A neutral model sample contains 0.0200 mol of identical positive metal centres and 3.612 × 1022 delo- calized electrons. What charge is assigned to each centre?",
+   "prompt": "A neutral model sample contains 0.0200 mol of identical positive metal centres and 3.612 × 1022 delocalized electrons. What charge is assigned to each centre?",
    "hints": [
     "The electron amount is (3.612×1022)/(6.02×1023) = 0.0600 mol."
    ],
@@ -15783,7 +15783,7 @@ window.CONTENT = {
      "why": "Not the best match for the stem; compare with the correct option."
     },
     {
-     "text": "Electron number density alone is insuﬀicient to explain these conductivities",
+     "text": "Electron number density alone is insufficient to explain these conductivities",
      "correct": true
     }
    ],
@@ -16711,7 +16711,7 @@ window.CONTENT = {
    ],
    "solution": [
     "C is correct: both zinc and its usual Zn2+ ion have a complete 3𝑑10 sublevel.",
-    "Its position in the d-block alone is insuﬀicient to meet the stated criterion."
+    "Its position in the d-block alone is insufficient to meet the stated criterion."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -16794,7 +16794,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Na2 O produces 2(0.0500) = 0.100 mol of hydroxide.",
-    "SO3 produces 0.0400 mol of sulfuric acid, consum- ing 0.0800 mol of hydroxide.",
+    "SO3 produces 0.0400 mol of sulfuric acid, consuming 0.0800 mol of hydroxide.",
     "The 0.0200 molexcess hydroxide makes the mixture alkaline."
    ],
    "misconceptions": [],
@@ -16870,13 +16870,13 @@ window.CONTENT = {
    "node": "c-s3-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The first electron aﬀinities of F and Cl are −328 and −349 kJ mol−1, respectively. Which explanation is consistent with Cl’s more exothermic value despite F’s greater electronegativity?",
+   "prompt": "The first electron affinities of F and Cl are −328 and −349 kJ mol−1, respectively. Which explanation is consistent with Cl’s more exothermic value despite F’s greater electronegativity?",
    "hints": [
     "D is correct: the added electron experiences particularly strong electron–electron repulsion in fluorine’s compact 2𝑝 shell."
    ],
    "solution": [
     "D is correct: the added electron experiences particularly strong electron–electron repulsion in fluorine’s compact 2𝑝 shell.",
-    "Electronegativity concerns shared bonding electrons, so it is not numerically identical to an isolated atom’s electron aﬀinity."
+    "Electronegativity concerns shared bonding electrons, so it is not numerically identical to an isolated atom’s electron affinity."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -16887,11 +16887,11 @@ window.CONTENT = {
      "why": "Not the best match for the stem; compare with the correct option."
     },
     {
-     "text": "A more negative electron aﬀinity means energy must be supplied",
+     "text": "A more negative electron affinity means energy must be supplied",
      "why": "Not the best match for the stem; compare with the correct option."
     },
     {
-     "text": "Electronegativity and electron aﬀinity must have identical rankings without exception",
+     "text": "Electronegativity and electron affinity must have identical rankings without exception",
      "why": "Not the best match for the stem; compare with the correct option."
     },
     {
@@ -16934,7 +16934,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The −OH substituent in an alcohol is a hydroxy group.",
-    "The March 2024 syllabus terminology distin- guishes it from the hydroxyl radical."
+    "The March 2024 syllabus terminology distinguishes it from the hydroxyl radical."
    ],
    "misconceptions": [],
    "format": "short",
@@ -17155,7 +17155,7 @@ window.CONTENT = {
    "node": "c-s3-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Ethanol boils at a higher temperature than methanol. Which explanation best accounts for the com- parison?",
+   "prompt": "Ethanol boils at a higher temperature than methanol. Which explanation best accounts for the comparison?",
    "hints": [
     "D is correct: both molecules can hydrogen-bond, but ethanol has a larger electron cloud and stronger London attractions."
    ],
@@ -17641,7 +17641,7 @@ window.CONTENT = {
    "node": "c-r1-1",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Mix 50.0 cm3 of 0.800 mol dm−3 HCl(aq) with 50.0 cm3 of equally concentrated NaOH(aq). The tem- perature rises by 5.10 K. Assume density 1.00 g cm−3, 𝑐 = 4.18 J g −1 K−1 and negligible other heat capacities. Find Δ𝐻 per mole of water formed.",
+   "prompt": "Mix 50.0 cm3 of 0.800 mol dm−3 HCl(aq) with 50.0 cm3 of equally concentrated NaOH(aq). The temperature rises by 5.10 K. Assume density 1.00 g cm−3, 𝑐 = 4.18 J g −1 K−1 and negligible other heat capacities. Find Δ𝐻 per mole of water formed.",
    "hints": [
     "The total solution mass is 100 g and 𝑛(H2 O) = 0.0500(0.800) = 0.0400 mol ."
    ],
@@ -17665,7 +17665,7 @@ window.CONTENT = {
    "node": "c-r1-1",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Burning 0.460 g of ethanol warms 200 g of water by 12.4 K. Use 𝑀 (C2 H5 OH) = 46.08 g mol−1 and 𝑐water = 4.18 J g−1 K−1. Neglect other heat capacities. Find the experimental molar combustion en- thalpy.",
+   "prompt": "Burning 0.460 g of ethanol warms 200 g of water by 12.4 K. Use 𝑀 (C2 H5 OH) = 46.08 g mol−1 and 𝑐water = 4.18 J g−1 K−1. Neglect other heat capacities. Find the experimental molar combustion enthalpy.",
    "hints": [
     "Water gains 𝑄 = 200(4.18)(12.4) Jwhile 𝑛 = 0.460/46.08 mol of ethanol burns."
    ],
@@ -18447,7 +18447,7 @@ window.CONTENT = {
    "node": "c-r1-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Combustion of ethyne C2 H2(g) and hydrogen to liquid water has molar enthalpies −1299.6 and −285.8 kJ mol−1. Ethene combustion to water vapour has Δ𝐻 = −1323.0 kJ mol−1. Water vapor- ization requires 44.0 kJ mol−1. Find Δ𝐻 for C2 H2(g) + H2(g) → C 2 H4(g).",
+   "prompt": "Combustion of ethyne C2 H2(g) and hydrogen to liquid water has molar enthalpies −1299.6 and −285.8 kJ mol−1. Ethene combustion to water vapour has Δ𝐻 = −1323.0 kJ mol−1. Water vaporization requires 44.0 kJ mol−1. Find Δ𝐻 for C2 H2(g) + H2(g) → C 2 H4(g).",
    "hints": [
     "Ethene produces two moles of water, so its combustion enthalpy to liquid water is −1323.0 − 2(44.0) = −1411.0 kJ mol−1."
    ],
@@ -18877,7 +18877,7 @@ window.CONTENT = {
    "node": "c-r1-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A hydrogen fuel cell is supplied with 5.00 dm3 of hydrogen and 2.00 dm3 of oxygen at the same tem- perature and pressure. Reaction goes to completion with respect to the limiting gas. What volume of hydrogen remains under those conditions?",
+   "prompt": "A hydrogen fuel cell is supplied with 5.00 dm3 of hydrogen and 2.00 dm3 of oxygen at the same temperature and pressure. Reaction goes to completion with respect to the limiting gas. What volume of hydrogen remains under those conditions?",
    "hints": [
     "The overall equation is 2 H2 + O 2 → 2 H 2 O."
    ],
@@ -18901,7 +18901,7 @@ window.CONTENT = {
    "node": "c-r1-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Ethanol burns to carbon monoxide and water only: aC2 H5 OH + bO2 → cCO + dH2 O. Give the smallest whole-number coeﬀicient tuple (𝑎, 𝑏, 𝑐, 𝑑).",
+   "prompt": "Ethanol burns to carbon monoxide and water only: aC2 H5 OH + bO2 → cCO + dH2 O. Give the smallest whole-number coefficient tuple (𝑎, 𝑏, 𝑐, 𝑑).",
    "hints": [
     "Set 𝑎 = 1: carbon requires 𝑐 = 2 and hydrogen requires 𝑑 = 3 ."
    ],
@@ -18973,7 +18973,7 @@ window.CONTENT = {
    "node": "c-r1-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A generator burns 50.0 g of methane with 40.0% eﬀiciency. What mass of hydrogen gives the same useful energy at 60.0% eﬀiciency? Use combustion enthalpy magnitudes 890 and 286 kJ mol−1, and molar masses 16.05 and 2.02 g mol−1, for methane and hydrogen respectively.",
+   "prompt": "A generator burns 50.0 g of methane with 40.0% efficiency. What mass of hydrogen gives the same useful energy at 60.0% efficiency? Use combustion enthalpy magnitudes 890 and 286 kJ mol−1, and molar masses 16.05 and 2.02 g mol−1, for methane and hydrogen respectively.",
    "hints": [
     "Methane supplies useful energy (50.0/16.05)(890)(0.400)."
    ],
@@ -19070,7 +19070,7 @@ window.CONTENT = {
    "node": "c-r1-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Route H uses hydrogen with energy density 120 MJ kg−1, eﬀiciency 50.0%, and lifecycle emissions 6.00 kg of CO2 per kg of fuel. Route E uses ethanol with 27.0 MJ kg−1, eﬀiciency 40.0%, and emissions 2.00 kg kg−1. Which route has lower emissions per useful MJ, and what is that value?",
+   "prompt": "Route H uses hydrogen with energy density 120 MJ kg−1, efficiency 50.0%, and lifecycle emissions 6.00 kg of CO2 per kg of fuel. Route E uses ethanol with 27.0 MJ kg−1, efficiency 40.0%, and emissions 2.00 kg kg−1. Which route has lower emissions per useful MJ, and what is that value?",
    "hints": [
     "Divide lifecycle emissions by useful output, not total chemical energy."
    ],
@@ -19524,7 +19524,7 @@ window.CONTENT = {
    "node": "c-r1-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Two successive reactions have (Δ𝐻∘, Δ𝑆∘) values (+40.0 kJ mol−1, +100 J K−1 mol−1) and (−60.0 kJ mol−1, −120 J K−1 mol−1). Assume temperature-independent data. Give the tempera- ture interval in which both have Δ𝐺∘ < 0.",
+   "prompt": "Two successive reactions have (Δ𝐻∘, Δ𝑆∘) values (+40.0 kJ mol−1, +100 J K−1 mol−1) and (−60.0 kJ mol−1, −120 J K−1 mol−1). Assume temperature-independent data. Give the temperature interval in which both have Δ𝐺∘ < 0.",
    "hints": [
     "For the first, 40000 − 100𝑇 < 0 requires 𝑇 > 400 K ."
    ],
@@ -20215,7 +20215,7 @@ window.CONTENT = {
      "why": "Not the best match for the stem; compare with the correct option."
     },
     {
-     "text": "Suﬀicient collision energy and suitable orientation.",
+     "text": "Sufficient collision energy and suitable orientation.",
      "correct": true
     },
     {
@@ -20364,7 +20364,7 @@ window.CONTENT = {
    "node": "c-r2-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "The graph shows gas volume against time. The tangent at 𝑡 = 20 s passes through the marked points. Find the instantaneous gas production rate at 20 s. 0 10 20 30 40 50 60 Time / s 0 20 40 60 80 100 Gas volume / cm3 (10, 30) (30, 70) Volume T angent",
+   "prompt": "The graph shows gas volume against time. The tangent at 𝑡 = 20 s passes through the marked points. Find the instantaneous gas production rate at 20 s. 0 10 20 30 40 50 60 Time / s 0 20 40 60 80 100 Gas volume / cm3 (10, 30) (30, 70) Volume Tangent",
    "hints": [
     "The instantaneous rate is the tangent gradient."
    ],
@@ -20774,7 +20774,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Products appear in the numerator and reactants in the denominator.",
-    "Their concentrations are raised to the powers of the stoichiometric coeﬀicients, rather than multiplied by those coeﬀicients."
+    "Their concentrations are raised to the powers of the stoichiometric coefficients, rather than multiplied by those coefficients."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -20950,10 +20950,10 @@ window.CONTENT = {
    "minutes": 3,
    "prompt": "The forward synthesis of ammonia is exothermic. If temperature is increased, which pair describes the equilibrium response?",
    "hints": [
-    "Heating favours the endothermic reverse direction, reducing the equilibrium proportion of ammoni- a."
+    "Heating favours the endothermic reverse direction, reducing the equilibrium proportion of ammonia."
    ],
    "solution": [
-    "Heating favours the endothermic reverse direction, reducing the equilibrium proportion of ammoni- a.",
+    "Heating favours the endothermic reverse direction, reducing the equilibrium proportion of ammonia.",
     "Because temperature changes, the equilibrium constant also changes; for this exothermic forward reaction it decreases."
    ],
    "misconceptions": [],
@@ -21073,7 +21073,7 @@ window.CONTENT = {
    ],
    "solution": [
     "If each reactant decreases by 𝑥, then [HI] = 2𝑥 and 𝐾 = (2𝑥) 2/(0.500 − 𝑥)2 = 16.0.",
-    "Positive concen- trations allow the square root: 2𝑥/(0.500 − 𝑥) = 4.00.",
+    "Positive concentrations allow the square root: 2𝑥/(0.500 − 𝑥) = 4.00.",
     "Thus 6𝑥 = 2.00 and [HI] = 2𝑥 .",
     "The result is 0.667 mol dm−3."
    ],
@@ -21223,7 +21223,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Initial amounts are 2.00 molA and 6.00 molB, so the conserved total is 8.00 mol.",
-    "At the new tempera- ture 𝐾 = [ B]/[A] = 1 , requiring 4.00 mol of each regardless of the volume.",
+    "At the new temperature 𝐾 = [ B]/[A] = 1 , requiring 4.00 mol of each regardless of the volume.",
     "B therefore decreases from 6.00 to 4.00 mol.",
     "The result is 2.00 mol."
    ],
@@ -21532,7 +21532,7 @@ window.CONTENT = {
    "node": "c-r3-1",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "At a certain temperature, 𝐾w = 4.00 × 10−14. Calculate the pH of pure neutral water at that temper- ature.",
+   "prompt": "At a certain temperature, 𝐾w = 4.00 × 10−14. Calculate the pH of pure neutral water at that temperature.",
    "hints": [
     "Neutrality means [H+] = [OH −], so [H+] = √𝐾w = 2.00 × 10−7 mol dm−3."
    ],
@@ -21768,7 +21768,7 @@ window.CONTENT = {
    "node": "c-r3-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A buffer with pH = p𝐾 a is diluted tenfold. Both forms remain suﬀiciently concentrated for the buffer approximation. Compare equal 10.0 cm3 samples before and after dilution. Which statement is correct?",
+   "prompt": "A buffer with pH = p𝐾 a is diluted tenfold. Both forms remain sufficiently concentrated for the buffer approximation. Compare equal 10.0 cm3 samples before and after dilution. Which statement is correct?",
    "hints": [
     "Dilution preserves the conjugate-base/acid ratio, so pH remains approximately unchanged."
    ],
@@ -21988,7 +21988,7 @@ window.CONTENT = {
    "node": "c-r3-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Balance MnO− 4 → Mn2+ in acidic solution. What coeﬀicient of H+ is required per permanganate ion?",
+   "prompt": "Balance MnO− 4 → Mn2+ in acidic solution. What coefficient of H+ is required per permanganate ion?",
    "hints": [
     "Balance oxygen with four water molecules, then hydrogen with eight protons: MnO− 4 + 8 H+ + 5 e− → Mn2+ + 4 H2 O."
    ],
@@ -22152,7 +22152,7 @@ window.CONTENT = {
    "node": "c-r3-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "𝐸∘(Cu2+/Cu) = +0.34 V and 𝐸∘(Zn2+/Zn) = −0.76 V. Calculate the standard potential of the spon- taneous zinc-copper cell.",
+   "prompt": "𝐸∘(Cu2+/Cu) = +0.34 V and 𝐸∘(Zn2+/Zn) = −0.76 V. Calculate the standard potential of the spontaneous zinc-copper cell.",
    "hints": [
     "Copper(II) is reduced and zinc is oxidized."
    ],
@@ -22341,7 +22341,7 @@ window.CONTENT = {
    "node": "c-r3-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A standard reaction transfers two electrons and has 𝐸∘ cell = +0.450 V. All coeﬀicients in its equation are multiplied by three. Give the new 𝐸∘ cell and Δ𝐺∘ per mole of the newly written reaction.",
+   "prompt": "A standard reaction transfers two electrons and has 𝐸∘ cell = +0.450 V. All coefficients in its equation are multiplied by three. Give the new 𝐸∘ cell and Δ𝐺∘ per mole of the newly written reaction.",
    "hints": [
     "Cell potential is not multiplied when an equation is scaled."
    ],
@@ -22569,7 +22569,7 @@ window.CONTENT = {
    "node": "c-r3-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "One complete methane-chlorination propagation cycle has two steps: hydrogen abstraction, then reac- tion of the methyl radical with Cl2. What is the net change in the number of radicals per completed cycle?",
+   "prompt": "One complete methane-chlorination propagation cycle has two steps: hydrogen abstraction, then reaction of the methyl radical with Cl2. What is the net change in the number of radicals per completed cycle?",
    "hints": [
     "The first step changes a chlorine radical into a methyl radical; the second regenerates a chlorine radical."
    ],
@@ -22681,7 +22681,7 @@ window.CONTENT = {
    "node": "c-r3-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Bromine water is shaken separately with hexane and hex-1-ene in the dark at room temperature. Con- sider loss of bromine colour by chemical reaction from the whole mixture, not just the aqueous layer. Which result is expected?",
+   "prompt": "Bromine water is shaken separately with hexane and hex-1-ene in the dark at room temperature. Consider loss of bromine colour by chemical reaction from the whole mixture, not just the aqueous layer. Which result is expected?",
    "hints": [
     "The alkene consumes bromine by addition, removing its colour."
    ],
@@ -23000,7 +23000,7 @@ window.CONTENT = {
    "node": "c-r3-4",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "Bromoethane reacts with aqueous hydroxide under substitution conditions. Give the condensed struc- tural formula of the organic product.",
+   "prompt": "Bromoethane reacts with aqueous hydroxide under substitution conditions. Give the condensed structural formula of the organic product.",
    "hints": [
     "Hydroxide replaces bromide: CH3 CH2 Br + OH− → CH 3 CH2 OH + Br−."
    ],
@@ -23088,7 +23088,7 @@ window.CONTENT = {
    "node": "c-r3-4",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "In the initial electrophilic attack on an alkene by polarized Br2, where should the curly arrow repre- senting electron donation from the alkene begin?",
+   "prompt": "In the initial electrophilic attack on an alkene by polarized Br2, where should the curly arrow representing electron donation from the alkene begin?",
    "hints": [
     "The alkene donates a pair from its electron-rich 𝜋 bond."
    ],
@@ -23147,7 +23147,7 @@ window.CONTENT = {
    "node": "c-r3-4",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A tertiary halogenoalkane reacts by 𝑆N1 under fixed solvent and temperature conditions. The nucle- ophile concentration is quadrupled while the halogenoalkane concentration is unchanged. By what factor does the initial rate change?",
+   "prompt": "A tertiary halogenoalkane reacts by 𝑆N1 under fixed solvent and temperature conditions. The nucleophile concentration is quadrupled while the halogenoalkane concentration is unchanged. By what factor does the initial rate change?",
    "hints": [
     "The rate-determining step is unimolecular formation of the carbocation."
    ],
@@ -23229,10 +23229,10 @@ window.CONTENT = {
    "minutes": 3,
    "prompt": "Under ordinary electrophilic addition conditions, with no radical initiator, what is the major product of propene reacting with HBr?",
    "hints": [
-    "Protonation that generates the secondary carbocation is favoured over formation of a primary carboca- tion."
+    "Protonation that generates the secondary carbocation is favoured over formation of a primary carbocation."
    ],
    "solution": [
-    "Protonation that generates the secondary carbocation is favoured over formation of a primary carboca- tion.",
+    "Protonation that generates the secondary carbocation is favoured over formation of a primary carbocation.",
     "Bromide then attacks the secondary carbon, giving 2-bromopropane."
    ],
    "misconceptions": [],
@@ -23250,7 +23250,7 @@ window.CONTENT = {
    "node": "c-r3-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The energy profile represents hydrolysis of a tertiary halogenoalkane by one of the two standard substitu- tion mechanisms. Assume comparable pre-exponential factors. Give the mechanism and the activation energy of its slower elementary step. Reaction coordinate −20 0 30 70 80 Energy / kJ mol−1 80 30 70 Reactants: 0 Products: -20",
+   "prompt": "The energy profile represents hydrolysis of a tertiary halogenoalkane by one of the two standard substitution mechanisms. Assume comparable pre-exponential factors. Give the mechanism and the activation energy of its slower elementary step. Reaction coordinate −20 0 30 70 80 Energy / kJ mol−1 80 30 70 Reactants: 0 Products: -20",
    "hints": [
     "Two maxima separated by an intermediate indicate a two-step 𝑆N1 pathway."
    ],
@@ -23881,11 +23881,11 @@ window.CONTENT = {
    "minutes": 2,
    "prompt": "Write 0.00072 in scientific notation.",
    "hints": [
-    "Move the decimal point until the coeﬀicient is between 1 and 10."
+    "Move the decimal point until the coefficient is between 1 and 10."
    ],
    "solution": [
-    "Move the decimal point until the coeﬀicient is between 1 and 10.",
-    "The result is 7.2 × 10−4; multiplying its coeﬀicient by 10−4 recovers 0.00072."
+    "Move the decimal point until the coefficient is between 1 and 10.",
+    "The result is 7.2 × 10−4; multiplying its coefficient by 10−4 recovers 0.00072."
    ],
    "misconceptions": [],
    "format": "short",
@@ -23907,11 +23907,11 @@ window.CONTENT = {
    "minutes": 2,
    "prompt": "Write 56000000 in scientific notation.",
    "hints": [
-    "Move the decimal point until the coeﬀicient is between 1 and 10."
+    "Move the decimal point until the coefficient is between 1 and 10."
    ],
    "solution": [
-    "Move the decimal point until the coeﬀicient is between 1 and 10.",
-    "The result is 5.6 × 107; multiplying its coeﬀicient by 107 recovers 56000000."
+    "Move the decimal point until the coefficient is between 1 and 10.",
+    "The result is 5.6 × 107; multiplying its coefficient by 107 recovers 56000000."
    ],
    "misconceptions": [],
    "format": "short",
@@ -23932,11 +23932,11 @@ window.CONTENT = {
    "minutes": 2,
    "prompt": "Write 0.000000305 in scientific notation.",
    "hints": [
-    "Move the decimal point until the coeﬀicient is between 1 and 10."
+    "Move the decimal point until the coefficient is between 1 and 10."
    ],
    "solution": [
-    "Move the decimal point until the coeﬀicient is between 1 and 10.",
-    "The result is 3.05 × 10−7; multiplying its coeﬀicient by 10−7 recovers 0.000000305."
+    "Move the decimal point until the coefficient is between 1 and 10.",
+    "The result is 3.05 × 10−7; multiplying its coefficient by 10−7 recovers 0.000000305."
    ],
    "misconceptions": [],
    "format": "short",
@@ -23958,10 +23958,10 @@ window.CONTENT = {
    "minutes": 2,
    "prompt": "Calculate (3 × 104)(2 × 10−7). Give scientific notation.",
    "hints": [
-    "Multiply the coeﬀicients to get 6 and add exponents to get −3."
+    "Multiply the coefficients to get 6 and add exponents to get −3."
    ],
    "solution": [
-    "Multiply the coeﬀicients to get 6 and add exponents to get −3.",
+    "Multiply the coefficients to get 6 and add exponents to get −3.",
     "Thus 6 × 10−3 normalizes to 6 × 10−3."
    ],
    "misconceptions": [],
@@ -23984,10 +23984,10 @@ window.CONTENT = {
    "minutes": 2,
    "prompt": "Calculate (6 × 10−3)(4 × 108). Give scientific notation.",
    "hints": [
-    "Multiply the coeﬀicients to get 24 and add exponents to get 5."
+    "Multiply the coefficients to get 24 and add exponents to get 5."
    ],
    "solution": [
-    "Multiply the coeﬀicients to get 24 and add exponents to get 5.",
+    "Multiply the coefficients to get 24 and add exponents to get 5.",
     "Thus 24 × 105 normalizes to 2.4 × 106."
    ],
    "misconceptions": [],
@@ -24009,10 +24009,10 @@ window.CONTENT = {
    "minutes": 2,
    "prompt": "Calculate (8 × 109)(7 × 10−5). Give scientific notation.",
    "hints": [
-    "Multiply the coeﬀicients to get 56 and add exponents to get 4."
+    "Multiply the coefficients to get 56 and add exponents to get 4."
    ],
    "solution": [
-    "Multiply the coeﬀicients to get 56 and add exponents to get 4.",
+    "Multiply the coefficients to get 56 and add exponents to get 4.",
     "Thus 56 × 104 normalizes to 5.6 × 105."
    ],
    "misconceptions": [],
@@ -24038,7 +24038,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Express the second number as 0.7 × 105.",
-    "The coeﬀicient becomes 2.4 + 0.7 = 3.1, giving 3.1 × 105."
+    "The coefficient becomes 2.4 + 0.7 = 3.1, giving 3.1 × 105."
    ],
    "misconceptions": [],
    "format": "short",
@@ -24063,7 +24063,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Express the second number as 0.9 × 10−4.",
-    "The coeﬀicient becomes 6.5 + 0.9 = 7.4, giving 7.4 × 10−4."
+    "The coefficient becomes 6.5 + 0.9 = 7.4, giving 7.4 × 10−4."
    ],
    "misconceptions": [],
    "format": "short",
@@ -24089,7 +24089,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Express the second number as 0.6 × 107.",
-    "The coeﬀicient becomes 8.2 − 0.6 = 7.6, giving 7.6 × 107."
+    "The coefficient becomes 8.2 − 0.6 = 7.6, giving 7.6 × 107."
    ],
    "misconceptions": [],
    "format": "short",
@@ -24114,7 +24114,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Express the second number as 0.8 × 10−6.",
-    "The coeﬀicient becomes 4.1 − 0.8 = 3.3, giving 3.3 × 10−6."
+    "The coefficient becomes 4.1 − 0.8 = 3.3, giving 3.3 × 10−6."
    ],
    "misconceptions": [],
    "format": "short",
@@ -24306,7 +24306,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The subtraction gives 0.1 × 108.",
-    "After dividing and multiplying, the coeﬀicient is 0.24 and the exponent is 3.",
+    "After dividing and multiplying, the coefficient is 0.24 and the exponent is 3.",
     "The normalized result is 2.4 × 102."
    ],
    "misconceptions": [],
@@ -24332,7 +24332,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The subtraction gives 0.04 × 10−5.",
-    "After dividing and multiplying, the coeﬀicient is 0.08 and the exponent is 1.",
+    "After dividing and multiplying, the coefficient is 0.08 and the exponent is 1.",
     "The normalized result is 8 × 10−1."
    ],
    "misconceptions": [],
@@ -24359,7 +24359,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The subtraction gives 0.3 × 1011.",
-    "After dividing and multiplying, the coeﬀicient is 0.1 and the exponent is 8.",
+    "After dividing and multiplying, the coefficient is 0.1 and the exponent is 8.",
     "The normalized result is 1 × 107.",
     "Answers are followed by the essential working."
    ],
@@ -26556,7 +26556,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Multiplication by the nonzero denominator gives 𝑥2 + 𝑎𝑥 + 𝑏 ≡ (𝑥 + (2))(𝑥 + (5)) = 𝑥2 + (7)𝑥 + (10).",
-    "Comparing coeﬀicients gives (𝑎, 𝑏) = (7, 10)."
+    "Comparing coefficients gives (𝑎, 𝑏) = (7, 10)."
    ],
    "misconceptions": [],
    "format": "short",
@@ -26580,7 +26580,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Multiplication by the nonzero denominator gives 𝑥2 + 𝑎𝑥 + 𝑏 ≡ (𝑥 + (3))(𝑥 + (−4)) = 𝑥2 + (−1)𝑥 + (−12).",
-    "Comparing coeﬀicients gives (𝑎, 𝑏) = (−1, −12)."
+    "Comparing coefficients gives (𝑎, 𝑏) = (−1, −12)."
    ],
    "misconceptions": [],
    "format": "short",
@@ -26605,7 +26605,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Multiplication by the nonzero denominator gives 𝑥2 + 𝑎𝑥 + 𝑏 ≡ (𝑥 + (−2))(𝑥 + (7)) = 𝑥2 + (5)𝑥 + (−14).",
-    "Comparing coeﬀicients gives (𝑎, 𝑏) = (5, −14).",
+    "Comparing coefficients gives (𝑎, 𝑏) = (5, −14).",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -27532,13 +27532,13 @@ window.CONTENT = {
    "node": "m-1-9",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "Find the coeﬀicient of 𝑥2 in (1 + (2)𝑥)5.",
+   "prompt": "Find the coefficient of 𝑥2 in (1 + (2)𝑥)5.",
    "hints": [
     "Choose the 𝑥 term from 2 of the 5 factors."
    ],
    "solution": [
     "Choose the 𝑥 term from 2 of the 5 factors.",
-    "The coeﬀicient is (5 2)(2)2 = 40."
+    "The coefficient is (5 2)(2)2 = 40."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -27554,13 +27554,13 @@ window.CONTENT = {
    "node": "m-1-9",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "Find the coeﬀicient of 𝑥1 in (1 + (3)𝑥)6.",
+   "prompt": "Find the coefficient of 𝑥1 in (1 + (3)𝑥)6.",
    "hints": [
     "Choose the 𝑥 term from 1 of the 6 factors."
    ],
    "solution": [
     "Choose the 𝑥 term from 1 of the 6 factors.",
-    "The coeﬀicient is (6 1)(3)1 = 18."
+    "The coefficient is (6 1)(3)1 = 18."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -27576,13 +27576,13 @@ window.CONTENT = {
    "node": "m-1-9",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "Find the coeﬀicient of 𝑥2 in (1 + (−1)𝑥)7.",
+   "prompt": "Find the coefficient of 𝑥2 in (1 + (−1)𝑥)7.",
    "hints": [
     "Choose the 𝑥 term from 2 of the 7 factors."
    ],
    "solution": [
     "Choose the 𝑥 term from 2 of the 7 factors.",
-    "The coeﬀicient is (7 2)(−1)2 = 21."
+    "The coefficient is (7 2)(−1)2 = 21."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -27598,7 +27598,7 @@ window.CONTENT = {
    "node": "m-1-9",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "The coeﬀicient of 𝑥3 in (1 + 𝑥)7 is a Pascal-triangle entry. Find it.",
+   "prompt": "The coefficient of 𝑥3 in (1 + 𝑥)7 is a Pascal-triangle entry. Find it.",
    "hints": [
     "The entry is (7 3) = 7!"
    ],
@@ -27621,7 +27621,7 @@ window.CONTENT = {
    "node": "m-1-9",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "The coeﬀicient of 𝑥4 in (1 + 𝑥)8 is a Pascal-triangle entry. Find it.",
+   "prompt": "The coefficient of 𝑥4 in (1 + 𝑥)8 is a Pascal-triangle entry. Find it.",
    "hints": [
     "The entry is (8 4) = 8!"
    ],
@@ -27644,7 +27644,7 @@ window.CONTENT = {
    "node": "m-1-9",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "The coeﬀicient of 𝑥2 in (1 + 𝑥)9 is a Pascal-triangle entry. Find it.",
+   "prompt": "The coefficient of 𝑥2 in (1 + 𝑥)9 is a Pascal-triangle entry. Find it.",
    "hints": [
     "The entry is (9 2) = 9!"
    ],
@@ -27667,13 +27667,13 @@ window.CONTENT = {
    "node": "m-1-9",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find the coeﬀicient of 𝑥3 in (2 + (−1)𝑥)6.",
+   "prompt": "Find the coefficient of 𝑥3 in (2 + (−1)𝑥)6.",
    "hints": [
     "The required term is (6 3)23(−1𝑥)3."
    ],
    "solution": [
     "The required term is (6 3)23(−1𝑥)3.",
-    "Its coeﬀicient is −160."
+    "Its coefficient is −160."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -27689,13 +27689,13 @@ window.CONTENT = {
    "node": "m-1-9",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find the coeﬀicient of 𝑥3 in (3 + (2)𝑥)5.",
+   "prompt": "Find the coefficient of 𝑥3 in (3 + (2)𝑥)5.",
    "hints": [
     "The required term is (5 3)32(2𝑥)3."
    ],
    "solution": [
     "The required term is (5 3)32(2𝑥)3.",
-    "Its coeﬀicient is 720."
+    "Its coefficient is 720."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -27711,13 +27711,13 @@ window.CONTENT = {
    "node": "m-1-9",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find the coeﬀicient of 𝑥4 in (2 + (3)𝑥)7.",
+   "prompt": "Find the coefficient of 𝑥4 in (2 + (3)𝑥)7.",
    "hints": [
     "The required term is (7 4)23(3𝑥)4."
    ],
    "solution": [
     "The required term is (7 4)23(3𝑥)4.",
-    "Its coeﬀicient is 22680."
+    "Its coefficient is 22680."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -27733,13 +27733,13 @@ window.CONTENT = {
    "node": "m-1-9",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find the coeﬀicient of 𝑥2 in (4 + (−2)𝑥)5.",
+   "prompt": "Find the coefficient of 𝑥2 in (4 + (−2)𝑥)5.",
    "hints": [
     "The required term is (5 2)43(−2𝑥)2."
    ],
    "solution": [
     "The required term is (5 2)43(−2𝑥)2.",
-    "Its coeﬀicient is 2560."
+    "Its coefficient is 2560."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -27755,12 +27755,12 @@ window.CONTENT = {
    "node": "m-1-9",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "The coeﬀicient of 𝑥2 in (1 + 𝑏𝑥)5 is 90, where 𝑏 > 0 . Find 𝑏.",
+   "prompt": "The coefficient of 𝑥2 in (1 + 𝑏𝑥)5 is 90, where 𝑏 > 0 . Find 𝑏.",
    "hints": [
-    "The coeﬀicient is (5 2)𝑏2 = 10𝑏2."
+    "The coefficient is (5 2)𝑏2 = 10𝑏2."
    ],
    "solution": [
-    "The coeﬀicient is (5 2)𝑏2 = 10𝑏2.",
+    "The coefficient is (5 2)𝑏2 = 10𝑏2.",
     "Hence 𝑏2 = 9 and the condition 𝑏 > 0 selects 𝑏 = 3 ."
    ],
    "misconceptions": [],
@@ -27777,12 +27777,12 @@ window.CONTENT = {
    "node": "m-1-9",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "The coeﬀicient of 𝑥2 in (1 + 𝑏𝑥)6 is 60, where 𝑏 > 0 . Find 𝑏.",
+   "prompt": "The coefficient of 𝑥2 in (1 + 𝑏𝑥)6 is 60, where 𝑏 > 0 . Find 𝑏.",
    "hints": [
-    "The coeﬀicient is (6 2)𝑏2 = 15𝑏2."
+    "The coefficient is (6 2)𝑏2 = 15𝑏2."
    ],
    "solution": [
-    "The coeﬀicient is (6 2)𝑏2 = 15𝑏2.",
+    "The coefficient is (6 2)𝑏2 = 15𝑏2.",
     "Hence 𝑏2 = 4 and the condition 𝑏 > 0 selects 𝑏 = 2 ."
    ],
    "misconceptions": [],
@@ -27799,12 +27799,12 @@ window.CONTENT = {
    "node": "m-1-9",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "The coeﬀicient of 𝑥2 in (1 + 𝑏𝑥)7 is 336, where 𝑏 > 0 . Find 𝑏.",
+   "prompt": "The coefficient of 𝑥2 in (1 + 𝑏𝑥)7 is 336, where 𝑏 > 0 . Find 𝑏.",
    "hints": [
-    "The coeﬀicient is (7 2)𝑏2 = 21𝑏2."
+    "The coefficient is (7 2)𝑏2 = 21𝑏2."
    ],
    "solution": [
-    "The coeﬀicient is (7 2)𝑏2 = 21𝑏2.",
+    "The coefficient is (7 2)𝑏2 = 21𝑏2.",
     "Hence 𝑏2 = 16 and the condition 𝑏 > 0 selects 𝑏 = 4 ."
    ],
    "misconceptions": [],
@@ -27821,12 +27821,12 @@ window.CONTENT = {
    "node": "m-1-9",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "The coeﬀicient of 𝑥2 in (1 + 𝑏𝑥)4 is 150, where 𝑏 > 0 . Find 𝑏.",
+   "prompt": "The coefficient of 𝑥2 in (1 + 𝑏𝑥)4 is 150, where 𝑏 > 0 . Find 𝑏.",
    "hints": [
-    "The coeﬀicient is (4 2)𝑏2 = 6𝑏2."
+    "The coefficient is (4 2)𝑏2 = 6𝑏2."
    ],
    "solution": [
-    "The coeﬀicient is (4 2)𝑏2 = 6𝑏2.",
+    "The coefficient is (4 2)𝑏2 = 6𝑏2.",
     "Hence 𝑏2 = 25 and the condition 𝑏 > 0 selects 𝑏 = 5 ."
    ],
    "misconceptions": [],
@@ -27850,7 +27850,7 @@ window.CONTENT = {
    "solution": [
     "Choosing the reciprocal term 𝑗 times produces power 𝑥18−(3)𝑗.",
     "A constant requires 𝑗 = 6.",
-    "Its coeﬀicient is (9 6)23(−1)6 = 672."
+    "Its coefficient is (9 6)23(−1)6 = 672."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -27873,7 +27873,7 @@ window.CONTENT = {
    "solution": [
     "Choosing the reciprocal term 𝑗 times produces power 𝑥6−(3)𝑗.",
     "A constant requires 𝑗 = 2.",
-    "Its coeﬀicient is (6 2)14(3)2 = 135."
+    "Its coefficient is (6 2)14(3)2 = 135."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -27896,7 +27896,7 @@ window.CONTENT = {
    "solution": [
     "Choosing the reciprocal term 𝑗 times produces power 𝑥20−(5)𝑗.",
     "A constant requires 𝑗 = 4.",
-    "Its coeﬀicient is (10 4 )16(−2)4 = 3360."
+    "Its coefficient is (10 4 )16(−2)4 = 3360."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -27912,13 +27912,13 @@ window.CONTENT = {
    "node": "m-1-9",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find the coeﬀicient of 𝑥3 in (1 + (2)𝑥)3(1 + (−1)𝑥)2.",
+   "prompt": "Find the coefficient of 𝑥3 in (1 + (2)𝑥)3(1 + (−1)𝑥)2.",
    "hints": [
     "Pair terms whose degrees add to 3."
    ],
    "solution": [
     "Pair terms whose degrees add to 3.",
-    "Their contributions are (6) + (−24) + (8), giving the required coeﬀicient −10."
+    "Their contributions are (6) + (−24) + (8), giving the required coefficient −10."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -27934,13 +27934,13 @@ window.CONTENT = {
    "node": "m-1-9",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find the coeﬀicient of 𝑥4 in (1 + (1)𝑥)4(1 + (2)𝑥)3.",
+   "prompt": "Find the coefficient of 𝑥4 in (1 + (1)𝑥)4(1 + (2)𝑥)3.",
    "hints": [
     "Pair terms whose degrees add to 4."
    ],
    "solution": [
     "Pair terms whose degrees add to 4.",
-    "Their contributions are (32) + (72) + (24) + (1), giving the required coeﬀicient 129."
+    "Their contributions are (32) + (72) + (24) + (1), giving the required coefficient 129."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -27956,13 +27956,13 @@ window.CONTENT = {
    "node": "m-1-9",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find the coeﬀicient of 𝑥3 in (1 + (3)𝑥)2(1 + (−1)𝑥)4.",
+   "prompt": "Find the coefficient of 𝑥3 in (1 + (3)𝑥)2(1 + (−1)𝑥)4.",
    "hints": [
     "Pair terms whose degrees add to 3."
    ],
    "solution": [
     "Pair terms whose degrees add to 3.",
-    "Their contributions are (−4) + (36) + (−36), giving the required coeﬀicient −4.",
+    "Their contributions are (−4) + (36) + (−36), giving the required coefficient −4.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -28181,7 +28181,7 @@ window.CONTENT = {
    "node": "m-1-10",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Four people are chosen from five red-team members and four blue-team members. How many commit- tees contain at least one member of each team?",
+   "prompt": "Four people are chosen from five red-team members and four blue-team members. How many committees contain at least one member of each team?",
    "hints": [
     "Start with (9 4) = 126 committees."
    ],
@@ -28203,12 +28203,12 @@ window.CONTENT = {
    "node": "m-1-10",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "For |𝑥| < 1 2 , find the coeﬀicient of 𝑥3 in (1 + (−2)𝑥)−2.",
+   "prompt": "For |𝑥| < 1 2 , find the coefficient of 𝑥3 in (1 + (−2)𝑥)−2.",
    "hints": [
-    "The coeﬀicient is (−2 3 )(−2)3 = −4(−2)3 = 32."
+    "The coefficient is (−2 3 )(−2)3 = −4(−2)3 = 32."
    ],
    "solution": [
-    "The coeﬀicient is (−2 3 )(−2)3 = −4(−2)3 = 32.",
+    "The coefficient is (−2 3 )(−2)3 = −4(−2)3 = 32.",
     "The stated interval ensures the binomial series converges."
    ],
    "misconceptions": [],
@@ -28225,12 +28225,12 @@ window.CONTENT = {
    "node": "m-1-10",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "For |𝑥| < 1 4 , find the coeﬀicient of 𝑥2 in (1 + (4)𝑥) 1 2 .",
+   "prompt": "For |𝑥| < 1 4 , find the coefficient of 𝑥2 in (1 + (4)𝑥) 1 2 .",
    "hints": [
-    "The coeﬀicient is ( 1 2 2)(4)2 = − 1 8 (4)2 = −2."
+    "The coefficient is ( 1 2 2)(4)2 = − 1 8 (4)2 = −2."
    ],
    "solution": [
-    "The coeﬀicient is ( 1 2 2)(4)2 = − 1 8 (4)2 = −2.",
+    "The coefficient is ( 1 2 2)(4)2 = − 1 8 (4)2 = −2.",
     "The stated interval ensures the binomial series converges."
    ],
    "misconceptions": [],
@@ -28247,7 +28247,7 @@ window.CONTENT = {
    "node": "m-1-10",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Expand (9 + (−6)𝑥) 1 2 about 𝑥 = 0 using the generalized binomial theorem. The standard suﬀicient condition has the form |𝑥| < 𝑐. Find 𝑐; do not analyze endpoints.",
+   "prompt": "Expand (9 + (−6)𝑥) 1 2 about 𝑥 = 0 using the generalized binomial theorem. The standard sufficient condition has the form |𝑥| < 𝑐. Find 𝑐; do not analyze endpoints.",
    "hints": [
     "2 Factor out 9 1 2 , leaving (1 + (−2 3 )𝑥) 1 2 ."
    ],
@@ -28269,7 +28269,7 @@ window.CONTENT = {
    "node": "m-1-10",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Expand (4 + (2)𝑥)− 3 2 about 𝑥 = 0 using the generalized binomial theorem. The standard suﬀicient condition has the form |𝑥| < 𝑐. Find 𝑐; do not analyze endpoints.",
+   "prompt": "Expand (4 + (2)𝑥)− 3 2 about 𝑥 = 0 using the generalized binomial theorem. The standard sufficient condition has the form |𝑥| < 𝑐. Find 𝑐; do not analyze endpoints.",
    "hints": [
     "Factor out 4− 3 2 , leaving (1 + (1 2 )𝑥)− 3 2 ."
    ],
@@ -28369,7 +28369,7 @@ window.CONTENT = {
    "node": "m-1-10",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For |𝑥| < 1 2 , find the coeﬀicient of 𝑥4 in (1 + (−2)𝑥)− 1 2 (1 + (1)𝑥)3.",
+   "prompt": "For |𝑥| < 1 2 , find the coefficient of 𝑥4 in (1 + (−2)𝑥)− 1 2 (1 + (1)𝑥)3.",
    "hints": [
     "8 Use [𝑥𝑗](1 + (−2)𝑥)− 1 2 = (− 1 2 𝑗 )(−2)𝑗."
    ],
@@ -28391,7 +28391,7 @@ window.CONTENT = {
    "node": "m-1-10",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For |𝑥| < 1 3 , find the coeﬀicient of 𝑥3 in (1 + (3)𝑥) 1 2 (1 + (−1)𝑥)2.",
+   "prompt": "For |𝑥| < 1 3 , find the coefficient of 𝑥3 in (1 + (3)𝑥) 1 2 (1 + (−1)𝑥)2.",
    "hints": [
     "16 Use [𝑥𝑗](1 + (3)𝑥) 1 2 = ( 1 2 𝑗 )(3)𝑗."
    ],
@@ -28413,7 +28413,7 @@ window.CONTENT = {
    "node": "m-1-10",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For |𝑥| < 1 2 , find the coeﬀicient of 𝑥3 in (1 + (2)𝑥)− 3 2 (1 + (1)𝑥)2.",
+   "prompt": "For |𝑥| < 1 2 , find the coefficient of 𝑥3 in (1 + (2)𝑥)− 3 2 (1 + (1)𝑥)2.",
    "hints": [
     "2 Use [𝑥𝑗](1 + (2)𝑥)− 3 2 = (− 3 2 𝑗 )(2)𝑗."
    ],
@@ -28586,7 +28586,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Equating numerators gives 5𝑥 − 8 = 𝐴(𝑥 − 3) + 𝐵(2𝑥 + 1).",
-    "Compare coeﬀicients: 1𝐴 + 2𝐵 = 5 and (−3)𝐴 + (1)𝐵 = −8.",
+    "Compare coefficients: 1𝐴 + 2𝐵 = 5 and (−3)𝐴 + (1)𝐵 = −8.",
     "Solving gives (𝐴, 𝐵) = (3, 1)."
    ],
    "misconceptions": [],
@@ -28611,7 +28611,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Equating numerators gives 7𝑥 = 𝐴(𝑥 + 4) + 𝐵(3𝑥 − 2).",
-    "Compare coeﬀicients: 1𝐴 + 3𝐵 = 7 and (4)𝐴 + (−2)𝐵 = 0.",
+    "Compare coefficients: 1𝐴 + 3𝐵 = 7 and (4)𝐴 + (−2)𝐵 = 0.",
     "Solving gives (𝐴, 𝐵) = (1, 2)."
    ],
    "misconceptions": [],
@@ -28636,7 +28636,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Equating numerators gives 7𝑥 + 4 = 𝐴(2𝑥 − 1) + 𝐵(𝑥 + 2).",
-    "Compare coeﬀicients: 2𝐴 + 1𝐵 = 7 and (−1)𝐴 + (2)𝐵 = 4.",
+    "Compare coefficients: 2𝐴 + 1𝐵 = 7 and (−1)𝐴 + (2)𝐵 = 4.",
     "Solving gives (𝐴, 𝐵) = (2, 3)."
    ],
    "misconceptions": [],
@@ -28661,7 +28661,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Equating numerators gives 8𝑥 + 10 = 𝐴(3𝑥 + 1) + 𝐵(2𝑥 − 3).",
-    "Compare coeﬀicients: 3𝐴 + 2𝐵 = 8 and (1)𝐴 + (−3)𝐵 = 10.",
+    "Compare coefficients: 3𝐴 + 2𝐵 = 8 and (1)𝐴 + (−3)𝐵 = 10.",
     "Solving gives (𝐴, 𝐵) = (4, −2)."
    ],
    "misconceptions": [],
@@ -29927,7 +29927,7 @@ window.CONTENT = {
    "node": "m-1-14",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A monic quadratic with real coeﬀicients has a root 1 + 2𝑖. Find its constant term.",
+   "prompt": "A monic quadratic with real coefficients has a root 1 + 2𝑖. Find its constant term.",
    "hints": [
     "The other root is 1 − 2𝑖."
    ],
@@ -29949,7 +29949,7 @@ window.CONTENT = {
    "node": "m-1-14",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A monic quadratic with real coeﬀicients has a root −2 + 3𝑖. Find its constant term.",
+   "prompt": "A monic quadratic with real coefficients has a root −2 + 3𝑖. Find its constant term.",
    "hints": [
     "The other root is −2 − 3𝑖."
    ],
@@ -29971,7 +29971,7 @@ window.CONTENT = {
    "node": "m-1-14",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A monic quadratic with real coeﬀicients has a root 3 + 4𝑖. Find its constant term.",
+   "prompt": "A monic quadratic with real coefficients has a root 3 + 4𝑖. Find its constant term.",
    "hints": [
     "The other root is 3 − 4𝑖."
    ],
@@ -30081,7 +30081,7 @@ window.CONTENT = {
    "node": "m-1-14",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A monic cubic with real coeﬀicients has a root 1 + 2𝑖 and constant term 10. Find the sum of all three roots.",
+   "prompt": "A monic cubic with real coefficients has a root 1 + 2𝑖 and constant term 10. Find the sum of all three roots.",
    "hints": [
     "The conjugate root is 1 − 2𝑖, and the pair’s product is 5."
    ],
@@ -30104,7 +30104,7 @@ window.CONTENT = {
    "node": "m-1-14",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A monic cubic with real coeﬀicients has a root 2 + 𝑖 and constant term −15. Find the sum of all three roots.",
+   "prompt": "A monic cubic with real coefficients has a root 2 + 𝑖 and constant term −15. Find the sum of all three roots.",
    "hints": [
     "The conjugate root is 2 − 𝑖, and the pair’s product is 5."
    ],
@@ -30127,7 +30127,7 @@ window.CONTENT = {
    "node": "m-1-14",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A monic cubic with real coeﬀicients has a root −1 + 3𝑖 and constant term −20. Find the sum of all three roots.",
+   "prompt": "A monic cubic with real coefficients has a root −1 + 3𝑖 and constant term −20. Find the sum of all three roots.",
    "hints": [
     "The conjugate root is −1 − 3𝑖, and the pair’s product is 10."
    ],
@@ -30150,7 +30150,7 @@ window.CONTENT = {
    "node": "m-1-14",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A monic cubic with real coeﬀicients has a root 3 + 2𝑖 and constant term 13. Find the sum of all three roots.",
+   "prompt": "A monic cubic with real coefficients has a root 3 + 2𝑖 and constant term 13. Find the sum of all three roots.",
    "hints": [
     "The conjugate root is 3 − 2𝑖, and the pair’s product is 13."
    ],
@@ -30542,7 +30542,7 @@ window.CONTENT = {
    "node": "m-1-15",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A statement 𝑃 (1)is true, and 𝑃 (𝑘) ⇒ 𝑃 (𝑘 + 2)for every positive integer 𝑘. Which additional base case is suﬀicient to establish 𝑃 (𝑛)for every positive integer 𝑛? A. 𝑃 (3) B. 𝑃 (2) C. 𝑃 (5) D. 𝑃 (7)",
+   "prompt": "A statement 𝑃 (1)is true, and 𝑃 (𝑘) ⇒ 𝑃 (𝑘 + 2)for every positive integer 𝑘. Which additional base case is sufficient to establish 𝑃 (𝑛)for every positive integer 𝑛? A. 𝑃 (3) B. 𝑃 (2) C. 𝑃 (5) D. 𝑃 (7)",
    "hints": [
     "The given base 𝑃 (1)and two-step implication cover all odd integers."
    ],
@@ -31106,7 +31106,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The second and third equations are multiples of the first, including their constants.",
-    "Only one indepen- dent equation remains, so there are infinitely many solutions."
+    "Only one independent equation remains, so there are infinitely many solutions."
    ],
    "misconceptions": [],
    "format": "short",
@@ -33640,10 +33640,10 @@ window.CONTENT = {
    "minutes": 3,
    "prompt": "Write 𝑥2 − 4𝑥 + 2 in the form (𝑥 − ℎ)2 + 𝑘. Give (ℎ, 𝑘).",
    "hints": [
-    "Half the coeﬀicient of 𝑥 is −2."
+    "Half the coefficient of 𝑥 is −2."
    ],
    "solution": [
-    "Half the coeﬀicient of 𝑥 is −2.",
+    "Half the coefficient of 𝑥 is −2.",
     "Adding and subtracting 4 gives (𝑥 − 2)2 + (−2), so (ℎ, 𝑘) = (2, −2)."
    ],
    "misconceptions": [],
@@ -33665,10 +33665,10 @@ window.CONTENT = {
    "minutes": 3,
    "prompt": "Write 𝑥2 − 6𝑥 + 8 in the form (𝑥 − ℎ)2 + 𝑘. Give (ℎ, 𝑘).",
    "hints": [
-    "Half the coeﬀicient of 𝑥 is −3."
+    "Half the coefficient of 𝑥 is −3."
    ],
    "solution": [
-    "Half the coeﬀicient of 𝑥 is −3.",
+    "Half the coefficient of 𝑥 is −3.",
     "Adding and subtracting 9 gives (𝑥 − 3)2 + (−1), so (ℎ, 𝑘) = (3, −1)."
    ],
    "misconceptions": [],
@@ -33690,10 +33690,10 @@ window.CONTENT = {
    "minutes": 3,
    "prompt": "Write 𝑥2 − 8𝑥 + 16 in the form (𝑥 − ℎ)2 + 𝑘. Give (ℎ, 𝑘).",
    "hints": [
-    "Half the coeﬀicient of 𝑥 is −4."
+    "Half the coefficient of 𝑥 is −4."
    ],
    "solution": [
-    "Half the coeﬀicient of 𝑥 is −4.",
+    "Half the coefficient of 𝑥 is −4.",
     "Adding and subtracting 16 gives (𝑥 − 4)2 + (0), so (ℎ, 𝑘) = (4, 0)."
    ],
    "misconceptions": [],
@@ -33714,10 +33714,10 @@ window.CONTENT = {
    "minutes": 3,
    "prompt": "Write 𝑥2 − 10𝑥 + 26 in the form (𝑥 − ℎ)2 + 𝑘. Give (ℎ, 𝑘).",
    "hints": [
-    "Half the coeﬀicient of 𝑥 is −5."
+    "Half the coefficient of 𝑥 is −5."
    ],
    "solution": [
-    "Half the coeﬀicient of 𝑥 is −5.",
+    "Half the coefficient of 𝑥 is −5.",
     "Adding and subtracting 25 gives (𝑥 − 5)2 + (1), so (ℎ, 𝑘) = (5, 1)."
    ],
    "misconceptions": [],
@@ -33736,7 +33736,7 @@ window.CONTENT = {
    "node": "m-2-6",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A quadratic has zeros 1 and 3 and 𝑓(0) = 6. Find its leading coeﬀicient.",
+   "prompt": "A quadratic has zeros 1 and 3 and 𝑓(0) = 6. Find its leading coefficient.",
    "hints": [
     "Write 𝑓(𝑥) = 𝑎(𝑥 − 1)(𝑥 − 3)."
    ],
@@ -33758,7 +33758,7 @@ window.CONTENT = {
    "node": "m-2-6",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A quadratic has zeros 2 and 4 and 𝑓(0) = 24. Find its leading coeﬀicient.",
+   "prompt": "A quadratic has zeros 2 and 4 and 𝑓(0) = 24. Find its leading coefficient.",
    "hints": [
     "Write 𝑓(𝑥) = 𝑎(𝑥 − 2)(𝑥 − 4)."
    ],
@@ -33780,7 +33780,7 @@ window.CONTENT = {
    "node": "m-2-6",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A quadratic has zeros 3 and 5 and 𝑓(0) = 60. Find its leading coeﬀicient.",
+   "prompt": "A quadratic has zeros 3 and 5 and 𝑓(0) = 60. Find its leading coefficient.",
    "hints": [
     "Write 𝑓(𝑥) = 𝑎(𝑥 − 3)(𝑥 − 5)."
    ],
@@ -33802,7 +33802,7 @@ window.CONTENT = {
    "node": "m-2-6",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A quadratic has zeros 4 and 6 and 𝑓(0) = 120. Find its leading coeﬀicient.",
+   "prompt": "A quadratic has zeros 4 and 6 and 𝑓(0) = 120. Find its leading coefficient.",
    "hints": [
     "Write 𝑓(𝑥) = 𝑎(𝑥 − 4)(𝑥 − 6)."
    ],
@@ -34104,7 +34104,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The roots are −2 and 3.",
-    "The leading coeﬀicient is positive, so the quadratic is non-positive between and including its roots."
+    "The leading coefficient is positive, so the quadratic is non-positive between and including its roots."
    ],
    "misconceptions": [],
    "format": "short",
@@ -34128,7 +34128,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The roots are −1 and 4.",
-    "The leading coeﬀicient is positive, so the quadratic is non-positive between and including its roots."
+    "The leading coefficient is positive, so the quadratic is non-positive between and including its roots."
    ],
    "misconceptions": [],
    "format": "short",
@@ -34152,7 +34152,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The roots are 0 and 5.",
-    "The leading coeﬀicient is positive, so the quadratic is non-positive between and including its roots."
+    "The leading coefficient is positive, so the quadratic is non-positive between and including its roots."
    ],
    "misconceptions": [],
    "format": "short",
@@ -34174,7 +34174,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The roots are 1 and 6.",
-    "The leading coeﬀicient is positive, so the quadratic is non-positive between and including its roots."
+    "The leading coefficient is positive, so the quadratic is non-positive between and including its roots."
    ],
    "misconceptions": [],
    "format": "short",
@@ -34492,7 +34492,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The numerator and denominator have equal degree.",
-    "Their leading-coeﬀicient ratio is 2/1 = 2."
+    "Their leading-coefficient ratio is 2/1 = 2."
    ],
    "misconceptions": [],
    "format": "short",
@@ -34514,7 +34514,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The numerator and denominator have equal degree.",
-    "Their leading-coeﬀicient ratio is 3/1 = 3."
+    "Their leading-coefficient ratio is 3/1 = 3."
    ],
    "misconceptions": [],
    "format": "short",
@@ -34536,7 +34536,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The numerator and denominator have equal degree.",
-    "Their leading-coeﬀicient ratio is 4/1 = 4."
+    "Their leading-coefficient ratio is 4/1 = 4."
    ],
    "misconceptions": [],
    "format": "short",
@@ -36441,13 +36441,13 @@ window.CONTENT = {
    "node": "m-2-12",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A monic real cubic has roots 3 and 1 + 2𝑖. Find the coeﬀicient of 𝑥.",
+   "prompt": "A monic real cubic has roots 3 and 1 + 2𝑖. Find the coefficient of 𝑥.",
    "hints": [
     "The conjugate 1 − 2𝑖 is also a root."
    ],
    "solution": [
     "The conjugate 1 − 2𝑖 is also a root.",
-    "The polynomial is (𝑥 − 3)((𝑥 − 1)2 + 4) = 𝑥3 − 5𝑥2 + 11𝑥 − 15, whose 𝑥-coeﬀicient is 11."
+    "The polynomial is (𝑥 − 3)((𝑥 − 1)2 + 4) = 𝑥3 − 5𝑥2 + 11𝑥 − 15, whose 𝑥-coefficient is 11."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -36463,13 +36463,13 @@ window.CONTENT = {
    "node": "m-2-12",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A monic real cubic has roots 4 and 2 + 3𝑖. Find the coeﬀicient of 𝑥.",
+   "prompt": "A monic real cubic has roots 4 and 2 + 3𝑖. Find the coefficient of 𝑥.",
    "hints": [
     "The conjugate 2 − 3𝑖 is also a root."
    ],
    "solution": [
     "The conjugate 2 − 3𝑖 is also a root.",
-    "The polynomial is (𝑥 − 4)((𝑥 − 2)2 + 9) = 𝑥3 − 8𝑥2 + 29𝑥 − 52, whose 𝑥-coeﬀicient is 29."
+    "The polynomial is (𝑥 − 4)((𝑥 − 2)2 + 9) = 𝑥3 − 8𝑥2 + 29𝑥 − 52, whose 𝑥-coefficient is 29."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -36485,13 +36485,13 @@ window.CONTENT = {
    "node": "m-2-12",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A monic real cubic has roots 5 and 3 + 4𝑖. Find the coeﬀicient of 𝑥.",
+   "prompt": "A monic real cubic has roots 5 and 3 + 4𝑖. Find the coefficient of 𝑥.",
    "hints": [
     "The conjugate 3 − 4𝑖 is also a root."
    ],
    "solution": [
     "The conjugate 3 − 4𝑖 is also a root.",
-    "The polynomial is (𝑥 − 5)((𝑥 − 3)2 + 16) = 𝑥3 − 11𝑥2 + 55𝑥 − 125, whose 𝑥-coeﬀicient is 55."
+    "The polynomial is (𝑥 − 5)((𝑥 − 3)2 + 16) = 𝑥3 − 11𝑥2 + 55𝑥 − 125, whose 𝑥-coefficient is 55."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -36507,13 +36507,13 @@ window.CONTENT = {
    "node": "m-2-12",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A monic real cubic has roots 6 and 4 + 5𝑖. Find the coeﬀicient of 𝑥.",
+   "prompt": "A monic real cubic has roots 6 and 4 + 5𝑖. Find the coefficient of 𝑥.",
    "hints": [
     "The conjugate 4 − 5𝑖 is also a root."
    ],
    "solution": [
     "The conjugate 4 − 5𝑖 is also a root.",
-    "The polynomial is (𝑥 − 6)((𝑥 − 4)2 + 25) = 𝑥3 − 14𝑥2 + 89𝑥 − 246, whose 𝑥-coeﬀicient is 89."
+    "The polynomial is (𝑥 − 6)((𝑥 − 4)2 + 25) = 𝑥3 − 14𝑥2 + 89𝑥 − 246, whose 𝑥-coefficient is 89."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -36535,7 +36535,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Write it as (𝑥 − 1)2(𝑥 − 𝑡).",
-    "Comparing the 𝑥2 coeﬀicient gives −(2 × 1 + 𝑡) = −5, so 𝑡 = 3.",
+    "Comparing the 𝑥2 coefficient gives −(2 × 1 + 𝑡) = −5, so 𝑡 = 3.",
     "Expansion then gives 𝑏 = 7 and 𝑐 = −3."
    ],
    "misconceptions": [],
@@ -36561,7 +36561,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Write it as (𝑥 − 2)2(𝑥 − 𝑡).",
-    "Comparing the 𝑥2 coeﬀicient gives −(2 × 2 + 𝑡) = −8, so 𝑡 = 4.",
+    "Comparing the 𝑥2 coefficient gives −(2 × 2 + 𝑡) = −8, so 𝑡 = 4.",
     "Expansion then gives 𝑏 = 20 and 𝑐 = −16."
    ],
    "misconceptions": [],
@@ -36587,7 +36587,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Write it as (𝑥 − 3)2(𝑥 − 𝑡).",
-    "Comparing the 𝑥2 coeﬀicient gives −(2 × 3 + 𝑡) = −11, so 𝑡 = 5.",
+    "Comparing the 𝑥2 coefficient gives −(2 × 3 + 𝑡) = −11, so 𝑡 = 5.",
     "Expansion then gives 𝑏 = 39 and 𝑐 = −45."
    ],
    "misconceptions": [],
@@ -41224,10 +41224,10 @@ window.CONTENT = {
    "minutes": 2,
    "prompt": "Find the amplitude of 𝑓(𝑥) = (−4)sin(3(𝑥 − (𝜋 6 ))) + (2).",
    "hints": [
-    "The amplitude is the absolute value of the sine coeﬀicient: | − 4| = 4 ."
+    "The amplitude is the absolute value of the sine coefficient: | − 4| = 4 ."
    ],
    "solution": [
-    "The amplitude is the absolute value of the sine coeﬀicient: | − 4| = 4 .",
+    "The amplitude is the absolute value of the sine coefficient: | − 4| = 4 .",
     "Horizontal changes and vertical shifts do not change it."
    ],
    "misconceptions": [],
@@ -41246,10 +41246,10 @@ window.CONTENT = {
    "minutes": 2,
    "prompt": "Find the amplitude of 𝑓(𝑥) = (7)sin(2(𝑥 − (𝜋 4 ))) + (−1).",
    "hints": [
-    "The amplitude is the absolute value of the sine coeﬀicient: |7| = 7 ."
+    "The amplitude is the absolute value of the sine coefficient: |7| = 7 ."
    ],
    "solution": [
-    "The amplitude is the absolute value of the sine coeﬀicient: |7| = 7 .",
+    "The amplitude is the absolute value of the sine coefficient: |7| = 7 .",
     "Horizontal changes and vertical shifts do not change it."
    ],
    "misconceptions": [],
@@ -41268,10 +41268,10 @@ window.CONTENT = {
    "minutes": 2,
    "prompt": "Find the amplitude of 𝑓(𝑥) = (−3)sin(5(𝑥 − (𝜋 3 ))) + (6).",
    "hints": [
-    "The amplitude is the absolute value of the sine coeﬀicient: | − 3| = 3 ."
+    "The amplitude is the absolute value of the sine coefficient: | − 3| = 3 ."
    ],
    "solution": [
-    "The amplitude is the absolute value of the sine coeﬀicient: | − 3| = 3 .",
+    "The amplitude is the absolute value of the sine coefficient: | − 3| = 3 .",
     "Horizontal changes and vertical shifts do not change it."
    ],
    "misconceptions": [],
@@ -42809,10 +42809,10 @@ window.CONTENT = {
    "minutes": 3,
    "prompt": "Write 3 sin 𝑥 + (4)cos 𝑥 = 𝑅 sin(𝑥 + 𝜙), with 𝑅 > 0 and −𝜋/2 < 𝜙 < 𝜋/2. Give the ordered pair (𝑅, 𝜙).",
    "hints": [
-    "3 )) Compare coeﬀicients: 𝑅 cos 𝜙 = 3 and 𝑅 sin 𝜙 = 4 ."
+    "3 )) Compare coefficients: 𝑅 cos 𝜙 = 3 and 𝑅 sin 𝜙 = 4 ."
    ],
    "solution": [
-    "3 )) Compare coeﬀicients: 𝑅 cos 𝜙 = 3 and 𝑅 sin 𝜙 = 4 .",
+    "3 )) Compare coefficients: 𝑅 cos 𝜙 = 3 and 𝑅 sin 𝜙 = 4 .",
     "Hence 𝑅 = √32 + (4)2 = 5 and tan 𝜙 = 4 3 ; the stated interval fixes 𝜙."
    ],
    "misconceptions": [],
@@ -42831,10 +42831,10 @@ window.CONTENT = {
    "minutes": 3,
    "prompt": "Write 5 sin 𝑥 + (12)cos 𝑥 = 𝑅 sin(𝑥 + 𝜙), with 𝑅 > 0 and −𝜋/2 < 𝜙 < 𝜋/2. Give the ordered pair (𝑅, 𝜙).",
    "hints": [
-    "5 )) Compare coeﬀicients: 𝑅 cos 𝜙 = 5 and 𝑅 sin 𝜙 = 12."
+    "5 )) Compare coefficients: 𝑅 cos 𝜙 = 5 and 𝑅 sin 𝜙 = 12."
    ],
    "solution": [
-    "5 )) Compare coeﬀicients: 𝑅 cos 𝜙 = 5 and 𝑅 sin 𝜙 = 12.",
+    "5 )) Compare coefficients: 𝑅 cos 𝜙 = 5 and 𝑅 sin 𝜙 = 12.",
     "Hence 𝑅 = √52 + (12)2 = 13 and tan 𝜙 = 12 5 ; the stated interval fixes 𝜙."
    ],
    "misconceptions": [],
@@ -42853,10 +42853,10 @@ window.CONTENT = {
    "minutes": 3,
    "prompt": "Write 8 sin 𝑥 + (−15)cos 𝑥 = 𝑅 sin(𝑥 + 𝜙), with 𝑅 > 0 and −𝜋/2 < 𝜙 < 𝜋/2 . Give the ordered pair (𝑅, 𝜙).",
    "hints": [
-    "8 )) Compare coeﬀicients: 𝑅 cos 𝜙 = 8 and 𝑅 sin 𝜙 = −15."
+    "8 )) Compare coefficients: 𝑅 cos 𝜙 = 8 and 𝑅 sin 𝜙 = −15."
    ],
    "solution": [
-    "8 )) Compare coeﬀicients: 𝑅 cos 𝜙 = 8 and 𝑅 sin 𝜙 = −15.",
+    "8 )) Compare coefficients: 𝑅 cos 𝜙 = 8 and 𝑅 sin 𝜙 = −15.",
     "Hence 𝑅 = √82 + (−15)2 = 17 and tan 𝜙 = − 15 8 ; the stated interval fixes 𝜙."
    ],
    "misconceptions": [],
@@ -42877,10 +42877,10 @@ window.CONTENT = {
    "minutes": 3,
    "prompt": "Write 7 sin 𝑥 + (24)cos 𝑥 = 𝑅 sin(𝑥 + 𝜙), with 𝑅 > 0 and −𝜋/2 < 𝜙 < 𝜋/2. Give the ordered pair (𝑅, 𝜙).",
    "hints": [
-    "7 )) Compare coeﬀicients: 𝑅 cos 𝜙 = 7 and 𝑅 sin 𝜙 = 24."
+    "7 )) Compare coefficients: 𝑅 cos 𝜙 = 7 and 𝑅 sin 𝜙 = 24."
    ],
    "solution": [
-    "7 )) Compare coeﬀicients: 𝑅 cos 𝜙 = 7 and 𝑅 sin 𝜙 = 24.",
+    "7 )) Compare coefficients: 𝑅 cos 𝜙 = 7 and 𝑅 sin 𝜙 = 24.",
     "Hence 𝑅 = √72 + (24)2 = 25 and tan 𝜙 = 24 7 ; the stated interval fixes 𝜙."
    ],
    "misconceptions": [],
@@ -43437,11 +43437,11 @@ window.CONTENT = {
    "minutes": 5,
    "prompt": "Find the unique 𝜙 ∈ (0, 𝜋/2)for which 𝑓(𝑥) = 3 sin(𝑥 + 𝜙) + 4 cos(𝑥 + 𝜙)is an even function on ℝ.",
    "hints": [
-    "4 ) After expansion, the coeﬀicient of sin 𝑥 is 3 cos 𝜙 − 4 sin 𝜙."
+    "4 ) After expansion, the coefficient of sin 𝑥 is 3 cos 𝜙 − 4 sin 𝜙."
    ],
    "solution": [
-    "4 ) After expansion, the coeﬀicient of sin 𝑥 is 3 cos 𝜙 − 4 sin 𝜙.",
-    "Evenness requires this coeﬀicient to vanish, so tan 𝜙 = 3/4 = 3 4 .",
+    "4 ) After expansion, the coefficient of sin 𝑥 is 3 cos 𝜙 − 4 sin 𝜙.",
+    "Evenness requires this coefficient to vanish, so tan 𝜙 = 3/4 = 3 4 .",
     "The given interval selects one angle."
    ],
    "misconceptions": [],
@@ -43460,11 +43460,11 @@ window.CONTENT = {
    "minutes": 5,
    "prompt": "Find the unique 𝜙 ∈ (0, 𝜋/2)for which 𝑓(𝑥) = 5 sin(𝑥 + 𝜙) + 12 cos(𝑥 + 𝜙)is an even function on ℝ.",
    "hints": [
-    "12 ) After expansion, the coeﬀicient of sin 𝑥 is 5 cos 𝜙 − 12 sin 𝜙."
+    "12 ) After expansion, the coefficient of sin 𝑥 is 5 cos 𝜙 − 12 sin 𝜙."
    ],
    "solution": [
-    "12 ) After expansion, the coeﬀicient of sin 𝑥 is 5 cos 𝜙 − 12 sin 𝜙.",
-    "Evenness requires this coeﬀicient to vanish, so tan 𝜙 = 5/12 = 5 12 .",
+    "12 ) After expansion, the coefficient of sin 𝑥 is 5 cos 𝜙 − 12 sin 𝜙.",
+    "Evenness requires this coefficient to vanish, so tan 𝜙 = 5/12 = 5 12 .",
     "The given interval selects one angle."
    ],
    "misconceptions": [],
@@ -43483,11 +43483,11 @@ window.CONTENT = {
    "minutes": 5,
    "prompt": "Find the unique 𝜙 ∈ (0, 𝜋/2)for which 𝑓(𝑥) = 8 sin(𝑥 + 𝜙) + 15 cos(𝑥 + 𝜙)is an even function on ℝ.",
    "hints": [
-    "15 ) After expansion, the coeﬀicient of sin 𝑥 is 8 cos 𝜙 − 15 sin 𝜙."
+    "15 ) After expansion, the coefficient of sin 𝑥 is 8 cos 𝜙 − 15 sin 𝜙."
    ],
    "solution": [
-    "15 ) After expansion, the coeﬀicient of sin 𝑥 is 8 cos 𝜙 − 15 sin 𝜙.",
-    "Evenness requires this coeﬀicient to vanish, so tan 𝜙 = 8/15 = 8 15 .",
+    "15 ) After expansion, the coefficient of sin 𝑥 is 8 cos 𝜙 − 15 sin 𝜙.",
+    "Evenness requires this coefficient to vanish, so tan 𝜙 = 8/15 = 8 15 .",
     "The given interval selects one angle.",
     "Answers are followed by the essential working."
    ],
@@ -43909,7 +43909,7 @@ window.CONTENT = {
    "solution": [
     "3 On 𝐴𝐶, 𝐺 = 𝜆(2 b + d).",
     "On 𝐵𝐷, 𝐺 = (1 − 𝜇)b + 𝜇d.",
-    "Comparing coeﬀicients gives 2𝜆 = 1 − 𝜇 and 𝜆 = 𝜇 , so 𝜆 = 1 3 ."
+    "Comparing coefficients gives 2𝜆 = 1 − 𝜇 and 𝜆 = 𝜇 , so 𝜆 = 1 3 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -43932,7 +43932,7 @@ window.CONTENT = {
    "solution": [
     "4 On 𝐴𝐶, 𝐺 = 𝜆(3 b + d).",
     "On 𝐵𝐷, 𝐺 = (1 − 𝜇)b + 𝜇d.",
-    "Comparing coeﬀicients gives 3𝜆 = 1 − 𝜇 and 𝜆 = 𝜇 , so 𝜆 = 1 4 ."
+    "Comparing coefficients gives 3𝜆 = 1 − 𝜇 and 𝜆 = 𝜇 , so 𝜆 = 1 4 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -43955,7 +43955,7 @@ window.CONTENT = {
    "solution": [
     "5 On 𝐴𝐶, 𝐺 = 𝜆(4 b + d).",
     "On 𝐵𝐷, 𝐺 = (1 − 𝜇)b + 𝜇d.",
-    "Comparing coeﬀicients gives 4𝜆 = 1 − 𝜇 and 𝜆 = 𝜇 , so 𝜆 = 1 5 .",
+    "Comparing coefficients gives 4𝜆 = 1 − 𝜇 and 𝜆 = 𝜇 , so 𝜆 = 1 5 .",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -45036,7 +45036,7 @@ window.CONTENT = {
    "solution": [
     "Equating the first two coordinates gives 𝜆 = 2 and 𝜇 = −1 .",
     "The third coordinate also agrees.",
-    "Substi- tution gives the intersection (2, 1, 3)."
+    "Substitution gives the intersection (2, 1, 3)."
    ],
    "misconceptions": [],
    "format": "short",
@@ -45061,7 +45061,7 @@ window.CONTENT = {
    "solution": [
     "Equating the first two coordinates gives 𝜆 = −1 and 𝜇 = 2 .",
     "The third coordinate also agrees.",
-    "Substi- tution gives the intersection (−1, 4, 2)."
+    "Substitution gives the intersection (−1, 4, 2)."
    ],
    "misconceptions": [],
    "format": "short",
@@ -45823,10 +45823,10 @@ window.CONTENT = {
    "minutes": 2,
    "prompt": "Give one normal vector to the plane 2𝑥 − 𝑦 + 3𝑧 = 7.",
    "hints": [
-    "The coeﬀicients of 𝑥, 𝑦, 𝑧give a normal vector: (2, −1, 3)."
+    "The coefficients of 𝑥, 𝑦, 𝑧give a normal vector: (2, −1, 3)."
    ],
    "solution": [
-    "The coeﬀicients of 𝑥, 𝑦, 𝑧give a normal vector: (2, −1, 3)."
+    "The coefficients of 𝑥, 𝑦, 𝑧give a normal vector: (2, −1, 3)."
    ],
    "misconceptions": [],
    "format": "short",
@@ -45847,10 +45847,10 @@ window.CONTENT = {
    "minutes": 2,
    "prompt": "Give one normal vector to the plane 𝑥 − 4𝑦 − 2𝑧 = −5.",
    "hints": [
-    "The coeﬀicients of 𝑥, 𝑦, 𝑧give a normal vector: (−1, 4, 2)."
+    "The coefficients of 𝑥, 𝑦, 𝑧give a normal vector: (−1, 4, 2)."
    ],
    "solution": [
-    "The coeﬀicients of 𝑥, 𝑦, 𝑧give a normal vector: (−1, 4, 2)."
+    "The coefficients of 𝑥, 𝑦, 𝑧give a normal vector: (−1, 4, 2)."
    ],
    "misconceptions": [],
    "format": "short",
@@ -45871,10 +45871,10 @@ window.CONTENT = {
    "minutes": 2,
    "prompt": "Give one normal vector to the plane 3𝑥 + 2𝑦 − 2𝑧 = −4.",
    "hints": [
-    "The coeﬀicients of 𝑥, 𝑦, 𝑧give a normal vector: (3, 2, −2)."
+    "The coefficients of 𝑥, 𝑦, 𝑧give a normal vector: (3, 2, −2)."
    ],
    "solution": [
-    "The coeﬀicients of 𝑥, 𝑦, 𝑧give a normal vector: (3, 2, −2)."
+    "The coefficients of 𝑥, 𝑦, 𝑧give a normal vector: (3, 2, −2)."
    ],
    "misconceptions": [],
    "format": "short",
@@ -46616,7 +46616,7 @@ window.CONTENT = {
    "solution": [
     "The first two normals are independent.",
     "To contain their line, the third equation must be a linear combination.",
-    "Matching the 𝑥 and 𝑧 coeﬀicients gives multipliers 1, 1, so 𝑘 = 1 − 1 = 0 and 𝑐 = 1(1) + 1(0) = 1."
+    "Matching the 𝑥 and 𝑧 coefficients gives multipliers 1, 1, so 𝑘 = 1 − 1 = 0 and 𝑐 = 1(1) + 1(0) = 1."
    ],
    "misconceptions": [],
    "format": "short",
@@ -46641,7 +46641,7 @@ window.CONTENT = {
    "solution": [
     "The first two normals are independent.",
     "To contain their line, the third equation must be a linear combination.",
-    "Matching the 𝑥 and 𝑧 coeﬀicients gives multipliers 2, 1, so 𝑘 = 2 − 1 = 1 and 𝑐 = 2(2) + 1(1) = 5."
+    "Matching the 𝑥 and 𝑧 coefficients gives multipliers 2, 1, so 𝑘 = 2 − 1 = 1 and 𝑐 = 2(2) + 1(1) = 5."
    ],
    "misconceptions": [],
    "format": "short",
@@ -46666,7 +46666,7 @@ window.CONTENT = {
    "solution": [
     "The first two normals are independent.",
     "To contain their line, the third equation must be a linear combination.",
-    "Matching the 𝑥 and 𝑧 coeﬀicients gives multipliers 1, 2, so 𝑘 = 1 − 2 = −1 and 𝑐 = 1(−1) + 2(3) = 5."
+    "Matching the 𝑥 and 𝑧 coefficients gives multipliers 1, 2, so 𝑘 = 1 − 2 = −1 and 𝑐 = 1(−1) + 2(3) = 5."
    ],
    "misconceptions": [],
    "format": "short",
@@ -47120,7 +47120,7 @@ window.CONTENT = {
    "node": "m-4-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "One clinic records mass in kg and another in lb, but their numerical entries are merged without con- version. What problem results? A. Inconsistent measurement units B. Random allocation to groups C. A larger valid range automatically D. A stratified random sample",
+   "prompt": "One clinic records mass in kg and another in lb, but their numerical entries are merged without conversion. What problem results? A. Inconsistent measurement units B. Random allocation to groups C. A larger valid range automatically D. A stratified random sample",
    "hints": [
     "The same physical mass has different numbers in the two units; convert to one unit before comparison."
    ],
@@ -48479,7 +48479,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Substitute 𝑥 = (𝑢 − 1)/2 and 𝑣 = 3 ̂ 𝑦 + 2.",
-    "The coeﬀicient of 𝑢 becomes 3 × 4/2 = 6."
+    "The coefficient of 𝑢 becomes 3 × 4/2 = 6."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -48501,7 +48501,7 @@ window.CONTENT = {
    ],
    "solution": [
     "3 Substitute 𝑥 = (𝑢 − 2)/3 and 𝑣 = 4 ̂ 𝑦 + 3.",
-    "The coeﬀicient of 𝑢 becomes 4 × 5/3 = 20 3 ."
+    "The coefficient of 𝑢 becomes 4 × 5/3 = 20 3 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -48523,7 +48523,7 @@ window.CONTENT = {
    ],
    "solution": [
     "2 Substitute 𝑥 = (𝑢 − 3)/4 and 𝑣 = 5 ̂ 𝑦 + 4.",
-    "The coeﬀicient of 𝑢 becomes 5 × 6/4 = 15 2 .",
+    "The coefficient of 𝑢 becomes 5 × 6/4 = 15 2 .",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -55003,7 +55003,7 @@ window.CONTENT = {
     "At 𝑥 = 0 the gradient is 1.",
     "For 𝑥 > 0 , the condition is 𝑎 ≤ (𝑥2 + 1)/(2𝑥).",
     "Since (𝑥 − 1)2 ≥ 0 , this right-hand side is at least 1, with equality at 𝑥 = 1 in the interval.",
-    "Thus 𝑎 ≤ 1 is necessary and suﬀicient."
+    "Thus 𝑎 ≤ 1 is necessary and sufficient."
    ],
    "misconceptions": [],
    "format": "short",
@@ -55678,7 +55678,7 @@ window.CONTENT = {
    "solution": [
     "The derivative is 3𝑥2 + 2𝑎𝑥 + 𝑏.",
     "A repeated root at 1 requires 𝑓 ′(𝑥) = 3(𝑥 − 1)2.",
-    "Comparing coeﬀicients gives 𝑎 = −3 and 𝑏 = 3 ."
+    "Comparing coefficients gives 𝑎 = −3 and 𝑏 = 3 ."
    ],
    "misconceptions": [],
    "format": "short",
@@ -55704,7 +55704,7 @@ window.CONTENT = {
    "solution": [
     "The derivative is 3𝑥2 +2𝑎𝑥+𝑏.",
     "A repeated root at −2 requires 𝑓 ′(𝑥) = 3(𝑥+2)2.",
-    "Comparing coeﬀicients gives 𝑎 = 6 and 𝑏 = 12."
+    "Comparing coefficients gives 𝑎 = 6 and 𝑏 = 12."
    ],
    "misconceptions": [],
    "format": "short",
@@ -55729,7 +55729,7 @@ window.CONTENT = {
    "solution": [
     "The derivative is 3𝑥2 + 2𝑎𝑥 + 𝑏.",
     "A repeated root at 3 requires 𝑓 ′(𝑥) = 3(𝑥 − 3)2.",
-    "Comparing coeﬀicients gives 𝑎 = −9 and 𝑏 = 27."
+    "Comparing coefficients gives 𝑎 = −9 and 𝑏 = 27."
    ],
    "misconceptions": [],
    "format": "short",
@@ -56029,10 +56029,10 @@ window.CONTENT = {
    "minutes": 3,
    "prompt": "Differentiate 7𝑥6 − 4𝑥−5 + 3, then find the derivative at 𝑥 = 1.",
    "hints": [
-    "The power rule multiplies each coeﬀicient by its exponent and reduces the exponent by one."
+    "The power rule multiplies each coefficient by its exponent and reduces the exponent by one."
    ],
    "solution": [
-    "The power rule multiplies each coeﬀicient by its exponent and reduces the exponent by one.",
+    "The power rule multiplies each coefficient by its exponent and reduces the exponent by one.",
     "The constant contributes zero.",
     "At 1, the two nonzero terms sum to 42 + 20 = 62."
    ],
@@ -56309,10 +56309,10 @@ window.CONTENT = {
    "minutes": 5,
    "prompt": "Let 𝑓(𝑥) = 2𝑥3 + 𝑎𝑥2 + 𝑏𝑥 + 1. The gradient is zero at 𝑥 = −2 and 𝑥 = 3 . Find 𝑎, 𝑏, then calculate 𝑓′(0).",
    "hints": [
-    "The leading derivative coeﬀicient is 6, so 𝑓′(𝑥) = 6(𝑥 + 2)(𝑥 − 3) = 6𝑥2 − 6𝑥 − 36."
+    "The leading derivative coefficient is 6, so 𝑓′(𝑥) = 6(𝑥 + 2)(𝑥 − 3) = 6𝑥2 − 6𝑥 − 36."
    ],
    "solution": [
-    "The leading derivative coeﬀicient is 6, so 𝑓′(𝑥) = 6(𝑥 + 2)(𝑥 − 3) = 6𝑥2 − 6𝑥 − 36.",
+    "The leading derivative coefficient is 6, so 𝑓′(𝑥) = 6(𝑥 + 2)(𝑥 − 3) = 6𝑥2 − 6𝑥 − 36.",
     "Comparing with 6𝑥2 + 2𝑎𝑥 + 𝑏 gives 𝑎 = −3, 𝑏 = −36."
    ],
    "misconceptions": [],
@@ -56361,7 +56361,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The left side simplifies to 𝑎𝑥3 − 𝑐𝑥 − 2𝑑.",
-    "Matching coeﬀicients gives 𝑎 = 4, 𝑐 = 3, 𝑑 = −5 , while 𝑏 is initially free.",
+    "Matching coefficients gives 𝑎 = 4, 𝑐 = 3, 𝑑 = −5 , while 𝑏 is initially free.",
     "At 1, 4 + 𝑏 + 3 − 5 = 6, so 𝑏 = 4."
    ],
    "misconceptions": [],
@@ -60753,7 +60753,7 @@ window.CONTENT = {
    "node": "m-5-7",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For 𝑓(𝑥) = 𝑥𝑒−𝑥, find the interval where the function is decreasing and concave up, using strict deriva- tive inequalities.",
+   "prompt": "For 𝑓(𝑥) = 𝑥𝑒−𝑥, find the interval where the function is decreasing and concave up, using strict derivative inequalities.",
    "hints": [
     "The derivatives are 𝑓′ = 𝑒−𝑥(1 − 𝑥)and 𝑓″ = 𝑒−𝑥(𝑥 − 2)."
    ],
@@ -60855,7 +60855,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The second derivative is 12𝑥2 + 6𝑎𝑥 + 12.",
-    "Its leading coeﬀicient is positive, so nonnegativity everywhere is equivalent to discriminant 36𝑎2 − 576 ≤ 0.",
+    "Its leading coefficient is positive, so nonnegativity everywhere is equivalent to discriminant 36𝑎2 − 576 ≤ 0.",
     "Hence 𝑎2 ≤ 16.",
     "Equality allows one zero without negative curvature."
    ],
@@ -61039,10 +61039,10 @@ window.CONTENT = {
    "minutes": 5,
    "prompt": "A quartic is 𝑓(𝑥) = 𝑥4 + 𝑎𝑥3 + 𝑏𝑥2 + 𝑐𝑥 + 𝑑. Its second derivative changes sign at 𝑥 = −1 and 𝑥 = 2. Also 𝑓′(0) = 5 and 𝑓(0) = 1. Determine 𝑓(𝑥).",
    "hints": [
-    "The leading second-derivative coeﬀicient is 12, so 𝑓″(𝑥) = 12(𝑥 + 1)(𝑥 − 2) = 12𝑥2 − 12𝑥 − 24."
+    "The leading second-derivative coefficient is 12, so 𝑓″(𝑥) = 12(𝑥 + 1)(𝑥 − 2) = 12𝑥2 − 12𝑥 − 24."
    ],
    "solution": [
-    "The leading second-derivative coeﬀicient is 12, so 𝑓″(𝑥) = 12(𝑥 + 1)(𝑥 − 2) = 12𝑥2 − 12𝑥 − 24.",
+    "The leading second-derivative coefficient is 12, so 𝑓″(𝑥) = 12(𝑥 + 1)(𝑥 − 2) = 12𝑥2 − 12𝑥 − 24.",
     "Compare with 12𝑥2 + 6𝑎𝑥 + 2𝑏, giving 𝑎 = −2, 𝑏 = −12.",
     "The remaining conditions give 𝑐 = 5, 𝑑 = 1 .",
     "The simple roots do produce sign changes."
@@ -61069,7 +61069,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The curvature interval has endpoints −1 and 3.",
-    "Since the leading second-derivative coeﬀicient is 12, 𝑓″ = 12(𝑥 + 1)(𝑥 − 3) = 12𝑥2 − 24𝑥 − 36.",
+    "Since the leading second-derivative coefficient is 12, 𝑓″ = 12(𝑥 + 1)(𝑥 − 3) = 12𝑥2 − 24𝑥 − 36.",
     "Matching gives 𝑎 = −4, 𝑏 = −18.",
     "The tangent at zero supplies 𝑓′(0) = 𝑐 = 3 and 𝑓(0) = 𝑑 = −2.",
     "Answers are followed by the essential working."
@@ -61092,10 +61092,10 @@ window.CONTENT = {
    "minutes": 2,
    "prompt": "Find the minimum value of 𝑓(𝑥) = (𝑥 − 2) 2 + 3 for real 𝑥.",
    "hints": [
-    "The squared term is non-negative and its coeﬀicient is positive."
+    "The squared term is non-negative and its coefficient is positive."
    ],
    "solution": [
-    "The squared term is non-negative and its coeﬀicient is positive.",
+    "The squared term is non-negative and its coefficient is positive.",
     "It is zero at 𝑥 = 2, where the minimum value is 3."
    ],
    "misconceptions": [],
@@ -61114,10 +61114,10 @@ window.CONTENT = {
    "minutes": 2,
    "prompt": "Find the minimum value of 𝑓(𝑥) = 2 (𝑥 + 1) 2 − 4 for real 𝑥.",
    "hints": [
-    "The squared term is non-negative and its coeﬀicient is positive."
+    "The squared term is non-negative and its coefficient is positive."
    ],
    "solution": [
-    "The squared term is non-negative and its coeﬀicient is positive.",
+    "The squared term is non-negative and its coefficient is positive.",
     "It is zero at 𝑥 = −1, where the minimum value is −4."
    ],
    "misconceptions": [],
@@ -61136,10 +61136,10 @@ window.CONTENT = {
    "minutes": 2,
    "prompt": "Find the minimum value of 𝑓(𝑥) = 3 (𝑥 − 3) 2 + 5 for real 𝑥.",
    "hints": [
-    "The squared term is non-negative and its coeﬀicient is positive."
+    "The squared term is non-negative and its coefficient is positive."
    ],
    "solution": [
-    "The squared term is non-negative and its coeﬀicient is positive.",
+    "The squared term is non-negative and its coefficient is positive.",
     "It is zero at 𝑥 = 3, where the minimum value is 5."
    ],
    "misconceptions": [],
@@ -63976,7 +63976,7 @@ window.CONTENT = {
     "2(3−2𝑥)+ 𝐶.",
     "Let 𝑢 = 3 − 2𝑥 , so 𝑑𝑢 = −2 𝑑𝑥.",
     "The integral becomes − 1 2 ∫𝑢−2𝑑𝑢 = 1 2 𝑢−1 + 𝐶 .",
-    "The two negative factors give a positive coeﬀicient."
+    "The two negative factors give a positive coefficient."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -64072,7 +64072,7 @@ window.CONTENT = {
     "2 ln(5𝑥2 + 2𝑥 + 7) + 𝐶.",
     "The numerator is half the derivative of the denominator.",
     "Hence the integral is half its logarithm.",
-    "The quadratic is always positive because its leading coeﬀicient is positive and its discriminant is negative, so absolute-value signs are optional here."
+    "The quadratic is always positive because its leading coefficient is positive and its discriminant is negative, so absolute-value signs are optional here."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -64279,7 +64279,7 @@ window.CONTENT = {
    "solution": [
     "4 ln(𝑥4 + 4𝑥2 + 1) + 𝐶.",
     "The derivative of the denominator is 4𝑥3 + 8𝑥 = 4(𝑥3 + 2𝑥).",
-    "Reverse the logarithmic chain rule with coeﬀicient 1/4.",
+    "Reverse the logarithmic chain rule with coefficient 1/4.",
     "The denominator is positive for all real 𝑥, so the logarithm is defined everywhere."
    ],
    "misconceptions": [],
@@ -64611,7 +64611,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Differentiating the proposed expression gives 𝑒−𝑥[−𝐴𝑥2 + (2𝐴 − 𝐵)𝑥 + 𝐵 − 𝐶].",
-    "Match coeﬀicients with 𝑒−𝑥(𝑥2 − 2𝑥 + 1): −𝐴 = 1, 2𝐴 − 𝐵 = −2, 𝐵 − 𝐶 = 1 .",
+    "Match coefficients with 𝑒−𝑥(𝑥2 − 2𝑥 + 1): −𝐴 = 1, 2𝐴 − 𝐵 = −2, 𝐵 − 𝐶 = 1 .",
     "Thus the antiderivative is −(𝑥2 + 1)𝑒−𝑥, whose change from 0 to 1 is −2/𝑒 − (−1).",
     "Answers are followed by the essential working."
    ],
@@ -66160,10 +66160,10 @@ window.CONTENT = {
    "minutes": 5,
    "prompt": "For 𝑓(𝑥) = 1/(𝑥 + 1), write 𝑓 (4)(𝑥) = 𝐶/(𝑥 + 1)5. Find 𝐶.",
    "hints": [
-    "Each differentiation multiplies the coeﬀicient by the next negative integer."
+    "Each differentiation multiplies the coefficient by the next negative integer."
    ],
    "solution": [
-    "Each differentiation multiplies the coeﬀicient by the next negative integer.",
+    "Each differentiation multiplies the coefficient by the next negative integer.",
     "Thus 𝐶 = (−1)44!",
     "= 24."
    ],
@@ -66183,10 +66183,10 @@ window.CONTENT = {
    "minutes": 5,
    "prompt": "For 𝑓(𝑥) = 1/(𝑥 + 2), write 𝑓 (5)(𝑥) = 𝐶/(𝑥 + 2)6. Find 𝐶.",
    "hints": [
-    "Each differentiation multiplies the coeﬀicient by the next negative integer."
+    "Each differentiation multiplies the coefficient by the next negative integer."
    ],
    "solution": [
-    "Each differentiation multiplies the coeﬀicient by the next negative integer.",
+    "Each differentiation multiplies the coefficient by the next negative integer.",
     "Thus 𝐶 = (−1)55!",
     "= −120."
    ],
@@ -66206,10 +66206,10 @@ window.CONTENT = {
    "minutes": 5,
    "prompt": "For 𝑓(𝑥) = 1/(𝑥 + 3), write 𝑓 (6)(𝑥) = 𝐶/(𝑥 + 3)7. Find 𝐶.",
    "hints": [
-    "Each differentiation multiplies the coeﬀicient by the next negative integer."
+    "Each differentiation multiplies the coefficient by the next negative integer."
    ],
    "solution": [
-    "Each differentiation multiplies the coeﬀicient by the next negative integer.",
+    "Each differentiation multiplies the coefficient by the next negative integer.",
     "Thus 𝐶 = (−1)66!",
     "= 720."
    ],
@@ -66706,7 +66706,7 @@ window.CONTENT = {
    "solution": [
     "Evenness gives 𝑓(ℎ) = 𝑓(−ℎ), so the symmetric quotient is identically zero for ℎ ≠ 0.",
     "The derivative definition instead uses [𝑓(ℎ) − 𝑓(0)]/ℎ = |ℎ|/ℎ, with left and right limits −1 and 1.",
-    "A symmetric quotient is not suﬀicient to test differentiability."
+    "A symmetric quotient is not sufficient to test differentiability."
    ],
    "misconceptions": [],
    "format": "short",
@@ -66752,7 +66752,7 @@ window.CONTENT = {
    "solution": [
     "(1+2𝑥)𝑛 ; 𝑓(5)(0) = 768.",
     "The first derivative is 2/(1 + 2𝑥).",
-    "Each further differentiation multiplies the coeﬀicient by the next negative integer and by 2, while increasing the denominator power by one.",
+    "Each further differentiation multiplies the coefficient by the next negative integer and by 2, while increasing the denominator power by one.",
     "This produces the stated formula.",
     "For 𝑛 = 5, its value at zero is 4!",
     "25 = 768."
@@ -66924,8 +66924,8 @@ window.CONTENT = {
    "solution": [
     "Write 𝑝 = 𝑎𝑥 3 + 𝑏𝑥2 + 𝑐𝑥 + 𝑑 .",
     "Its quotient is 3𝑎𝑥2 + 3𝑎𝑥ℎ + 𝑎ℎ2 + 2𝑏𝑥 + 𝑏ℎ + 𝑐 .",
-    "Comparing the coeﬀicients of 𝑥2, 𝑥, 1 gives 𝑎 = 2, 𝑏 = 5, 𝑐 = −4 , while 𝑑 = 𝑝(0) = 7.",
-    "The other coeﬀicients are then 𝐴 = 3𝑎 = 6, 𝐵 = 𝑎 = 2, 𝐶 = 𝑏 = 5 .",
+    "Comparing the coefficients of 𝑥2, 𝑥, 1 gives 𝑎 = 2, 𝑏 = 5, 𝑐 = −4 , while 𝑑 = 𝑝(0) = 7.",
+    "The other coefficients are then 𝐴 = 3𝑎 = 6, 𝐵 = 𝑎 = 2, 𝐶 = 𝑏 = 5 .",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -67461,7 +67461,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Near zero, 1 − cos(2𝑥) = 2𝑥2 + 𝑂(𝑥4), while 𝑥sin(3𝑥) = 3𝑥2 + 𝑂(𝑥4).",
-    "Divide by 𝑥2 and take the ratio of the limiting coeﬀicients to obtain 2/3."
+    "Divide by 𝑥2 and take the ratio of the limiting coefficients to obtain 2/3."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -67642,10 +67642,10 @@ window.CONTENT = {
    "minutes": 3,
    "prompt": "Evaluate lim 𝑥→0 sin(2𝑥) sin 𝑥 − 2 𝑥2 .",
    "hints": [
-    "For nonzero 𝑥 suﬀiciently close to zero, sin (2𝑥)/sin 𝑥 = 2 cos 𝑥."
+    "For nonzero 𝑥 sufficiently close to zero, sin (2𝑥)/sin 𝑥 = 2 cos 𝑥."
    ],
    "solution": [
-    "For nonzero 𝑥 suﬀiciently close to zero, sin (2𝑥)/sin 𝑥 = 2 cos 𝑥.",
+    "For nonzero 𝑥 sufficiently close to zero, sin (2𝑥)/sin 𝑥 = 2 cos 𝑥.",
     "The expression is therefore 2(cos 𝑥 − 1)/𝑥2, whose limit is 2(−1/2) = −1."
    ],
    "misconceptions": [],
@@ -67761,7 +67761,7 @@ window.CONTENT = {
    "solution": [
     "The numerator is 𝑥3/3 + 𝑂(𝑥4), from the logarithmic expansion.",
     "Also sin 3 𝑥 = 𝑥 3(sin 𝑥/𝑥)3, and the factor in brackets tends to 1.",
-    "Thus the leading cubic coeﬀicients have ratio 1/3."
+    "Thus the leading cubic coefficients have ratio 1/3."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -67831,7 +67831,7 @@ window.CONTENT = {
    "solution": [
     "Expand 𝑒𝑥2 = 1 + 𝑥 2 + 𝑥4/2 + 𝑂(𝑥6)and cos 𝑥 = 1 − 𝑥 2/2 + 𝑥4/24 + 𝑂(𝑥6).",
     "Subtraction cancels the constant terms, and the prescribed 3𝑥2/2 cancels the quadratic term.",
-    "The remaining coeﬀicient is 1/2 − 1/24 = 11/24."
+    "The remaining coefficient is 1/2 − 1/24 = 11/24."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -67850,10 +67850,10 @@ window.CONTENT = {
    "minutes": 5,
    "prompt": "Evaluate lim 𝑥→0 sin 𝑥 − 𝑥cos 𝑥 𝑥3 .",
    "hints": [
-    "After one application of l'Hopital's rule, the numerator derivative is 𝑥sin 𝑥 and the denominator deriva- tive is 3𝑥2."
+    "After one application of l'Hopital's rule, the numerator derivative is 𝑥sin 𝑥 and the denominator derivative is 3𝑥2."
    ],
    "solution": [
-    "After one application of l'Hopital's rule, the numerator derivative is 𝑥sin 𝑥 and the denominator deriva- tive is 3𝑥2.",
+    "After one application of l'Hopital's rule, the numerator derivative is 𝑥sin 𝑥 and the denominator derivative is 3𝑥2.",
     "Their ratio is sin 𝑥/(3𝑥), which tends to 1/3."
    ],
    "misconceptions": [],
@@ -67877,9 +67877,9 @@ window.CONTENT = {
    ],
    "solution": [
     "Expand 𝑒2𝑥 = 1 + 2𝑥 + 2𝑥 2 + 4𝑥3/3 + 𝑂(𝑥4).",
-    "After division by 𝑥3, any nonzero linear or quadratic coeﬀicient would produce an unbounded term.",
+    "After division by 𝑥3, any nonzero linear or quadratic coefficient would produce an unbounded term.",
     "Thus 𝑎 = 2, 𝑏 = 2.",
-    "The surviving cubic coeﬀicient gives limit 4/3."
+    "The surviving cubic coefficient gives limit 4/3."
    ],
    "misconceptions": [],
    "format": "short",
@@ -67902,7 +67902,7 @@ window.CONTENT = {
    "solution": [
     "The numerator expands as (𝑎 − 2)𝑥 − 𝑎2𝑥2/2 + 𝑂(𝑥3).",
     "Finiteness after division by 𝑥2 requires 𝑎 = 2 .",
-    "The quadratic coeﬀicient is then −𝑎2/2 = −2 .",
+    "The quadratic coefficient is then −𝑎2/2 = −2 .",
     "For this value the logarithm is defined throughout a neighbourhood of zero."
    ],
    "misconceptions": [],
@@ -68024,7 +68024,7 @@ window.CONTENT = {
     "Combine the fractions: [ln(1+𝑥)−𝑥]/[𝑥ln(1+𝑥)].",
     "The numerator is −𝑥2/2+𝑂(𝑥3)and the denominator is 𝑥2 + 𝑂(𝑥3).",
     "Their ratio therefore tends to −1/2.",
-    "The logarithm is nonzero for suﬀiciently small nonzero 𝑥."
+    "The logarithm is nonzero for sufficiently small nonzero 𝑥."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -68072,8 +68072,8 @@ window.CONTENT = {
    ],
    "solution": [
     "Subtract the standard expansions to obtain ln (1 + 𝑥) −sin 𝑥 = −𝑥2/2 + 𝑥3/2 − 𝑥4/4 + 𝑂(𝑥5).",
-    "Finiteness after division by 𝑥4 forces the quadratic and cubic coeﬀicients to vanish, so 𝑎 = 1/2, 𝑏 = −1/2 .",
-    "The remaining fourth-order coeﬀicient is −1/4.",
+    "Finiteness after division by 𝑥4 forces the quadratic and cubic coefficients to vanish, so 𝑎 = 1/2, 𝑏 = −1/2 .",
+    "The remaining fourth-order coefficient is −1/4.",
     "Answers are followed by the essential working."
    ],
    "misconceptions": [],
@@ -68995,7 +68995,7 @@ window.CONTENT = {
     "13 , 𝑦′′ = − 660 2197 .",
     "First 2𝑥𝑦 + (𝑥2 + 3𝑦2)𝑦′ = 0, so 𝑦′ = −4/13.",
     "A second differentiation gives 2𝑦 + 4𝑥𝑦′ + 6𝑦(𝑦′)2 + (𝑥2 + 3𝑦2)𝑦′′ = 0.",
-    "The non- 𝑦′′terms sum to 660/169, and the coeﬀicient of 𝑦′′is 13."
+    "The non- 𝑦′′terms sum to 660/169, and the coefficient of 𝑦′′is 13."
    ],
    "misconceptions": [],
    "format": "short",
@@ -69022,7 +69022,7 @@ window.CONTENT = {
     "The first derivative equation is 2𝑥 + 𝑘𝑦 + (𝑘𝑥 + 2𝑦)𝑦′ = 0.",
     "Horizontal tangency gives 4 + 𝑘 = 0 , hence 𝑘 = −4 .",
     "Substitution in the curve gives 𝑐 = −3 .",
-    "Differentiating again and setting 𝑦′ = 0 gives 2 + (𝑘𝑥 + 2𝑦)𝑦′′ = 0; the coeﬀicient is −6."
+    "Differentiating again and setting 𝑦′ = 0 gives 2 + (𝑘𝑥 + 2𝑦)𝑦′′ = 0; the coefficient is −6."
    ],
    "misconceptions": [],
    "format": "short",
@@ -70359,7 +70359,7 @@ window.CONTENT = {
    ],
    "solution": [
     "2 ln(13/9) − 2 arctan(2/3), at 𝑥 = −2/3.",
-    "Differentiation gives 𝐹 ′ = (2𝑎𝑥 + 𝑏)/(𝑥2 + 1), so coeﬀicient matching gives 𝑎 = 3/2, 𝑏 = 2 .",
+    "Differentiation gives 𝐹 ′ = (2𝑎𝑥 + 𝑏)/(𝑥2 + 1), so coefficient matching gives 𝑎 = 3/2, 𝑏 = 2 .",
     "Since the denominator is positive, the derivative changes from negative to positive at −2/3.",
     "Thus this is a global minimum, whose value follows by substitution and the oddness of arctan."
    ],
@@ -71559,7 +71559,7 @@ window.CONTENT = {
    "solution": [
     "Expand the square and calculate the three moments by parts: ∫ 1 0 𝑒𝑥𝑑𝑥 = 𝑒 − 1 , ∫ 1 0 𝑥𝑒𝑥𝑑𝑥 = 1 , and ∫ 1 0 𝑥2𝑒𝑥𝑑𝑥 = 𝑒−2.",
     "Substitute to obta in the quadratic in 𝑎.",
-    "Its leading coeﬀicient is positive; completing the square or differentiating gives the stated minimum."
+    "Its leading coefficient is positive; completing the square or differentiating gives the stated minimum."
    ],
    "misconceptions": [],
    "format": "short",
@@ -71657,7 +71657,7 @@ window.CONTENT = {
     "Split the integral into 𝐽1 − 𝐽 2, where 𝐽𝑛 = ∫ 1 0 𝑥𝑛 ln(1 + 𝑥)𝑑𝑥.",
     "Parts gives 𝐽𝑛 = ln 2/(𝑛 + 1) − 1 𝑛+1 ∫ 1 0 𝑥𝑛+1/(1 + 𝑥)𝑑𝑥.",
     "Polynomial division yields 𝐽1 = 1/4 and 𝐽2 = (2/3)ln 2 − 5/18.",
-    "Subtrac- t."
+    "Subtract."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -72243,7 +72243,7 @@ window.CONTENT = {
    "solution": [
     "The positive boundary is 𝑥 = 3√1 − 𝑦2/4.",
     "Thus 𝐴 = 3 ∫ 2 0 √1 − 𝑦2/4𝑑𝑦.",
-    "Under the supplied substitu- tion this becomes 6∫ 𝜋/2 0 cos2 𝜃𝑑𝜃 = 6(𝜋/4) = 3𝜋/2."
+    "Under the supplied substitution this becomes 6∫ 𝜋/2 0 cos2 𝜃𝑑𝜃 = 6(𝜋/4) = 3𝜋/2."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -74083,7 +74083,7 @@ window.CONTENT = {
    "solution": [
     "Separation gives arctan 𝑦 = arctan 𝑥 + 𝜋/4 on the branch through zero.",
     "The tangent addition formula gives 𝑦 = (1 + 𝑥)/(1 − 𝑥); its pole at 1 ends the interval, which extends indefinitely to the left.",
-    "Multipli- cation by 1 − 𝑥gives limit 2.",
+    "Multiplication by 1 − 𝑥gives limit 2.",
     "Finally 𝑦 = −1 + 2/(1 − 𝑥), so the area is [−𝑥 − 2 ln(1 − 𝑥)]1/2 0 = 2 ln 2 − 1/2.",
     "Answers are followed by the essential working."
    ],
@@ -74103,13 +74103,13 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "Find the coeﬀicient of 𝑥3 in the Maclaurin expansion of 𝑒2𝑥.",
+   "prompt": "Find the coefficient of 𝑥3 in the Maclaurin expansion of 𝑒2𝑥.",
    "hints": [
     "3 The term of degree 3 is (2𝑥)3/3!."
    ],
    "solution": [
     "3 The term of degree 3 is (2𝑥)3/3!.",
-    "Its coeﬀicient is 8/3!",
+    "Its coefficient is 8/3!",
     "= 4 3 ."
    ],
    "misconceptions": [],
@@ -74126,13 +74126,13 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "Find the coeﬀicient of 𝑥4 in the Maclaurin expansion of 𝑒3𝑥.",
+   "prompt": "Find the coefficient of 𝑥4 in the Maclaurin expansion of 𝑒3𝑥.",
    "hints": [
     "8 The term of degree 4 is (3𝑥)4/4!."
    ],
    "solution": [
     "8 The term of degree 4 is (3𝑥)4/4!.",
-    "Its coeﬀicient is 81/4!",
+    "Its coefficient is 81/4!",
     "= 27 8 ."
    ],
    "misconceptions": [],
@@ -74149,13 +74149,13 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "Find the coeﬀicient of 𝑥5 in the Maclaurin expansion of 𝑒1𝑥.",
+   "prompt": "Find the coefficient of 𝑥5 in the Maclaurin expansion of 𝑒1𝑥.",
    "hints": [
     "120 The term of degree 5 is (1𝑥)5/5!."
    ],
    "solution": [
     "120 The term of degree 5 is (1𝑥)5/5!.",
-    "Its coeﬀicient is 1/5!",
+    "Its coefficient is 1/5!",
     "= 1 120 ."
    ],
    "misconceptions": [],
@@ -74172,14 +74172,14 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "Find the coeﬀicient of 𝑥3 in the Maclaurin expansion of sin (2𝑥).",
+   "prompt": "Find the coefficient of 𝑥3 in the Maclaurin expansion of sin (2𝑥).",
    "hints": [
     "3 Use sin (2𝑥) = 2𝑥 − (2𝑥)3/3!"
    ],
    "solution": [
     "3 Use sin (2𝑥) = 2𝑥 − (2𝑥)3/3!",
     "+ ⋯.",
-    "The required coeﬀicient is − 4 3 ."
+    "The required coefficient is − 4 3 ."
    ],
    "misconceptions": [],
    "format": "short",
@@ -74197,7 +74197,7 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "Find the coeﬀicient of 𝑥4 in the Maclaurin expansion of cos (3𝑥).",
+   "prompt": "Find the coefficient of 𝑥4 in the Maclaurin expansion of cos (3𝑥).",
    "hints": [
     "8 Use cos (3𝑥) = 1 − (3𝑥)2/2!"
    ],
@@ -74205,7 +74205,7 @@ window.CONTENT = {
     "8 Use cos (3𝑥) = 1 − (3𝑥)2/2!",
     "+ (3𝑥)4/4!",
     "+ ⋯.",
-    "The required coeﬀicient is 27 8 ."
+    "The required coefficient is 27 8 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -74221,13 +74221,13 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "Find the coeﬀicient of 𝑥3 in the Maclaurin expansion of arctan (2𝑥).",
+   "prompt": "Find the coefficient of 𝑥3 in the Maclaurin expansion of arctan (2𝑥).",
    "hints": [
     "3 Use arctan (2𝑥) = 2𝑥 − (2𝑥)3/3 + ⋯."
    ],
    "solution": [
     "3 Use arctan (2𝑥) = 2𝑥 − (2𝑥)3/3 + ⋯.",
-    "The required coeﬀicient is − 8 3 ."
+    "The required coefficient is − 8 3 ."
    ],
    "misconceptions": [],
    "format": "short",
@@ -74245,13 +74245,13 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find the coeﬀicient of 𝑥4 in the Maclaurin expansion of ln (2𝑥 + 1).",
+   "prompt": "Find the coefficient of 𝑥4 in the Maclaurin expansion of ln (2𝑥 + 1).",
    "hints": [
     "Use ln (1 + 𝑢) = 𝑢 − 𝑢2/2 + 𝑢3/3 − 𝑢4/4 + ⋯, with 𝑢 = 2𝑥."
    ],
    "solution": [
     "Use ln (1 + 𝑢) = 𝑢 − 𝑢2/2 + 𝑢3/3 − 𝑢4/4 + ⋯, with 𝑢 = 2𝑥.",
-    "The resulting coeﬀicient is −4."
+    "The resulting coefficient is −4."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -74267,13 +74267,13 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find the coeﬀicient of 𝑥3 in the Maclaurin expansion of 1 3𝑥+1 .",
+   "prompt": "Find the coefficient of 𝑥3 in the Maclaurin expansion of 1 3𝑥+1 .",
    "hints": [
     "Use (1 + 𝑢)−1 = 1 − 𝑢 + 𝑢2 − 𝑢3 + ⋯, with 𝑢 = 3𝑥."
    ],
    "solution": [
     "Use (1 + 𝑢)−1 = 1 − 𝑢 + 𝑢2 − 𝑢3 + ⋯, with 𝑢 = 3𝑥.",
-    "The resulting coeﬀicient is −27."
+    "The resulting coefficient is −27."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -74289,13 +74289,13 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find the coeﬀicient of 𝑥3 in the Maclaurin expansion of √ 1 − 2𝑥.",
+   "prompt": "Find the coefficient of 𝑥3 in the Maclaurin expansion of √ 1 − 2𝑥.",
    "hints": [
-    "2 Use the binomial coeﬀicient (1/2 3 ) = 1/16, multiplied by (−2)3."
+    "2 Use the binomial coefficient (1/2 3 ) = 1/16, multiplied by (−2)3."
    ],
    "solution": [
-    "2 Use the binomial coeﬀicient (1/2 3 ) = 1/16, multiplied by (−2)3.",
-    "The resulting coeﬀicient is − 1 2 ."
+    "2 Use the binomial coefficient (1/2 3 ) = 1/16, multiplied by (−2)3.",
+    "The resulting coefficient is − 1 2 ."
    ],
    "misconceptions": [],
    "format": "short",
@@ -74313,13 +74313,13 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find the coeﬀicient of 𝑥4 in the Maclaurin expansion of 1√𝑥+1 .",
+   "prompt": "Find the coefficient of 𝑥4 in the Maclaurin expansion of 1√𝑥+1 .",
    "hints": [
-    "128 Use the coeﬀicient (−1/2 4 ) = (−1/2)(−3/2)(−5/2)(−7/2)/4!."
+    "128 Use the coefficient (−1/2 4 ) = (−1/2)(−3/2)(−5/2)(−7/2)/4!."
    ],
    "solution": [
-    "128 Use the coeﬀicient (−1/2 4 ) = (−1/2)(−3/2)(−5/2)(−7/2)/4!.",
-    "The resulting coeﬀicient is 35 128 ."
+    "128 Use the coefficient (−1/2 4 ) = (−1/2)(−3/2)(−5/2)(−7/2)/4!.",
+    "The resulting coefficient is 35 128 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -74335,13 +74335,13 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find the coeﬀicient of 𝑥6 in the Maclaurin expansion of 𝑒2𝑥2 .",
+   "prompt": "Find the coefficient of 𝑥6 in the Maclaurin expansion of 𝑒2𝑥2 .",
    "hints": [
     "3 In 𝑒𝑢 = ∑ 𝑢𝑛/𝑛!, put 𝑢 = 2𝑥2."
    ],
    "solution": [
     "3 In 𝑒𝑢 = ∑ 𝑢𝑛/𝑛!, put 𝑢 = 2𝑥2.",
-    "Degree 6 occurs for 𝑛 = 3, giving coeﬀicient 23/3!",
+    "Degree 6 occurs for 𝑛 = 3, giving coefficient 23/3!",
     "= 4/3."
    ],
    "misconceptions": [],
@@ -74358,14 +74358,14 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find the coeﬀicient of 𝑥9 in the Maclaurin expansion of sin (𝑥3).",
+   "prompt": "Find the coefficient of 𝑥9 in the Maclaurin expansion of sin (𝑥3).",
    "hints": [
     "6 Substitute 𝑢 = 𝑥3 into sin 𝑢 = 𝑢 − 𝑢3/3!"
    ],
    "solution": [
     "6 Substitute 𝑢 = 𝑥3 into sin 𝑢 = 𝑢 − 𝑢3/3!",
     "+ ⋯.",
-    "The result begins 𝑥3 − 𝑥9/6 + ⋯, giving coeﬀicient −1/6."
+    "The result begins 𝑥3 − 𝑥9/6 + ⋯, giving coefficient −1/6."
    ],
    "misconceptions": [],
    "format": "short",
@@ -74383,13 +74383,13 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Let 𝐹 (𝑥) =∫ 𝑥 0 ln(1 + 𝑡2) 𝑑𝑡. Find the coeﬀicient of 𝑥5 in its Maclaurin expansion.",
+   "prompt": "Let 𝐹 (𝑥) =∫ 𝑥 0 ln(1 + 𝑡2) 𝑑𝑡. Find the coefficient of 𝑥5 in its Maclaurin expansion.",
    "hints": [
     "10 Since ln(1+𝑡2) = 𝑡2 −𝑡4/2+⋯, termwise integration gives 𝐹 (𝑥) = 𝑥3/3−𝑥5/10+⋯."
    ],
    "solution": [
     "10 Since ln(1+𝑡2) = 𝑡2 −𝑡4/2+⋯, termwise integration gives 𝐹 (𝑥) = 𝑥3/3−𝑥5/10+⋯.",
-    "Thus the coeﬀicient is −1/10."
+    "Thus the coefficient is −1/10."
    ],
    "misconceptions": [],
    "format": "short",
@@ -74407,13 +74407,13 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Find the coeﬀicient of 𝑥5 in the Maclaurin expansion of 𝑑 𝑑𝑥 ln(1 + 𝑥2).",
+   "prompt": "Find the coefficient of 𝑥5 in the Maclaurin expansion of 𝑑 𝑑𝑥 ln(1 + 𝑥2).",
    "hints": [
     "The logarithm expands as 𝑥2 − 𝑥4/2 + 𝑥6/3 + ⋯."
    ],
    "solution": [
     "The logarithm expands as 𝑥2 − 𝑥4/2 + 𝑥6/3 + ⋯.",
-    "Differentiating term by term gives 2𝑥 − 2𝑥3 + 2𝑥5 + ⋯, so the coeﬀicient is 2."
+    "Differentiating term by term gives 2𝑥 − 2𝑥3 + 2𝑥5 + ⋯, so the coefficient is 2."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -74429,13 +74429,13 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find the coeﬀicient of 𝑥5 in the Maclaurin expansion of 𝑒1𝑥 sin 𝑥.",
+   "prompt": "Find the coefficient of 𝑥5 in the Maclaurin expansion of 𝑒1𝑥 sin 𝑥.",
    "hints": [
     "30 Degree 5 comes from degrees (4, 1), (2, 3)and (0, 5) in the two factors."
    ],
    "solution": [
     "30 Degree 5 comes from degrees (4, 1), (2, 3)and (0, 5) in the two factors.",
-    "The coeﬀicient is 1/24 − 1/12 + 1/120 = − 1 30 ."
+    "The coefficient is 1/24 − 1/12 + 1/120 = − 1 30 ."
    ],
    "misconceptions": [],
    "format": "short",
@@ -74453,13 +74453,13 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find the coeﬀicient of 𝑥5 in the Maclaurin expansion of 𝑒2𝑥 sin 𝑥.",
+   "prompt": "Find the coefficient of 𝑥5 in the Maclaurin expansion of 𝑒2𝑥 sin 𝑥.",
    "hints": [
     "120 Degree 5 comes from degrees (4, 1), (2, 3)and (0, 5) in the two factors."
    ],
    "solution": [
     "120 Degree 5 comes from degrees (4, 1), (2, 3)and (0, 5) in the two factors.",
-    "The coeﬀicient is 16/24 − 4/12 + 1/120 = 41 120 ."
+    "The coefficient is 16/24 − 4/12 + 1/120 = 41 120 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -74475,13 +74475,13 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Find the coeﬀicient of 𝑥5 in the Maclaurin expansion of 𝑒3𝑥 sin 𝑥.",
+   "prompt": "Find the coefficient of 𝑥5 in the Maclaurin expansion of 𝑒3𝑥 sin 𝑥.",
    "hints": [
     "30 Degree 5 comes from degrees (4, 1), (2, 3)and (0, 5) in the two factors."
    ],
    "solution": [
     "30 Degree 5 comes from degrees (4, 1), (2, 3)and (0, 5) in the two factors.",
-    "The coeﬀicient is 81/24 − 9/12 + 1/120 = 79 30 ."
+    "The coefficient is 81/24 − 9/12 + 1/120 = 79 30 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -74497,14 +74497,14 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The function 𝑦 satisfies 𝑦′ = 1 + 1𝑥𝑦and 𝑦(0) = 2. Find the coeﬀicient of 𝑥4 in its Maclaurin expansion.",
+   "prompt": "The function 𝑦 satisfies 𝑦′ = 1 + 1𝑥𝑦and 𝑦(0) = 2. Find the coefficient of 𝑥4 in its Maclaurin expansion.",
    "hints": [
     "4 Write 𝑦 = ∑ 𝑎𝑛𝑥𝑛."
    ],
    "solution": [
     "4 Write 𝑦 = ∑ 𝑎𝑛𝑥𝑛.",
     "The equation gives 𝑎0 = 2, 𝑎1 = 1 and (𝑛 + 1)𝑎𝑛+1 = 1𝑎𝑛−1 for 𝑛 ≥ 1.",
-    "The needed chain is 𝑎0 = 2, 𝑎2 = 1, 𝑎4 = 1 4 , so the requested coeﬀicient is 1 4 ."
+    "The needed chain is 𝑎0 = 2, 𝑎2 = 1, 𝑎4 = 1 4 , so the requested coefficient is 1 4 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -74520,14 +74520,14 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The function 𝑦 satisfies 𝑦′ = 3 + 2𝑥𝑦and 𝑦(0) = 1. Find the coeﬀicient of 𝑥5 in its Maclaurin expansion.",
+   "prompt": "The function 𝑦 satisfies 𝑦′ = 3 + 2𝑥𝑦and 𝑦(0) = 1. Find the coefficient of 𝑥5 in its Maclaurin expansion.",
    "hints": [
     "5 Write 𝑦 = ∑ 𝑎𝑛𝑥𝑛."
    ],
    "solution": [
     "5 Write 𝑦 = ∑ 𝑎𝑛𝑥𝑛.",
     "The equation gives 𝑎0 = 1, 𝑎1 = 3 and (𝑛 + 1)𝑎𝑛+1 = 2𝑎𝑛−1 for 𝑛 ≥ 1.",
-    "The needed chain is 𝑎1 = 3, 𝑎3 = 2, 𝑎5 = 4 5 , so the requested coeﬀicient is 4 5 ."
+    "The needed chain is 𝑎1 = 3, 𝑎3 = 2, 𝑎5 = 4 5 , so the requested coefficient is 4 5 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -74543,14 +74543,14 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The function 𝑦 satisfies 𝑦′ = 2 + 3𝑥𝑦and 𝑦(0) = 4. Find the coeﬀicient of 𝑥6 in its Maclaurin expansion.",
+   "prompt": "The function 𝑦 satisfies 𝑦′ = 2 + 3𝑥𝑦and 𝑦(0) = 4. Find the coefficient of 𝑥6 in its Maclaurin expansion.",
    "hints": [
     "4 Write 𝑦 = ∑ 𝑎𝑛𝑥𝑛."
    ],
    "solution": [
     "4 Write 𝑦 = ∑ 𝑎𝑛𝑥𝑛.",
     "The equation gives 𝑎0 = 4, 𝑎1 = 2 and (𝑛 + 1)𝑎𝑛+1 = 3𝑎𝑛−1 for 𝑛 ≥ 1.",
-    "The needed chain is 𝑎0 = 4, 𝑎2 = 6, 𝑎4 = 9 2 , 𝑎6 = 9 4 , so the requested coeﬀicient is 9 4 ."
+    "The needed chain is 𝑎0 = 4, 𝑎2 = 6, 𝑎4 = 9 2 , 𝑎6 = 9 4 , so the requested coefficient is 9 4 ."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -74573,7 +74573,7 @@ window.CONTENT = {
    "solution": [
     "2 𝑥2 − 11 6 𝑥3.",
     "Use 𝑒𝑥 = 1 + 𝑥 + 𝑥2/2 + 𝑥3/6 + ⋯ and cos 2𝑥 = 1 − 2𝑥2 + ⋯.",
-    "Multiplication gives quadratic coeﬀicient 1/2 − 2 = −3/2 and cubic coeﬀicient 1/6 − 2 = −11/6."
+    "Multiplication gives quadratic coefficient 1/2 − 2 = −3/2 and cubic coefficient 1/6 − 2 = −11/6."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -74621,7 +74621,7 @@ window.CONTENT = {
    ],
    "solution": [
     "2 𝑥2 − 5 2 𝑥3; estimate 0.98058.",
-    "Use the binomial coeﬀicients for exponent −1/2: 1 − 𝑢/2 + 3𝑢2/8 − 5𝑢3/16 + ⋯, with 𝑢 = 2𝑥 .",
+    "Use the binomial coefficients for exponent −1/2: 1 − 𝑢/2 + 3𝑢2/8 − 5𝑢3/16 + ⋯, with 𝑢 = 2𝑥 .",
     "For 1.04 = 1 + 2(0.02), substitute 𝑥 = 0.02, obtaining 1 − 0.02 + 0.0006 − 0.00002."
    ],
    "misconceptions": [],
@@ -74646,7 +74646,7 @@ window.CONTENT = {
    "solution": [
     "Substitute 𝑢 = 𝑥 + 𝑥2 into sin 𝑢 = 𝑢 − 𝑢3/6 + ⋯.",
     "Up to degree 4, 𝑢3 = 𝑥3 + 3𝑥4 + 𝑂(𝑥5).",
-    "Subtraction gives the stated coeﬀicients."
+    "Subtraction gives the stated coefficients."
    ],
    "misconceptions": [],
    "format": "short",
@@ -74671,7 +74671,7 @@ window.CONTENT = {
    "solution": [
     "Divide ln (1 + 𝑥) = 𝑥 − 𝑥2/2 + 𝑥3/3 − 𝑥4/4 + ⋯ by 𝑥.",
     "The constant term gives the continuous value at zero.",
-    "The coeﬀicient of 𝑥2 is 𝑓′′(0)/2!, giving 2/3."
+    "The coefficient of 𝑥2 is 𝑓′′(0)/2!, giving 2/3."
    ],
    "misconceptions": [],
    "format": "short",
@@ -74695,7 +74695,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Multiply 𝑥 + 𝑥2/2 + 𝑥 3/6 + ⋯ by (1 + 𝑥)−1 = 1 − 𝑥 + 𝑥 2 − 𝑥3 + ⋯ .",
-    "The quadratic coeﬀicient is −1 + 1/2 = −1/2; the cubic coeﬀicient is 1 − 1/2 + 1/6 = 2/3."
+    "The quadratic coefficient is −1 + 1/2 = −1/2; the cubic coefficient is 1 − 1/2 + 1/6 = 2/3."
    ],
    "misconceptions": [],
    "format": "short",
@@ -74741,7 +74741,7 @@ window.CONTENT = {
    ],
    "solution": [
     "In arctan 𝑢 = 𝑢 − 𝑢3/3 + 𝑢5/5 − ⋯, substitute 𝑢 = 𝑥2.",
-    "The coeﬀicient of 𝑥6 is −1/3, equal to 𝑓(6)(0)/6!.",
+    "The coefficient of 𝑥6 is −1/3, equal to 𝑓(6)(0)/6!.",
     "Therefore 𝑓(6)(0) = −720/3 = −240."
    ],
    "misconceptions": [],
@@ -74766,7 +74766,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Multiply by 1 − 𝑥2/2 + 𝑥4/24 + 𝑂(𝑥6).",
-    "As the product is 1, the coeﬀicient equations are 𝑎 − 1/2 = 0 and 𝑏 − 𝑎/2 + 1/24 = 0.",
+    "As the product is 1, the coefficient equations are 𝑎 − 1/2 = 0 and 𝑏 − 𝑎/2 + 1/24 = 0.",
     "They give 𝑎 = 1/2, 𝑏 = 1/4 − 1/24 = 5/24."
    ],
    "misconceptions": [],
@@ -74808,11 +74808,11 @@ window.CONTENT = {
    "minutes": 3,
    "prompt": "A smooth function has 𝑓(0) = 2, 𝑓′(0) = −1, 𝑓′′(0) = 6, and 𝑓′′′(0) = 12. Find its cubic Maclaurin polynomial and the resulting estimate of 𝑓(0.1).",
    "hints": [
-    "The coeﬀicient of 𝑥𝑛 is 𝑓(𝑛)(0)/𝑛!."
+    "The coefficient of 𝑥𝑛 is 𝑓(𝑛)(0)/𝑛!."
    ],
    "solution": [
-    "The coeﬀicient of 𝑥𝑛 is 𝑓(𝑛)(0)/𝑛!.",
-    "Thus the quadratic and cubic coeﬀicients are 6/2 = 3 and 12/6 = 2.",
+    "The coefficient of 𝑥𝑛 is 𝑓(𝑛)(0)/𝑛!.",
+    "Thus the quadratic and cubic coefficients are 6/2 = 3 and 12/6 = 2.",
     "Evaluating at 0.1 gives 2 − 0.1 + 0.03 + 0.002 = 1.932."
    ],
    "misconceptions": [],
@@ -74903,7 +74903,7 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "The function 𝑦 satisfies 𝑦′ = 1 + 𝑥 + 𝑦 , 𝑦(0) = 0. Obtain its Maclaurin polynomial of degree 4 by matching coeﬀicients.",
+   "prompt": "The function 𝑦 satisfies 𝑦′ = 1 + 𝑥 + 𝑦 , 𝑦(0) = 0. Obtain its Maclaurin polynomial of degree 4 by matching coefficients.",
    "hints": [
     "Write 𝑦 = 𝑎 1𝑥 + 𝑎2𝑥2 + 𝑎3𝑥3 + 𝑎4𝑥4 + ⋯."
    ],
@@ -74932,8 +74932,8 @@ window.CONTENT = {
    "solution": [
     "Substitute 𝑢 = 𝑥 − 𝑥3/6 + 𝑥5/120 + 𝑂(𝑥7)into 𝑒𝑢 = 1 + 𝑢 + 𝑢2/2 + 𝑢3/6 + 𝑢4/24 + 𝑢5/120 + ⋯.",
     "The cubic contributions −1/6 + 1/6 cancel.",
-    "The quartic coeﬀicient is −1/6 + 1/24 = −1/8; the quintic coeﬀicient is 1/120 − 1/12 + 1/120 = −1/15.",
-    "Multiply coeﬀicients by the respective factorials."
+    "The quartic coefficient is −1/6 + 1/24 = −1/8; the quintic coefficient is 1/120 − 1/12 + 1/120 = −1/15.",
+    "Multiply coefficients by the respective factorials."
    ],
    "misconceptions": [],
    "format": "short",
@@ -74957,9 +74957,9 @@ window.CONTENT = {
    ],
    "solution": [
     "Put 𝑢 = cos 𝑥 − 1 = −𝑥2/2 + 𝑥4/24 − 𝑥6/720 + ⋯ into ln (1 + 𝑢) = 𝑢 − 𝑢2/2 + 𝑢3/3 + ⋯.",
-    "The quartic coeﬀicient is 1/24 − 1/8 = −1/12 .",
-    "The sextic coeﬀicient is −1/720 + 1/48 − 1/24 = −1/45.",
-    "The prescribed cancellations leave that coeﬀicient as the limit."
+    "The quartic coefficient is 1/24 − 1/8 = −1/12 .",
+    "The sextic coefficient is −1/720 + 1/48 − 1/24 = −1/45.",
+    "The prescribed cancellations leave that coefficient as the limit."
    ],
    "misconceptions": [],
    "format": "short",
@@ -74983,8 +74983,8 @@ window.CONTENT = {
    ],
    "solution": [
     "Square 𝑥 − 𝑥2/2 + 𝑥3/3 − 𝑥4/4 + ⋯.",
-    "Degree 4 has coeﬀicient 2/3 + 1/4 = 11/12.",
-    "Degree 5 has coeﬀicient −1/2 − 1/3 = −5/6.",
+    "Degree 4 has coefficient 2/3 + 1/4 = 11/12.",
+    "Degree 5 has coefficient −1/2 − 1/3 = −5/6.",
     "Multiplication by 4!",
     "= 24 and 5!",
     "= 120 gives 22 and −100."
@@ -75056,14 +75056,14 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The coeﬀicient of 𝑥 in 𝑒𝑎𝑥(1 + 𝑏𝑥)is zero, and the coeﬀicient of 𝑥2 is −2. Find all real pairs (𝑎, 𝑏)and the corresponding coeﬀicient of 𝑥3.",
+   "prompt": "The coefficient of 𝑥 in 𝑒𝑎𝑥(1 + 𝑏𝑥)is zero, and the coefficient of 𝑥2 is −2. Find all real pairs (𝑎, 𝑏)and the corresponding coefficient of 𝑥3.",
    "hints": [
-    "The linear coeﬀicient is 𝑎 + 𝑏, so 𝑏 = −𝑎."
+    "The linear coefficient is 𝑎 + 𝑏, so 𝑏 = −𝑎."
    ],
    "solution": [
-    "The linear coeﬀicient is 𝑎 + 𝑏, so 𝑏 = −𝑎.",
-    "The quadratic coeﬀicient is 𝑎2/2 + 𝑎𝑏 = −𝑎2/2; equating to −2 gives 𝑎 = ±2.",
-    "The cubic coeﬀicient is 𝑎3/6 + 𝑎2𝑏/2 = −𝑎3/3, giving the two stated values."
+    "The linear coefficient is 𝑎 + 𝑏, so 𝑏 = −𝑎.",
+    "The quadratic coefficient is 𝑎2/2 + 𝑎𝑏 = −𝑎2/2; equating to −2 gives 𝑎 = ±2.",
+    "The cubic coefficient is 𝑎3/6 + 𝑎2𝑏/2 = −𝑎3/3, giving the two stated values."
    ],
    "misconceptions": [],
    "format": "short",
@@ -75081,20 +75081,20 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The continuously extended function 𝑓(𝑥) =sin(𝑎𝑥)/[𝑥(1 + 𝑏𝑥2)]has constant term 2 and coeﬀicient of 𝑥2 equal to −5. Find 𝑎, 𝑏, then its coeﬀicient of 𝑥4.",
+   "prompt": "The continuously extended function 𝑓(𝑥) =sin(𝑎𝑥)/[𝑥(1 + 𝑏𝑥2)]has constant term 2 and coefficient of 𝑥2 equal to −5. Find 𝑎, 𝑏, then its coefficient of 𝑥4.",
    "hints": [
     "Expand sin (𝑎𝑥)/𝑥 = 𝑎 − 𝑎3𝑥2/6 + 𝑎5𝑥4/120 + ⋯, then multiply by 1 − 𝑏𝑥2 + 𝑏2𝑥4 + ⋯."
    ],
    "solution": [
     "Expand sin (𝑎𝑥)/𝑥 = 𝑎 − 𝑎3𝑥2/6 + 𝑎5𝑥4/120 + ⋯, then multiply by 1 − 𝑏𝑥2 + 𝑏2𝑥4 + ⋯.",
-    "The constant gives 𝑎 = 2 ; the quadratic coeﬀicient gives −4/3 − 2𝑏 = −5 , so 𝑏 = 11/6 .",
-    "The quartic coeﬀicient is 𝑎5/120 + 𝑎3𝑏/6 + 𝑎𝑏2 = 4/15 + 22/9 + 121/18 = 283/30."
+    "The constant gives 𝑎 = 2 ; the quadratic coefficient gives −4/3 − 2𝑏 = −5 , so 𝑏 = 11/6 .",
+    "The quartic coefficient is 𝑎5/120 + 𝑎3𝑏/6 + 𝑎𝑏2 = 4/15 + 22/9 + 121/18 = 283/30."
    ],
    "misconceptions": [],
    "format": "short",
    "skill": "calculation",
    "answer": {
-    "text": "𝑎 = 2, 𝑏 = 11/6 ; coeﬀicient 283/30.",
+    "text": "𝑎 = 2, 𝑏 = 11/6 ; coefficient 283/30.",
     "accept": []
    },
    "syllabus": "5.19"
@@ -75104,14 +75104,14 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Choose constants 𝑎, 𝑏, 𝑐so that 𝐹 (𝑥) = 𝑒𝑥 +𝑎 sin 𝑥+𝑏 cos 𝑥+𝑐 has zero coeﬀicients of 1, 𝑥, 𝑥2. Determine the first nonzero term and lim 𝑥→0 𝐹 (𝑥)/𝑥3.",
+   "prompt": "Choose constants 𝑎, 𝑏, 𝑐so that 𝐹 (𝑥) = 𝑒𝑥 +𝑎 sin 𝑥+𝑏 cos 𝑥+𝑐 has zero coefficients of 1, 𝑥, 𝑥2. Determine the first nonzero term and lim 𝑥→0 𝐹 (𝑥)/𝑥3.",
    "hints": [
-    "Coeﬀicient matching gives 1 + 𝑏 + 𝑐 = 0 , 1 + 𝑎 = 0 , and 1/2 − 𝑏/2 = 0."
+    "Coefficient matching gives 1 + 𝑏 + 𝑐 = 0 , 1 + 𝑎 = 0 , and 1/2 − 𝑏/2 = 0."
    ],
    "solution": [
-    "Coeﬀicient matching gives 1 + 𝑏 + 𝑐 = 0 , 1 + 𝑎 = 0 , and 1/2 − 𝑏/2 = 0.",
+    "Coefficient matching gives 1 + 𝑏 + 𝑐 = 0 , 1 + 𝑎 = 0 , and 1/2 − 𝑏/2 = 0.",
     "Thus 𝑎 = −1, 𝑏 = 1, 𝑐 = −2 .",
-    "The cubic coeﬀicient is 1/6 − 𝑎/6 = 1/3, which is nonzero and supplies the limit."
+    "The cubic coefficient is 1/6 − 𝑎/6 = 1/3, which is nonzero and supplies the limit."
    ],
    "misconceptions": [],
    "format": "short",
@@ -75129,22 +75129,22 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Choose 𝑎, 𝑏so that 𝑅(𝑥) = (1+𝑎𝑥)/(1+𝑏𝑥)agrees with 𝑒𝑥 through degree 2. Find lim 𝑥→0[𝑒𝑥 −𝑅(𝑥)]/𝑥3, and state which expression is larger for suﬀiciently small positive 𝑥.",
+   "prompt": "Choose 𝑎, 𝑏so that 𝑅(𝑥) = (1+𝑎𝑥)/(1+𝑏𝑥)agrees with 𝑒𝑥 through degree 2. Find lim 𝑥→0[𝑒𝑥 −𝑅(𝑥)]/𝑥3, and state which expression is larger for sufficiently small positive 𝑥.",
    "hints": [
     "Expand 𝑅 = 1+(𝑎−𝑏)𝑥+(𝑏2 −𝑎𝑏)𝑥2 +(−𝑏3 +𝑎𝑏2)𝑥3 +⋯."
    ],
    "solution": [
     "Expand 𝑅 = 1+(𝑎−𝑏)𝑥+(𝑏2 −𝑎𝑏)𝑥2 +(−𝑏3 +𝑎𝑏2)𝑥3 +⋯.",
     "Matching gives 𝑎−𝑏 = 1 and −𝑏(𝑎−𝑏) = 1/2, so 𝑏 = −1/2, 𝑎 = 1/2.",
-    "Its cubic coeﬀicient is 𝑏2(𝑎−𝑏) = 1/4; subtracting from the exponential coeﬀicient 1/6 gives −1/12."
+    "Its cubic coefficient is 𝑏2(𝑎−𝑏) = 1/4; subtracting from the exponential coefficient 1/6 gives −1/12."
    ],
    "misconceptions": [],
    "format": "short",
    "skill": "calculation",
    "answer": {
-    "text": "𝑎 = 1/2, 𝑏 = −1/2; limit −1/12; 𝑅(𝑥) > 𝑒𝑥 for suﬀiciently small positive 𝑥.",
+    "text": "𝑎 = 1/2, 𝑏 = −1/2; limit −1/12; 𝑅(𝑥) > 𝑒𝑥 for sufficiently small positive 𝑥.",
     "accept": [
-     "𝑎 = 1/2, 𝑏 = -1/2; limit -1/12; 𝑅(𝑥) > 𝑒𝑥 for suﬀiciently small positive 𝑥."
+     "𝑎 = 1/2, 𝑏 = -1/2; limit -1/12; 𝑅(𝑥) > 𝑒𝑥 for sufficiently small positive 𝑥."
     ]
    },
    "syllabus": "5.19"
@@ -75184,7 +75184,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Write 𝑦 = 1 + 𝑎𝑥 + 𝑏𝑥2 + 𝑐𝑥3 + 𝑑𝑥4 + ⋯.",
-    "Matching coeﬀicients in 𝑦′ = 1 + 𝑦2 gives 𝑎 = 2, 2𝑏 = 2𝑎 = 4, 3𝑐 = 𝑎2 + 2𝑏 = 8, and 4𝑑 = 2𝑐 + 2𝑎𝑏 = 16/3 + 8 = 40/3.",
+    "Matching coefficients in 𝑦′ = 1 + 𝑦2 gives 𝑎 = 2, 2𝑏 = 2𝑎 = 4, 3𝑐 = 𝑎2 + 2𝑏 = 8, and 4𝑑 = 2𝑐 + 2𝑎𝑏 = 16/3 + 8 = 40/3.",
     "Thus 𝑑 = 10/3."
    ],
    "misconceptions": [],
@@ -75201,7 +75201,7 @@ window.CONTENT = {
    "node": "m-5-19",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For 𝑦′ = 𝑥 + 𝑦2, 𝑦(0) = 0, find the Maclaurin polynomial of degree 8. Show which powers have nonzero coeﬀicients.",
+   "prompt": "For 𝑦′ = 𝑥 + 𝑦2, 𝑦(0) = 0, find the Maclaurin polynomial of degree 8. Show which powers have nonzero coefficients.",
    "hints": [
     "Writing 𝑦 = ∑ 𝑎𝑛𝑥𝑛 gives 𝑎0 = 𝑎1 = 0, 2𝑎2 = 1, and for subsequent powers (𝑛 + 1)𝑎𝑛+1 = ∑ 𝑛 𝑗=0 𝑎𝑗𝑎𝑛−𝑗."
    ],
@@ -75287,8 +75287,8 @@ window.CONTENT = {
     "Expand 𝑅 = 𝑥+(𝑎−𝑏)𝑥3+(𝑏2−𝑎𝑏)𝑥5+(−𝑏3+𝑎𝑏2)𝑥7+⋯.",
     "Matching arctan 𝑥 = 𝑥−𝑥3/3+𝑥5/5−𝑥7/7+⋯ gives 𝑎 − 𝑏 = −1/3, and 𝑏2 − 𝑎𝑏 = 𝑏/3 = 1/5.",
     "Hence 𝑏 = 3/5, 𝑎 = 4/15.",
-    "The degree-7 coeﬀicient of 𝑅 is 𝑏2(𝑎 − 𝑏) = −3/25.",
-    "The difference coeﬀicient is −1/7 + 3/25 = −4/175."
+    "The degree-7 coefficient of 𝑅 is 𝑏2(𝑎 − 𝑏) = −3/25.",
+    "The difference coefficient is −1/7 + 3/25 = −4/175."
    ],
    "misconceptions": [],
    "format": "short",
@@ -76400,7 +76400,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Initially the resistive force is zero, so there is a downward resultant force.",
-    "As downward speed increas- es, resistance increases and the downward resultant decreases.",
+    "As downward speed increases, resistance increases and the downward resultant decreases.",
     "Consequently the speed continues to increase, but its rate of increase becomes smaller.",
     "At terminal speed the resultant and acceleration are zero."
    ],
@@ -76544,7 +76544,7 @@ window.CONTENT = {
    "solution": [
     "The change in velocity is (−12.0, −4.00)m s−1, so ̄𝐚 = (−6.00, −2.00)m s−2.",
     "Its magnitude is√ 6.002 + 2.002 = 6.32 m s−2, with angle tan −1(2.00/6.00) = 18.4∘ below the negative 𝑥-axis.",
-    "The mea- surements determine only the total velocity change over the interval; many time-varying accelerations could produce the same endpoints."
+    "The measurements determine only the total velocity change over the interval; many time-varying accelerations could produce the same endpoints."
    ],
    "misconceptions": [],
    "format": "short",
@@ -76894,7 +76894,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The initial separation is 𝐿 = √ 30.02 + 20.02 = 36.0555 m.",
-    "Since both objects have the same gravi- tational acceleration, their relative acceleration is zero.",
+    "Since both objects have the same gravitational acceleration, their relative acceleration is zero.",
     "Aiming along the separation therefore gives interception at 𝑡 = 𝐿/𝑢 = 36.0555/25.0 = 1.44222 s.",
     "The target has fallen 1 2 𝑔𝑡2, so the meeting height is 20.0 − 4.905(1.44222)2 = 9.7976 m.",
     "The target reaches the ground after 𝑡𝑔 = √2(20.0)/𝑔.",
@@ -77314,7 +77314,7 @@ window.CONTENT = {
    "node": "p-a-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A block slides down a plane inclined at 30.0∘ to the horizontal. Its coeﬀicient of dynamic friction is 0.200. Find the acceleration down the plane.",
+   "prompt": "A block slides down a plane inclined at 30.0∘ to the horizontal. Its coefficient of dynamic friction is 0.200. Find the acceleration down the plane.",
    "hints": [
     "The normal force is 𝑁 = 𝑚𝑔 cos 30∘, so friction is 𝜇𝑚𝑔 cos 30∘ up the plane."
    ],
@@ -77491,7 +77491,7 @@ window.CONTENT = {
    "node": "p-a-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 3.00 kgblock on a horizontal table is connected over an ideal pulley to a hanging 2.00 kgmass. The coeﬀicient of dynamic friction is 0.200, and the hanging mass moves down. The string is light and inextensible. Find the string tension.",
+   "prompt": "A 3.00 kgblock on a horizontal table is connected over an ideal pulley to a hanging 2.00 kgmass. The coefficient of dynamic friction is 0.200, and the hanging mass moves down. The string is light and inextensible. Find the string tension.",
    "hints": [
     "For the whole system, 𝑎 = [2𝑔 − 0.200(3𝑔)]/(3 + 2) = 2.7468 m s−2."
    ],
@@ -77601,7 +77601,7 @@ window.CONTENT = {
    "node": "p-a-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A car follows a horizontal circle of radius 20.0 m. The coeﬀicient of static friction between tyres and road is 0.500. What is the shortest period for one lap without slipping?",
+   "prompt": "A car follows a horizontal circle of radius 20.0 m. The coefficient of static friction between tyres and road is 0.500. What is the shortest period for one lap without slipping?",
    "hints": [
     "Friction supplies the radial force, so 𝑚𝑣2/𝑟 ≤ 𝜇 𝑠𝑚𝑔 and 𝑣max = √0.500(9.81)(20.0) = 9.90 m s−1."
    ],
@@ -77698,7 +77698,7 @@ window.CONTENT = {
    "node": "p-a-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A 4.00 kg block is pressed against a vertical wall by a constant horizontal force of 60.0 N. The coeﬀicients of static and dynamic friction are 0.500 and 0.400, respectively. The block is released from rest without vertical support. Determine whether it can remain at rest. If it slides, find its acceleration.",
+   "prompt": "A 4.00 kg block is pressed against a vertical wall by a constant horizontal force of 60.0 N. The coefficients of static and dynamic friction are 0.500 and 0.400, respectively. The block is released from rest without vertical support. Determine whether it can remain at rest. If it slides, find its acceleration.",
    "hints": [
     "The horizontal force balance gives 𝑁 = 60.0 N."
    ],
@@ -77837,7 +77837,7 @@ window.CONTENT = {
    "node": "p-a-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "An 8.00 kg crate slides to the right on a horizontal floor. A rope pulls it with a force of 50.0 N at 30.0∘ above the horizontal. The coeﬀicient of dynamic friction is 0.250. Find the normal force and the horizontal acceleration. The crate remains in contact with the floor.",
+   "prompt": "An 8.00 kg crate slides to the right on a horizontal floor. A rope pulls it with a force of 50.0 N at 30.0∘ above the horizontal. The coefficient of dynamic friction is 0.250. Find the normal force and the horizontal acceleration. The crate remains in contact with the floor.",
    "hints": [
     "Zero vertical acceleration gives 𝑁 + 50.0 sin 30.0∘ − 𝑚𝑔 = 0, so 𝑁 = 78.48 − 25.0 = 53.48 N."
    ],
@@ -77886,7 +77886,7 @@ window.CONTENT = {
    "node": "p-a-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A metal sphere of radius 1.00 mm and density 7800 kg m−3 falls through a liquid of density 1000 kg m−3. Its terminal speed is 0.0150 m s−1. Stokes' law applies. Determine the liquid viscosity, including buoy- ancy in the force balance.",
+   "prompt": "A metal sphere of radius 1.00 mm and density 7800 kg m−3 falls through a liquid of density 1000 kg m−3. Its terminal speed is 0.0150 m s−1. Stokes' law applies. Determine the liquid viscosity, including buoyancy in the force balance.",
    "hints": [
     "At terminal speed the net force is zero: (𝜌𝑠 − 𝜌𝑓)𝑉 𝑔 = 6𝜋𝜂𝑟𝑣𝑡, where 𝑉 = 4𝜋𝑟 3/3."
    ],
@@ -77960,14 +77960,14 @@ window.CONTENT = {
    "node": "p-a-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A 2.00 kg parcel rests on the horizontal floor of a bus moving to the right. The bus brakes with acceleration 2.50 m s−2 to the left. The coeﬀicient of static friction between parcel and floor is 0.300. What friction force acts on the parcel while it remains at rest relative to the bus?",
+   "prompt": "A 2.00 kg parcel rests on the horizontal floor of a bus moving to the right. The bus brakes with acceleration 2.50 m s−2 to the left. The coefficient of static friction between parcel and floor is 0.300. What friction force acts on the parcel while it remains at rest relative to the bus?",
    "hints": [
     "To share the bus acceleration, the parcel needs a resultant horizontal force 𝑚𝑎 = 2.00(2.50) = 5.00 N to the left."
    ],
    "solution": [
     "To share the bus acceleration, the parcel needs a resultant horizontal force 𝑚𝑎 = 2.00(2.50) = 5.00 N to the left.",
     "Static friction supplies that force.",
-    "Its limiting magnitude is 𝜇𝑠𝑚𝑔 = 0.300(2.00)(9.81) = 5.886 N, which is suﬀicient.",
+    "Its limiting magnitude is 𝜇𝑠𝑚𝑔 = 0.300(2.00)(9.81) = 5.886 N, which is sufficient.",
     "The actual static friction is therefore 5.00 N, rather than its maximum value."
    ],
    "misconceptions": [],
@@ -78026,7 +78026,7 @@ window.CONTENT = {
    "node": "p-a-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A 2.00 kg block on a horizontal surface is attached to an ideal horizontal spring of stiffness 100 N m−1. Positive 𝑥 is the direction that stretches the spring from its natural length. The coeﬀicients of static and dynamic friction are 0.250 and 0.200. The block is released from rest at 𝑥 = +0.0600 m. Find its initial acceleration after motion begins, then its acceleration when it passes 𝑥 = +0.0300 m while still moving towards 𝑥 = 0.",
+   "prompt": "A 2.00 kg block on a horizontal surface is attached to an ideal horizontal spring of stiffness 100 N m−1. Positive 𝑥 is the direction that stretches the spring from its natural length. The coefficients of static and dynamic friction are 0.250 and 0.200. The block is released from rest at 𝑥 = +0.0600 m. Find its initial acceleration after motion begins, then its acceleration when it passes 𝑥 = +0.0300 m while still moving towards 𝑥 = 0.",
    "hints": [
     "Initially the spring pulls with 𝑘𝑥 = 6.00 N towards −𝑥, exceeding the maximum static friction 0.250(2.00)(9.81) = 4.905 N, so the block starts moving towards −𝑥."
    ],
@@ -78115,7 +78115,7 @@ window.CONTENT = {
    "node": "p-a-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 3.00 kg block on a 30.0∘ incline is connected by a light inextensible string over an ideal pulley to a hanging 2.00 kg mass. The incline coeﬀicients are 𝜇𝑠 = 0.250 and 𝜇𝑘 = 0.200. The system is initially at rest. Determine whether it starts moving and find the friction force if it stays at rest. Then 0.500 kg is added to the hanging mass and the system is released from rest again. Find its acceleration and string tension.",
+   "prompt": "A 3.00 kg block on a 30.0∘ incline is connected by a light inextensible string over an ideal pulley to a hanging 2.00 kg mass. The incline coefficients are 𝜇𝑠 = 0.250 and 𝜇𝑘 = 0.200. The system is initially at rest. Determine whether it starts moving and find the friction force if it stays at rest. Then 0.500 kg is added to the hanging mass and the system is released from rest again. Find its acceleration and string tension.",
    "hints": [
     "0.857 m s−2 with the hanging mass descending, and tension 22.4 N The normal force is 𝑁 = 3.00𝑔 cos 30.0∘ = 25.4871 N, so 𝑓𝑠,max = 6.37178 N."
    ],
@@ -78469,7 +78469,7 @@ window.CONTENT = {
    "node": "p-a-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "At one instant, a 900 kg car is following a horizontal circular path of radius 40.0 m at 15.0 m s−1, while its speed decreases at 2.00 m s−2. The coeﬀicient of static friction is 0.650. Treat tyre friction as the only horizontal force and neglect aerodynamic forces. Determine whether the required friction exceeds its limit. Find the greatest tangential deceleration permitted at that instant while keeping the same speed and radius.",
+   "prompt": "At one instant, a 900 kg car is following a horizontal circular path of radius 40.0 m at 15.0 m s−1, while its speed decreases at 2.00 m s−2. The coefficient of static friction is 0.650. Treat tyre friction as the only horizontal force and neglect aerodynamic forces. Determine whether the required friction exceeds its limit. Find the greatest tangential deceleration permitted at that instant while keeping the same speed and radius.",
    "hints": [
     "3.00 m s−2 The radial acceleration is 𝑎𝑟 = 𝑣 2/𝑟 = 15.02/40.0 = 5.625 m s−2."
    ],
@@ -78646,12 +78646,12 @@ window.CONTENT = {
    "node": "p-a-3",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "Fuel X has energy density 40.0 MJ kg−1 and fuel Y has 25.0 MJ kg−1. Both are used with the same eﬀiciency to provide the same useful energy. What is the mass ratio 𝑚𝑋/𝑚𝑌 ?",
+   "prompt": "Fuel X has energy density 40.0 MJ kg−1 and fuel Y has 25.0 MJ kg−1. Both are used with the same efficiency to provide the same useful energy. What is the mass ratio 𝑚𝑋/𝑚𝑌 ?",
    "hints": [
-    "The same useful output and eﬀiciency require equal input energy, so 𝑚𝑋(40.0) = 𝑚 𝑌 (25.0)."
+    "The same useful output and efficiency require equal input energy, so 𝑚𝑋(40.0) = 𝑚 𝑌 (25.0)."
    ],
    "solution": [
-    "The same useful output and eﬀiciency require equal input energy, so 𝑚𝑋(40.0) = 𝑚 𝑌 (25.0).",
+    "The same useful output and efficiency require equal input energy, so 𝑚𝑋(40.0) = 𝑚 𝑌 (25.0).",
     "Hence 𝑚𝑋/𝑚𝑌 = 25.0/40.0 = 0.625."
    ],
    "misconceptions": [],
@@ -78728,7 +78728,7 @@ window.CONTENT = {
    "node": "p-a-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A pump raises 30.0 kg of water through 8.00 m in 12.0 s. Its input power is 400 W. Find its percentage eﬀiciency.",
+   "prompt": "A pump raises 30.0 kg of water through 8.00 m in 12.0 s. Its input power is 400 W. Find its percentage efficiency.",
    "hints": [
     "Useful power is 𝑃𝑢 = 𝑚𝑔ℎ/𝑡 = 30.0(9.81)(8.00)/12.0 = 196.2 W ."
    ],
@@ -78774,7 +78774,7 @@ window.CONTENT = {
    "node": "p-a-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "In a correctly scaled Sankey diagram the input arrow is 10.0 mmwide. The useful output arrow is 6.00 mmwide; two waste-output arrows are 3.00 and 1.00 mmwide. What is the percentage eﬀiciency?",
+   "prompt": "In a correctly scaled Sankey diagram the input arrow is 10.0 mmwide. The useful output arrow is 6.00 mmwide; two waste-output arrows are 3.00 and 1.00 mmwide. What is the percentage efficiency?",
    "hints": [
     "Arrow width represents the energy-transfer rate."
    ],
@@ -78919,10 +78919,10 @@ window.CONTENT = {
    "minutes": 5,
    "prompt": "A fuel engine converts 25.0% of fuel energy into shaft energy. A pump converts 30.0% of that shaft energy into gravitational energy of water. Fuel energy density is 44.0 MJ kg−1. What mass of fuel, in grams, raises 1000 kg of water by 12.0 m?",
    "hints": [
-    "The overall eﬀiciency is (0.250)(0.300) = 0.0750."
+    "The overall efficiency is (0.250)(0.300) = 0.0750."
    ],
    "solution": [
-    "The overall eﬀiciency is (0.250)(0.300) = 0.0750.",
+    "The overall efficiency is (0.250)(0.300) = 0.0750.",
     "Required useful energy is 𝑚𝑔ℎ = 117720 J, so fuel mass is 117720/[0.0750(44.0 × 106)] = 0.035673 kg = 35.7 g."
    ],
    "misconceptions": [],
@@ -79025,7 +79025,7 @@ window.CONTENT = {
    "node": "p-a-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 400 kg lift moves upwards at 3.00 m s−1 while accelerating upwards at 0.500 m s−2. The motor’s electrical input power is 20.0 kW. Ignoring other forces on the lift, what is the instantaneous eﬀiciency for transfer into the lift’s mechanical energy?",
+   "prompt": "A 400 kg lift moves upwards at 3.00 m s−1 while accelerating upwards at 0.500 m s−2. The motor’s electrical input power is 20.0 kW. Ignoring other forces on the lift, what is the instantaneous efficiency for transfer into the lift’s mechanical energy?",
    "hints": [
     "The upward cable force is 𝐹 = 𝑚(𝑔+𝑎) = 400(9.81+0.500) = 4124 N."
    ],
@@ -79232,13 +79232,13 @@ window.CONTENT = {
    "node": "p-a-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A machine receives 900 W electrically. Its motor dissipates 180 W, and the remainder enters a trans- mission. The transmission supplies 540 W of useful output. In a steady-state Sankey diagram, find the transmission’s waste-power arrow value, its eﬀiciency and the eﬀiciency of the complete machine.",
+   "prompt": "A machine receives 900 W electrically. Its motor dissipates 180 W, and the remainder enters a trans- mission. The transmission supplies 540 W of useful output. In a steady-state Sankey diagram, find the transmission’s waste-power arrow value, its efficiency and the efficiency of the complete machine.",
    "hints": [
     "The transmission receives 900 − 180 = 720 W, so its waste output is 720 − 540 = 180 W."
    ],
    "solution": [
     "The transmission receives 900 − 180 = 720 W, so its waste output is 720 − 540 = 180 W.",
-    "Its eﬀiciency is 540/720 = 0.750, whereas the complete-machine eﬀiciency is 540/900 = 0.600.",
+    "Its efficiency is 540/720 = 0.750, whereas the complete-machine efficiency is 540/900 = 0.600.",
     "The useful and waste outputs sum to the original input."
    ],
    "misconceptions": [],
@@ -79255,7 +79255,7 @@ window.CONTENT = {
    "node": "p-a-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A crane raises a 500 kg load by 12.0 m in 8.00 s, starting and ending at rest. Its electrical input power rises linearly from zero to 20.0 kW in the first 2.00 s, stays at 20.0 kW for 4.00 s, then falls linearly to zero in the final 2.00 s. Find the electrical energy supplied and the overall eﬀiciency for increasing the load’s gravitational potential energy.",
+   "prompt": "A crane raises a 500 kg load by 12.0 m in 8.00 s, starting and ending at rest. Its electrical input power rises linearly from zero to 20.0 kW in the first 2.00 s, stays at 20.0 kW for 4.00 s, then falls linearly to zero in the final 2.00 s. Find the electrical energy supplied and the overall efficiency for increasing the load’s gravitational potential energy.",
    "hints": [
     "The input energy is the power–time area: 𝐸in = 1 2 (2.00)(20.0) + (4.00)(20.0) +1 2 (2.00)(20.0) = 120 kJ."
    ],
@@ -79310,7 +79310,7 @@ window.CONTENT = {
     "The descending load transfers (600)(4.00) = 2400 J through the cable, so the electrical output is 0.800(2400) = 1920 J.",
     "Constant speed requires guide friction 𝑓 = 𝑚𝑔 − 600 = 135.75 N upward.",
     "It dissipates 𝑓(4.00) = 543 J.",
-    "Gravity supplies 2943 J, equal to the cable transfer plus the guide dissi- pation."
+    "Gravity supplies 2943 J, equal to the cable transfer plus the guide dissipation."
    ],
    "misconceptions": [],
    "format": "short",
@@ -79387,7 +79387,7 @@ window.CONTENT = {
    "node": "p-a-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "An ideal spring is stretched slowly from the same unknown initial extension 𝑥0 in each tri- al. With no dissipative losses, the measured work 𝑊 and final extension 𝑥 are (𝑥/m, 𝑊 /J) = (0.0500, 0.225), (0.0700, 0.585), (0.0900, 1.065). Determine the spring stiffness and 𝑥0.",
+   "prompt": "An ideal spring is stretched slowly from the same unknown initial extension 𝑥0 in each trial. With no dissipative losses, the measured work 𝑊 and final extension 𝑥 are (𝑥/m, 𝑊 /J) = (0.0500, 0.225), (0.0700, 0.585), (0.0900, 1.065). Determine the spring stiffness and 𝑥0.",
    "hints": [
     "The work equals the elastic-energy change, 𝑊 = 1 2 𝑘(𝑥2 − 𝑥2 0)."
    ],
@@ -79413,7 +79413,7 @@ window.CONTENT = {
    "node": "p-a-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A battery initially contains 5.00 MJ of usable energy. A machine raises a 400 kg load by 8.00 m, then lowers it to its original position; each stage starts and ends at rest. Raising eﬀiciency is 85.0%. During lowering, 50.0% of the lost gravitational potential energy returns to the battery. Ignore other energy use. Find the net battery energy consumed per cycle and the maximum number of complete cycles.",
+   "prompt": "A battery initially contains 5.00 MJ of usable energy. A machine raises a 400 kg load by 8.00 m, then lowers it to its original position; each stage starts and ends at rest. Raising efficiency is 85.0%. During lowering, 50.0% of the lost gravitational potential energy returns to the battery. Ignore other energy use. Find the net battery energy consumed per cycle and the maximum number of complete cycles.",
    "hints": [
     "Each lift gains 𝑚𝑔ℎ = 31392 J."
    ],
@@ -79509,7 +79509,7 @@ window.CONTENT = {
     "The mechanical-energy decrease is 1 2 (800)(12.02 − 8.002) + (800)(9.81)(6.00) = 79088 J.",
     "After the separate 10000 J loss, the generator receives 69088 J.",
     "It stores 0.350(69088) = 24180.8 J = 24.2 kJ, below the claimed value.",
-    "The generator’s own ineﬀiciency must be applied after subtracting the separate resistance loss."
+    "The generator’s own inefficiency must be applied after subtracting the separate resistance loss."
    ],
    "misconceptions": [],
    "format": "short",
@@ -79692,14 +79692,14 @@ window.CONTENT = {
    "node": "p-a-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 1200 kg lift descends 40.0 m, starting and ending at rest, and returns 350 kJ of electrical energy. Its generator eﬀiciency is 80.0%. A constant guide-friction force is the only mechanical loss outside the generator. The same load then rises through 40.0 m, again from rest to rest, with motor eﬀiciency 85.0% and the same friction magnitude. Find the guide-friction force and the net electrical energy consumed over the down-and-up journey.",
+   "prompt": "A 1200 kg lift descends 40.0 m, starting and ending at rest, and returns 350 kJ of electrical energy. Its generator efficiency is 80.0%. A constant guide-friction force is the only mechanical loss outside the generator. The same load then rises through 40.0 m, again from rest to rest, with motor efficiency 85.0% and the same friction magnitude. Find the guide-friction force and the net electrical energy consumed over the down-and-up journey.",
    "hints": [
     "Descent releases 𝑚𝑔ℎ = (1200)(9.81)(40.0) = 470880 J."
    ],
    "solution": [
     "Descent releases 𝑚𝑔ℎ = (1200)(9.81)(40.0) = 470880 J.",
     "The generator receives 350000/0.800 = 437500 J, so guide friction dissipates 33380 J and 𝑓 = 33380/40.0 = 834.5 N.",
-    "Ascent requires me- chanical work 470880 + 33380 = 504260 J, drawing 504260/0.850 = 593247 J electrically.",
+    "Ascent requires mechanical work 470880 + 33380 = 504260 J, drawing 504260/0.850 = 593247 J electrically.",
     "Subtract the recovered 350000 J: the net consumption is 243 kJ."
    ],
    "misconceptions": [],
@@ -79830,7 +79830,7 @@ window.CONTENT = {
    "node": "p-a-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 1000 kg electric vehicle can take either of two routes between points at the same height. Route H climbs 100 m over 2.00 km of road, then descends 100 m over another 2.00 km. Route F is horizontal and 4.50 km long. Resistance is a constant 100 N on either route. Driving eﬀiciency is 80.0%; regeneration stores 60.0% of the mechanical energy reaching the generator. Assume steady speed on each segment and neglect energy associated with transitions; both routes begin and end at the same speed. Compare their net battery-energy consumption.",
+   "prompt": "A 1000 kg electric vehicle can take either of two routes between points at the same height. Route H climbs 100 m over 2.00 km of road, then descends 100 m over another 2.00 km. Route F is horizontal and 4.50 km long. Resistance is a constant 100 N on either route. Driving efficiency is 80.0%; regeneration stores 60.0% of the mechanical energy reaching the generator. Assume steady speed on each segment and neglect energy associated with transitions; both routes begin and end at the same speed. Compare their net battery-energy consumption.",
    "hints": [
     "On the climb, the motor supplies 981000 + 100(2000) = 1181000 J, drawing 1181000/0.800 = 1476250 J."
    ],
@@ -80065,7 +80065,7 @@ window.CONTENT = {
    "node": "p-a-4",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A rotor’s angular speed increases uniformly from 4.00 to 16.0 rad s−1 in 3.00 s. Find its angular dis- placement.",
+   "prompt": "A rotor’s angular speed increases uniformly from 4.00 to 16.0 rad s−1 in 3.00 s. Find its angular displacement.",
    "hints": [
     "For uniform angular acceleration, the mean angular speed is (𝜔𝑖 + 𝜔 𝑓)/2."
    ],
@@ -80918,7 +80918,7 @@ window.CONTENT = {
    "node": "p-a-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A flywheel of moment of inertia 0.600 kg m2 initially rotates at 10.0 rad s−1. A motor supplies constant mechanical power 120 W for 3.00 s, with negligible resistance. The motor then disconnects and a con- stant opposing torque of 6.00 N m stops the wheel. Find the angular speed when the motor disconnects, the braking time and the angular distance turned during braking.",
+   "prompt": "A flywheel of moment of inertia 0.600 kg m2 initially rotates at 10.0 rad s−1. A motor supplies constant mechanical power 120 W for 3.00 s, with negligible resistance. The motor then disconnects and a constant opposing torque of 6.00 N m stops the wheel. Find the angular speed when the motor disconnects, the braking time and the angular distance turned during braking.",
    "hints": [
     "The initial rotational energy is 30.0 J, and the motor adds 𝑃 𝑡 = (120)(3.00) = 360 J."
    ],
@@ -80998,7 +80998,7 @@ window.CONTENT = {
    "node": "p-a-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A uniform solid sphere, with 𝐼 = 2 5 𝑀 𝑅2, is released on a 35.0∘ incline. Rolling resistance is negligible. What is the minimum coeﬀicient of static friction required for it to roll without slipping?",
+   "prompt": "A uniform solid sphere, with 𝐼 = 2 5 𝑀 𝑅2, is released on a 35.0∘ incline. Rolling resistance is negligible. What is the minimum coefficient of static friction required for it to roll without slipping?",
    "hints": [
     "Take downhill as positive."
    ],
@@ -81090,7 +81090,7 @@ window.CONTENT = {
    "node": "p-a-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A uniform 4.00 m ladder of mass 12.0 kg rests at 60.0∘ to the horizontal against a smooth vertical wall. Its foot is on rough horizontal ground. A 50.0 kg person is treated as a point mass on the ladder. Find the minimum coeﬀicient of static friction at the ground when the person is 3.00 m along the ladder from its foot. If the actual coeﬀicient is 0.350, how far along the ladder can the person climb before equilibrium becomes impossible?",
+   "prompt": "A uniform 4.00 m ladder of mass 12.0 kg rests at 60.0∘ to the horizontal against a smooth vertical wall. Its foot is on rough horizontal ground. A 50.0 kg person is treated as a point mass on the ladder. Find the minimum coefficient of static friction at the ground when the person is 3.00 m along the ladder from its foot. If the actual coefficient is 0.350, how far along the ladder can the person climb before equilibrium becomes impossible?",
    "hints": [
     "The ground normal force is 𝑁 = (12.0 + 50.0)𝑔 = 608.22 N."
    ],
@@ -81364,10 +81364,10 @@ window.CONTENT = {
    "minutes": 2,
    "prompt": "A spacecraft moves at 0.700𝑐towards an Earth-based observer and emits a light pulse towards that observer. What speed does the observer measure for the pulse in vacuum?",
    "hints": [
-    "Special relativity states that every inertial observer measures the same vacuum light speed 𝑐, indepen- dent of the motion of the source."
+    "Special relativity states that every inertial observer measures the same vacuum light speed 𝑐, independent of the motion of the source."
    ],
    "solution": [
-    "Special relativity states that every inertial observer measures the same vacuum light speed 𝑐, indepen- dent of the motion of the source.",
+    "Special relativity states that every inertial observer measures the same vacuum light speed 𝑐, independent of the motion of the source.",
     "Classical addition of 𝑐 and the source speed does not apply."
    ],
    "misconceptions": [],
@@ -81916,7 +81916,7 @@ window.CONTENT = {
    "node": "p-a-5",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A rectangular panel has rest-frame side lengths 12.0 m along 𝑥 and 5.00 m along 𝑦. It moves at 0.800𝑐 along the laboratory +𝑥 direction. The laboratory records the positions of all four corners simulta- neously. Find the laboratory side lengths and diagonal length. Explain why contracting the entire rest-frame diagonal by 1/𝛾 would give an incorrect result.",
+   "prompt": "A rectangular panel has rest-frame side lengths 12.0 m along 𝑥 and 5.00 m along 𝑦. It moves at 0.800𝑐 along the laboratory +𝑥 direction. The laboratory records the positions of all four corners simultaneously. Find the laboratory side lengths and diagonal length. Explain why contracting the entire rest-frame diagonal by 1/𝛾 would give an incorrect result.",
    "hints": [
     "Here 𝛾 = 5/3 ."
    ],
@@ -82615,7 +82615,7 @@ window.CONTENT = {
    "node": "p-a-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Muon counts are measured at two detector planes separated by 1500 m along the muons’ direction of travel in the laboratory. After correction for detector eﬀiciency and geometry, 0.400 of the muons crossing the first plane also cross the second. Assume all selected muons have the same constant speed, no additional muons are produced between the planes, and decay is the only loss. Their proper mean lifetime is 𝜏0 = 2.20 𝜇s. A muon’s survival probability after proper elapsed time Δ𝜏 is 𝑃 = 𝑒 −Δ𝜏/𝜏 0 . Infer the muon speed, the laboratory flight time and the detector-plane separation in the muon rest frame. Calculate the survival fraction that would be predicted at this speed if time dilation were omitted.",
+   "prompt": "Muon counts are measured at two detector planes separated by 1500 m along the muons’ direction of travel in the laboratory. After correction for detector efficiency and geometry, 0.400 of the muons crossing the first plane also cross the second. Assume all selected muons have the same constant speed, no additional muons are produced between the planes, and decay is the only loss. Their proper mean lifetime is 𝜏0 = 2.20 𝜇s. A muon’s survival probability after proper elapsed time Δ𝜏 is 𝑃 = 𝑒 −Δ𝜏/𝜏 0 . Infer the muon speed, the laboratory flight time and the detector-plane separation in the muon rest frame. Calculate the survival fraction that would be predicted at this speed if time dilation were omitted.",
    "hints": [
     "time dilation 0.0863."
    ],
@@ -82689,7 +82689,7 @@ window.CONTENT = {
    "node": "p-b-1",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A 0.200 kgblock has specific heat capacity 900 J kg−1 K−1. Find the energy needed to raise its temper- ature by 25.0 K.",
+   "prompt": "A 0.200 kgblock has specific heat capacity 900 J kg−1 K−1. Find the energy needed to raise its temperature by 25.0 K.",
    "hints": [
     "𝑄 = 𝑚𝑐Δ𝑇 = (0.200)(900)(25.0) = 4.50 × 103 J."
    ],
@@ -82741,10 +82741,10 @@ window.CONTENT = {
    "minutes": 2,
    "prompt": "Which description best identifies the internal energy of a stationary sample?",
    "hints": [
-    "Internal energy is microscopic: it includes random particle motion and energy associated with interac- tions between particles."
+    "Internal energy is microscopic: it includes random particle motion and energy associated with interactions between particles."
    ],
    "solution": [
-    "Internal energy is microscopic: it includes random particle motion and energy associated with interac- tions between particles.",
+    "Internal energy is microscopic: it includes random particle motion and energy associated with interactions between particles.",
     "Bulk motion and the sample's external gravitational energy are separate."
    ],
    "misconceptions": [],
@@ -83753,10 +83753,10 @@ window.CONTENT = {
    "minutes": 2,
    "prompt": "Under which conditions is a real gas generally best approximated as ideal?",
    "hints": [
-    "Low density makes particle volume and intermolecular interactions less important; suﬀiciently high temperature makes attractive interactions less important relative to random kinetic energy."
+    "Low density makes particle volume and intermolecular interactions less important; sufficiently high temperature makes attractive interactions less important relative to random kinetic energy."
    ],
    "solution": [
-    "Low density makes particle volume and intermolecular interactions less important; suﬀiciently high temperature makes attractive interactions less important relative to random kinetic energy.",
+    "Low density makes particle volume and intermolecular interactions less important; sufficiently high temperature makes attractive interactions less important relative to random kinetic energy.",
     "These conditions favor ideal-gas behavior."
    ],
    "misconceptions": [],
@@ -83768,7 +83768,7 @@ window.CONTENT = {
      "why": "Not the best match for the stem; compare with the correct option."
     },
     {
-     "text": "Low pressure and suﬀiciently high temperature.",
+     "text": "Low pressure and sufficiently high temperature.",
      "correct": true
     },
     {
@@ -84024,7 +84024,7 @@ window.CONTENT = {
    "node": "p-b-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A fixed amount of ideal gas starts at 200 kPa, 2.00 Land 300 K. Its final volume is 3.00 Land temper- ature 450 K. Find its final pressure.",
+   "prompt": "A fixed amount of ideal gas starts at 200 kPa, 2.00 Land 300 K. Its final volume is 3.00 Land temperature 450 K. Find its final pressure.",
    "hints": [
     "𝑃1𝑉1/𝑇1 = 𝑃 2𝑉2/𝑇2, so 𝑃2 = 200(2.00/3.00)(450/300) = 200 kPa."
    ],
@@ -84334,7 +84334,7 @@ window.CONTENT = {
    "node": "p-b-4",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A Carnot engine operates between 600 Kand 300 K. Find its eﬀiciency as a percentage.",
+   "prompt": "A Carnot engine operates between 600 Kand 300 K. Find its efficiency as a percentage.",
    "hints": [
     "𝜂𝐶 = 1 − 𝑇𝑐/𝑇ℎ = 1 − 300/600 = 0.500 = 50.0%."
    ],
@@ -84357,7 +84357,7 @@ window.CONTENT = {
    "node": "p-b-4",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A reservoir at constant temperature 300 Ksupplies 900 Jreversibly to a system at that same tempera- ture. Find the entropy change of the receiving system.",
+   "prompt": "A reservoir at constant temperature 300 Ksupplies 900 Jreversibly to a system at that same temperature. Find the entropy change of the receiving system.",
    "hints": [
     "For reversible heat transfer at fixed temperature, Δ𝑆 = 𝑄 rev/𝑇 = 900/300 = +3.00 J K−1."
    ],
@@ -84472,7 +84472,7 @@ window.CONTENT = {
    "node": "p-b-4",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Each cycle, a heat engine takes 1200 Jfrom a hot reservoir and releases 800 Jto a cold reservoir. Find its eﬀiciency as a percentage.",
+   "prompt": "Each cycle, a heat engine takes 1200 Jfrom a hot reservoir and releases 800 Jto a cold reservoir. Find its efficiency as a percentage.",
    "hints": [
     "Over a cycle, Δ𝑈 = 0 , so 𝑊 = 𝑄 ℎ − 𝑄𝑐 = 400 J."
    ],
@@ -84527,7 +84527,7 @@ window.CONTENT = {
    "solution": [
     "reversible one.",
     "An isolated system has no heat, work or matter exchange with its surroundings.",
-    "Reversible evolu- tion preserves its entropy, whereas irreversible processes produce entropy, so its total entropy cannot decrease."
+    "Reversible evolution preserves its entropy, whereas irreversible processes produce entropy, so its total entropy cannot decrease."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -84594,7 +84594,7 @@ window.CONTENT = {
    "node": "p-b-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "One mole of monatomic ideal gas follows the clockwise cycle A →B→C→D→A shown. The straight segments are isochoric or isobaric. Find the cycle's eﬀiciency as a percentage. 0 1 2 3 4 5 V / L 0 100 200 300 P / kPa A B C D",
+   "prompt": "One mole of monatomic ideal gas follows the clockwise cycle A →B→C→D→A shown. The straight segments are isochoric or isobaric. Find the cycle's efficiency as a percentage. 0 1 2 3 4 5 V / L 0 100 200 300 P / kPa A B C D",
    "hints": [
     "The net work is the rectangle area: 𝑊 = (300 − 100)(4.00 − 1.00) = 600 J, using kPa L = J."
    ],
@@ -84620,7 +84620,7 @@ window.CONTENT = {
    "node": "p-b-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "An engine operates in a cycle between reservoirs at 600 K and 300 K. It absorbs 6000 Jper cycle and has eﬀiciency 30.0%. Find the total entropy change of the two reservoirs per cycle.",
+   "prompt": "An engine operates in a cycle between reservoirs at 600 K and 300 K. It absorbs 6000 Jper cycle and has efficiency 30.0%. Find the total entropy change of the two reservoirs per cycle.",
    "hints": [
     "The work is 0.300(6000) = 1800 J, leaving 𝑄𝑐 = 4200 J."
    ],
@@ -84644,7 +84644,7 @@ window.CONTENT = {
    "node": "p-b-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A Carnot engine initially operates with hot and cold reservoirs at 450 Kand 300 K. The cold reservoir stays at 300 K. What hot-reservoir temperature doubles the original eﬀiciency?",
+   "prompt": "A Carnot engine initially operates with hot and cold reservoirs at 450 Kand 300 K. The cold reservoir stays at 300 K. What hot-reservoir temperature doubles the original efficiency?",
    "hints": [
     "Initially 𝜂1 = 1 − 300/450 = 1/3."
    ],
@@ -84721,14 +84721,14 @@ window.CONTENT = {
    "node": "p-b-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Two Carnot engines operate in series. The first takes heat at 600 K and rejects it at 400 K; all this rejected heat feeds the second, which rejects heat at 300 K. What is their combined eﬀiciency relative to the heat taken at 600 K?",
+   "prompt": "Two Carnot engines operate in series. The first takes heat at 600 K and rejects it at 400 K; all this rejected heat feeds the second, which rejects heat at 300 K. What is their combined efficiency relative to the heat taken at 600 K?",
    "hints": [
     "The first engine passes fraction 400/600 = 2/3 of its input onward."
    ],
    "solution": [
     "The first engine passes fraction 400/600 = 2/3 of its input onward.",
     "The second passes fraction 300/400 = 3/4 of that to the cold reservoir.",
-    "Thus the total rejected fraction is (2/3)(3/4) = 1/2 and the combined eﬀiciency is 1 − 1/2 = 50.0%."
+    "Thus the total rejected fraction is (2/3)(3/4) = 1/2 and the combined efficiency is 1 − 1/2 = 50.0%."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -85075,7 +85075,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Both sources separate charge and supply electrical energy.",
-    "Their input energy differs: incoming radia- tion for the solar cell and chemical energy for the chemical cell.",
+    "Their input energy differs: incoming radiation for the solar cell and chemical energy for the chemical cell.",
     "Solar output depends on illumination; the chemical cell has a finite stored energy supply."
    ],
    "misconceptions": [],
@@ -85632,7 +85632,7 @@ window.CONTENT = {
    ],
    "solution": [
     "𝑇 = 2𝜋 √𝑚/𝑘 contains neither amplitude nor energy.",
-    "With 𝑚 and 𝑘 unchanged, the period is un- changed."
+    "With 𝑚 and 𝑘 unchanged, the period is unchanged."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -86833,7 +86833,7 @@ window.CONTENT = {
    "node": "p-c-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A double-slit pattern has fringe separation 2.00 mmand a central single-slit envelope width of 12.0 mm, measured between the first minima. Each slit is 0.100 mmwide. Find the centre-to-centre slit separa- tion.",
+   "prompt": "A double-slit pattern has fringe separation 2.00 mmand a central single-slit envelope width of 12.0 mm, measured between the first minima. Each slit is 0.100 mmwide. Find the centre-to-centre slit separation.",
    "hints": [
     "The central envelope width is 𝑤 = 2𝜆𝐷/𝑏, while 𝑠 = 𝜆𝐷/𝑑."
    ],
@@ -87037,7 +87037,7 @@ window.CONTENT = {
    ],
    "solution": [
     "All non-node points within one loop move in phase.",
-    "Crossing a node reverses the sign of the displace- ment, so adjacent loops differ in phase by 𝜋 rad."
+    "Crossing a node reverses the sign of the displacement, so adjacent loops differ in phase by 𝜋 rad."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -87073,7 +87073,7 @@ window.CONTENT = {
    ],
    "solution": [
     "Critical damping is the threshold between oscillatory and non-oscillatory return.",
-    "It returns to equilib- rium without overshoot faster than a heavily damped system."
+    "It returns to equilibrium without overshoot faster than a heavily damped system."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -88165,7 +88165,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The potential difference is zero.",
-    "Since 𝑊 = 𝑚Δ𝑉 𝑔, no work is done against gravity along the equipo- tential."
+    "Since 𝑊 = 𝑚Δ𝑉 𝑔, no work is done against gravity along the equipotential."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -90872,10 +90872,10 @@ window.CONTENT = {
    "minutes": 2,
    "prompt": "Which observation directly supports the wave nature of electrons?",
    "hints": [
-    "A diffraction pattern has alternating enhanced and suppressed detection probabilities caused by inter- ference."
+    "A diffraction pattern has alternating enhanced and suppressed detection probabilities caused by interference."
    ],
    "solution": [
-    "A diffraction pattern has alternating enhanced and suppressed detection probabilities caused by inter- ference.",
+    "A diffraction pattern has alternating enhanced and suppressed detection probabilities caused by interference.",
     "Such a pattern is characteristic of waves and is related to the electron de Broglie wavelength."
    ],
    "misconceptions": [],
@@ -91062,7 +91062,7 @@ window.CONTENT = {
    "node": "p-e-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "The graph gives maximum photoelectron energies at two incident frequencies. Estimate Planck’s con- stant in J s from the gradient. Use the labelled points rather than the accepted value of ℎ. 4 5 6 7 8 9 f / 1014 Hz 0.0 0.5 1.0 1.5 2.0 Kmax / eV (5.00, 0.50) (8.00, 1.74)",
+   "prompt": "The graph gives maximum photoelectron energies at two incident frequencies. Estimate Planck’s constant in J s from the gradient. Use the labelled points rather than the accepted value of ℎ. 4 5 6 7 8 9 f / 1014 Hz 0.0 0.5 1.0 1.5 2.0 Kmax / eV (5.00, 0.50) (8.00, 1.74)",
    "hints": [
     "The energy difference is (1.74 − 0.50)𝑒 = 1.984 × 10−19 J and the frequency difference is 3.00 × 1014 Hz."
    ],
@@ -91748,7 +91748,7 @@ window.CONTENT = {
    "node": "p-e-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Total count rates are 200, 110 and 65 s−1 at times 0, 12 and 24 m in. Assume one radionuclide, a constant background 𝐵 and unchanged detector eﬀiciency. Find (𝐵, 𝑇1/2).",
+   "prompt": "Total count rates are 200, 110 and 65 s−1 at times 0, 12 and 24 m in. Assume one radionuclide, a constant background 𝐵 and unchanged detector efficiency. Find (𝐵, 𝑇1/2).",
    "hints": [
     "Write the readings as 𝐵 + 𝑆 , 𝐵 + 𝑆𝑟 and 𝐵 + 𝑆𝑟 2."
    ],
@@ -91782,7 +91782,7 @@ window.CONTENT = {
    "solution": [
     "The exact probability is 1 − 𝑒−𝜆𝑡 = 1 − 𝑒 −0.600 = 0.451188.",
     "The approximation gives 0.600, so the relative overestimate is (0.600 − 0.451188)/0.451188 = 0.329822, or 33.0%.",
-    "Here 𝜆𝑡 is not suﬀiciently small."
+    "Here 𝜆𝑡 is not sufficiently small."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -92136,13 +92136,13 @@ window.CONTENT = {
    "node": "p-e-4",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A nuclear station receives 1800 MWof reactor thermal power and delivers 600 MW of electrical power. Find its eﬀiciency as a percentage.",
+   "prompt": "A nuclear station receives 1800 MWof reactor thermal power and delivers 600 MW of electrical power. Find its efficiency as a percentage.",
    "hints": [
     "𝜂 = 𝑃 electric/𝑃thermal = 600/1800 = 1/3."
    ],
    "solution": [
     "𝜂 = 𝑃 electric/𝑃thermal = 600/1800 = 1/3.",
-    "The percentage eﬀiciency is 33.3%."
+    "The percentage efficiency is 33.3%."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -92303,7 +92303,7 @@ window.CONTENT = {
    "node": "p-e-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A station delivers 900 MWelectrically at eﬀiciency 0.360 for one day. Each uranium-235 fission deposits 200 MeVof heat. Only 80.0%of the initially loaded uranium-235 nuclei fission during that day. Find the initial uranium-235 mass needed; take each nucleus as 235𝑢.",
+   "prompt": "A station delivers 900 MWelectrically at efficiency 0.360 for one day. Each uranium-235 fission deposits 200 MeVof heat. Only 80.0%of the initially loaded uranium-235 nuclei fission during that day. Find the initial uranium-235 mass needed; take each nucleus as 235𝑢.",
    "hints": [
     "The thermal energy required is 𝐸 = (900 × 106/0.360)(86400) = 2.16 × 1014 J."
    ],
@@ -92358,22 +92358,22 @@ window.CONTENT = {
    "solution": [
     "The first group passes through two half-lives, giving 12.0/4 = 3.00 MW.",
     "The second passes through one, giving 8.00/2 = 4.00 MW.",
-    "Their sum is 7.00 MW > 6.00 MW, so cooling is insuﬀicient despite the stopped chain reaction."
+    "Their sum is 7.00 MW > 6.00 MW, so cooling is insufficient despite the stopped chain reaction."
    ],
    "misconceptions": [],
    "format": "mcq",
    "skill": "concept",
    "choices": [
     {
-     "text": "7.00 MW; insuﬀicient cooling.",
+     "text": "7.00 MW; insufficient cooling.",
      "correct": true
     },
     {
-     "text": "7.00 MW; suﬀicient cooling.",
+     "text": "7.00 MW; sufficient cooling.",
      "why": "Not the best match for the stem; compare with the correct option."
     },
     {
-     "text": "5.00 MW; suﬀicient cooling.",
+     "text": "5.00 MW; sufficient cooling.",
      "why": "Not the best match for the stem; compare with the correct option."
     },
     {
@@ -92388,7 +92388,7 @@ window.CONTENT = {
    "node": "p-e-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A station provides 300 MWelectrically for one day at eﬀiciency 0.350. Exactly 0.800 kg of uranium-235 nuclei undergo fission, each of mass 235𝑢. Assuming all reactor heat comes from these fissions, infer the mean energy released per fission in MeV.",
+   "prompt": "A station provides 300 MWelectrically for one day at efficiency 0.350. Exactly 0.800 kg of uranium-235 nuclei undergo fission, each of mass 235𝑢. Assuming all reactor heat comes from these fissions, infer the mean energy released per fission in MeV.",
    "hints": [
     "The thermal energy is 𝐸 = (300 × 106)(86400)/0.350."
    ],
@@ -92757,14 +92757,14 @@ window.CONTENT = {
    "solution": [
     "collapse and leave a neutron star or black hole.",
     "A Sun-like star can evolve through a red-giant phase, expel its outer layers and leave a white dwarf.",
-    "A suﬀiciently massive star can build a much heavier core and undergo collapse; the final remnant depends on its remaining core mass."
+    "A sufficiently massive star can build a much heavier core and undergo collapse; the final remnant depends on its remaining core mass."
    ],
    "misconceptions": [],
    "format": "mcq",
    "skill": "concept",
    "choices": [
     {
-     "text": "A Sun-like star can leave a white dwarf; a suﬀiciently massive star can undergo core collapse and leave a neutron star or black hole.",
+     "text": "A Sun-like star can leave a white dwarf; a sufficiently massive star can undergo core collapse and leave a neutron star or black hole.",
      "correct": true
     },
     {

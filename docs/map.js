@@ -122,7 +122,7 @@
     }
     if (qs.length) actions.appendChild(h("a.btn", { href: "#/questions?node=" + node.id }, "Practice test · " + U.plural(qs.length, "question")));
     wrap.appendChild(actions);
-    if (!lesson) wrap.appendChild(h("p.muted.small", "The full lesson for this topic is still being written."));
+    if (!lesson && D.showPendingLessonNotice) wrap.appendChild(h("p.muted.small", "The full lesson for this topic is still being written."));
 
     var groups = {};
     D.links(node.id).forEach(function (l) {

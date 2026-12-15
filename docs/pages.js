@@ -157,7 +157,7 @@
 
     function paint() {
       var cl = clusterSel.value.split("/");
-      var filt = { q: f.q, subject: f.subject || (cl[0] || ""), cluster: cl[1] || "", difficulty: diffSel.value, syllabus: syl.value.trim(), spec: specSel.value };
+      var filt = { q: D.usableQuery(f.q) ? f.q : "", subject: f.subject || (cl[0] || ""), cluster: cl[1] || "", difficulty: diffSel.value, syllabus: syl.value.trim(), spec: specSel.value };
       var any = filt.q || filt.subject || filt.cluster || filt.difficulty || filt.syllabus || filt.spec;
       results.innerHTML = "";
       if (!any) { results.appendChild(h("p.muted", "Type a word or a question, or pick a filter.")); return; }

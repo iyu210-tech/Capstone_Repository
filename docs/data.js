@@ -3,6 +3,10 @@
 (function () {
   "use strict";
 
+  // Topics that have no lesson yet: false hides the "still being written" notice
+  // (the overview, practice questions and connections stay); set true to show it again.
+  var SHOW_PENDING_LESSON_NOTICE = false;
+
   var C = window.CONTENT || { subjects: [], nodes: [], edges: [], lessons: {}, questions: [] };
   var Slime = window.Slime = window.Slime || {};
 
@@ -34,10 +38,26 @@
   var STOP = ("a an the is are do does did why how what when which of for to in on and or my i it " +
     "its this that with you your be can about at as by from if not so up more than").split(" ");
 
-  function words(q) {
-    return q.toLowerCase().replace(/[^a-z0-9.\u00c0-\u024f ]/g, " ").split(/\s+/)
-      .filter(function (w) { return w && STOP.indexOf(w) === -1; });
+  // NFKC folds look-alike forms to plain letters ("\ufb03" -> "ffi"), so "affine"
+  // finds text stored with a PDF ligature. Used on the query and on the index.
+  function fold(s) { return String(s || "").normalize("NFKC").toLowerCase(); }
+
+  function strip(q) { return fold(q).replace(/[^a-z0-9.\u00c0-\u024f ]/g, " "); }
+
+  // The words left once the stop words are dropped (a trailing dot is ignored, so "the." counts).
+  function keepWords(q) {
+    return strip(q).split(/\s+/)
+      .filter(function (w) { return w && STOP.indexOf(w.replace(/\.+$/, "")) === -1; });
   }
+
+  // A query needs a word of 2+ letters or digits, or a syllabus ref like "3.5", and at
+  // least one word that is not a stop word: "<b>" strips to "b" and "the" or "<the>"
+  // to a stop word, which would match nearly everything, so they count as empty.
+  function usableQuery(q) {
+    return /[a-z0-9\u00c0-\u024f]{2}|[a-z0-9]\.\d/.test(strip(q)) && keepWords(q).length > 0;
+  }
+
+  function words(q) { return usableQuery(q) ? keepWords(q) : []; }
 
   function textOf(html) { return String(html || "").replace(/<[^>]+>/g, ""); }
 
@@ -58,11 +78,12 @@
     var l = C.lessons[n.id];
     nodeHay[n.id] = [n.title, n.summary, n.syllabus, n.tags.join(" "), subjects[n.subject].name,
       clusters[n.subject + "/" + n.cluster].name, l ? l.title + " " + l.objectives.join(" ") : ""]
-      .join(" ").toLowerCase();
+      .join(" ");
+    nodeHay[n.id] = fold(nodeHay[n.id]);
   });
   C.questions.forEach(function (q) {
     var n = byId[q.node];
-    qHay[q.id] = [textOf(q.prompt), q.syllabus, q.skill, n.title, n.tags.join(" ")].join(" ").toLowerCase();
+    qHay[q.id] = fold([textOf(q.prompt), q.syllabus, q.skill, n.title, n.tags.join(" ")].join(" "));
   });
 
   /* filters: { q, subject, cluster, difficulty, syllabus, spec }; any may be empty */
@@ -111,6 +132,7 @@
     nodesOf: function (subject) { return C.nodes.filter(function (n) { return n.subject === subject; }); },
     lesson: function (id) { return C.lessons[id] || null; },
     lessonIds: Object.keys(C.lessons),
+    showPendingLessonNotice: SHOW_PENDING_LESSON_NOTICE,
     questions: C.questions,
     question: function (id) { return qById[id]; },
     questionsFor: function (nodeId) { return qByNode[nodeId] || []; },
@@ -119,6 +141,8 @@
     edges: C.edges,
     searchNodes: searchNodes,
     searchQuestions: searchQuestions,
+    usableQuery: usableQuery,
+    fold: fold,
     textOf: textOf,
     SKILLS: ["concept", "calculation", "interpretation", "multi-step"],
     DIFFICULTY: ["", "Foundation", "Standard", "Demanding", "Hardest"]

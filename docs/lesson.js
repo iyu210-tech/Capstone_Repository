@@ -358,7 +358,7 @@
     if (!lesson) {
       view.appendChild(h("section.panel",
         h("h2", "Overview"), h("p", node.summary),
-        h("p.muted", "The full lesson for this topic is still being written. In the meantime its connections show what it builds on and where it leads.")));
+        D.showPendingLessonNotice ? h("p.muted", "The full lesson for this topic is still being written. In the meantime its connections show what it builds on and where it leads.") : null));
       var qs = D.questionsFor(id);
       if (qs.length) {
         var host = h("div.practice-list");

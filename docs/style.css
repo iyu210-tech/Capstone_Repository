@@ -1262,7 +1262,7 @@ details.python[open] summary { margin-bottom: .6rem; }
 .week li.on .wk-dot { background: var(--accent); border-color: var(--accent); }
 .week li.today .wk-dot { border-color: var(--ink); }
 .week li.future .wk-dot { border-style: dashed; }
-.wk-day { font-size: .72rem; color: var(--ink-soft); }
+.wk-day { font-size: .75rem; color: var(--ink-soft); }
 .week li.today .wk-day { color: var(--ink); font-weight: 700; }
 .session-head { display: flex; justify-content: space-between; font-size: .88rem; font-weight: 600; margin-bottom: .4rem; }
 .progress-bar { height: 6px; border-radius: 3px; background: var(--ring-off); overflow: hidden; margin-bottom: 1rem; }
@@ -1810,4 +1810,13 @@ a.account-who:hover { color: var(--ink); border-color: var(--accent); }
 .dissolve-btn:hover { background: var(--bg); color: var(--ink); }
 @media (max-width: 800px) {
   .lanyard-layout { grid-template-columns: 1fr; }
+}
+
+/* Phones: 16px fields so iOS does not zoom in on focus, and 44px tap targets. */
+@media (max-width: 640px) {
+  input:not([type="range"]):not([type="checkbox"]):not([type="radio"]), select, textarea { font-size: 1rem; }
+  .icon-btn { width: 44px; height: 44px; }
+  .brand, .btn { min-height: 44px; }
+  .rec-list { gap: 0; }
+  .rec-list a { padding: .65rem 0; }
 }

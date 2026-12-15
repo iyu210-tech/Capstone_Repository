@@ -10,6 +10,8 @@ Run:  python build_site.py
 """
 
 import json
+import re
+import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -20,6 +22,47 @@ EDGE_TYPES = {"prerequisite", "application", "similarity"}
 SPECS = {"current", "extension", "legacy"}
 FORMATS = {"mcq", "numeric", "short"}
 SKILLS = {"concept", "calculation", "interpretation", "multi-step"}
+
+
+# PDF copy-paste left ligature characters (U+FB00-FB06, "\ufb03" for "ffi") in the
+# text, which no search for "affine" can find. Only these are folded: full NFKC
+# would also turn x\u00b2 into x2 and H\u2082O into H2O.
+LIGATURES = {chr(c): unicodedata.normalize("NFKC", chr(c)) for c in range(0xFB00, 0xFB07)}
+LIGATURE_RE = re.compile("[\ufb00-\ufb06]")
+
+
+def text_cleaner():
+    """Return clean(value): fold ligatures and apply content/text_repairs.json.
+
+    The repair list holds only broken words ("F unction", "transfor- m") whose
+    fix is certain; anything unsure stays as written. Counts are in clean.stats.
+    """
+    spec = load(CONTENT / "text_repairs.json")
+    # Same word edges the list was found with: no letter, digit or hyphen before, no letter after.
+    words = [(re.compile(r"(?<![A-Za-z0-9-])" + re.escape(k) + r"(?![A-Za-z])"), v)
+             for k, v in spec["words"].items()]
+    whole = spec["whole_strings"]
+    stats = {"ligatures": 0, "words": 0, "strings": 0}
+
+    def clean(x):
+        if isinstance(x, str):
+            stats["ligatures"] += len(LIGATURE_RE.findall(x))
+            x = LIGATURE_RE.sub(lambda m: LIGATURES[m.group(0)], x)
+            if x in whole:
+                stats["strings"] += 1
+                return whole[x]
+            for pattern, fixed in words:
+                x, n = pattern.subn(fixed, x)
+                stats["words"] += n
+            return x
+        if isinstance(x, list):
+            return [clean(v) for v in x]
+        if isinstance(x, dict):
+            return {k: clean(v) for k, v in x.items()}
+        return x
+
+    clean.stats = stats
+    return clean
 
 
 def load(path):
@@ -152,14 +195,17 @@ def build_content(topic_ids):
     if errors:
         raise SystemExit("content errors:\n  " + "\n  ".join(errors))
 
-    write_js("content.js", "CONTENT", {
+    clean = text_cleaner()
+    write_js("content.js", "CONTENT", clean({
         "specs": graph["specs"],
         "subjects": graph["subjects"],
         "nodes": graph["nodes"],
         "edges": graph["edges"],
         "lessons": lessons,
         "questions": questions,
-    })
+    }))
+    print("text clean-up: {ligatures} ligature characters, {words} broken words, "
+          "{strings} whole strings".format(**clean.stats))
 
 
 def write_js(name, var, data):
