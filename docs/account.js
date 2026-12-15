@@ -180,10 +180,12 @@
     },
     loadProfile: function () {
       return need().then(function () {
-        return sb.from("profiles").select("display_name,note,exam_session,subjects,sprite,updated_at").maybeSingle()
+        // Filter to the signed-in user: friends' profiles are readable too (friends.sql),
+        // so without it maybeSingle() sees several rows and fails.
+        return sb.from("profiles").select("display_name,note,exam_session,subjects,sprite,updated_at").eq("user_id", user.id).maybeSingle()
           .then(function (res) {
             if (res.error && /sprite/i.test(res.error.message || "")) {
-              return sb.from("profiles").select("display_name,note,exam_session,subjects,updated_at").maybeSingle();
+              return sb.from("profiles").select("display_name,note,exam_session,subjects,updated_at").eq("user_id", user.id).maybeSingle();
             }
             return res;
           });

@@ -1608,6 +1608,9 @@ a.account-who:hover { color: var(--ink); border-color: var(--accent); }
   border: 2px solid var(--ink);
   background: var(--surface);
   padding: 1rem 1.1rem 1.25rem;
+  /* The small .badge pill above sets nowrap; the lanyard card shares the class name,
+     so a long goal ran off the side of a phone. */
+  white-space: normal;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1735,7 +1738,8 @@ a.account-who:hover { color: var(--ink); border-color: var(--accent); }
 .radar-panel { margin-top: .4rem; }
 .radar-wrap {
   display: grid;
-  grid-template-columns: 7.5rem minmax(11rem, 16rem) 7.5rem;
+  /* Side labels shrink to their longest word so the chart fits a 320px phone. */
+  grid-template-columns: minmax(min-content, 7.5rem) minmax(7rem, 16rem) minmax(min-content, 7.5rem);
   grid-template-rows: auto auto auto;
   align-items: center;
   justify-items: center;

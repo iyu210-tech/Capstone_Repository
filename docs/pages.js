@@ -445,6 +445,7 @@
     var msg = h("p.dish-msg", { role: "status" });
     var emailId = (user.identities || []).some(function (i) { return i.provider === "email"; });
     function say(text) { msg.textContent = text || ""; }
+    var loaded = false;
 
     function paint(profile) {
       profile = profile || {};
@@ -463,6 +464,8 @@
 
     var form = h("form.lanyard-layout", { onsubmit: function (e) {
       e.preventDefault();
+      // A failed load leaves the form blank; saving it would wipe the real lanyard.
+      if (!loaded) { say("Your lanyard didn't load, so saving now would blank it. Reload the page and try again."); return; }
       say("Clipping it on…");
       Slime.account.saveProfile({
         display_name: nameInput.value,
@@ -569,6 +572,7 @@
 
     Slime.account.loadProfile().then(function (profile) {
       paint(profile);
+      loaded = true;
       form.querySelector(".badge-session").textContent = sessionInput.value.trim();
     }, function (err) { say(err.message); });
     return {};
