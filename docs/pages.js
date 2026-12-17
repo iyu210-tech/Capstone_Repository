@@ -67,8 +67,10 @@
     document.title = "SlimeIB";
     view.appendChild(h("header.page-head.home-head",
       h("img.home-mark", { src: "logo.png", alt: "", width: 56, height: 56 }),
-      h("h1.home-title", { tabindex: "-1" },
-        h("span.home-slime", "Slime"), "IB")));
+      h("div",
+        h("h1.home-title", { tabindex: "-1" },
+          h("span.home-slime", "Slime"), "IB"),
+        h("p.lede.home-lede", "Interactive lessons, practice and spaced review for IB Math AA HL, Physics HL and Chemistry HL."))));
 
     view.append(slimeProgressPanel(), streakPanel());
 
@@ -76,7 +78,7 @@
     view.appendChild(h("section.home-daily-wrap",
       h("h2.section-title", "Daily Practice"),
       dailyHost));
-    if (Slime.practice && Slime.practice.mountDaily) Slime.practice.mountDaily(dailyHost, { homeHref: "#/" });
+    if (Slime.practice && Slime.practice.mountDaily) Slime.practice.mountDaily(dailyHost, { homeHref: "#/", nested: true });
     return {};
   };
 

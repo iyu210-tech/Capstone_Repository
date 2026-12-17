@@ -42,7 +42,11 @@ def text_cleaner():
     words = [(re.compile(r"(?<![A-Za-z0-9-])" + re.escape(k) + r"(?![A-Za-z])"), v)
              for k, v in spec["words"].items()]
     whole = spec["whole_strings"]
-    stats = {"ligatures": 0, "words": 0, "strings": 0}
+    # "19.62 mabove" -> "19.62 m above": only after a number, a closing bracket
+    # or a power (s−1), so a real word elsewhere is never split.
+    glued = {k: v for k, v in spec.get("glued_units", {}).items() if not k.startswith("_")}
+    glued_re = re.compile(r"((?:[\d)\]]|−[123]) ?)(" + "|".join(map(re.escape, sorted(glued, key=len, reverse=True))) + r")(?![A-Za-z])") if glued else None
+    stats = {"ligatures": 0, "words": 0, "strings": 0, "glued": 0}
 
     def clean(x):
         if isinstance(x, str):
@@ -54,6 +58,9 @@ def text_cleaner():
             for pattern, fixed in words:
                 x, n = pattern.subn(fixed, x)
                 stats["words"] += n
+            if glued_re:
+                x, n = glued_re.subn(lambda m: m.group(1) + glued[m.group(2)], x)
+                stats["glued"] += n
             return x
         if isinstance(x, list):
             return [clean(v) for v in x]
@@ -173,6 +180,15 @@ def build_content(topic_ids):
             accept = a.get("accept", [])
             if accept is not None and not isinstance(accept, list):
                 errors.append(f"{where}: answer.accept must be a list of strings")
+            for i, part in enumerate(a.get("parts") or []):
+                pw = f"{where} part {i + 1}"
+                if not str(part.get("label", "")).strip():
+                    errors.append(f"{pw}: needs a label")
+                if "choices" in part:
+                    if part.get("correct") not in part["choices"]:
+                        errors.append(f"{pw}: correct must be one of the choices")
+                elif not isinstance(part.get("value"), (int, float)) or not ("tol" in part or "abs" in part):
+                    errors.append(f"{pw}: numeric parts need a value and a tol or abs")
         q.setdefault("syllabus", nodes.get(q["node"], {}).get("syllabus", ""))
 
     lessons = {}
@@ -205,7 +221,7 @@ def build_content(topic_ids):
         "questions": questions,
     }))
     print("text clean-up: {ligatures} ligature characters, {words} broken words, "
-          "{strings} whole strings".format(**clean.stats))
+          "{strings} whole strings, {glued} units run into words".format(**clean.stats))
 
 
 def write_js(name, var, data):

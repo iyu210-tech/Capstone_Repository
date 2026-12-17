@@ -257,7 +257,7 @@ main:focus { outline: none; }
   background: var(--surface); border: 1px solid var(--border);
   border-radius: var(--radius); padding: 1.25rem; margin-bottom: 1rem;
 }
-.panel > h2 {
+.panel > h2, .home-daily .panel > h3 {
   font-size: .82rem; text-transform: uppercase; letter-spacing: .07em;
   color: var(--ink-soft); margin: 0 0 .85rem; font-weight: 650;
 }
@@ -970,6 +970,7 @@ textarea { width: 100%; resize: vertical; }
 .topic-head { margin-bottom: 1.25rem; }
 .topic-head h1 { font-size: clamp(1.7rem, 4.5vw, 2.4rem); margin: .55rem 0 .2rem; }
 .syllabus { color: var(--ink-soft); margin: 0 0 .8rem; font-size: .9rem; }
+.lesson-focus { color: var(--ink-soft); margin: 0 0 .25rem; font-weight: 600; }
 .topic-status { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-bottom: .9rem; }
 
 .conf {
@@ -1085,6 +1086,12 @@ details.python[open] summary { margin-bottom: .6rem; }
 }
 .num-units { color: var(--ink-soft); }
 .num-help { font-size: .76rem; color: var(--ink-soft); margin: .3rem 0 .4rem !important; }
+.parts { border: 0; padding: 0; margin: 0; display: grid; gap: .45rem; }
+.part-row label { min-width: 9.5rem; }
+.part-row.is-right .num-input { border-color: var(--good); box-shadow: 0 0 0 1px var(--good); }
+.part-row.is-wrong .num-input { border-color: var(--bad); box-shadow: 0 0 0 1px var(--bad); }
+.part-row.is-right::after { content: "✓"; color: var(--good); font-weight: 700; }
+.part-row.is-wrong::after { content: "✗"; color: var(--bad); font-weight: 700; }
 .quiz-actions { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: .5rem; }
 .quiz-hints { margin: .6rem 0 0; padding: 0; list-style: none; display: grid; gap: .4rem; counter-reset: hint; }
 .quiz-hints:empty { display: none; }
@@ -1240,7 +1247,7 @@ details.python[open] summary { margin-bottom: .6rem; }
 .qs-helped { color: var(--physics); }
 
 /* daily practice -------------------------------------------------------- */
-.daily-intro h2 { font: 700 1.35rem var(--subhead) !important; text-transform: none !important; letter-spacing: 0 !important; color: var(--ink) !important; }
+.daily-intro h2, .daily-intro h3 { font: 700 1.35rem var(--subhead) !important; text-transform: none !important; letter-spacing: 0 !important; color: var(--ink) !important; }
 .daily-sum { font-size: 1.05rem; }
 .daily-mix { margin: .3rem 0 1rem; padding-left: 1.2rem; color: var(--ink-soft); font-size: .92rem; }
 .rec-list { list-style: none; padding: 0; margin: .6rem 0 1rem; display: grid; gap: .45rem; }
@@ -1331,6 +1338,7 @@ details.python[open] summary { margin-bottom: .6rem; }
 
 .home-head { display: flex; align-items: center; gap: 1rem; }
 .home-title { margin: 0; }
+.home-lede { margin: .3rem 0 0; font-size: .95rem; }
 .home-slime { color: var(--accent-strong); }
 .home-mark {
   flex: none; width: 56px; height: 56px;

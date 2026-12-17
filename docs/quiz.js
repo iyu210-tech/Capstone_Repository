@@ -271,6 +271,9 @@
     if (q.format === "mcq") {
       out.push("1 mark, all or nothing, for the option that answers the stem.");
       out.push("A close option is still no mark. No working is entered.");
+    } else if (q.format === "short" && hasParts(q)) {
+      out.push("Each box is checked on its own. Numbers have to fall within " + partTolText(q) + " of the answer, in the unit beside the box.");
+      out.push("The mark needs every box right. Any written explanation is in the worked solution, not marked here.");
     } else if (q.format === "short") {
       out.push("1 mark for the term, symbol, or short phrase.");
       out.push("Case does not matter. The wrong unit, charge, or state symbol is no mark.");
@@ -286,6 +289,26 @@
     out.push("Hints are allowed, and recorded. A correct answer after a hint counts for less than an unaided one.");
     out.push("The explanation comes after this guide. You can retry first.");
     return out;
+  }
+
+  // A short question that asks for several values at once can list them in
+  // answer.parts, one box each: { label, value, tol, units } for a number,
+  // { label, choices: [...], correct } for a pick. answer.text stays the
+  // model answer shown with the solution.
+  function hasParts(q) {
+    return !!(q.answer && Array.isArray(q.answer.parts) && q.answer.parts.length);
+  }
+
+  function partTolText(q) {
+    var t = 0;
+    q.answer.parts.forEach(function (p) { if (p.tol > t) t = p.tol; });
+    return t ? Math.round(t * 1000) / 10 + "%" : "rounding";
+  }
+
+  function partRight(p, raw) {
+    if (p.choices) return raw === p.correct;
+    var x = parseNumber(String(raw).normalize("NFKC"));
+    return !isNaN(x) && within(x, p);
   }
 
   function shuffle(a) {
@@ -325,7 +348,7 @@
     root.appendChild(h("div.quiz-prompt", { id: id + "-p", html: q.prompt }));
 
     var form = h("form.quiz-form", { novalidate: true });
-    var input = null, radios = [];
+    var input = null, radios = [], partInputs = [];
     if (q.format === "mcq") {
       var fs = h("fieldset.choices", h("legend.sr-only", "Choose one answer"));
       shuffle(q.choices).forEach(function (c, i) {
@@ -334,6 +357,24 @@
         fs.appendChild(h("label.choice", { for: id + "-c" + i }, r, h("span", { html: c.text })));
       });
       form.appendChild(fs);
+    } else if (q.format === "short" && hasParts(q)) {
+      var partBox = h("fieldset.parts", h("legend.sr-only", "One box for each value asked for"));
+      q.answer.parts.forEach(function (p, i) {
+        var pid = id + "-p" + i, el;
+        if (p.choices) {
+          el = h("select.num-input", { id: pid },
+            [h("option", { value: "" }, "Choose…")].concat(p.choices.map(function (c) { return h("option", { value: c }, c); })));
+        } else {
+          el = h("input.num-input", { type: "text", inputmode: "decimal", autocomplete: "off", id: pid, "aria-describedby": id + "-fmt" });
+        }
+        partInputs.push(el);
+        partBox.appendChild(h("div.num-row.part-row",
+          h("label", { for: pid, html: p.label }), el,
+          p.units ? h("span.num-units", p.units) : null));
+      });
+      form.appendChild(partBox);
+      form.appendChild(h("p.num-help", { id: id + "-fmt" },
+        "One value per box, in the unit shown. Decimals and powers of ten (2.1e-3) work; small rounding differences are fine."));
     } else if (q.format === "short") {
       input = h("input.num-input", {
         type: "text", autocomplete: "off", id: id + "-in",
@@ -387,12 +428,21 @@
     });
 
     function given() {
+      if (partInputs.length) {
+        var vals = partInputs.map(function (el) { return el.value.trim(); });
+        return vals.some(function (v) { return v === ""; }) ? "" : vals;
+      }
       if (input) return input.value.trim();
       var r = radios.filter(function (x) { return x.checked; })[0];
       return r ? Number(r.value) : null;
     }
 
     function givenText(g) {
+      if (Array.isArray(g)) {
+        return q.answer.parts.map(function (p, i) {
+          return D.textOf(p.label) + " " + g[i] + (p.units ? " " + p.units : "");
+        }).join("; ");
+      }
       return q.format === "mcq" ? D.textOf(q.choices[g].text) : g;
     }
 
@@ -433,6 +483,8 @@
         bits.push(h("p.why-because", h("b", "Why that's wrong. "), h("span", { html: why })));
       } else if (q.format === "mcq") {
         bits.push(h("p.why-because", "That option is about the same topic, but it does not answer this stem. Use the marking guide, then retry before you open the explanation."));
+      } else if (q.format === "short" && hasParts(q)) {
+        bits.push(h("p.why-because", why));
       } else if (q.format === "short") {
         bits.push(h("p.why-because", "That doesn't match. Check the symbol, the charge, or the exact term. Extra words are fine; a different idea is not."));
       } else {
@@ -449,10 +501,16 @@
         r.parentNode.classList.remove("is-wrong", "is-right");
       });
       if (input) { input.readOnly = false; input.value = ""; }
+      partInputs.forEach(function (el) {
+        el.disabled = false;
+        // Keep the boxes that were right; clear the ones that were not.
+        if (el.parentNode.classList.contains("is-wrong")) el.value = "";
+        el.parentNode.classList.remove("is-wrong", "is-right");
+      });
       checkBtn.disabled = false;
       feedback.className = "quiz-feedback";
       feedback.innerHTML = "";
-      var el = input || radios[0];
+      var el = partInputs.filter(function (x) { return !x.value; })[0] || input || radios[0];
       if (el) el.focus();
     }
     retryBtn.addEventListener("click", retryAnswer);
@@ -460,6 +518,7 @@
     function lock() {
       radios.forEach(function (r) { r.disabled = true; });
       if (input) input.readOnly = true;
+      partInputs.forEach(function (el) { el.disabled = true; });
       checkBtn.disabled = true;
       paintHintBtn();
     }
@@ -509,7 +568,8 @@
       var g = given();
       if (g === null || g === "") {
         feedback.className = "quiz-feedback is-info";
-        feedback.textContent = q.format === "mcq" ? "Choose an answer first." : "Type an answer first.";
+        feedback.textContent = q.format === "mcq" ? "Choose an answer first." :
+          partInputs.length ? "Fill in every box first." : "Type an answer first.";
         return;
       }
 
@@ -520,6 +580,16 @@
         why = choice.why || "";
         root.querySelectorAll(".choice").forEach(function (l) { l.classList.remove("is-wrong"); });
         if (!correct) radios.filter(function (r) { return r.checked; })[0].parentNode.classList.add("is-wrong");
+      } else if (q.format === "short" && hasParts(q)) {
+        var bad = 0;
+        q.answer.parts.forEach(function (p, i) {
+          var ok = partRight(p, g[i]);
+          if (!ok) bad++;
+          partInputs[i].parentNode.classList.toggle("is-wrong", !ok);
+          partInputs[i].parentNode.classList.toggle("is-right", ok);
+        });
+        correct = !bad;
+        if (!correct) why = bad + " of " + q.answer.parts.length + " boxes " + (bad === 1 ? "is" : "are") + " not right yet (marked). Check the sign, the unit and your rounding.";
       } else if (q.format === "short") {
         correct = shortMatch(g, q.answer);
         if (!correct) why = "Check spelling, notation and units, then try again.";
@@ -580,7 +650,7 @@
     });
 
     root.focusFirst = function () {
-      var el = input || radios[0];
+      var el = partInputs[0] || input || radios[0];
       if (el) el.focus();
     };
     return root;

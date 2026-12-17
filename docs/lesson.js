@@ -330,6 +330,17 @@
     ];
   }
 
+  // Meta line under the title. The subject's short name avoids "Physics HL"
+  // sitting beside an "SL & HL" badge, and the minutes cover reading the
+  // lesson; the practice questions are counted on their own.
+  function syllabusLine(node, subj, lesson) {
+    var bits = [node.syllabus, subj.short];
+    if (lesson) bits.push("about " + lesson.minutes + " minutes to read");
+    var n = D.questionsFor(node.id).length;
+    if (n) bits.push(n + " practice question" + (n === 1 ? "" : "s"));
+    return bits.join(" · ");
+  }
+
   /* ------------------------------------------------------- the page */
   views.topic = function (view, id) {
     var node = D.node(id);
@@ -337,7 +348,7 @@
     var lesson = D.lesson(id), subj = D.subject(node.subject);
     var active = null;
     S.visit(id);
-    document.title = (lesson ? lesson.title : node.title) + " · SlimeIB";
+    document.title = node.title + " · SlimeIB";
 
     view.appendChild(h("nav.crumbs", { "aria-label": "Breadcrumb" },
       h("a", { href: "#/map/" + node.subject + "?node=" + id }, "← " + subj.short + " map"),
@@ -349,8 +360,9 @@
 
     view.appendChild(h("header.topic-head",
       h("div.np-tags", U.subjectPill(node.subject), U.levelBadge(node.level), U.specBadge(node.spec)),
-      h("h1", { tabindex: "-1" }, lesson ? lesson.title : node.title),
-      h("p.syllabus", node.syllabus + " · " + subj.name + (lesson ? " · about " + lesson.minutes + " minutes" : "")),
+      h("h1", { tabindex: "-1" }, node.title),
+      lesson && lesson.title !== node.title ? h("p.lesson-focus", "Lesson focus: " + lesson.title) : null,
+      h("p.syllabus", syllabusLine(node, subj, lesson)),
       h("div.topic-status", stageSlot, S.node(id).lessonDone ? h("span.done-badge", "✓ Lesson complete") : null),
       confidence(node)
     ));

@@ -174,7 +174,7 @@
     "node": "p-a-1",
     "difficulty": 2,
     "minutes": 3,
-    "prompt": "The graph shows a particle’s velocity. Find its total distance travelled between 𝑡 = 0 and 𝑡 = 6.00 s. 0 1 2 3 4 5 6 Time t / s 2 1 0 1 2 3 4 Velocity v / m s 1",
+    "prompt": "The graph shows a particle’s velocity. Find its total distance travelled between 𝑡 = 0 and 𝑡 = 6.00 s. (Graph axes: time 𝑡 / s from 0 to 6; velocity 𝑣 / m s⁻¹ from −2 to 4.)",
     "hints": [
       "The line crosses 𝑣 = 0 at 𝑡 = 4.00 s."
     ],
@@ -582,6 +582,20 @@
       "text": "𝑎 = 2.50 m s−2; 𝑡 = 0.481 s",
       "accept": [
         "𝑎 = 2.50 m s-2; 𝑡 = 0.481 s"
+      ],
+      "parts": [
+        {
+          "label": "Acceleration 𝑎",
+          "value": 2.5,
+          "tol": 0.01,
+          "units": "m s-2"
+        },
+        {
+          "label": "Travel time 𝑡",
+          "value": 0.481,
+          "tol": 0.01,
+          "units": "s"
+        }
       ]
     }
   },
@@ -607,6 +621,26 @@
       "text": "Reversal at 3.60 s; displacement −6.88 m; distance 9.33 m",
       "accept": [
         "Reversal at 3.60 s; displacement -6.88 m; distance 9.33 m"
+      ],
+      "parts": [
+        {
+          "label": "Time it reverses",
+          "value": 3.6,
+          "tol": 0.01,
+          "units": "s"
+        },
+        {
+          "label": "Displacement",
+          "value": -6.88,
+          "tol": 0.01,
+          "units": "m"
+        },
+        {
+          "label": "Total distance",
+          "value": 9.33,
+          "tol": 0.01,
+          "units": "m"
+        }
       ]
     }
   },
@@ -631,6 +665,20 @@
       "text": "6.93 m s−1; 40.6∘ below the horizontal",
       "accept": [
         "6.93 m s-1; 40.6∘ below the horizontal"
+      ],
+      "parts": [
+        {
+          "label": "Launch speed",
+          "value": 6.93,
+          "tol": 0.01,
+          "units": "m s-1"
+        },
+        {
+          "label": "Angle below the horizontal",
+          "value": 40.6,
+          "tol": 0.01,
+          "units": "°"
+        }
       ]
     }
   },
@@ -655,6 +703,20 @@
       "text": "−5.75 m s−2; an additional 28.2 m",
       "accept": [
         "-5.75 m s-2; an additional 28.2 m"
+      ],
+      "parts": [
+        {
+          "label": "Acceleration",
+          "value": -5.75,
+          "tol": 0.01,
+          "units": "m s-2"
+        },
+        {
+          "label": "Additional distance to stop",
+          "value": 28.2,
+          "tol": 0.01,
+          "units": "m"
+        }
       ]
     }
   },
@@ -743,6 +805,26 @@
       "text": "𝑣(5.00 s) = +1.00 m s−1; greatest speed 5.00 m s−1 at 3.00 s",
       "accept": [
         "𝑣(5.00 s) = +1.00 m s-1; greatest speed 5.00 m s-1 at 3.00 s"
+      ],
+      "parts": [
+        {
+          "label": "Velocity at 5.00 s",
+          "value": 1.0,
+          "tol": 0.01,
+          "units": "m s-1"
+        },
+        {
+          "label": "Greatest speed",
+          "value": 5.0,
+          "tol": 0.01,
+          "units": "m s-1"
+        },
+        {
+          "label": "Time of greatest speed",
+          "value": 3.0,
+          "tol": 0.01,
+          "units": "s"
+        }
       ]
     }
   },
@@ -768,6 +850,22 @@
       "text": "Clearance 0.574 m; rising, with 𝑣𝑦 = +3.19 m s−1",
       "accept": [
         "Clearance 0.574 m; rising, with 𝑣𝑦 = +3.19 m s-1"
+      ],
+      "parts": [
+        {
+          "label": "Clearance above the wall",
+          "value": 0.574,
+          "tol": 0.01,
+          "units": "m"
+        },
+        {
+          "label": "Passing the wall it is",
+          "choices": [
+            "rising",
+            "falling"
+          ],
+          "correct": "rising"
+        }
       ]
     }
   },
@@ -793,6 +891,20 @@
       "text": "𝑡𝑎 = 4.77 s; 𝑣 = 7.16 m s−1",
       "accept": [
         "𝑡𝑎 = 4.77 s; 𝑣 = 7.16 m s-1"
+      ],
+      "parts": [
+        {
+          "label": "𝑡<sub>𝑎</sub>",
+          "value": 4.77,
+          "tol": 0.01,
+          "units": "s"
+        },
+        {
+          "label": "Final speed",
+          "value": 7.16,
+          "tol": 0.01,
+          "units": "m s-1"
+        }
       ]
     }
   },
@@ -817,6 +929,28 @@
       "text": "6.32 m s−2, 18.4∘ from −𝑥 towards −𝑦; constant acceleration is not established",
       "accept": [
         "6.32 m s-2, 18.4∘ from -𝑥 towards -𝑦; constant acceleration is not established"
+      ],
+      "parts": [
+        {
+          "label": "Magnitude of average acceleration",
+          "value": 6.32,
+          "tol": 0.01,
+          "units": "m s-2"
+        },
+        {
+          "label": "Angle from −𝑥 towards −𝑦",
+          "value": 18.4,
+          "tol": 0.01,
+          "units": "°"
+        },
+        {
+          "label": "Do the two readings establish constant acceleration?",
+          "choices": [
+            "yes",
+            "no"
+          ],
+          "correct": "no"
+        }
       ]
     }
   },
@@ -879,6 +1013,20 @@
       "text": "Estimated distance 42.7 m; average acceleration 0.600 m s−2; unequal speed changes in equal",
       "accept": [
         "Estimated distance 42.7 m; average acceleration 0.600 m s-2; unequal speed changes in equal"
+      ],
+      "parts": [
+        {
+          "label": "Estimated distance",
+          "value": 42.7,
+          "tol": 0.01,
+          "units": "m"
+        },
+        {
+          "label": "Average acceleration, 3.00 to 5.00 s",
+          "value": 0.6,
+          "tol": 0.01,
+          "units": "m s-2"
+        }
       ]
     }
   },
@@ -903,7 +1051,30 @@
     "skill": "calculation",
     "answer": {
       "text": "𝑡 = 1.67 s; height 6.38 m; both balls are moving downwards",
-      "accept": []
+      "accept": [],
+      "parts": [
+        {
+          "label": "Meeting time 𝑡",
+          "value": 1.67,
+          "tol": 0.01,
+          "units": "s"
+        },
+        {
+          "label": "Meeting height",
+          "value": 6.38,
+          "tol": 0.01,
+          "units": "m"
+        },
+        {
+          "label": "Just before meeting",
+          "choices": [
+            "both moving upwards",
+            "both moving downwards",
+            "A down, B up"
+          ],
+          "correct": "both moving downwards"
+        }
+      ]
     }
   },
   {
@@ -930,6 +1101,32 @@
       "text": "𝑉 = 12.0 m s−1; acceleration 6.00 s, coasting 10.0 s, braking 4.00 s",
       "accept": [
         "𝑉 = 12.0 m s-1; acceleration 6.00 s, coasting 10.0 s, braking 4.00 s"
+      ],
+      "parts": [
+        {
+          "label": "𝑉",
+          "value": 12.0,
+          "tol": 0.01,
+          "units": "m s-1"
+        },
+        {
+          "label": "Accelerating stage",
+          "value": 6.0,
+          "tol": 0.01,
+          "units": "s"
+        },
+        {
+          "label": "Constant-speed stage",
+          "value": 10.0,
+          "tol": 0.01,
+          "units": "s"
+        },
+        {
+          "label": "Braking stage",
+          "value": 4.0,
+          "tol": 0.01,
+          "units": "s"
+        }
       ]
     }
   },
@@ -994,6 +1191,26 @@
       "text": "𝑉 = 7.60 m s−1; greatest 𝑥 = 34.1 m; distance 38.3 m",
       "accept": [
         "𝑉 = 7.60 m s-1; greatest 𝑥 = 34.1 m; distance 38.3 m"
+      ],
+      "parts": [
+        {
+          "label": "𝑉",
+          "value": 7.6,
+          "tol": 0.01,
+          "units": "m s-1"
+        },
+        {
+          "label": "Greatest 𝑥",
+          "value": 34.1,
+          "tol": 0.01,
+          "units": "m"
+        },
+        {
+          "label": "Total distance",
+          "value": 38.3,
+          "tol": 0.01,
+          "units": "m"
+        }
       ]
     }
   },
@@ -1020,6 +1237,20 @@
       "text": "16.7 m s−1 at 12.4∘ above the horizontal",
       "accept": [
         "16.7 m s-1 at 12.4∘ above the horizontal"
+      ],
+      "parts": [
+        {
+          "label": "Launch speed",
+          "value": 16.7,
+          "tol": 0.01,
+          "units": "m s-1"
+        },
+        {
+          "label": "Launch angle above the horizontal",
+          "value": 12.4,
+          "tol": 0.01,
+          "units": "°"
+        }
       ]
     }
   },
@@ -1044,7 +1275,29 @@
     "skill": "calculation",
     "answer": {
       "text": "Smallest separation 8.67 m at 5.33 s; A does not catch B",
-      "accept": []
+      "accept": [],
+      "parts": [
+        {
+          "label": "Smallest separation",
+          "value": 8.67,
+          "tol": 0.01,
+          "units": "m"
+        },
+        {
+          "label": "Time of smallest separation",
+          "value": 5.33,
+          "tol": 0.01,
+          "units": "s"
+        },
+        {
+          "label": "Does A catch B?",
+          "choices": [
+            "yes",
+            "no"
+          ],
+          "correct": "no"
+        }
+      ]
     }
   },
   {
@@ -1070,6 +1323,26 @@
       "text": "22.5 m s−1; 25.5∘; maximum height 4.76 m",
       "accept": [
         "22.5 m s-1; 25.5∘; maximum height 4.76 m"
+      ],
+      "parts": [
+        {
+          "label": "Launch speed",
+          "value": 22.5,
+          "tol": 0.01,
+          "units": "m s-1"
+        },
+        {
+          "label": "Launch angle",
+          "value": 25.5,
+          "tol": 0.01,
+          "units": "°"
+        },
+        {
+          "label": "Maximum height",
+          "value": 4.76,
+          "tol": 0.01,
+          "units": "m"
+        }
       ]
     }
   },
@@ -1095,7 +1368,21 @@
     "skill": "calculation",
     "answer": {
       "text": "Window bottom 9.22 m above ground; release height 22.2 m",
-      "accept": []
+      "accept": [],
+      "parts": [
+        {
+          "label": "Bottom edge above the ground",
+          "value": 9.22,
+          "tol": 0.01,
+          "units": "m"
+        },
+        {
+          "label": "Release height",
+          "value": 22.2,
+          "tol": 0.01,
+          "units": "m"
+        }
+      ]
     }
   },
   {
@@ -1159,6 +1446,26 @@
       "text": "Interception after 1.44 s at height 9.80 m; limiting speed 17.9 m s−1",
       "accept": [
         "Interception after 1.44 s at height 9.80 m; limiting speed 17.9 m s-1"
+      ],
+      "parts": [
+        {
+          "label": "Interception time",
+          "value": 1.44,
+          "tol": 0.01,
+          "units": "s"
+        },
+        {
+          "label": "Interception height",
+          "value": 9.8,
+          "tol": 0.01,
+          "units": "m"
+        },
+        {
+          "label": "Limiting launch speed",
+          "value": 17.9,
+          "tol": 0.01,
+          "units": "m s-1"
+        }
       ]
     }
   },
@@ -1184,7 +1491,27 @@
     "skill": "calculation",
     "answer": {
       "text": "Minimum gap 1.16 m at 2.40 s; limiting reaction time 0.913 s",
-      "accept": []
+      "accept": [],
+      "parts": [
+        {
+          "label": "Minimum gap",
+          "value": 1.16,
+          "tol": 0.01,
+          "units": "m"
+        },
+        {
+          "label": "Time of minimum gap",
+          "value": 2.4,
+          "tol": 0.01,
+          "units": "s"
+        },
+        {
+          "label": "Limiting reaction time",
+          "value": 0.913,
+          "tol": 0.01,
+          "units": "s"
+        }
+      ]
     }
   },
   {
@@ -1208,7 +1535,33 @@
     "skill": "calculation",
     "answer": {
       "text": "36.2∘ with 1.86 s, or 63.3∘ with 3.34 s",
-      "accept": []
+      "accept": [],
+      "parts": [
+        {
+          "label": "Smaller launch angle",
+          "value": 36.2,
+          "tol": 0.01,
+          "units": "°"
+        },
+        {
+          "label": "Flight time at the smaller angle",
+          "value": 1.86,
+          "tol": 0.01,
+          "units": "s"
+        },
+        {
+          "label": "Larger launch angle",
+          "value": 63.3,
+          "tol": 0.01,
+          "units": "°"
+        },
+        {
+          "label": "Flight time at the larger angle",
+          "value": 3.34,
+          "tol": 0.01,
+          "units": "s"
+        }
+      ]
     }
   },
   {
@@ -1233,7 +1586,21 @@
     "skill": "calculation",
     "answer": {
       "text": "B is at 34.4 m; the impacts are 2.77 s apart",
-      "accept": []
+      "accept": [],
+      "parts": [
+        {
+          "label": "B's height when A lands",
+          "value": 34.4,
+          "tol": 0.01,
+          "units": "m"
+        },
+        {
+          "label": "Interval between impacts",
+          "value": 2.77,
+          "tol": 0.01,
+          "units": "s"
+        }
+      ]
     }
   },
   {
@@ -1298,6 +1665,20 @@
       "text": "17.1 ≤ 𝑢 ≤ 18.0 m s−1 (rounded limits); lower limit set by the first aperture's lower edge,",
       "accept": [
         "17.1 ≤ 𝑢 ≤ 18.0 m s-1 (rounded limits); lower limit set by the first aperture's lower edge,"
+      ],
+      "parts": [
+        {
+          "label": "Lowest allowed launch speed",
+          "value": 17.1,
+          "tol": 0.01,
+          "units": "m s-1"
+        },
+        {
+          "label": "Highest allowed launch speed",
+          "value": 18.0,
+          "tol": 0.01,
+          "units": "m s-1"
+        }
       ]
     }
   },
@@ -1323,7 +1704,21 @@
     "skill": "calculation",
     "answer": {
       "text": "Shortest time 41.7 s; in 40.0 s the greatest possible distance is 567 m",
-      "accept": []
+      "accept": [],
+      "parts": [
+        {
+          "label": "Shortest journey time",
+          "value": 41.7,
+          "tol": 0.01,
+          "units": "s"
+        },
+        {
+          "label": "Greatest distance possible in 40.0 s",
+          "value": 567,
+          "tol": 0.01,
+          "units": "m"
+        }
+      ]
     }
   },
   {
@@ -1350,6 +1745,32 @@
       "text": "Launch height 0.703 m; (𝑢𝑥, 𝑢𝑦) = (16.7, 15.1)m s−1; ground impact at 𝑥 = 52.1 m",
       "accept": [
         "Launch height 0.703 m; (𝑢𝑥, 𝑢𝑦) = (16.7, 15.1)m s-1; ground impact at 𝑥 = 52.1 m"
+      ],
+      "parts": [
+        {
+          "label": "Launch height",
+          "value": 0.703,
+          "tol": 0.01,
+          "units": "m"
+        },
+        {
+          "label": "𝑢<sub>𝑥</sub>",
+          "value": 16.7,
+          "tol": 0.01,
+          "units": "m s-1"
+        },
+        {
+          "label": "𝑢<sub>𝑦</sub>",
+          "value": 15.1,
+          "tol": 0.01,
+          "units": "m s-1"
+        },
+        {
+          "label": "Ground impact at 𝑥",
+          "value": 52.1,
+          "tol": 0.01,
+          "units": "m"
+        }
       ]
     }
   },

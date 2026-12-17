@@ -93,6 +93,8 @@
   /* ---------------------------------------------------------- daily */
   function mountDaily(host, opts) {
     opts = opts || {};
+    // Under the home page's own "Daily Practice" heading these are h3s.
+    var hx = opts.nested ? "h3" : "h2";
     function intro(extra) {
       host.innerHTML = "";
       var s = buildSession(extra);
@@ -102,12 +104,12 @@
       if (!s.items.length) {
         var covered = S.covered().length;
         if (!covered) {
-          card.append(h("h2", "Nothing to review yet"),
+          card.append(h(hx, "Nothing to review yet"),
             h("p", "You haven't tried anything yet! Start with a lesson:"),
             recList(), h("a.btn", { href: "#/map/all" }, "Explore the maps"));
         } else {
           var next = S.upcoming(30).findIndex(function (n) { return n > 0; });
-          card.append(h("h2", "You're all caught up"),
+          card.append(h(hx, "You're all caught up"),
             h("p", next > 0 ? "Your next reviews are due " + (next === 1 ? "tomorrow" : "in " + next + " days") + "." :
               "Nothing is scheduled yet."),
             h("div.actions",
@@ -116,7 +118,7 @@
         }
       } else {
         card.append(
-          h("h2", extra ? "Extra practice" : "Today's set"),
+          h(hx, extra ? "Extra practice" : "Today's set"),
           h("p.daily-sum", h("b", U.plural(s.items.length, "question")), " · about ", h("b", s.minutes + " minutes")),
           h("ul.daily-mix",
             due ? h("li", U.plural(due, "review") + " due") : null,
@@ -125,7 +127,7 @@
             h("li", "Mixed across " + U.plural(new Set(s.items.map(function (i) { return i.q.node; })).size, "topic"))),
           buttonTo("Start", function () { run(s.items); }, "primary big"));
       }
-      host.append(card, h("section.panel", h("h2", "This week"), weekStrip()));
+      host.append(card, h("section.panel", h(hx, "This week"), weekStrip()));
     }
 
     function run(items) {
@@ -133,6 +135,7 @@
         againLabel: "Another set",
         onAgain: function () { intro(true); },
         homeHref: opts.homeHref || "#/",
+        nested: opts.nested,
         homeLabel: opts.homeLabel || "Back to today"
       });
     }
@@ -169,7 +172,7 @@
     var helped = results.filter(function (r) { return r.correct && r.hints; }).length;
     var missed = results.length - right - helped;
     host.append(h("section.panel.daily-done",
-      h("h2", { tabindex: "-1" }, results.length ? "Session complete" : "Session skipped"),
+      h(opts.nested ? "h3" : "h2", { tabindex: "-1" }, results.length ? "Session complete" : "Session skipped"),
       h("ul.tally",
         h("li", h("b", String(right)), " correct unaided"),
         h("li", h("b", String(helped)), " correct with hints"),
@@ -179,7 +182,7 @@
       h("div.actions",
         h("a.btn.primary", { href: opts.homeHref || "#/questions" }, opts.homeLabel || "Back"),
         opts.onAgain ? buttonTo(opts.againLabel || "Another set", opts.onAgain) : null)));
-    host.querySelector("h2").focus();
+    host.querySelector("h2, h3").focus();
   }
 
   function runSession(host, items, opts) {

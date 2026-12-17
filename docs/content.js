@@ -7591,13 +7591,13 @@ window.CONTENT = {
    "node": "c-s1-1",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A solid has solubilities of 50.0 gper 100 gwater at 80∘C and 10.0 gper 100 gwater at 20∘C. A saturated solution containing 40.0 gwater is cooled between these temperatures without evaporation. What mass crystallizes?",
+   "prompt": "A solid has solubilities of 50.0 g per 100 g water at 80∘C and 10.0 g per 100 g water at 20∘C. A saturated solution containing 40.0 g water is cooled between these temperatures without evaporation. What mass crystallizes?",
    "hints": [
     "Initially the solution contains 50.0(40.0/100) = 20.0 g solute."
    ],
    "solution": [
     "Initially the solution contains 50.0(40.0/100) = 20.0 g solute.",
-    "At the lower temperature 10.0(40.0/100) = 4.00 gremains dissolved, so 20.0 − 4.00 = 16.0 gcrystallizes."
+    "At the lower temperature 10.0(40.0/100) = 4.00 g remains dissolved, so 20.0 − 4.00 = 16.0 g crystallizes."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -7768,10 +7768,10 @@ window.CONTENT = {
    "minutes": 5,
    "prompt": "A mixture contains 12.0 g of A and 3.00 g of impurity B. B is insoluble in water. A dissolves at 60.0 g per 100 g water when hot and 10.0 g per 100 g water when cold. The mixture is heated with 25.0 g water, filtered hot, then cooled without losing water. What mass of A crystallizes?",
    "hints": [
-    "The hot water can dissolve 60.0(25.0/100) = 15.0 gA, so all 12.0 gdissolves while B is filtered off."
+    "The hot water can dissolve 60.0(25.0/100) = 15.0 gA, so all 12.0 g dissolves while B is filtered off."
    ],
    "solution": [
-    "The hot water can dissolve 60.0(25.0/100) = 15.0 gA, so all 12.0 gdissolves while B is filtered off.",
+    "The hot water can dissolve 60.0(25.0/100) = 15.0 gA, so all 12.0 g dissolves while B is filtered off.",
     "The cold solution retains 10.0(25.0/100) = 2.50 gA.",
     "The recovered mass is 12.0 − 2.50 = 9.50 g."
    ],
@@ -7874,7 +7874,7 @@ window.CONTENT = {
    "node": "c-s1-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Pure compound X contains 40.0%element A and 60.0%element B by mass. A 10.0 gsample contains only X and unreacted A, with 4.20 gB in total. What mass of unreacted A is present?",
+   "prompt": "Pure compound X contains 40.0%element A and 60.0%element B by mass. A 10.0 g sample contains only X and unreacted A, with 4.20 gB in total. What mass of unreacted A is present?",
    "hints": [
     "All B belongs to X, so the mass of X is 4.20/0.600 = 7.00 g."
    ],
@@ -11539,7 +11539,7 @@ window.CONTENT = {
    "node": "c-s1-4",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A solution contains 0.0200 molsolute in a final volume of 250 cm3. Find its molar concentration.",
+   "prompt": "A solution contains 0.0200 mol solute in a final volume of 250 cm3. Find its molar concentration.",
    "hints": [
     "Convert the solution volume to 0.250 dm3."
    ],
@@ -11820,7 +11820,7 @@ window.CONTENT = {
    "node": "c-s1-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 2.497 gsample of CuSO4 ⋅ 𝑥H2 O is heated until all water is removed without decomposition. The anhydrous residue has mass 1.596 g. Determine the integer 𝑥.",
+   "prompt": "A 2.497 g sample of CuSO4 ⋅ 𝑥H2 O is heated until all water is removed without decomposition. The anhydrous residue has mass 1.596 g. Determine the integer 𝑥.",
    "hints": [
     "The water mass is 2.497 − 1.596 = 0.901 g, or 0.901/18.02 = 0.0500 mol."
    ],
@@ -11921,7 +11921,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The hydrated molar mass is 159.61 + 5(18.02) = 249.71 g mol−1.",
-    "It supplies 1.5961/249.71 = 0.0063918 molcopper(II) ions.",
+    "It supplies 1.5961/249.71 = 0.0063918 mol copper(II) ions.",
     "Dividing by 0.1000 dm3 gives 0.0639 mol dm−3."
    ],
    "misconceptions": [],
@@ -12914,7 +12914,7 @@ window.CONTENT = {
    "node": "c-s1-5",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A sealed rigid vessel contains ideal gas at 273 Kand 100 kPa. Find the pressure when the temperature rises to 546 K.",
+   "prompt": "A sealed rigid vessel contains ideal gas at 273 K and 100 kPa. Find the pressure when the temperature rises to 546 K.",
    "hints": [
     "The amount and volume are fixed, so 𝑃 /𝑇 remains constant."
    ],
@@ -12973,7 +12973,7 @@ window.CONTENT = {
    "node": "c-s1-5",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "An ideal gas occupies 2.50 × 10−3 m3 at 120 kPaand 300 K. Calculate the amount of gas.",
+   "prompt": "An ideal gas occupies 2.50 × 10−3 m3 at 120 kPa and 300 K. Calculate the amount of gas.",
    "hints": [
     "Convert pressure to 1.20 × 105 Pa."
    ],
@@ -13042,7 +13042,7 @@ window.CONTENT = {
    "node": "c-s1-5",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A 0.440 ggas sample occupies 2.50 × 10−4 m3 at 100 kPaand 300 K. Assuming ideal behaviour, find its molar mass.",
+   "prompt": "A 0.440 g gas sample occupies 2.50 × 10−4 m3 at 100 kPa and 300 K. Assuming ideal behaviour, find its molar mass.",
    "hints": [
     "The amount is 𝑛 = 𝑃 𝑉 /(𝑅𝑇 ) = 25.0/2493 mol."
    ],
@@ -13065,7 +13065,7 @@ window.CONTENT = {
    "node": "c-s1-5",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Calculate the density of ideal nitrogen gas, N2, at 150 kPaand 320 K. Give the answer in kg m−3.",
+   "prompt": "Calculate the density of ideal nitrogen gas, N2, at 150 kPa and 320 K. Give the answer in kg m−3.",
    "hints": [
     "Combining 𝑛 = 𝑚/𝑀 with 𝑃 𝑉 = 𝑛𝑅𝑇 gives 𝜌 = 𝑚/𝑉 = 𝑃 𝑀 /(𝑅𝑇 ) ."
    ],
@@ -13088,13 +13088,13 @@ window.CONTENT = {
    "node": "c-s1-5",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Samples containing 0.100 moland 0.150 mol of non-reacting gases are transferred completely into a 5.00 × 10−3 m3 vessel at 300 K. Treat the mixture as ideal. Find the pressure.",
+   "prompt": "Samples containing 0.100 mol and 0.150 mol of non-reacting gases are transferred completely into a 5.00 × 10−3 m3 vessel at 300 K. Treat the mixture as ideal. Find the pressure.",
    "hints": [
     "The total amount is 0.100 + 0.150 = 0.250 mol."
    ],
    "solution": [
     "The total amount is 0.100 + 0.150 = 0.250 mol.",
-    "Thus 𝑃 = 𝑛𝑅𝑇 /𝑉 = 0.250(8.31)(300)/(5.00 × 10−3) = 124650 Pa = 125 kPato three significant figures."
+    "Thus 𝑃 = 𝑛𝑅𝑇 /𝑉 = 0.250(8.31)(300)/(5.00 × 10−3) = 124650 Pa = 125 kPa to three significant figures."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -13217,7 +13217,7 @@ window.CONTENT = {
    "node": "c-s1-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A vessel contains 1.00 gHe and an unknown mass of Ar. The ideal mixture occupies 5.00 × 10−3 m3 at 300 Kand 149.6 kPa. Find the mass of Ar.",
+   "prompt": "A vessel contains 1.00 gHe and an unknown mass of Ar. The ideal mixture occupies 5.00 × 10−3 m3 at 300 K and 149.6 kPa. Find the mass of Ar.",
    "hints": [
     "The total amount is (149600)(5.00 × 10−3)/[8.31(300)] = 0.300040 mol."
    ],
@@ -13241,7 +13241,7 @@ window.CONTENT = {
    "node": "c-s1-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Pure ideal NO2 initially occupies a sealed rigid vessel at 450 Kand 100 kPa. On cooling to 300 K, 60.0% of the original NO2 molecules combine through 2 NO2(g) → N 2 O4(g). Treat the final mixture as ideal. Find its pressure.",
+   "prompt": "Pure ideal NO2 initially occupies a sealed rigid vessel at 450 K and 100 kPa. On cooling to 300 K, 60.0% of the original NO2 molecules combine through 2 NO2(g) → N 2 O4(g). Treat the final mixture as ideal. Find its pressure.",
    "hints": [
     "For an initial amount 𝑛, the final amounts are 0.400𝑛of NO2 and 0.300𝑛of N2 O4, giving 0.700𝑛in total."
    ],
@@ -13288,13 +13288,13 @@ window.CONTENT = {
    "node": "c-s1-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A fixed ideal-gas sample in a rigid vessel has pressures 120 kPaat 27∘C and 144 kPaat 87∘C. Using the linear ideal-gas model, which pair gives the predicted pressure at 0 ∘C and the Celsius intercept where extrapolated pressure is zero?",
+   "prompt": "A fixed ideal-gas sample in a rigid vessel has pressures 120 kPa at 27∘C and 144 kPa at 87∘C. Using the linear ideal-gas model, which pair gives the predicted pressure at 0 ∘C and the Celsius intercept where extrapolated pressure is zero?",
    "hints": [
-    "The gradient is (144 − 120)/(87 − 27) = 0.400 kPaper Celsius degree."
+    "The gradient is (144 − 120)/(87 − 27) = 0.400 kPa per Celsius degree."
    ],
    "solution": [
-    "The gradient is (144 − 120)/(87 − 27) = 0.400 kPaper Celsius degree.",
-    "Thus 𝑃 (0) = 120 − 0.400(27) = 109.2 kPaand the zero-pressure intercept is 0 − 109.2/0.400 = −273∘C.",
+    "The gradient is (144 − 120)/(87 − 27) = 0.400 kPa per Celsius degree.",
+    "Thus 𝑃 (0) = 120 − 0.400(27) = 109.2 kPa and the zero-pressure intercept is 0 − 109.2/0.400 = −273∘C.",
     "The intercept is a model extrapolation, not a practical claim that the real gas remains gaseous to that temperature."
    ],
    "misconceptions": [],
@@ -16522,7 +16522,7 @@ window.CONTENT = {
    ],
    "solution": [
     "2 K + 2 H2 O → 2 KOH + H 2.",
-    "Thus 𝑛(H2) = 0.0500/2 = 0.0250 moland 𝑉 = 0.0250(22.7) = 0.568 dm3."
+    "Thus 𝑛(H2) = 0.0500/2 = 0.0250 mol and 𝑉 = 0.0250(22.7) = 0.568 dm3."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -16795,7 +16795,7 @@ window.CONTENT = {
    "solution": [
     "Na2 O produces 2(0.0500) = 0.100 mol of hydroxide.",
     "SO3 produces 0.0400 mol of sulfuric acid, consuming 0.0800 mol of hydroxide.",
-    "The 0.0200 molexcess hydroxide makes the mixture alkaline."
+    "The 0.0200 mol excess hydroxide makes the mixture alkaline."
    ],
    "misconceptions": [],
    "format": "short",
@@ -17617,7 +17617,7 @@ window.CONTENT = {
    "node": "c-r1-1",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A liquid of mass 60.0 ggains 2160 Jand warms by 12.0 K. Find its specific heat capacity.",
+   "prompt": "A liquid of mass 60.0 g gains 2160 J and warms by 12.0 K. Find its specific heat capacity.",
    "hints": [
     "Rearrange 𝑄 = 𝑚𝑐Δ𝑇 to give 𝑐 = 𝑄/(𝑚Δ𝑇 )."
    ],
@@ -17667,10 +17667,10 @@ window.CONTENT = {
    "minutes": 3,
    "prompt": "Burning 0.460 g of ethanol warms 200 g of water by 12.4 K. Use 𝑀 (C2 H5 OH) = 46.08 g mol−1 and 𝑐water = 4.18 J g−1 K−1. Neglect other heat capacities. Find the experimental molar combustion enthalpy.",
    "hints": [
-    "Water gains 𝑄 = 200(4.18)(12.4) Jwhile 𝑛 = 0.460/46.08 mol of ethanol burns."
+    "Water gains 𝑄 = 200(4.18)(12.4) J while 𝑛 = 0.460/46.08 mol of ethanol burns."
    ],
    "solution": [
-    "Water gains 𝑄 = 200(4.18)(12.4) Jwhile 𝑛 = 0.460/46.08 mol of ethanol burns.",
+    "Water gains 𝑄 = 200(4.18)(12.4) J while 𝑛 = 0.460/46.08 mol of ethanol burns.",
     "Use Δ𝐻 = −𝑄/𝑛 and convert to kJ.",
     "The result is −1040 kJ mol−1."
    ],
@@ -17713,7 +17713,7 @@ window.CONTENT = {
    "node": "c-r1-1",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A reaction involving 0.0200 molwarms 150 g of solution and its cup by 3.60 K. The solution has 𝑐 = 4.18 J g−1 K−1 and the cup has heat capacity 120 J K−1. Find the molar reaction enthalpy; neglect heat loss.",
+   "prompt": "A reaction involving 0.0200 mol warms 150 g of solution and its cup by 3.60 K. The solution has 𝑐 = 4.18 J g−1 K−1 and the cup has heat capacity 120 J K−1. Find the molar reaction enthalpy; neglect heat loss.",
    "hints": [
     "Both objects absorb energy: 𝑄 = [150(4.18)+120](3.60) J."
    ],
@@ -17881,7 +17881,7 @@ window.CONTENT = {
    "node": "c-r1-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A reaction is mixed at 𝑡 = 0 from an initial temperature of 20.0∘C. The later cooling trend is linear: 24.2∘C at 2.00 minand 23.6∘C at 4.00 m in. Extrapolate this trend to mixing time. The solution mass is 120 g and 0.0500 molreacts. Use 𝑐 = 4.18 J g −1 K−1 and negligible cup heat capacity. Find the corrected molar enthalpy.",
+   "prompt": "A reaction is mixed at 𝑡 = 0 from an initial temperature of 20.0∘C. The later cooling trend is linear: 24.2∘C at 2.00 minand 23.6∘C at 4.00 m in. Extrapolate this trend to mixing time. The solution mass is 120 g and 0.0500 mol reacts. Use 𝑐 = 4.18 J g −1 K−1 and negligible cup heat capacity. Find the corrected molar enthalpy.",
    "hints": [
     "The cooling slope is (23.6 − 24.2)/(4.00 − 2.00) = −0.300 K min−1."
    ],
@@ -17906,7 +17906,7 @@ window.CONTENT = {
    "node": "c-r1-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Supplying 1200 Jto a cup containing 100 g of water raises its temperature by 2.00 K. In the same cup, a reaction of 0.0250 molwarms 120 g of solution by 3.50 K. Use 𝑐 = 4.18 J g−1 K−1 for both liquids and neglect heat loss. Find the reaction enthalpy.",
+   "prompt": "Supplying 1200 J to a cup containing 100 g of water raises its temperature by 2.00 K. In the same cup, a reaction of 0.0250 mol warms 120 g of solution by 3.50 K. Use 𝑐 = 4.18 J g−1 K−1 for both liquids and neglect heat loss. Find the reaction enthalpy.",
    "hints": [
     "The cup heat capacity is 1200/2.00 − 100(4.18) = 182 J K −1."
    ],
@@ -17954,7 +17954,7 @@ window.CONTENT = {
    "node": "c-r1-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A fixed amount of HCl reacts completely with excess Mg. An ideal first trial gives 100 g of solution and a 6.00 Krise. In a second trial, extra water makes the solution mass 200 g while the acid amount stays fixed. Both liquids have the same specific heat capacity. Neglect the cup and heat loss. Which pair describes the second trial?",
+   "prompt": "A fixed amount of HCl reacts completely with excess Mg. An ideal first trial gives 100 g of solution and a 6.00 K rise. In a second trial, extra water makes the solution mass 200 g while the acid amount stays fixed. Both liquids have the same specific heat capacity. Neglect the cup and heat loss. Which pair describes the second trial?",
    "hints": [
     "The same limiting acid amount reacts, so the released heat is unchanged."
    ],
@@ -18074,7 +18074,7 @@ window.CONTENT = {
    "node": "c-r1-2",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "Which substance has standard enthalpy of formation zero at 298 Kby convention?",
+   "prompt": "Which substance has standard enthalpy of formation zero at 298 K by convention?",
    "hints": [
     "The reference value is zero for an element in its standard state."
    ],
@@ -18531,7 +18531,7 @@ window.CONTENT = {
    "node": "c-r1-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 0.100 molmixture of methane and hydrogen releases 60.0 kJon complete combustion. Use combustion enthalpy magnitudes 890 and 286 kJ mol−1 for methane and hydrogen, respectively. Find methane’s mole percentage.",
+   "prompt": "A 0.100 mol mixture of methane and hydrogen releases 60.0 kJ on complete combustion. Use combustion enthalpy magnitudes 890 and 286 kJ mol−1 for methane and hydrogen, respectively. Find methane’s mole percentage.",
    "hints": [
     "Let methane’s amount be 𝑥 mol, so hydrogen’s is 0.100 − 𝑥."
    ],
@@ -18676,10 +18676,10 @@ window.CONTENT = {
    "minutes": 2,
    "prompt": "Ethanol has a combustion enthalpy of −1367 kJ mol−1 and molar mass 46.08 g mol−1. Find the positive energy released per gram on complete combustion.",
    "hints": [
-    "One mole releases 1367 kJand has mass 46.08 g."
+    "One mole releases 1367 kJ and has mass 46.08 g."
    ],
    "solution": [
-    "One mole releases 1367 kJand has mass 46.08 g.",
+    "One mole releases 1367 kJ and has mass 46.08 g.",
     "Divide the released energy by this mass.",
     "The result is 29.7 kJ g−1."
    ],
@@ -18948,7 +18948,7 @@ window.CONTENT = {
    "node": "c-r1-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Complete combustion of a 1.00 molmixture of methane and ethane uses 3.00 mol of oxygen. How many moles of carbon dioxide form?",
+   "prompt": "Complete combustion of a 1.00 mol mixture of methane and ethane uses 3.00 mol of oxygen. How many moles of carbon dioxide form?",
    "hints": [
     "Methane requires 2 moles of oxygen per mole and ethane requires 3.5."
    ],
@@ -19021,7 +19021,7 @@ window.CONTENT = {
    "node": "c-r1-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Producing a fixed useful energy from a biofuel emits 250 g of CO2 during use, 40.0 gduring processing and 10.0 g during transport. Growth absorbed 250 g. A fossil route emits 90.0 g for the same useful energy. Assume these are all lifecycle flows. Find the percentage reduction from using the biofuel.",
+   "prompt": "Producing a fixed useful energy from a biofuel emits 250 g of CO2 during use, 40.0 g during processing and 10.0 g during transport. Growth absorbed 250 g. A fossil route emits 90.0 g for the same useful energy. Assume these are all lifecycle flows. Find the percentage reduction from using the biofuel.",
    "hints": [
     "Net biofuel emissions are 250 + 40.0 + 10.0 − 250 = 50.0 g."
    ],
@@ -19750,7 +19750,7 @@ window.CONTENT = {
    "node": "c-r2-1",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A reaction has theoretical yield 10.0 gbut gives 8.00 g of dry product. Find its percentage yield.",
+   "prompt": "A reaction has theoretical yield 10.0 g but gives 8.00 g of dry product. Find its percentage yield.",
    "hints": [
     "Percentage yield is actual yield divided by theoretical yield, multiplied by 100."
    ],
@@ -19908,10 +19908,10 @@ window.CONTENT = {
    "minutes": 3,
    "prompt": "Mix 50.0 cm3 of 0.200 mol dm−3 AgNO3 with 30.0 cm3 of 0.100 mol dm−3 NaCl. Treat Ag+ + Cl− → AgCl(s) as complete and volumes as additive. Find the remaining silver-ion concentration.",
    "hints": [
-    "Initially there are 0.0100 molsilver ions and 0.00300 molchloride ions."
+    "Initially there are 0.0100 mol silver ions and 0.00300 mol chloride ions."
    ],
    "solution": [
-    "Initially there are 0.0100 molsilver ions and 0.00300 molchloride ions.",
+    "Initially there are 0.0100 mol silver ions and 0.00300 mol chloride ions.",
     "Precipitation leaves 0.00700 mol silver ions in 0.0800 dm3; divide amount by volume.",
     "The result is 0.0875 mol dm−3."
    ],
@@ -19990,7 +19990,7 @@ window.CONTENT = {
    "node": "c-r2-1",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A 2.00 gsample contains CaCO3 and an acid-inert impurity. Complete reaction consumes 0.0300 mol HCl according to CaCO3 + 2 HCl → CaCl2 + CO2 + H2 O. Using 𝑀 (CaCO3) = 100.09 g mol−1, find its mass percentage in the sample.",
+   "prompt": "A 2.00 g sample contains CaCO3 and an acid-inert impurity. Complete reaction consumes 0.0300 mol HCl according to CaCO3 + 2 HCl → CaCl2 + CO2 + H2 O. Using 𝑀 (CaCO3) = 100.09 g mol−1, find its mass percentage in the sample.",
    "hints": [
     "Two moles of acid react with one mole of carbonate, giving 𝑛(CaCO3) = 0.0300/2."
    ],
@@ -20016,11 +20016,11 @@ window.CONTENT = {
    "minutes": 5,
    "prompt": "A 2.00 g impure MgO sample reacts with 50.0 cm3 of 1.00 mol dm−3 HCl. The acid remaining needs 20.0 cm3 of 0.400 mol dm−3 NaOH for neutralization. Only MgO reacts in the sample. Use MgO + 2 HCl → MgCl2 + H2 O and 𝑀 (MgO) = 40.31 g mol−1. Find the mass percentage MgO.",
    "hints": [
-    "Initial acid is 0.0500 mol; the back titration measures 0.0200(0.400) = 0.00800 molleft."
+    "Initial acid is 0.0500 mol; the back titration measures 0.0200(0.400) = 0.00800 mol left."
    ],
    "solution": [
-    "Initial acid is 0.0500 mol; the back titration measures 0.0200(0.400) = 0.00800 molleft.",
-    "MgO consumed 0.0420 molacid, corresponding to 0.0210 molMgO.",
+    "Initial acid is 0.0500 mol; the back titration measures 0.0200(0.400) = 0.00800 mol left.",
+    "MgO consumed 0.0420 mol acid, corresponding to 0.0210 molMgO.",
     "Convert to mass and divide by the sample mass.",
     "The result is 42.3 %."
    ],
@@ -20045,7 +20045,7 @@ window.CONTENT = {
    ],
    "solution": [
     "The aluminium mass fraction in pure oxide is 2(26.98)/101.96.",
-    "Each kilogram of ore yields 0.900(0.820)[2(26.98)/101.96]kg Al; divide the required 50.0 kgby this factor.",
+    "Each kilogram of ore yields 0.900(0.820)[2(26.98)/101.96]kg Al; divide the required 50.0 kg by this factor.",
     "The result is 128 kg."
    ],
    "misconceptions": [],
@@ -20063,7 +20063,7 @@ window.CONTENT = {
    "node": "c-r2-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 4.00 gmixture of Na2 CO3 and NaHCO3 reacts with excess acid to release 0.908 dm3 of CO2 at STP. Each mole of either salt gives one mole of CO2. Use molar masses 105.99 and 84.01 g mol−1, and gas molar volume 22.7 dm3 mol−1. Find the mass percentage Na2 CO3.",
+   "prompt": "A 4.00 g mixture of Na2 CO3 and NaHCO3 reacts with excess acid to release 0.908 dm3 of CO2 at STP. Each mole of either salt gives one mole of CO2. Use molar masses 105.99 and 84.01 g mol−1, and gas molar volume 22.7 dm3 mol−1. Find the mass percentage Na2 CO3.",
    "hints": [
     "Let the carbonate and hydrogencarbonate amounts be 𝑥 and 𝑦."
    ],
@@ -20127,10 +20127,10 @@ window.CONTENT = {
    "minutes": 5,
    "prompt": "Heating 2.50 g of CuSO4 ⋅ xH 2 O to constant mass leaves 1.60 g of anhydrous CuSO4. Assume only water is lost. Use molar masses 159.61 and 18.02 g mol−1 for CuSO4 and water. Find the nearest whole-number value of 𝑥.",
    "hints": [
-    "The salt amount is 1.60/159.61 moland the water amount is (2.50 − 1.60)/18.02 mol."
+    "The salt amount is 1.60/159.61 mol and the water amount is (2.50 − 1.60)/18.02 mol."
    ],
    "solution": [
-    "The salt amount is 1.60/159.61 moland the water amount is (2.50 − 1.60)/18.02 mol.",
+    "The salt amount is 1.60/159.61 mol and the water amount is (2.50 − 1.60)/18.02 mol.",
     "Their ratio is 4.98, giving the nearest integer 𝑥 = 5.",
     "The result is 5."
    ],
@@ -20150,10 +20150,10 @@ window.CONTENT = {
    "minutes": 5,
    "prompt": "Add 5.585 g of Fe to 250 cm3 of 0.300 mol dm−3 CuSO4. The reaction Fe + Cu2+ → Fe2+ + Cu goes to completion with the limiting reagent. All copper and unreacted iron are collected dry, with no oxidation or other solid present. Use 𝑀 (Fe) = 55.85 and 𝑀 (Cu) = 63.55 g mol−1. Find the collected solid mass.",
    "hints": [
-    "There are 0.100 molFe and 0.0750 molcopper ions, so 0.0750 molCu forms and 0.0250 molFe remains."
+    "There are 0.100 molFe and 0.0750 mol copper ions, so 0.0750 molCu forms and 0.0250 molFe remains."
    ],
    "solution": [
-    "There are 0.100 molFe and 0.0750 molcopper ions, so 0.0750 molCu forms and 0.0250 molFe remains.",
+    "There are 0.100 molFe and 0.0750 mol copper ions, so 0.0750 molCu forms and 0.0250 molFe remains.",
     "Total solid mass is 0.0750(63.55) + 0.0250(55.85).",
     "The result is 6.16 g."
    ],
@@ -20633,7 +20633,7 @@ window.CONTENT = {
    "node": "c-r2-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A reaction’s rate constant at 330 Kis four times its value at 300 K. Assume a constant Arrhenius factor and activation energy. At what temperature is 𝑘 ten times its 300 Kvalue?",
+   "prompt": "A reaction’s rate constant at 330 K is four times its value at 300 K. Assume a constant Arrhenius factor and activation energy. At what temperature is 𝑘 ten times its 300 K value?",
    "hints": [
     "For the first pair, ln 4 = (𝐸 𝑎/𝑅)(1/300 − 1/330)."
    ],
@@ -20658,7 +20658,7 @@ window.CONTENT = {
    "node": "c-r2-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "At one temperature, a reactant’s concentrations at 0, 20.0 and 40.0 sare 0.600, 0.400 and 0.200 mol dm−3. A zero-, first- or second-order model is to be used. Assume the model implied by these data remains valid. If a new experiment starts at 1.20 mol dm−3, how long does 90.0%consumption take?",
+   "prompt": "At one temperature, a reactant’s concentrations at 0, 20.0 and 40.0 s are 0.600, 0.400 and 0.200 mol dm−3. A zero-, first- or second-order model is to be used. Assume the model implied by these data remains valid. If a new experiment starts at 1.20 mol dm−3, how long does 90.0%consumption take?",
    "hints": [
     "Equal concentration losses in equal times indicate zero order, with constant disappearance rate (0.600− 0.400)/20.0 = 0.0100 mol dm−3 s−1."
    ],
@@ -75886,7 +75886,7 @@ window.CONTENT = {
    "node": "p-a-1",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "The graph shows a particle’s velocity. Find its total distance travelled between 𝑡 = 0 and 𝑡 = 6.00 s. 0 1 2 3 4 5 6 Time t / s 2 1 0 1 2 3 4 Velocity v / m s 1",
+   "prompt": "The graph shows a particle’s velocity. Find its total distance travelled between 𝑡 = 0 and 𝑡 = 6.00 s. (Graph axes: time 𝑡 / s from 0 to 6; velocity 𝑣 / m s⁻¹ from −2 to 4.)",
    "hints": [
     "The line crosses 𝑣 = 0 at 𝑡 = 4.00 s."
    ],
@@ -75932,7 +75932,7 @@ window.CONTENT = {
    "node": "p-a-1",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A ball leaves a horizontal ledge at 12.0 m s−1. The ledge is 19.62 mabove level ground. Neglect air resistance. Find the horizontal range.",
+   "prompt": "A ball leaves a horizontal ledge at 12.0 m s−1. The ledge is 19.62 m above level ground. Neglect air resistance. Find the horizontal range.",
    "hints": [
     "Vertically, 19.62 = 1 2 (9.81)𝑡2, giving 𝑡 = 2.00 s ."
    ],
@@ -75978,7 +75978,7 @@ window.CONTENT = {
    "node": "p-a-1",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A stone is projected at 20.0 m s−1, 30.0∘ below the horizontal, from a cliff 15.0 mhigh. Neglect air resistance. Find its horizontal distance from the cliff when it reaches the ground.",
+   "prompt": "A stone is projected at 20.0 m s−1, 30.0∘ below the horizontal, from a cliff 15.0 m high. Neglect air resistance. Find its horizontal distance from the cliff when it reaches the ground.",
    "hints": [
     "Taking downwards as positive gives 15.0 = 10.0𝑡 + 4.905𝑡2."
    ],
@@ -76039,7 +76039,7 @@ window.CONTENT = {
    "node": "p-a-1",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A speed is calculated using 𝑣 = 𝑑/𝑡, where 𝑑 = (1.20 ± 0.01) mand 𝑡 = (0.40 ± 0.02) s. Using addition of fractional uncertainties, what is the percentage uncertainty in 𝑣, to two significant figures?",
+   "prompt": "A speed is calculated using 𝑣 = 𝑑/𝑡, where 𝑑 = (1.20 ± 0.01) m and 𝑡 = (0.40 ± 0.02) s. Using addition of fractional uncertainties, what is the percentage uncertainty in 𝑣, to two significant figures?",
    "hints": [
     "For a quotient, add fractional uncertainties: Δ𝑣/𝑣 = 0.01/1.20 + 0.02/0.40 = 0.05833."
    ],
@@ -76077,10 +76077,10 @@ window.CONTENT = {
    "minutes": 3,
    "prompt": "A particle initially moves at 3.00 m s−1. Its acceleration is +2.00 m s−2 for 3.00 s, then −1.00 m s−2 for 2.00 s. Find its total displacement.",
    "hints": [
-    "First, 𝑠1 = (3)(3) +1 2 (2)(32) = 18.0 mand the new velocity is 9.00 m s−1."
+    "First, 𝑠1 = (3)(3) +1 2 (2)(32) = 18.0 m and the new velocity is 9.00 m s−1."
    ],
    "solution": [
-    "First, 𝑠1 = (3)(3) +1 2 (2)(32) = 18.0 mand the new velocity is 9.00 m s−1.",
+    "First, 𝑠1 = (3)(3) +1 2 (2)(32) = 18.0 m and the new velocity is 9.00 m s−1.",
     "Next, 𝑠2 = (9)(2) −1 2 (1)(22) = 16.0 m.",
     "Thus 𝑠 = 34.0 m."
    ],
@@ -76099,7 +76099,7 @@ window.CONTENT = {
    "node": "p-a-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A runner passes a stationary cyclist at constant speed 6.00 m s−1. The cyclist starts 2.00 slater and accelerates uniformly at 2.00 m s−2. How long after the runner passes does the cyclist catch the runner?",
+   "prompt": "A runner passes a stationary cyclist at constant speed 6.00 m s−1. The cyclist starts 2.00 s later and accelerates uniformly at 2.00 m s−2. How long after the runner passes does the cyclist catch the runner?",
    "hints": [
     "Let 𝑡 be measured from the runner passing."
    ],
@@ -76123,7 +76123,7 @@ window.CONTENT = {
    "node": "p-a-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A projectile launched at 40.0∘ above the horizontal passes through a point 20.0 mhorizontally away and 5.00 mbelow the launch point. Neglect air resistance. Find its launch speed.",
+   "prompt": "A projectile launched at 40.0∘ above the horizontal passes through a point 20.0 m horizontally away and 5.00 m below the launch point. Neglect air resistance. Find its launch speed.",
    "hints": [
     "Horizontal motion gives 𝑡 = 20/(𝑢 cos 40∘)."
    ],
@@ -76147,13 +76147,13 @@ window.CONTENT = {
    "node": "p-a-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A ball thrown vertically upwards passes a balcony 10.0 mabove its release point twice, with 2.00 s between crossings. Neglect air resistance. Find the launch speed.",
+   "prompt": "A ball thrown vertically upwards passes a balcony 10.0 m above its release point twice, with 2.00 s between crossings. Neglect air resistance. Find the launch speed.",
    "hints": [
     "The highest point is reached halfway between the crossings, 1.00 s after the first."
    ],
    "solution": [
     "The highest point is reached halfway between the crossings, 1.00 s after the first.",
-    "It is 1 2 𝑔(1.00)2 = 4.905 mabove the balcony.",
+    "It is 1 2 𝑔(1.00)2 = 4.905 m above the balcony.",
     "Thus 𝑢 = √2𝑔(10.0 + 4.905) = 17.1 m s−1."
    ],
    "misconceptions": [],
@@ -76309,6 +76309,20 @@ window.CONTENT = {
     "text": "𝑎 = 2.50 m s−2; 𝑡 = 0.481 s",
     "accept": [
      "𝑎 = 2.50 m s-2; 𝑡 = 0.481 s"
+    ],
+    "parts": [
+     {
+      "label": "Acceleration 𝑎",
+      "value": 2.5,
+      "tol": 0.01,
+      "units": "m s-2"
+     },
+     {
+      "label": "Travel time 𝑡",
+      "value": 0.481,
+      "tol": 0.01,
+      "units": "s"
+     }
     ]
    },
    "syllabus": "A.1"
@@ -76335,6 +76349,26 @@ window.CONTENT = {
     "text": "Reversal at 3.60 s; displacement −6.88 m; distance 9.33 m",
     "accept": [
      "Reversal at 3.60 s; displacement -6.88 m; distance 9.33 m"
+    ],
+    "parts": [
+     {
+      "label": "Time it reverses",
+      "value": 3.6,
+      "tol": 0.01,
+      "units": "s"
+     },
+     {
+      "label": "Displacement",
+      "value": -6.88,
+      "tol": 0.01,
+      "units": "m"
+     },
+     {
+      "label": "Total distance",
+      "value": 9.33,
+      "tol": 0.01,
+      "units": "m"
+     }
     ]
    },
    "syllabus": "A.1"
@@ -76360,6 +76394,20 @@ window.CONTENT = {
     "text": "6.93 m s−1; 40.6∘ below the horizontal",
     "accept": [
      "6.93 m s-1; 40.6∘ below the horizontal"
+    ],
+    "parts": [
+     {
+      "label": "Launch speed",
+      "value": 6.93,
+      "tol": 0.01,
+      "units": "m s-1"
+     },
+     {
+      "label": "Angle below the horizontal",
+      "value": 40.6,
+      "tol": 0.01,
+      "units": "°"
+     }
     ]
    },
    "syllabus": "A.1"
@@ -76385,6 +76433,20 @@ window.CONTENT = {
     "text": "−5.75 m s−2; an additional 28.2 m",
     "accept": [
      "-5.75 m s-2; an additional 28.2 m"
+    ],
+    "parts": [
+     {
+      "label": "Acceleration",
+      "value": -5.75,
+      "tol": 0.01,
+      "units": "m s-2"
+     },
+     {
+      "label": "Additional distance to stop",
+      "value": 28.2,
+      "tol": 0.01,
+      "units": "m"
+     }
     ]
    },
    "syllabus": "A.1"
@@ -76476,6 +76538,26 @@ window.CONTENT = {
     "text": "𝑣(5.00 s) = +1.00 m s−1; greatest speed 5.00 m s−1 at 3.00 s",
     "accept": [
      "𝑣(5.00 s) = +1.00 m s-1; greatest speed 5.00 m s-1 at 3.00 s"
+    ],
+    "parts": [
+     {
+      "label": "Velocity at 5.00 s",
+      "value": 1.0,
+      "tol": 0.01,
+      "units": "m s-1"
+     },
+     {
+      "label": "Greatest speed",
+      "value": 5.0,
+      "tol": 0.01,
+      "units": "m s-1"
+     },
+     {
+      "label": "Time of greatest speed",
+      "value": 3.0,
+      "tol": 0.01,
+      "units": "s"
+     }
     ]
    },
    "syllabus": "A.1"
@@ -76502,6 +76584,22 @@ window.CONTENT = {
     "text": "Clearance 0.574 m; rising, with 𝑣𝑦 = +3.19 m s−1",
     "accept": [
      "Clearance 0.574 m; rising, with 𝑣𝑦 = +3.19 m s-1"
+    ],
+    "parts": [
+     {
+      "label": "Clearance above the wall",
+      "value": 0.574,
+      "tol": 0.01,
+      "units": "m"
+     },
+     {
+      "label": "Passing the wall it is",
+      "choices": [
+       "rising",
+       "falling"
+      ],
+      "correct": "rising"
+     }
     ]
    },
    "syllabus": "A.1"
@@ -76528,6 +76626,20 @@ window.CONTENT = {
     "text": "𝑡𝑎 = 4.77 s; 𝑣 = 7.16 m s−1",
     "accept": [
      "𝑡𝑎 = 4.77 s; 𝑣 = 7.16 m s-1"
+    ],
+    "parts": [
+     {
+      "label": "𝑡<sub>𝑎</sub>",
+      "value": 4.77,
+      "tol": 0.01,
+      "units": "s"
+     },
+     {
+      "label": "Final speed",
+      "value": 7.16,
+      "tol": 0.01,
+      "units": "m s-1"
+     }
     ]
    },
    "syllabus": "A.1"
@@ -76553,6 +76665,28 @@ window.CONTENT = {
     "text": "6.32 m s−2, 18.4∘ from −𝑥 towards −𝑦; constant acceleration is not established",
     "accept": [
      "6.32 m s-2, 18.4∘ from -𝑥 towards -𝑦; constant acceleration is not established"
+    ],
+    "parts": [
+     {
+      "label": "Magnitude of average acceleration",
+      "value": 6.32,
+      "tol": 0.01,
+      "units": "m s-2"
+     },
+     {
+      "label": "Angle from −𝑥 towards −𝑦",
+      "value": 18.4,
+      "tol": 0.01,
+      "units": "°"
+     },
+     {
+      "label": "Do the two readings establish constant acceleration?",
+      "choices": [
+       "yes",
+       "no"
+      ],
+      "correct": "no"
+     }
     ]
    },
    "syllabus": "A.1"
@@ -76617,6 +76751,20 @@ window.CONTENT = {
     "text": "Estimated distance 42.7 m; average acceleration 0.600 m s−2; unequal speed changes in equal",
     "accept": [
      "Estimated distance 42.7 m; average acceleration 0.600 m s-2; unequal speed changes in equal"
+    ],
+    "parts": [
+     {
+      "label": "Estimated distance",
+      "value": 42.7,
+      "tol": 0.01,
+      "units": "m"
+     },
+     {
+      "label": "Average acceleration, 3.00 to 5.00 s",
+      "value": 0.6,
+      "tol": 0.01,
+      "units": "m s-2"
+     }
     ]
    },
    "syllabus": "A.1"
@@ -76642,7 +76790,30 @@ window.CONTENT = {
    "skill": "calculation",
    "answer": {
     "text": "𝑡 = 1.67 s; height 6.38 m; both balls are moving downwards",
-    "accept": []
+    "accept": [],
+    "parts": [
+     {
+      "label": "Meeting time 𝑡",
+      "value": 1.67,
+      "tol": 0.01,
+      "units": "s"
+     },
+     {
+      "label": "Meeting height",
+      "value": 6.38,
+      "tol": 0.01,
+      "units": "m"
+     },
+     {
+      "label": "Just before meeting",
+      "choices": [
+       "both moving upwards",
+       "both moving downwards",
+       "A down, B up"
+      ],
+      "correct": "both moving downwards"
+     }
+    ]
    },
    "syllabus": "A.1"
   },
@@ -76670,6 +76841,32 @@ window.CONTENT = {
     "text": "𝑉 = 12.0 m s−1; acceleration 6.00 s, coasting 10.0 s, braking 4.00 s",
     "accept": [
      "𝑉 = 12.0 m s-1; acceleration 6.00 s, coasting 10.0 s, braking 4.00 s"
+    ],
+    "parts": [
+     {
+      "label": "𝑉",
+      "value": 12.0,
+      "tol": 0.01,
+      "units": "m s-1"
+     },
+     {
+      "label": "Accelerating stage",
+      "value": 6.0,
+      "tol": 0.01,
+      "units": "s"
+     },
+     {
+      "label": "Constant-speed stage",
+      "value": 10.0,
+      "tol": 0.01,
+      "units": "s"
+     },
+     {
+      "label": "Braking stage",
+      "value": 4.0,
+      "tol": 0.01,
+      "units": "s"
+     }
     ]
    },
    "syllabus": "A.1"
@@ -76736,6 +76933,26 @@ window.CONTENT = {
     "text": "𝑉 = 7.60 m s−1; greatest 𝑥 = 34.1 m; distance 38.3 m",
     "accept": [
      "𝑉 = 7.60 m s-1; greatest 𝑥 = 34.1 m; distance 38.3 m"
+    ],
+    "parts": [
+     {
+      "label": "𝑉",
+      "value": 7.6,
+      "tol": 0.01,
+      "units": "m s-1"
+     },
+     {
+      "label": "Greatest 𝑥",
+      "value": 34.1,
+      "tol": 0.01,
+      "units": "m"
+     },
+     {
+      "label": "Total distance",
+      "value": 38.3,
+      "tol": 0.01,
+      "units": "m"
+     }
     ]
    },
    "syllabus": "A.1"
@@ -76763,6 +76980,20 @@ window.CONTENT = {
     "text": "16.7 m s−1 at 12.4∘ above the horizontal",
     "accept": [
      "16.7 m s-1 at 12.4∘ above the horizontal"
+    ],
+    "parts": [
+     {
+      "label": "Launch speed",
+      "value": 16.7,
+      "tol": 0.01,
+      "units": "m s-1"
+     },
+     {
+      "label": "Launch angle above the horizontal",
+      "value": 12.4,
+      "tol": 0.01,
+      "units": "°"
+     }
     ]
    },
    "syllabus": "A.1"
@@ -76788,7 +77019,29 @@ window.CONTENT = {
    "skill": "calculation",
    "answer": {
     "text": "Smallest separation 8.67 m at 5.33 s; A does not catch B",
-    "accept": []
+    "accept": [],
+    "parts": [
+     {
+      "label": "Smallest separation",
+      "value": 8.67,
+      "tol": 0.01,
+      "units": "m"
+     },
+     {
+      "label": "Time of smallest separation",
+      "value": 5.33,
+      "tol": 0.01,
+      "units": "s"
+     },
+     {
+      "label": "Does A catch B?",
+      "choices": [
+       "yes",
+       "no"
+      ],
+      "correct": "no"
+     }
+    ]
    },
    "syllabus": "A.1"
   },
@@ -76815,6 +77068,26 @@ window.CONTENT = {
     "text": "22.5 m s−1; 25.5∘; maximum height 4.76 m",
     "accept": [
      "22.5 m s-1; 25.5∘; maximum height 4.76 m"
+    ],
+    "parts": [
+     {
+      "label": "Launch speed",
+      "value": 22.5,
+      "tol": 0.01,
+      "units": "m s-1"
+     },
+     {
+      "label": "Launch angle",
+      "value": 25.5,
+      "tol": 0.01,
+      "units": "°"
+     },
+     {
+      "label": "Maximum height",
+      "value": 4.76,
+      "tol": 0.01,
+      "units": "m"
+     }
     ]
    },
    "syllabus": "A.1"
@@ -76841,7 +77114,21 @@ window.CONTENT = {
    "skill": "calculation",
    "answer": {
     "text": "Window bottom 9.22 m above ground; release height 22.2 m",
-    "accept": []
+    "accept": [],
+    "parts": [
+     {
+      "label": "Bottom edge above the ground",
+      "value": 9.22,
+      "tol": 0.01,
+      "units": "m"
+     },
+     {
+      "label": "Release height",
+      "value": 22.2,
+      "tol": 0.01,
+      "units": "m"
+     }
+    ]
    },
    "syllabus": "A.1"
   },
@@ -76907,6 +77194,26 @@ window.CONTENT = {
     "text": "Interception after 1.44 s at height 9.80 m; limiting speed 17.9 m s−1",
     "accept": [
      "Interception after 1.44 s at height 9.80 m; limiting speed 17.9 m s-1"
+    ],
+    "parts": [
+     {
+      "label": "Interception time",
+      "value": 1.44,
+      "tol": 0.01,
+      "units": "s"
+     },
+     {
+      "label": "Interception height",
+      "value": 9.8,
+      "tol": 0.01,
+      "units": "m"
+     },
+     {
+      "label": "Limiting launch speed",
+      "value": 17.9,
+      "tol": 0.01,
+      "units": "m s-1"
+     }
     ]
    },
    "syllabus": "A.1"
@@ -76933,7 +77240,27 @@ window.CONTENT = {
    "skill": "calculation",
    "answer": {
     "text": "Minimum gap 1.16 m at 2.40 s; limiting reaction time 0.913 s",
-    "accept": []
+    "accept": [],
+    "parts": [
+     {
+      "label": "Minimum gap",
+      "value": 1.16,
+      "tol": 0.01,
+      "units": "m"
+     },
+     {
+      "label": "Time of minimum gap",
+      "value": 2.4,
+      "tol": 0.01,
+      "units": "s"
+     },
+     {
+      "label": "Limiting reaction time",
+      "value": 0.913,
+      "tol": 0.01,
+      "units": "s"
+     }
+    ]
    },
    "syllabus": "A.1"
   },
@@ -76958,7 +77285,33 @@ window.CONTENT = {
    "skill": "calculation",
    "answer": {
     "text": "36.2∘ with 1.86 s, or 63.3∘ with 3.34 s",
-    "accept": []
+    "accept": [],
+    "parts": [
+     {
+      "label": "Smaller launch angle",
+      "value": 36.2,
+      "tol": 0.01,
+      "units": "°"
+     },
+     {
+      "label": "Flight time at the smaller angle",
+      "value": 1.86,
+      "tol": 0.01,
+      "units": "s"
+     },
+     {
+      "label": "Larger launch angle",
+      "value": 63.3,
+      "tol": 0.01,
+      "units": "°"
+     },
+     {
+      "label": "Flight time at the larger angle",
+      "value": 3.34,
+      "tol": 0.01,
+      "units": "s"
+     }
+    ]
    },
    "syllabus": "A.1"
   },
@@ -76984,7 +77337,21 @@ window.CONTENT = {
    "skill": "calculation",
    "answer": {
     "text": "B is at 34.4 m; the impacts are 2.77 s apart",
-    "accept": []
+    "accept": [],
+    "parts": [
+     {
+      "label": "B's height when A lands",
+      "value": 34.4,
+      "tol": 0.01,
+      "units": "m"
+     },
+     {
+      "label": "Interval between impacts",
+      "value": 2.77,
+      "tol": 0.01,
+      "units": "s"
+     }
+    ]
    },
    "syllabus": "A.1"
   },
@@ -77051,6 +77418,20 @@ window.CONTENT = {
     "text": "17.1 ≤ 𝑢 ≤ 18.0 m s−1 (rounded limits); lower limit set by the first aperture's lower edge,",
     "accept": [
      "17.1 ≤ 𝑢 ≤ 18.0 m s-1 (rounded limits); lower limit set by the first aperture's lower edge,"
+    ],
+    "parts": [
+     {
+      "label": "Lowest allowed launch speed",
+      "value": 17.1,
+      "tol": 0.01,
+      "units": "m s-1"
+     },
+     {
+      "label": "Highest allowed launch speed",
+      "value": 18.0,
+      "tol": 0.01,
+      "units": "m s-1"
+     }
     ]
    },
    "syllabus": "A.1"
@@ -77077,7 +77458,21 @@ window.CONTENT = {
    "skill": "calculation",
    "answer": {
     "text": "Shortest time 41.7 s; in 40.0 s the greatest possible distance is 567 m",
-    "accept": []
+    "accept": [],
+    "parts": [
+     {
+      "label": "Shortest journey time",
+      "value": 41.7,
+      "tol": 0.01,
+      "units": "s"
+     },
+     {
+      "label": "Greatest distance possible in 40.0 s",
+      "value": 567,
+      "tol": 0.01,
+      "units": "m"
+     }
+    ]
    },
    "syllabus": "A.1"
   },
@@ -77105,6 +77500,32 @@ window.CONTENT = {
     "text": "Launch height 0.703 m; (𝑢𝑥, 𝑢𝑦) = (16.7, 15.1)m s−1; ground impact at 𝑥 = 52.1 m",
     "accept": [
      "Launch height 0.703 m; (𝑢𝑥, 𝑢𝑦) = (16.7, 15.1)m s-1; ground impact at 𝑥 = 52.1 m"
+    ],
+    "parts": [
+     {
+      "label": "Launch height",
+      "value": 0.703,
+      "tol": 0.01,
+      "units": "m"
+     },
+     {
+      "label": "𝑢<sub>𝑥</sub>",
+      "value": 16.7,
+      "tol": 0.01,
+      "units": "m s-1"
+     },
+     {
+      "label": "𝑢<sub>𝑦</sub>",
+      "value": 15.1,
+      "tol": 0.01,
+      "units": "m s-1"
+     },
+     {
+      "label": "Ground impact at 𝑥",
+      "value": 52.1,
+      "tol": 0.01,
+      "units": "m"
+     }
     ]
    },
    "syllabus": "A.1"
@@ -77150,7 +77571,7 @@ window.CONTENT = {
    "node": "p-a-2",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A 2.00 kgcart experiences a 12.0 Nforce to the right and a 5.00 Nforce to the left. Find the magnitude of its acceleration.",
+   "prompt": "A 2.00 kg cart experiences a 12.0 N force to the right and a 5.00 N force to the left. Find the magnitude of its acceleration.",
    "hints": [
     "The resultant is 𝐹 = 12.0 − 5.00 = 7.00 N to the right."
    ],
@@ -77196,13 +77617,13 @@ window.CONTENT = {
    "node": "p-a-2",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A horizontal 12.0 Npull is applied to a box that remains at rest. Its maximum possible static friction is 20.0 N. What is the friction force?",
+   "prompt": "A horizontal 12.0 N pull is applied to a box that remains at rest. Its maximum possible static friction is 20.0 N. What is the friction force?",
    "hints": [
     "Static friction adjusts to maintain equilibrium until its limiting value is reached."
    ],
    "solution": [
     "Static friction adjusts to maintain equilibrium until its limiting value is reached.",
-    "Since the box is at rest, it balances the 12.0 Npull, rather than automatically equalling the 20.0 Nmaximum."
+    "Since the box is at rest, it balances the 12.0 N pull, rather than automatically equalling the 20.0 N maximum."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -77213,15 +77634,15 @@ window.CONTENT = {
      "why": "Not the best match for the stem; compare with the correct option."
     },
     {
-     "text": "8.00 Nopposite the pull",
+     "text": "8.00 N opposite the pull",
      "why": "Not the best match for the stem; compare with the correct option."
     },
     {
-     "text": "20.0 Nopposite the pull",
+     "text": "20.0 N opposite the pull",
      "why": "Not the best match for the stem; compare with the correct option."
     },
     {
-     "text": "12.0 Nopposite the pull",
+     "text": "12.0 N opposite the pull",
      "correct": true
     }
    ],
@@ -77232,7 +77653,7 @@ window.CONTENT = {
    "node": "p-a-2",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A 0.150 kgball moves at velocity −8.00 m s−1 along an 𝑥-axis. Find its momentum.",
+   "prompt": "A 0.150 kg ball moves at velocity −8.00 m s−1 along an 𝑥-axis. Find its momentum.",
    "hints": [
     "Momentum is a vector: 𝑝 = 𝑚𝑣 = (0.150)(−8.00) = −1.20 kg m s −1."
    ],
@@ -77291,7 +77712,7 @@ window.CONTENT = {
    "node": "p-a-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A 60.0 kgperson stands on a scale in a lift accelerating upwards at 1.20 m s−2. Find the force exerted by the scale on the person.",
+   "prompt": "A 60.0 kg person stands on a scale in a lift accelerating upwards at 1.20 m s−2. Find the force exerted by the scale on the person.",
    "hints": [
     "Taking upwards as positive, the free-body equation is 𝑁 − 𝑚𝑔 = 𝑚𝑎."
    ],
@@ -77359,7 +77780,7 @@ window.CONTENT = {
    "node": "p-a-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A sphere of radius 1.50 mmmoves at 0.0600 m s−1 through a liquid of viscosity 0.800 Pa s. Stokes’ law applies. Find the drag force magnitude.",
+   "prompt": "A sphere of radius 1.50 mm moves at 0.0600 m s−1 through a liquid of viscosity 0.800 Pa s. Stokes’ law applies. Find the drag force magnitude.",
    "hints": [
     "Convert the radius to 1.50×10−3 m."
    ],
@@ -77385,7 +77806,7 @@ window.CONTENT = {
    "node": "p-a-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "The graph shows the positive resultant force on a 0.300 kgtrolley. Its initial velocity is +2.00 m s−1. Find its velocity at 60.0 ms. 0 10 20 30 40 50 60 Time t / ms 0 30 60 90 120 Resultant force F / N",
+   "prompt": "The graph shows the positive resultant force on a 0.300 kg trolley. Its initial velocity is +2.00 m s−1. Find its velocity at 60.0 ms. 0 10 20 30 40 50 60 Time t / ms 0 30 60 90 120 Resultant force F / N",
    "hints": [
     "The impulse is the triangular area, 𝐽 = 1 2 (0.0600)(120) = 3.60 N s."
    ],
@@ -77408,7 +77829,7 @@ window.CONTENT = {
    "node": "p-a-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "On a frictionless track a 0.600 kgcart at +5.00 m s−1 collides with a 0.400 kgcart at −2.00 m s−1. They stick together. Find their common velocity.",
+   "prompt": "On a frictionless track a 0.600 kg cart at +5.00 m s−1 collides with a 0.400 kg cart at −2.00 m s−1. They stick together. Find their common velocity.",
    "hints": [
     "No external horizontal impulse acts, so (0.600)(5.00) + (0.400)(−2.00) = (0.600 + 0.400)𝑣."
    ],
@@ -77431,7 +77852,7 @@ window.CONTENT = {
    "node": "p-a-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "For an isolated two-cart collision, total momentum is 4.00 kg m s−1 both before and after. The total kinetic energy falls from 10.0 Jto 6.00 J. Which classification is justified?",
+   "prompt": "For an isolated two-cart collision, total momentum is 4.00 kg m s−1 both before and after. The total kinetic energy falls from 10.0 J to 6.00 J. Which classification is justified?",
    "hints": [
     "Momentum is conserved, as required for an isolated system."
    ],
@@ -77468,7 +77889,7 @@ window.CONTENT = {
    "node": "p-a-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A 0.200 kgball on a light string moves at 4.00 m s−1 at the top of a vertical circle of radius 0.800 m. Find the string tension at that instant.",
+   "prompt": "A 0.200 kg ball on a light string moves at 4.00 m s−1 at the top of a vertical circle of radius 0.800 m. Find the string tension at that instant.",
    "hints": [
     "At the top, both tension and weight point towards the centre."
    ],
@@ -77491,7 +77912,7 @@ window.CONTENT = {
    "node": "p-a-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 3.00 kgblock on a horizontal table is connected over an ideal pulley to a hanging 2.00 kgmass. The coefficient of dynamic friction is 0.200, and the hanging mass moves down. The string is light and inextensible. Find the string tension.",
+   "prompt": "A 3.00 kg block on a horizontal table is connected over an ideal pulley to a hanging 2.00 kg mass. The coefficient of dynamic friction is 0.200, and the hanging mass moves down. The string is light and inextensible. Find the string tension.",
    "hints": [
     "For the whole system, 𝑎 = [2𝑔 − 0.200(3𝑔)]/(3 + 2) = 2.7468 m s−2."
    ],
@@ -77514,7 +77935,7 @@ window.CONTENT = {
    "node": "p-a-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A sphere of radius 0.500 mmand density 2500 kg m−3 falls through a liquid of density 1000 kg m−3 and viscosity 0.200 Pa s. Stokes’ law applies. Find its terminal speed.",
+   "prompt": "A sphere of radius 0.500 mm and density 2500 kg m−3 falls through a liquid of density 1000 kg m−3 and viscosity 0.200 Pa s. Stokes’ law applies. Find its terminal speed.",
    "hints": [
     "At terminal speed, (𝜌𝑠 − 𝜌 𝑓)𝑉 𝑔 = 6𝜋𝜂𝑟𝑣 with 𝑉 = 4𝜋𝑟 3/3."
    ],
@@ -77540,7 +77961,7 @@ window.CONTENT = {
    "node": "p-a-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "On a horizontal frictionless surface, a 0.400 kgpuck moving east at 6.00 m s−1 collides and sticks to a 0.200 kgpuck moving north at 3.00 m s−1. What percentage of the initial kinetic energy is lost?",
+   "prompt": "On a horizontal frictionless surface, a 0.400 kg puck moving east at 6.00 m s−1 collides and sticks to a 0.200 kg puck moving north at 3.00 m s−1. What percentage of the initial kinetic energy is lost?",
    "hints": [
     "Conserve momentum in each direction: 𝑣𝑥 = 2.40/0.600 = 4.00 and 𝑣𝑦 = 0.600/0.600 = 1.00 m s−1, so 𝑣2 = 17.0."
    ],
@@ -77564,7 +77985,7 @@ window.CONTENT = {
    "node": "p-a-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A stationary 2.00 kgtrolley begins collecting sand falling vertically at 0.500 kg s−1. A constant horizontal force of 3.00 Nacts for 4.00 s. Ignore horizontal resistance; all sand is retained. What is the trolley’s speed at the end?",
+   "prompt": "A stationary 2.00 kg trolley begins collecting sand falling vertically at 0.500 kg s−1. A constant horizontal force of 3.00 N acts for 4.00 s. Ignore horizontal resistance; all sand is retained. What is the trolley’s speed at the end?",
    "hints": [
     "The incoming sand has zero horizontal momentum."
    ],
@@ -78522,7 +78943,7 @@ window.CONTENT = {
    "node": "p-a-3",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A constant 20.0 Nforce acts at 60.0∘ to a displacement of 3.00 m. Find the work done by this force.",
+   "prompt": "A constant 20.0 N force acts at 60.0∘ to a displacement of 3.00 m. Find the work done by this force.",
    "hints": [
     "Only the component parallel to the displacement transfers energy: 𝑊 = 𝐹 𝑠 cos 𝜃 = (20.0)(3.00)cos 60.0∘ = 30.0 J."
    ],
@@ -78544,7 +78965,7 @@ window.CONTENT = {
    "node": "p-a-3",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A 2.00 kgobject has momentum magnitude 6.00 kg m s−1. Find its kinetic energy.",
+   "prompt": "A 2.00 kg object has momentum magnitude 6.00 kg m s−1. Find its kinetic energy.",
    "hints": [
     "Use 𝐾 = 𝑝 2/(2𝑚): 𝐾 = 6.002/[2(2.00)] = 9.00 J."
    ],
@@ -78566,7 +78987,7 @@ window.CONTENT = {
    "node": "p-a-3",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A 2.00 kgobject is lifted vertically through 1.50 mnear Earth’s surface. Find its increase in gravitational potential energy.",
+   "prompt": "A 2.00 kg object is lifted vertically through 1.50 m near Earth’s surface. Find its increase in gravitational potential energy.",
    "hints": [
     "The increase is Δ𝐸𝑝 = 𝑚𝑔Δℎ = (2.00)(9.81)(1.50) = 29.4 J."
    ],
@@ -78704,7 +79125,7 @@ window.CONTENT = {
    "node": "p-a-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "The graph shows the resultant force on a 2.00 kgcart moving in the positive 𝑥-direction. Its speed at 𝑥 = 0 is 2.00 m s−1. Find its speed at 𝑥 = 6.00 m. 0 1 2 3 4 5 6 Displacement x / m 0 2 4 6 8 Resultant force F / N",
+   "prompt": "The graph shows the resultant force on a 2.00 kg cart moving in the positive 𝑥-direction. Its speed at 𝑥 = 0 is 2.00 m s−1. Find its speed at 𝑥 = 6.00 m. 0 1 2 3 4 5 6 Displacement x / m 0 2 4 6 8 Resultant force F / N",
    "hints": [
     "The work is the graph area: 𝑊 = 1 2 (2)(8) + (3)(8) +1 2 (1)(8) = 36.0 J."
    ],
@@ -78836,10 +79257,10 @@ window.CONTENT = {
    "minutes": 3,
    "prompt": "A 1.50 kg block starts from rest and descends through a vertical height of 2.00 m. Its final speed is 5.00 m s−1. Find the energy dissipated by resistive forces.",
    "hints": [
-    "The lost gravitational energy is 𝑚𝑔ℎ = 29.43 Jand the gained kinetic energy is 1 2 𝑚𝑣2 = 18.75 J."
+    "The lost gravitational energy is 𝑚𝑔ℎ = 29.43 J and the gained kinetic energy is 1 2 𝑚𝑣2 = 18.75 J."
    ],
    "solution": [
-    "The lost gravitational energy is 𝑚𝑔ℎ = 29.43 Jand the gained kinetic energy is 1 2 𝑚𝑣2 = 18.75 J.",
+    "The lost gravitational energy is 𝑚𝑔ℎ = 29.43 J and the gained kinetic energy is 1 2 𝑚𝑣2 = 18.75 J.",
     "Their difference, 10.7 J, is dissipated."
    ],
    "misconceptions": [],
@@ -78893,14 +79314,14 @@ window.CONTENT = {
    "node": "p-a-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A block on a horizontal surface is released from rest against a horizontal spring compressed by 0.200 m. The spring stiffness is 600 N m−1. A constant friction force of 1.20 Nacts throughout the motion; the block loses contact when the spring reaches its natural length. How far beyond that point does the block travel before stopping?",
+   "prompt": "A block on a horizontal surface is released from rest against a horizontal spring compressed by 0.200 m. The spring stiffness is 600 N m−1. A constant friction force of 1.20 N acts throughout the motion; the block loses contact when the spring reaches its natural length. How far beyond that point does the block travel before stopping?",
    "hints": [
     "The initial spring energy is 1 2 (600)(0.200)2 = 12.0 J."
    ],
    "solution": [
     "The initial spring energy is 1 2 (600)(0.200)2 = 12.0 J.",
-    "Friction dissipates 1.20(0.200) = 0.240 Jbefore contact ends.",
-    "The remaining 11.76 Jis lost afterwards, giving 𝑑 = 11.76/1.20 = 9.80 m."
+    "Friction dissipates 1.20(0.200) = 0.240 J before contact ends.",
+    "The remaining 11.76 J is lost afterwards, giving 𝑑 = 11.76/1.20 = 9.80 m."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -78940,12 +79361,12 @@ window.CONTENT = {
    "node": "p-a-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 200 kgvehicle initially moves at 10.0 m s−1. Its motor delivers 1.00 kWof mechanical power for 30.0 s. During this time the vehicle rises by 2.00 mand dissipates 4.00 kJ through resistance. Find its final speed.",
+   "prompt": "A 200 kg vehicle initially moves at 10.0 m s−1. Its motor delivers 1.00 kWof mechanical power for 30.0 s. During this time the vehicle rises by 2.00 m and dissipates 4.00 kJ through resistance. Find its final speed.",
    "hints": [
-    "Initial kinetic energy is 10000 Jand motor work is 30000 J."
+    "Initial kinetic energy is 10000 J and motor work is 30000 J."
    ],
    "solution": [
-    "Initial kinetic energy is 10000 Jand motor work is 30000 J.",
+    "Initial kinetic energy is 10000 J and motor work is 30000 J.",
     "Thus 𝐾𝑓 = 10000 + 30000 − 4000 − 200(9.81)(2.00) = 32076 J.",
     "Hence 𝑣𝑓 = √2𝐾𝑓/200 = 17.9 m s−1."
    ],
@@ -78964,7 +79385,7 @@ window.CONTENT = {
    "node": "p-a-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 0.500 kgcart moves in a system with potential energy 𝑈 = 3.00𝑥 2, where 𝑈 is in joules and 𝑥 is in metres. It starts from rest at 𝑥 = 2.00 m and moves towards 𝑥 = 1.00 m. By the time it reaches 𝑥 = 1.00 m, resistance has dissipated 2.00 J. Find its speed there.",
+   "prompt": "A 0.500 kg cart moves in a system with potential energy 𝑈 = 3.00𝑥 2, where 𝑈 is in joules and 𝑥 is in metres. It starts from rest at 𝑥 = 2.00 m and moves towards 𝑥 = 1.00 m. By the time it reaches 𝑥 = 1.00 m, resistance has dissipated 2.00 J. Find its speed there.",
    "hints": [
     "The initial mechanical energy is 𝑈 (2) = 12.0 J."
    ],
@@ -78988,7 +79409,7 @@ window.CONTENT = {
    "node": "p-a-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 1.00 kgblock is released from rest 0.600 mabove the top of an uncompressed vertical spring of stiffness 500 N m−1. Neglect all energy losses. What is the maximum spring compression?",
+   "prompt": "A 1.00 kg block is released from rest 0.600 m above the top of an uncompressed vertical spring of stiffness 500 N m−1. Neglect all energy losses. What is the maximum spring compression?",
    "hints": [
     "Gravity acts through the drop and the compression: 1 2 (500)𝑥2 = (1.00)(9.81)(0.600 + 𝑥)."
    ],
@@ -79962,7 +80383,7 @@ window.CONTENT = {
    "node": "p-a-4",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "Two small masses of 0.200 and 0.400 kgare fixed at perpendicular distances 0.300 and 0.200 m from an axis. The connecting support is massless. Find the moment of inertia.",
+   "prompt": "Two small masses of 0.200 and 0.400 kg are fixed at perpendicular distances 0.300 and 0.200 m from an axis. The connecting support is massless. Find the moment of inertia.",
    "hints": [
     "For point masses, 𝐼 = ∑ 𝑚𝑟 2 = (0.200)(0.300)2 + (0.400)(0.200)2 = 0.0340 kg m2."
    ],
@@ -80042,7 +80463,7 @@ window.CONTENT = {
    "node": "p-a-4",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A uniform horizontal beam is 4.00 mlong and weighs 100 N. It is supported vertically at both ends. A 60.0 Nload is placed 3.00 m from the left end. Find the upward force at the left support.",
+   "prompt": "A uniform horizontal beam is 4.00 m long and weighs 100 N. It is supported vertically at both ends. A 60.0 N load is placed 3.00 m from the left end. Find the upward force at the left support.",
    "hints": [
     "Taking moments about the left end gives 4𝑅𝑅 = 100(2) + 60(3), so 𝑅𝑅 = 95.0 N."
    ],
@@ -81258,7 +81679,7 @@ window.CONTENT = {
    "node": "p-a-5",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "Frame S’ moves at +10.0 m s−1 relative to S. Their origins coincide at 𝑡 = 𝑡 ′ = 0. In S an event has 𝑥 = 50.0 mand 𝑡 = 2.00 s. Using a Galilean transformation, find 𝑥′.",
+   "prompt": "Frame S’ moves at +10.0 m s−1 relative to S. Their origins coincide at 𝑡 = 𝑡 ′ = 0. In S an event has 𝑥 = 50.0 m and 𝑡 = 2.00 s. Using a Galilean transformation, find 𝑥′.",
    "hints": [
     "Galilean relativity gives 𝑥′ = 𝑥 − 𝑣𝑡 and 𝑡′ = 𝑡."
    ],
@@ -81404,14 +81825,14 @@ window.CONTENT = {
    ],
    "solution": [
     "Proper time is measured by a clock present at both events, so the two events occur at the same spatial position in that clock’s rest frame.",
-    "The beacon’s 1.00 sinterval satisfies this condition."
+    "The beacon’s 1.00 s interval satisfies this condition."
    ],
    "misconceptions": [],
    "format": "mcq",
    "skill": "concept",
    "choices": [
     {
-     "text": "The beacon’s 1.00 sinterval",
+     "text": "The beacon’s 1.00 s interval",
      "correct": true
     },
     {
@@ -81480,7 +81901,7 @@ window.CONTENT = {
    "node": "p-a-5",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Frame S’ moves at +0.600𝑐relative to S, with origins coincident at 𝑡 = 𝑡 ′ = 0 . An event in S has 𝑥 = 600 mand 𝑡 = 3.00 μs. Find its time coordinate 𝑡′.",
+   "prompt": "Frame S’ moves at +0.600𝑐relative to S, with origins coincident at 𝑡 = 𝑡 ′ = 0 . An event in S has 𝑥 = 600 m and 𝑡 = 3.00 μs. Find its time coordinate 𝑡′.",
    "hints": [
     "Use 𝑡′ = 𝛾(𝑡 − 𝑣𝑥/𝑐 2) with 𝛾 = 1.25 ."
    ],
@@ -81550,7 +81971,7 @@ window.CONTENT = {
    "node": "p-a-5",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Event 2 occurs 2.00 μsafter event 1 and 900 mfarther along +𝑥 in S. Which statement is correct?",
+   "prompt": "Event 2 occurs 2.00 μsafter event 1 and 900 m farther along +𝑥 in S. Which statement is correct?",
    "hints": [
     "The interval is spacelike because 𝑐Δ𝑡 = 600 m < 900 m."
    ],
@@ -81609,7 +82030,7 @@ window.CONTENT = {
    "node": "p-a-5",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Two events are simultaneous in S, with event 2 at a position 600 mfarther along +𝑥 than event 1. Frame S’ moves at +0.800𝑐relative to S. Find Δ𝑡′ = 𝑡′ 2 − 𝑡′ 1.",
+   "prompt": "Two events are simultaneous in S, with event 2 at a position 600 m farther along +𝑥 than event 1. Frame S’ moves at +0.800𝑐relative to S. Find Δ𝑡′ = 𝑡′ 2 − 𝑡′ 1.",
    "hints": [
     "Use Δ𝑡′ = 𝛾(Δ𝑡−𝑣Δ𝑥/𝑐2), where Δ𝑡 = 0 and 𝛾 = 5/3."
    ],
@@ -81729,7 +82150,7 @@ window.CONTENT = {
    "node": "p-a-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Frames S and S’ have coincident origins at 𝑡 = 𝑡′ = 0, and S’ moves at +0.600𝑐. A calibration point on the 𝑥′ axis has coordinates 𝑥′ = 300 mand 𝑐𝑡′ = 0. What are its coordinates (𝑥, 𝑐𝑡)in S?",
+   "prompt": "Frames S and S’ have coincident origins at 𝑡 = 𝑡′ = 0, and S’ moves at +0.600𝑐. A calibration point on the 𝑥′ axis has coordinates 𝑥′ = 300 m and 𝑐𝑡′ = 0. What are its coordinates (𝑥, 𝑐𝑡)in S?",
    "hints": [
     "The inverse Lorentz equations give 𝑥 = 𝛾(𝑥′ +𝛽𝑐𝑡′) and 𝑐𝑡 = 𝛾(𝑐𝑡′ +𝛽𝑥′)."
    ],
@@ -81766,7 +82187,7 @@ window.CONTENT = {
    "node": "p-a-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Muons are created 660 mabove a detector and move vertically downwards at 0.800𝑐. Their proper mean lifetime is 2.20 μs. For a decay process with mean lifetime 𝜏, the survival fraction after time 𝑡 is 𝑒−𝑡/𝜏 . Ignoring changes of speed, what fraction reaches the detector?",
+   "prompt": "Muons are created 660 m above a detector and move vertically downwards at 0.800𝑐. Their proper mean lifetime is 2.20 μs. For a decay process with mean lifetime 𝜏, the survival fraction after time 𝑡 is 𝑒−𝑡/𝜏 . Ignoring changes of speed, what fraction reaches the detector?",
    "hints": [
     "In the Earth frame, the travel time is 660/(0.800𝑐) = 2.75 μs and the mean lifetime is 𝛾𝜏0 = (5/3)(2.20) = 3.666 … μs."
    ],
@@ -82641,7 +83062,7 @@ window.CONTENT = {
    "node": "p-b-1",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A sample has mass 0.540 kgand volume 2.00 × 10−4 m3. Find its density.",
+   "prompt": "A sample has mass 0.540 kg and volume 2.00 × 10−4 m3. Find its density.",
    "hints": [
     "𝜌 = 𝑚/𝑉 = 0.540/(2.00 × 10−4) = 2.70 × 103 kg m−3."
    ],
@@ -82689,7 +83110,7 @@ window.CONTENT = {
    "node": "p-b-1",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A 0.200 kgblock has specific heat capacity 900 J kg−1 K−1. Find the energy needed to raise its temperature by 25.0 K.",
+   "prompt": "A 0.200 kg block has specific heat capacity 900 J kg−1 K−1. Find the energy needed to raise its temperature by 25.0 K.",
    "hints": [
     "𝑄 = 𝑚𝑐Δ𝑇 = (0.200)(900)(25.0) = 4.50 × 103 J."
    ],
@@ -83070,7 +83491,7 @@ window.CONTENT = {
    "node": "p-b-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 0.150 kgmetal sample at 100∘C is put into 0.200 kg of water at 20.0∘C. The calorimeter has heat capacity 60.0 J K−1 and is initially at 20.0∘C. Equilibrium occurs at 25.0∘C. Find the metal's specific heat capacity, taking 𝑐water = 4200 J kg−1 K−1 and no heat loss.",
+   "prompt": "A 0.150 kg metal sample at 100∘C is put into 0.200 kg of water at 20.0∘C. The calorimeter has heat capacity 60.0 J K−1 and is initially at 20.0∘C. Equilibrium occurs at 25.0∘C. Find the metal's specific heat capacity, taking 𝑐water = 4200 J kg−1 K−1 and no heat loss.",
    "hints": [
     "The metal supplies heat to both water and calorimeter: 0.150𝑐(100 − 25) = [0.200(4200) + 60.0](25 − 20)."
    ],
@@ -83118,7 +83539,7 @@ window.CONTENT = {
    "node": "p-b-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "An experiment determines 𝑐 = (𝑃 − 𝑃loss)/(𝑚𝑠), where 𝑠 = Δ𝑇 /Δ𝑡. The net power is treated as exact, 𝑚 = (0.250 ± 0.005) kgand 𝑠 = (0.400 ± 0.020) K s−1. Using the sum of fractional uncertainties, find the percentage uncertainty in 𝑐.",
+   "prompt": "An experiment determines 𝑐 = (𝑃 − 𝑃loss)/(𝑚𝑠), where 𝑠 = Δ𝑇 /Δ𝑡. The net power is treated as exact, 𝑚 = (0.250 ± 0.005) kg and 𝑠 = (0.400 ± 0.020) K s−1. Using the sum of fractional uncertainties, find the percentage uncertainty in 𝑐.",
    "hints": [
     "For the product 𝑚𝑠 in the denominator, fractional uncertainties add: Δ𝑐/𝑐 = 0.005/0.250 + 0.020/0.400 = 0.020 + 0.050 = 0.070."
    ],
@@ -83177,7 +83598,7 @@ window.CONTENT = {
    "node": "p-b-2",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A surface receives 300 W of sunlight and scatters 90.0 Wback. Find its albedo.",
+   "prompt": "A surface receives 300 W of sunlight and scatters 90.0 W back. Find its albedo.",
    "hints": [
     "Albedo is scattered power divided by incident power: 𝛼 = 90.0/300 = 0.300."
    ],
@@ -83835,7 +84256,7 @@ window.CONTENT = {
    "node": "p-b-3",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A fixed amount of ideal gas occupies 2.00 Lat 300 K. At constant pressure it reaches 450 K. Find the final volume in litres.",
+   "prompt": "A fixed amount of ideal gas occupies 2.00 L at 300 K. At constant pressure it reaches 450 K. Find the final volume in litres.",
    "hints": [
     "At fixed pressure, 𝑉 /𝑇 = constant."
    ],
@@ -84024,7 +84445,7 @@ window.CONTENT = {
    "node": "p-b-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A fixed amount of ideal gas starts at 200 kPa, 2.00 Land 300 K. Its final volume is 3.00 Land temperature 450 K. Find its final pressure.",
+   "prompt": "A fixed amount of ideal gas starts at 200 kPa, 2.00 L and 300 K. Its final volume is 3.00 L and temperature 450 K. Find its final pressure.",
    "hints": [
     "𝑃1𝑉1/𝑇1 = 𝑃 2𝑉2/𝑇2, so 𝑃2 = 200(2.00/3.00)(450/300) = 200 kPa."
    ],
@@ -84095,7 +84516,7 @@ window.CONTENT = {
    "node": "p-b-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Two rigid chambers conta in the same ideal gas: chamber 1 has 2.00 Lat 300 kPaand 300 K; chamber 2 has 3.00 Lat 100 kPaand 400 K. They are connected with negligible connecting volume and brought to 350 Kby a heat bath. Find the final pressure.",
+   "prompt": "Two rigid chambers conta in the same ideal gas: chamber 1 has 2.00 L at 300 kPa and 300 K; chamber 2 has 3.00 L at 100 kPa and 400 K. They are connected with negligible connecting volume and brought to 350 K by a heat bath. Find the final pressure.",
    "hints": [
     "Molecule number is conserved."
    ],
@@ -84119,7 +84540,7 @@ window.CONTENT = {
    "node": "p-b-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A cube of internal side length 0.100 mcontains 8.00 × 10−4 kg of ideal helium at 350 K. One atom has mass 6.64 × 10−27 kg. Find the pressure.",
+   "prompt": "A cube of internal side length 0.100 m contains 8.00 × 10−4 kg of ideal helium at 350 K. One atom has mass 6.64 × 10−27 kg. Find the pressure.",
    "hints": [
     "The volume is 𝑉 = (0.100)3 = 1.00 × 10−3 m3 and 𝑁 = 𝑚/𝑚 atom."
    ],
@@ -84334,7 +84755,7 @@ window.CONTENT = {
    "node": "p-b-4",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A Carnot engine operates between 600 Kand 300 K. Find its efficiency as a percentage.",
+   "prompt": "A Carnot engine operates between 600 K and 300 K. Find its efficiency as a percentage.",
    "hints": [
     "𝜂𝐶 = 1 − 𝑇𝑐/𝑇ℎ = 1 − 300/600 = 0.500 = 50.0%."
    ],
@@ -84357,7 +84778,7 @@ window.CONTENT = {
    "node": "p-b-4",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A reservoir at constant temperature 300 Ksupplies 900 Jreversibly to a system at that same temperature. Find the entropy change of the receiving system.",
+   "prompt": "A reservoir at constant temperature 300 K supplies 900 Jreversibly to a system at that same temperature. Find the entropy change of the receiving system.",
    "hints": [
     "For reversible heat transfer at fixed temperature, Δ𝑆 = 𝑄 rev/𝑇 = 900/300 = +3.00 J K−1."
    ],
@@ -84472,7 +84893,7 @@ window.CONTENT = {
    "node": "p-b-4",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Each cycle, a heat engine takes 1200 Jfrom a hot reservoir and releases 800 Jto a cold reservoir. Find its efficiency as a percentage.",
+   "prompt": "Each cycle, a heat engine takes 1200 J from a hot reservoir and releases 800 J to a cold reservoir. Find its efficiency as a percentage.",
    "hints": [
     "Over a cycle, Δ𝑈 = 0 , so 𝑊 = 𝑄 ℎ − 𝑄𝑐 = 400 J."
    ],
@@ -84620,7 +85041,7 @@ window.CONTENT = {
    "node": "p-b-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "An engine operates in a cycle between reservoirs at 600 K and 300 K. It absorbs 6000 Jper cycle and has efficiency 30.0%. Find the total entropy change of the two reservoirs per cycle.",
+   "prompt": "An engine operates in a cycle between reservoirs at 600 K and 300 K. It absorbs 6000 J per cycle and has efficiency 30.0%. Find the total entropy change of the two reservoirs per cycle.",
    "hints": [
     "The work is 0.300(6000) = 1800 J, leaving 𝑄𝑐 = 4200 J."
    ],
@@ -84644,7 +85065,7 @@ window.CONTENT = {
    "node": "p-b-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A Carnot engine initially operates with hot and cold reservoirs at 450 Kand 300 K. The cold reservoir stays at 300 K. What hot-reservoir temperature doubles the original efficiency?",
+   "prompt": "A Carnot engine initially operates with hot and cold reservoirs at 450 K and 300 K. The cold reservoir stays at 300 K. What hot-reservoir temperature doubles the original efficiency?",
    "hints": [
     "Initially 𝜂1 = 1 − 300/450 = 1/3."
    ],
@@ -84668,7 +85089,7 @@ window.CONTENT = {
    "node": "p-b-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 0.200 molmonatomic ideal gas starts at 300 K. It is compressed reversibly and adiabatically to one-eighth of its initial volume. Find the work done by the gas, including its sign.",
+   "prompt": "A 0.200 mol monatomic ideal gas starts at 300 K. It is compressed reversibly and adiabatically to one-eighth of its initial volume. Find the work done by the gas, including its sign.",
    "hints": [
     "Combine 𝑃 𝑉5/3 = constant with 𝑃 𝑉 = 𝑛𝑅𝑇 to obtain 𝑇 𝑉 2/3 = constant."
    ],
@@ -84758,7 +85179,7 @@ window.CONTENT = {
    "node": "p-b-5",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A charge of 360 Cpasses a point in a wire in 120 s. Find the average current.",
+   "prompt": "A charge of 360 C passes a point in a wire in 120 s. Find the average current.",
    "hints": [
     "𝐼 = Δ𝑞/Δ𝑡 = 360/120 = 3.00 A."
    ],
@@ -84780,7 +85201,7 @@ window.CONTENT = {
    "node": "p-b-5",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "24.0 Jis transferred when 4.00 Cpasses through a component. Find the potential difference across it.",
+   "prompt": "24.0 J is transferred when 4.00 C passes through a component. Find the potential difference across it.",
    "hints": [
     "𝑉 = 𝑊 /𝑞 = 24.0/4.00 = 6.00 V."
    ],
@@ -84802,7 +85223,7 @@ window.CONTENT = {
    "node": "p-b-5",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A resistor has a potential difference of 12.0 Vand carries current 2.00 A. Find its resistance.",
+   "prompt": "A resistor has a potential difference of 12.0 V and carries current 2.00 A. Find its resistance.",
    "hints": [
     "𝑅 = 𝑉 /𝐼 = 12.0/2.00 = 6.00 Ω."
    ],
@@ -84860,7 +85281,7 @@ window.CONTENT = {
    "node": "p-b-5",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A 6.00 Ωresistor and a 3.00 Ωresistor are connected in parallel. Find their combined resistance.",
+   "prompt": "A 6.00 Ω resistor and a 3.00 Ω resistor are connected in parallel. Find their combined resistance.",
    "hints": [
     "1/𝑅𝑝 = 1/6.00 + 1/3.00 = 1/2.00, so 𝑅𝑝 = 2.00 Ω."
    ],
@@ -84942,7 +85363,7 @@ window.CONTENT = {
    "node": "p-b-5",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A current of 3.00 Aflows through a 4.00 Ωresistor. Find its power dissipation.",
+   "prompt": "A current of 3.00 A flows through a 4.00 Ω resistor. Find its power dissipation.",
    "hints": [
     "𝑃 = 𝐼 2𝑅 = (3.00)2(4.00) = 36.0 W."
    ],
@@ -84964,7 +85385,7 @@ window.CONTENT = {
    "node": "p-b-5",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A cell has emf 12.0 Vand internal resistance 1.00 Ω. It supplies an external 5.00 Ωresistor. Find the terminal potential difference.",
+   "prompt": "A cell has emf 12.0 V and internal resistance 1.00 Ω. It supplies an external 5.00 Ω resistor. Find the terminal potential difference.",
    "hints": [
     "The current is 𝐼 = ℰ/(𝑅+𝑟) = 12.0/6.00 = 2.00 A."
    ],
@@ -85046,7 +85467,7 @@ window.CONTENT = {
    "node": "p-b-5",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A uniform potentiometer track of length 0.600 mis connected between 0 V and an ideal 9.00 Vsupply. Its slider is 0.200 m from the grounded end. Find the slider voltage relative to ground, measured by an ideal voltmeter.",
+   "prompt": "A uniform potentiometer track of length 0.600 m is connected between 0 V and an ideal 9.00 V supply. Its slider is 0.200 m from the grounded end. Find the slider voltage relative to ground, measured by an ideal voltmeter.",
    "hints": [
     "The ideal voltmeter draws no current, so the potential gradient along the uniform track is constant."
    ],
@@ -85142,7 +85563,7 @@ window.CONTENT = {
    "node": "p-b-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "An ideal 12.0 Vsupply feeds a divider with 2.00 kΩabove the output junction and 6.00 kΩbelow it. A 3.00 kΩload is connected between the output and ground. Find the loaded output voltage.",
+   "prompt": "An ideal 12.0 V supply feeds a divider with 2.00 kΩabove the output junction and 6.00 kΩbelow it. A 3.00 kΩload is connected between the output and ground. Find the loaded output voltage.",
    "hints": [
     "The load is in parallel with the lower resistor: 𝑅lower = (6.00 × 3.00)/(6.00 + 3.00) = 2.00 kΩ."
    ],
@@ -85165,14 +85586,14 @@ window.CONTENT = {
    "node": "p-b-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A cell of emf 18.0 Vand internal resistance 1.00 Ωsupplies a 3.00 Ωresistor in series with a parallel pair of 6.00 Ωand 3.00 Ω. Find the current in the 3.00 Ωparallel branch. + − 18.0 V r = 1.00 Ω 3.00 Ω 6.00 Ω 3.00 Ω Ibranch",
+   "prompt": "A cell of emf 18.0 V and internal resistance 1.00 Ω supplies a 3.00 Ω resistor in series with a parallel pair of 6.00 Ω and 3.00 Ω. Find the current in the 3.00 Ω parallel branch. + − 18.0 V r = 1.00 Ω 3.00 Ω 6.00 Ω 3.00 Ω Ibranch",
    "hints": [
     "The parallel pair has resistance 2.00 Ω."
    ],
    "solution": [
     "The parallel pair has resistance 2.00 Ω.",
     "Total resistance including the cell is 1.00+3.00+2.00 = 6.00 Ω, so total current is 3.00 A.",
-    "The parallel pair has 6.00 Vacross it, giving branch current 6.00/3.00 = 2.00 A."
+    "The parallel pair has 6.00 V across it, giving branch current 6.00/3.00 = 2.00 A."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -85189,14 +85610,14 @@ window.CONTENT = {
    "node": "p-b-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A cell has emf 12.0 Vand internal resistance 2.00 Ω. The available load resistances are 1.00, 2.00, 4.00 and 8.00 Ω. Which resistance receives the greatest electrical power? Give the resistance.",
+   "prompt": "A cell has emf 12.0 V and internal resistance 2.00 Ω. The available load resistances are 1.00, 2.00, 4.00 and 8.00 Ω. Which resistance receives the greatest electrical power? Give the resistance.",
    "hints": [
     "For each load, 𝑃𝑅 = 𝐼 2𝑅 = ℰ 2𝑅/(𝑅+𝑟)2."
    ],
    "solution": [
     "For each load, 𝑃𝑅 = 𝐼 2𝑅 = ℰ 2𝑅/(𝑅+𝑟)2.",
     "The four powers are 16.0, 18.0, 16.0 and 11.52 W, respectively.",
-    "The largest is 18.0 Wfor the 2.00 Ωload."
+    "The largest is 18.0 W for the 2.00 Ω load."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -85213,7 +85634,7 @@ window.CONTENT = {
    "node": "p-b-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A cell of emf 12.0 Vand internal resistance 1.00 Ωdrives a 5.00 Ωimmersion heater for 210 s. All heat from the external heater enters 0.100 kg of water initially at 20.0∘C; heat generated inside the cell does not. Use 𝑐water = 4200 J kg−1 K−1 and neglect all other heat capacities and losses. Find the final water temperature.",
+   "prompt": "A cell of emf 12.0 V and internal resistance 1.00 Ω drives a 5.00 Ωimmersion heater for 210 s. All heat from the external heater enters 0.100 kg of water initially at 20.0∘C; heat generated inside the cell does not. Use 𝑐water = 4200 J kg−1 K−1 and neglect all other heat capacities and losses. Find the final water temperature.",
    "hints": [
     "The current is 12.0/(5.00 + 1.00) = 2.00 A, so external heater power is 𝐼2𝑅 = 20.0 W ."
    ],
@@ -85237,7 +85658,7 @@ window.CONTENT = {
    "node": "p-b-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "An ideal 10.0 V source is connected across a 10.0 Ωresistor. A real ammeter of resistance 0.500 Ωis then added in series. By what percentage does the current decrease relative to the current before the meter was inserted?",
+   "prompt": "An ideal 10.0 V source is connected across a 10.0 Ω resistor. A real ammeter of resistance 0.500 Ω is then added in series. By what percentage does the current decrease relative to the current before the meter was inserted?",
    "hints": [
     "Without the meter, 𝐼0 = 10.0/10.0 = 1.00 A."
    ],
@@ -85358,7 +85779,7 @@ window.CONTENT = {
    "node": "p-c-1",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A 0.500 kgmass oscillates on an ideal spring of stiffness 200 N m−1. Find the period.",
+   "prompt": "A 0.500 kg mass oscillates on an ideal spring of stiffness 200 N m−1. Find the period.",
    "hints": [
     "𝑇 = 2𝜋 √𝑚/𝑘 = 2𝜋√0.500/200."
    ],
@@ -85522,7 +85943,7 @@ window.CONTENT = {
    "node": "p-c-1",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "An oscillator has amplitude 0.0500 mand angular frequency 8.00 rad s−1. Find its speed at displacement 0.0300 m.",
+   "prompt": "An oscillator has amplitude 0.0500 m and angular frequency 8.00 rad s−1. Find its speed at displacement 0.0300 m.",
    "hints": [
     "𝑣 = 𝜔 √ 𝐴2 − 𝑥2 = 8.00 √ 0.05002 − 0.03002."
    ],
@@ -85708,7 +86129,7 @@ window.CONTENT = {
    "node": "p-c-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 0.250 kgoscillator has angular frequency 6.00 rad s−1. Its kinetic energy is 0.0180 Jat 𝑥 = 0.0400 m. Find the amplitude.",
+   "prompt": "A 0.250 kg oscillator has angular frequency 6.00 rad s−1. Its kinetic energy is 0.0180 J at 𝑥 = 0.0400 m. Find the amplitude.",
    "hints": [
     "At this point 𝐸𝑇 = 𝐸 𝑘 + 1 2 𝑚𝜔2𝑥2."
    ],
@@ -85731,7 +86152,7 @@ window.CONTENT = {
    "node": "p-c-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "On a planet, a small-angle pendulum has period 1.20 s. Increasing its length by 0.280 mchanges the period to 1.60 s. Find the planet’s gravitational field strength.",
+   "prompt": "On a planet, a small-angle pendulum has period 1.20 s. Increasing its length by 0.280 m changes the period to 1.60 s. Find the planet’s gravitational field strength.",
    "hints": [
     "From 𝑇2 = 4𝜋 2𝑙/𝑔, subtract the two measurements: 1.602 − 1.202 = 4𝜋 2(0.280)/𝑔."
    ],
@@ -85777,7 +86198,7 @@ window.CONTENT = {
    "node": "p-c-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "An ideal spring carries an unknown mass with period 0.400 s. Adding 0.150 kgchanges the period to 0.500 s. Find the original mass; neglect the spring’s mass.",
+   "prompt": "An ideal spring carries an unknown mass with period 0.400 s. Adding 0.150 kg changes the period to 0.500 s. Find the original mass; neglect the spring’s mass.",
    "hints": [
     "Since 𝑇2 ∝ 𝑚, 0.5002/0.4002 = (𝑚 + 0.150)/𝑚."
    ],
@@ -85908,7 +86329,7 @@ window.CONTENT = {
    "node": "p-c-2",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A wave has frequency 5.00 Hzand wavelength 0.600 m. Find its speed.",
+   "prompt": "A wave has frequency 5.00 Hz and wavelength 0.600 m. Find its speed.",
    "hints": [
     "𝑣 = 𝑓𝜆 = 5.00(0.600)."
    ],
@@ -86039,7 +86460,7 @@ window.CONTENT = {
    "node": "p-c-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A short sound pulse returns from a cliff 0.850 safter emission. The sound speed is 340 m s−1. Find the distance to the cliff.",
+   "prompt": "A short sound pulse returns from a cliff 0.850 s after emission. The sound speed is 340 m s−1. Find the distance to the cliff.",
    "hints": [
     "The measured time includes the outward and return journeys."
    ],
@@ -86098,7 +86519,7 @@ window.CONTENT = {
    "node": "p-c-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A wave has wavelength 0.120 mwhile travelling at 24.0 m s−1. It enters a medium where its speed is 18.0 m s−1. Find its new wavelength.",
+   "prompt": "A wave has wavelength 0.120 m while travelling at 24.0 m s−1. It enters a medium where its speed is 18.0 m s−1. Find its new wavelength.",
    "hints": [
     "The source frequency stays fixed: 𝑓 = 24.0/0.120 = 200 Hz ."
    ],
@@ -86121,7 +86542,7 @@ window.CONTENT = {
    "node": "p-c-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "An ultrasound pulse lasts 2.00 msand travels at 1500 m s−1. Find the spatial length of the pulse.",
+   "prompt": "An ultrasound pulse lasts 2.00 ms and travels at 1500 m s−1. Find the spatial length of the pulse.",
    "hints": [
     "The leading edge travels while the source continues emitting."
    ],
@@ -86203,7 +86624,7 @@ window.CONTENT = {
    "node": "p-c-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A wave source completes 90 oscillations in 30.0 s. Adjacent crests are 0.400 mapart. Find the wave speed.",
+   "prompt": "A wave source completes 90 oscillations in 30.0 s. Adjacent crests are 0.400 m apart. Find the wave speed.",
    "hints": [
     "The frequency is 𝑓 = 90/30.0 = 3.00 Hz."
    ],
@@ -86226,7 +86647,7 @@ window.CONTENT = {
    "node": "p-c-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 600 Hzwave travels 6.00 m in medium A and then 8.00 m in B, taking 0.100 sin total. Its wavelength in B is two-thirds that in A. Find its wavelength in B.",
+   "prompt": "A 600 Hz wave travels 6.00 m in medium A and then 8.00 m in B, taking 0.100 sin total. Its wavelength in B is two-thirds that in A. Find its wavelength in B.",
    "hints": [
     "The frequency is unchanged, so 𝑣𝐵 = (2/3)𝑣𝐴."
    ],
@@ -86309,7 +86730,7 @@ window.CONTENT = {
    "node": "p-c-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A wavelength is measured as (0.800 ± 0.020) mand the frequency as (5.00 ± 0.10) Hz. Using addition of fractional uncertainties, find the absolute uncertainty in the wave speed.",
+   "prompt": "A wavelength is measured as (0.800 ± 0.020) m and the frequency as (5.00 ± 0.10) Hz. Using addition of fractional uncertainties, find the absolute uncertainty in the wave speed.",
    "hints": [
     "The speed is 𝑣 = 0.800(5.00) = 4.00 m s−1."
    ],
@@ -86335,10 +86756,10 @@ window.CONTENT = {
    "minutes": 5,
    "prompt": "A 12.0 mswave train travels through A at 320 m s−1 with wavelength 0.0800 m. It then enters B at 240 m s−1. How many complete cycles does the transmitted train contain? Ignore reflections.",
    "hints": [
-    "The frequency is 320/0.0800 = 4000 Hzand does not change at the boundary."
+    "The frequency is 320/0.0800 = 4000 Hz and does not change at the boundary."
    ],
    "solution": [
-    "The frequency is 320/0.0800 = 4000 Hzand does not change at the boundary.",
+    "The frequency is 320/0.0800 = 4000 Hz and does not change at the boundary.",
     "The source emitted 𝑁 = 𝑓Δ𝑡 = 4000(0.0120) = 48 cycles, which are transmitted into B."
    ],
    "misconceptions": [],
@@ -86533,7 +86954,7 @@ window.CONTENT = {
    "node": "p-c-3",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "Light of wavelength 500 nmis normally incident on a grating with 600 lines per millimetre. Find the first-order diffraction angle.",
+   "prompt": "Light of wavelength 500 nm is normally incident on a grating with 600 lines per millimetre. Find the first-order diffraction angle.",
    "hints": [
     "The slit spacing is 𝑑 = 1/(600 × 103) = 1.667 × 10−6 m."
    ],
@@ -86556,7 +86977,7 @@ window.CONTENT = {
    "node": "p-c-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Light of wavelength 600 nmpasses through slits separated by 0.250 mm. A screen is 2.00 maway. Find the fringe separation in millimetres, using the small-angle model.",
+   "prompt": "Light of wavelength 600 nm passes through slits separated by 0.250 mm. A screen is 2.00 m away. Find the fringe separation in millimetres, using the small-angle model.",
    "hints": [
     "𝑠 = 𝜆𝐷/𝑑 = (600 × 10−9)(2.00)/(0.250 × 10−3) = 0.00480 m."
    ],
@@ -86615,7 +87036,7 @@ window.CONTENT = {
    "node": "p-c-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Two transverse pulses overlap at a point. Their separate displacements there would be +3.20 mmand −1.70 mm. Find the resultant displacement.",
+   "prompt": "Two transverse pulses overlap at a point. Their separate displacements there would be +3.20 mm and −1.70 mm. Find the resultant displacement.",
    "hints": [
     "Superposition adds the signed displacements."
    ],
@@ -86638,7 +87059,7 @@ window.CONTENT = {
    "node": "p-c-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Monochromatic light of wavelength 600 nmproduces a single-slit pattern whose first minimum is at 0.00600 rad. Find the slit width in millimetres using 𝜃 ≈ 𝜆/𝑏.",
+   "prompt": "Monochromatic light of wavelength 600 nm produces a single-slit pattern whose first minimum is at 0.00600 rad. Find the slit width in millimetres using 𝜃 ≈ 𝜆/𝑏.",
    "hints": [
     "𝑏 = 𝜆/𝜃 = (600 × 10−9)/0.00600 = 1.00 × 10−4 m."
    ],
@@ -86660,7 +87081,7 @@ window.CONTENT = {
    "node": "p-c-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A grating has slit spacing 2.00 𝜇m. Light of wavelength 450 nmis normally incident. Find the greatest observable order number.",
+   "prompt": "A grating has slit spacing 2.00 𝜇m. Light of wavelength 450 nm is normally incident. Find the greatest observable order number.",
    "hints": [
     "Since sin 𝜃 ≤ 1 , 𝑛 ≤ 𝑑/𝜆 = 2.00 × 10−6/(450 × 10−9) = 4.44."
    ],
@@ -86682,7 +87103,7 @@ window.CONTENT = {
    "node": "p-c-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "In a double-slit experiment, the distance across five consecutive fringe intervals is 20.0 mm. The screen is 1.50 maway and the wavelength is 500 nm. Find the slit separation in millimetres.",
+   "prompt": "In a double-slit experiment, the distance across five consecutive fringe intervals is 20.0 mm. The screen is 1.50 m away and the wavelength is 500 nm. Find the slit separation in millimetres.",
    "hints": [
     "One fringe interval is 𝑠 = 20.0/5 = 4.00 mm ."
    ],
@@ -86764,7 +87185,7 @@ window.CONTENT = {
    "node": "p-c-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Two identical slits each have width 0.0800 mmand their centres are separated by 0.240 mm. How many double-slit bright fringes lie strictly between the first single-slit minima on either side of the centre? Use the small-angle model.",
+   "prompt": "Two identical slits each have width 0.0800 mm and their centres are separated by 0.240 mm. How many double-slit bright fringes lie strictly between the first single-slit minima on either side of the centre? Use the small-angle model.",
    "hints": [
     "Interference maxima occur at 𝜃𝑛 ≈ 𝑛𝜆/𝑑, while the envelope minima are at ±𝜆/𝑏."
    ],
@@ -86787,7 +87208,7 @@ window.CONTENT = {
    "node": "p-c-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A grating has 500 lines per millimetre. The second-order maximum of 600 nmlight coincides with the third-order maximum of another wavelength. Find the angle of their common maximum.",
+   "prompt": "A grating has 500 lines per millimetre. The second-order maximum of 600 nm light coincides with the third-order maximum of another wavelength. Find the angle of their common maximum.",
    "hints": [
     "The common path difference is 2(600 nm) = 1200 nm; the other wavelength is 1200/3 = 400 nm."
    ],
@@ -86833,7 +87254,7 @@ window.CONTENT = {
    "node": "p-c-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A double-slit pattern has fringe separation 2.00 mmand a central single-slit envelope width of 12.0 mm, measured between the first minima. Each slit is 0.100 mmwide. Find the centre-to-centre slit separation.",
+   "prompt": "A double-slit pattern has fringe separation 2.00 mm and a central single-slit envelope width of 12.0 mm, measured between the first minima. Each slit is 0.100 mmwide. Find the centre-to-centre slit separation.",
    "hints": [
     "The central envelope width is 𝑤 = 2𝜆𝐷/𝑏, while 𝑠 = 𝜆𝐷/𝑑."
    ],
@@ -86950,7 +87371,7 @@ window.CONTENT = {
    "node": "p-c-4",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A string of length 0.750 mis fixed at both ends. Its wave speed is 120 m s−1. Find the first-harmonic frequency.",
+   "prompt": "A string of length 0.750 m is fixed at both ends. Its wave speed is 120 m s−1. Find the first-harmonic frequency.",
    "hints": [
     "The first harmonic has 𝜆1 = 2𝐿 = 1.50 m."
    ],
@@ -86973,7 +87394,7 @@ window.CONTENT = {
    "node": "p-c-4",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "An air column is closed at one end and open at the other. Its length is 0.850 mand the sound speed is 340 m s−1. Find its first-harmonic frequency; neglect end corrections.",
+   "prompt": "An air column is closed at one end and open at the other. Its length is 0.850 m and the sound speed is 340 m s−1. Find its first-harmonic frequency; neglect end corrections.",
    "hints": [
     "The first mode contains one-quarter wavelength, so 𝜆1 = 4𝐿 = 3.40 m."
    ],
@@ -87103,7 +87524,7 @@ window.CONTENT = {
    "node": "p-c-4",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A 1.20 mstring fixed at both ends has wave speed 240 m s−1. Find its third-harmonic frequency.",
+   "prompt": "A 1.20 m string fixed at both ends has wave speed 240 m s−1. Find its third-harmonic frequency.",
    "hints": [
     "For two fixed ends, 𝑓𝑛 = 𝑛𝑣/(2𝐿)."
    ],
@@ -87149,7 +87570,7 @@ window.CONTENT = {
    "node": "p-c-4",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A string has one fixed end and one free end. Its third harmonic is 180 Hzand the wave speed is 120 m s−1. Find its length.",
+   "prompt": "A string has one fixed end and one free end. Its third harmonic is 180 Hz and the wave speed is 120 m s−1. Find its length.",
    "hints": [
     "The ends are a node and an antinode."
    ],
@@ -87173,7 +87594,7 @@ window.CONTENT = {
    "node": "p-c-4",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Adjacent nodes on a standing wave are 0.250 mapart. The travelling-wave speed is 150 m s−1. Find the frequency.",
+   "prompt": "Adjacent nodes on a standing wave are 0.250 m apart. The travelling-wave speed is 150 m s−1. Find the frequency.",
    "hints": [
     "Adjacent nodes are separated by 𝜆/2, so 𝜆 = 0.500 m."
    ],
@@ -87256,7 +87677,7 @@ window.CONTENT = {
    "node": "p-c-4",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "An ideal string of length 1.60 mhas two free ends, both displacement antinodes. The wave speed is 40.0 m s−1. Find the first nonzero standing-wave frequency.",
+   "prompt": "An ideal string of length 1.60 m has two free ends, both displacement antinodes. The wave speed is 40.0 m s−1. Find the first nonzero standing-wave frequency.",
    "hints": [
     "The first oscillatory mode has one node halfway along the string and 𝜆 = 2𝐿 = 3.20 m ."
    ],
@@ -87279,7 +87700,7 @@ window.CONTENT = {
    "node": "p-c-4",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "An ideal air column of length 1.20 mis closed at both ends. The sound speed is 336 m s−1. Find its second-harmonic frequency.",
+   "prompt": "An ideal air column of length 1.20 m is closed at both ends. The sound speed is 336 m s−1. Find its second-harmonic frequency.",
    "hints": [
     "Closed ends are displacement nodes, so 𝐿 = 𝑛𝜆/2."
    ],
@@ -87302,7 +87723,7 @@ window.CONTENT = {
    "node": "p-c-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 500 Hz source produces consecutive resonances in a vertical tube above water when the air-column lengths are 0.180 mand 0.540 m. Find the sound speed, neglecting end corrections.",
+   "prompt": "A 500 Hz source produces consecutive resonances in a vertical tube above water when the air-column lengths are 0.180 m and 0.540 m. Find the sound speed, neglecting end corrections.",
    "hints": [
     "The water surface is a displacement node, while the open end is an antinode."
    ],
@@ -87326,7 +87747,7 @@ window.CONTENT = {
    "node": "p-c-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A string fixed at both ends is 0.800 mlong. Two consecutive resonance frequencies are 360 Hz and 450 Hz. Find the wave speed.",
+   "prompt": "A string fixed at both ends is 0.800 m long. Two consecutive resonance frequencies are 360 Hz and 450 Hz. Find the wave speed.",
    "hints": [
     "Successive fixed-string modes differ by 𝑓1 = 𝑣/(2𝐿)."
    ],
@@ -87350,7 +87771,7 @@ window.CONTENT = {
    "node": "p-c-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A pipe open at both ends is 0.600 mlong and has third-harmonic frequency 850 Hz. A second pipe, closed at one end, has its fifth harmonic at the same frequency in the same air. Find the second pipe’s length.",
+   "prompt": "A pipe open at both ends is 0.600 m long and has third-harmonic frequency 850 Hz. A second pipe, closed at one end, has its fifth harmonic at the same frequency in the same air. Find the second pipe’s length.",
    "hints": [
     "The open pipe gives 𝑣 = 2𝐿𝑓3/3 = 2(0.600)(850)/3 = 340 m s−1."
    ],
@@ -87386,19 +87807,19 @@ window.CONTENT = {
    "skill": "concept",
    "choices": [
     {
-     "text": "Open at both ends, 0.850 mlong.",
+     "text": "Open at both ends, 0.850 m long.",
      "why": "Not the best match for the stem; compare with the correct option."
     },
     {
-     "text": "Closed at one end, 0.850 mlong.",
+     "text": "Closed at one end, 0.850 m long.",
      "correct": true
     },
     {
-     "text": "Open at both ends, 1.70 mlong.",
+     "text": "Open at both ends, 1.70 m long.",
      "why": "Not the best match for the stem; compare with the correct option."
     },
     {
-     "text": "Closed at one end, 1.70 mlong.",
+     "text": "Closed at one end, 1.70 m long.",
      "why": "Not the best match for the stem; compare with the correct option."
     }
    ],
@@ -87409,7 +87830,7 @@ window.CONTENT = {
    "node": "p-c-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A string fixed at both ends is 1.40 mlong. At 350 Hzits standing-wave pattern has eight nodes, counting both endpoints. Find the wave speed.",
+   "prompt": "A string fixed at both ends is 1.40 m long. At 350 Hz its standing-wave pattern has eight nodes, counting both endpoints. Find the wave speed.",
    "hints": [
     "Eight nodes define seven half-wavelength intervals, so 𝐿 = 7𝜆/2 and 𝜆 = 2(1.40)/7 = 0.400 m."
    ],
@@ -87432,7 +87853,7 @@ window.CONTENT = {
    "node": "p-c-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A pipe closed at one end is 0.850 mlong when the sound speed is 340 m s−1. Its length is then increased while the sound speed becomes 360 m s−1. By how much must its length increase so that its new fifth-harmonic frequency equals its original third-harmonic frequency?",
+   "prompt": "A pipe closed at one end is 0.850 m long when the sound speed is 340 m s−1. Its length is then increased while the sound speed becomes 360 m s−1. By how much must its length increase so that its new fifth-harmonic frequency equals its original third-harmonic frequency?",
    "hints": [
     "The original frequency is 𝑓 = 3(340)/(4 × 0.850) = 300 Hz."
    ],
@@ -87492,7 +87913,7 @@ window.CONTENT = {
    "node": "p-c-5",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A spectral line with rest wavelength 656.3 nmis observed at 657.0 nm. Using the low-speed Doppler approximation, find the source’s radial recession speed.",
+   "prompt": "A spectral line with rest wavelength 656.3 nm is observed at 657.0 nm. Using the low-speed Doppler approximation, find the source’s radial recession speed.",
    "hints": [
     "The wavelength increase is Δ𝜆 = 0.7 nm ."
    ],
@@ -87580,7 +88001,7 @@ window.CONTENT = {
    "node": "p-c-5",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A 500 Hzsource moves directly towards a stationary observer at 34.0 m s−1 in still air. The sound speed is 340 m s−1. Find the observed frequency.",
+   "prompt": "A 500 Hz source moves directly towards a stationary observer at 34.0 m s−1 in still air. The sound speed is 340 m s−1. Find the observed frequency.",
    "hints": [
     "For an approaching source, 𝑓′ = 𝑓𝑣/(𝑣 − 𝑢𝑠)."
    ],
@@ -87639,7 +88060,7 @@ window.CONTENT = {
    "node": "p-c-5",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A 680 Hzsource moves directly away from a stationary observer at 20.0 m s−1. Sound travels at 340 m s−1. Find the observed frequency.",
+   "prompt": "A 680 Hz source moves directly away from a stationary observer at 20.0 m s−1. Sound travels at 340 m s−1. Find the observed frequency.",
    "hints": [
     "For a receding source, 𝑓′ = 𝑓𝑣/(𝑣 + 𝑢𝑠)."
    ],
@@ -87662,7 +88083,7 @@ window.CONTENT = {
    "node": "p-c-5",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A stationary source emits at 900 Hzin air where sound travels at 330 m s−1. An observer moves directly away at 15.0 m s−1. Find the observed frequency.",
+   "prompt": "A stationary source emits at 900 Hz in air where sound travels at 330 m s−1. An observer moves directly away at 15.0 m s−1. Find the observed frequency.",
    "hints": [
     "The observer encounters wavefronts at relative speed 𝑣 − 𝑢 𝑜."
    ],
@@ -87721,7 +88142,7 @@ window.CONTENT = {
    "node": "p-c-5",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A source emits 1000 Hzsound while approaching a stationary observer, who measures 1100 Hz. Sound speed is 330 m s−1. Find the source speed.",
+   "prompt": "A source emits 1000 Hz sound while approaching a stationary observer, who measures 1100 Hz. Sound speed is 330 m s−1. Find the source speed.",
    "hints": [
     "𝑓′/𝑓 = 𝑣/(𝑣 − 𝑢 𝑠) gives 𝑢𝑠 = 𝑣(1 − 𝑓/𝑓 ′)."
    ],
@@ -87744,7 +88165,7 @@ window.CONTENT = {
    "node": "p-c-5",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A spectral line has rest wavelength 500.0 nmand is observed at 499.8 nm. Find the magnitude of the radial velocity using the low-speed approximation.",
+   "prompt": "A spectral line has rest wavelength 500.0 nm and is observed at 499.8 nm. Find the magnitude of the radial velocity using the low-speed approximation.",
    "hints": [
     "|Δ𝜆| = 0.200 nm , so |𝑣| ≈ 𝑐|Δ𝜆|/𝜆 0 = 3.00 × 10 8(0.200/500.0) = 1.20 × 105 m s−1."
    ],
@@ -87912,7 +88333,7 @@ window.CONTENT = {
    "node": "p-c-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "The same rest line at 600.0 nmis observed from two small regions of a star at 600.6 nmand 600.2 nm. Using the low-speed approximation, find the difference between their radial velocities.",
+   "prompt": "The same rest line at 600.0 nm is observed from two small regions of a star at 600.6 nm and 600.2 nm. Using the low-speed approximation, find the difference between their radial velocities.",
    "hints": [
     "The common rest wavelength allows subtraction of the two shifts."
    ],
@@ -87939,7 +88360,7 @@ window.CONTENT = {
    "node": "p-c-5",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A stationary source is heard at 960 Hzwhen an observer travels directly towards it and at 840 Hzwhen the same observer travels directly away at the same speed. The sound speed is 330 m s−1. Find the observer’s speed.",
+   "prompt": "A stationary source is heard at 960 Hz when an observer travels directly towards it and at 840 Hz when the same observer travels directly away at the same speed. The sound speed is 330 m s−1. Find the observer’s speed.",
    "hints": [
     "Adding 𝑓𝑎 = 𝑓(1 + 𝑢/𝑣) and 𝑓𝑟 = 𝑓(1 − 𝑢/𝑣) gives 𝑓 = (960 + 840)/2 = 900 Hz ."
    ],
@@ -88048,7 +88469,7 @@ window.CONTENT = {
    "node": "p-d-1",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "Two small masses of 0.200 kgand 0.500 kghave centres 0.100 mapart. Find the magnitude of their gravitational attraction.",
+   "prompt": "Two small masses of 0.200 kg and 0.500 kg have centres 0.100 m apart. Find the magnitude of their gravitational attraction.",
    "hints": [
     "𝐹 = 𝐺𝑚 1𝑚2/𝑟2 = (6.67 × 10−11)(0.200)(0.500)/(0.100)2."
    ],
@@ -88328,7 +88749,7 @@ window.CONTENT = {
    "node": "p-d-1",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Two compact bodies of masses 𝑀 and 4𝑀 are 900 kmapart. Find the distance from 𝑀 to the point between them where the resultant gravitational field is zero.",
+   "prompt": "Two compact bodies of masses 𝑀 and 4𝑀 are 900 km apart. Find the distance from 𝑀 to the point between them where the resultant gravitational field is zero.",
    "hints": [
     "The two fields oppose each other between the masses."
    ],
@@ -88352,7 +88773,7 @@ window.CONTENT = {
    "node": "p-d-1",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A 200 kgprobe is moved slowly from radius 6.00 × 106 m to 9.00 × 106 m, both outside a spherical body with 𝐺𝑀 = 3.60 × 1014 m3 s−2. Find the work done against gravity.",
+   "prompt": "A 200 kg probe is moved slowly from radius 6.00 × 106 m to 9.00 × 106 m, both outside a spherical body with 𝐺𝑀 = 3.60 × 1014 m3 s−2. Find the work done against gravity.",
    "hints": [
     "𝑊 = 𝑚(𝑉 2 − 𝑉1) = 𝐺𝑀 𝑚(1/𝑟1 − 1/𝑟2)."
    ],
@@ -88413,7 +88834,7 @@ window.CONTENT = {
    "node": "p-d-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 500 kgsatellite moves from a circular orbit of radius 8.00 × 106 m to one of radius 1.20 × 107 m. The planet has 𝐺𝑀 = 4.00 × 1014 m3 s−2. Find the increase in the satellite’s total orbital energy.",
+   "prompt": "A 500 kg satellite moves from a circular orbit of radius 8.00 × 106 m to one of radius 1.20 × 107 m. The planet has 𝐺𝑀 = 4.00 × 1014 m3 s−2. Find the increase in the satellite’s total orbital energy.",
    "hints": [
     "In a circular orbit, 𝐸𝑘 = 𝐺𝑀 𝑚/(2𝑟) and 𝐸𝑝 = −𝐺𝑀 𝑚/𝑟 , so 𝐸 = −𝐺𝑀 𝑚/(2𝑟) ."
    ],
@@ -88487,7 +88908,7 @@ window.CONTENT = {
    "node": "p-d-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Two small bodies of mass 2.00 × 1012 kg and 8.00 × 1012 kg lie 300 mapart. Find the resultant force magnitude on a 5.00 kgtest mass midway between them.",
+   "prompt": "Two small bodies of mass 2.00 × 1012 kg and 8.00 × 1012 kg lie 300 m apart. Find the resultant force magnitude on a 5.00 kg test mass midway between them.",
    "hints": [
     "At the midpoint the two attractive forces oppose each other and have the same distance 150 m."
    ],
@@ -88629,7 +89050,7 @@ window.CONTENT = {
    "node": "p-d-2",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "Point charges +2.00 nCand −3.00 nCare 0.100 mapart in vacuum. Find the magnitude of the electric force.",
+   "prompt": "Point charges +2.00 nC and −3.00 nC are 0.100 m apart in vacuum. Find the magnitude of the electric force.",
    "hints": [
     "𝐹 = 𝑘 𝑒|𝑞1𝑞2|/𝑟2 = (8.99 × 109)(2.00 × 10−9)(3.00 × 10−9)/(0.100)2."
    ],
@@ -88691,7 +89112,7 @@ window.CONTENT = {
    "node": "p-d-2",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "Find the electric potential 0.150 m from an isolated +3.00 nCpoint charge in vacuum, taking zero at infinity.",
+   "prompt": "Find the electric potential 0.150 m from an isolated +3.00 nC point charge in vacuum, taking zero at infinity.",
    "hints": [
     "𝑉 = 𝑘 𝑒𝑄/𝑟 = (8.99 × 109)(3.00 × 10−9)/0.150."
    ],
@@ -88750,7 +89171,7 @@ window.CONTENT = {
    "node": "p-d-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Parallel plates are separated by 0.0120 mand have potential difference 240 V. Find the field strength well away from the edges.",
+   "prompt": "Parallel plates are separated by 0.0120 m and have potential difference 240 V. Find the field strength well away from the edges.",
    "hints": [
     "Between closely spaced parallel plates, 𝐸 = 𝑉 /𝑑 ."
    ],
@@ -88838,7 +89259,7 @@ window.CONTENT = {
    "node": "p-d-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Two fixed point charges exert a force of magnitude 0.120 Nin vacuum. Their separation and charges stay unchanged, but the space is filled by a uniform material of permittivity 4𝜀0. Find the new force magnitude.",
+   "prompt": "Two fixed point charges exert a force of magnitude 0.120 N in vacuum. Their separation and charges stay unchanged, but the space is filled by a uniform material of permittivity 4𝜀0. Find the new force magnitude.",
    "hints": [
     "Coulomb’s law has factor 1/(4𝜋𝜀)."
    ],
@@ -88897,7 +89318,7 @@ window.CONTENT = {
    "node": "p-d-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Two identical isolated metal spheres carry +8.00 nCand −2.00 nC. They touch and are then separated with centres 0.200 mapart. Treat them as point charges at this separation. Find the force magnitude.",
+   "prompt": "Two identical isolated metal spheres carry +8.00 nC and −2.00 nC. They touch and are then separated with centres 0.200 m apart. Treat them as point charges at this separation. Find the force magnitude.",
    "hints": [
     "Total charge is +6.00 nC, shared equally by identical spheres, so each has +3.00 nC."
    ],
@@ -88925,10 +89346,10 @@ window.CONTENT = {
    "minutes": 3,
    "prompt": "The map shows parallel equipotential lines in a uniform field. Take rightwards as positive. Find the horizontal electric field component. 0 2 4 Position x / cm 120 V 80.0 V 40.0 V",
    "hints": [
-    "The potential falls from 120 V at 𝑥 = 0 to 80.0 Vat 𝑥 = 0.0200 m."
+    "The potential falls from 120 V at 𝑥 = 0 to 80.0 V at 𝑥 = 0.0200 m."
    ],
    "solution": [
-    "The potential falls from 120 V at 𝑥 = 0 to 80.0 Vat 𝑥 = 0.0200 m.",
+    "The potential falls from 120 V at 𝑥 = 0 to 80.0 V at 𝑥 = 0.0200 m.",
     "Thus 𝐸𝑥 = −Δ𝑉 /Δ𝑥 = −(80.0 − 120)/0.0200 = +2.00 × 103 N C−1."
    ],
    "misconceptions": [],
@@ -88982,7 +89403,7 @@ window.CONTENT = {
    "node": "p-d-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Four fixed point charges +2.00, +3.00, −1.00 and +4.00 nC occupy the corners of a square of side 0.400 m. Find the work to bring a +5.00 nCtest charge slowly from infinity to the square’s centre.",
+   "prompt": "Four fixed point charges +2.00, +3.00, −1.00 and +4.00 nC occupy the corners of a square of side 0.400 m. Find the work to bring a +5.00 nC test charge slowly from infinity to the square’s centre.",
    "hints": [
     "Every corner is 𝑟 = 0.400/ √ 2 m from the centre."
    ],
@@ -89009,7 +89430,7 @@ window.CONTENT = {
    "node": "p-d-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Charges +4.00 nC and −1.00 nC are 0.300 mapart in vacuum. At the zero-potential point between them, find the electric field magnitude.",
+   "prompt": "Charges +4.00 nC and −1.00 nC are 0.300 m apart in vacuum. At the zero-potential point between them, find the electric field magnitude.",
    "hints": [
     "Setting 𝑉 = 0 gives 4/𝑥 = 1/(0.300 − 𝑥) , so 𝑥 = 0.240 m from the positive charge."
    ],
@@ -89032,7 +89453,7 @@ window.CONTENT = {
    "node": "p-d-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "An isolated conducting sphere of radius 0.100 mhas surface potential 900 V. A −2.00 nCtest charge moves slowly from just outside the surface to 0.300 m from the centre. Find the external work, treating the sphere’s field as unchanged.",
+   "prompt": "An isolated conducting sphere of radius 0.100 m has surface potential 900 V. A −2.00 nC test charge moves slowly from just outside the surface to 0.300 m from the centre. Find the external work, treating the sphere’s field as unchanged.",
    "hints": [
     "Outside the sphere, 𝑉 ∝ 1/𝑟 , so 𝑉𝑓 = 900(0.100/0.300) = 300 V."
    ],
@@ -89082,7 +89503,7 @@ window.CONTENT = {
    "node": "p-d-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A +2.00 nCcharge is at (−0.300, 0) mand a −2.00 nCcharge is at (0, 0.400) m. Find the magnitude of the resultant electric field at the origin.",
+   "prompt": "A +2.00 nC charge is at (−0.300, 0) m and a −2.00 nC charge is at (0, 0.400) m. Find the magnitude of the resultant electric field at the origin.",
    "hints": [
     "The positive charge produces a rightward field 𝐸𝑥 = 𝑘𝑒(2.00×10−9)/0.3002 = 199.8 N C−1."
    ],
@@ -89106,7 +89527,7 @@ window.CONTENT = {
    "node": "p-d-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Point charges +2.00 nCand +8.00 nCare 0.600 mapart. Find the electric potential at the point between them where the resultant electric field is zero.",
+   "prompt": "Point charges +2.00 nC and +8.00 nC are 0.600 m apart. Find the electric potential at the point between them where the resultant electric field is zero.",
    "hints": [
     "Balance the field magnitudes: 2/𝑥2 = 8/(0.600−𝑥)2, so 𝑥 = 0.200 m from the smaller charge."
    ],
@@ -89165,7 +89586,7 @@ window.CONTENT = {
    "node": "p-d-3",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A particle of charge +2.00 × 10−6 C moves at 300 m s−1 perpendicular to a 0.400 Tmagnetic field. Find the force magnitude.",
+   "prompt": "A particle of charge +2.00 × 10−6 C moves at 300 m s−1 perpendicular to a 0.400 T magnetic field. Find the force magnitude.",
    "hints": [
     "With 𝜃 = 90∘, 𝐹 = 𝑞𝑣𝐵 = (2.00 × 10−6)(300)(0.400)."
    ],
@@ -89253,7 +89674,7 @@ window.CONTENT = {
    "node": "p-d-3",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A straight 0.200 mwire carries 4.00 A at right angles to a 0.300 T field. Find the magnetic force magnitude.",
+   "prompt": "A straight 0.200 m wire carries 4.00 A at right angles to a 0.300 T field. Find the magnetic force magnitude.",
    "hints": [
     "𝐹 = 𝐵𝐼𝐿 sin 90∘ = (0.300)(4.00)(0.200)."
    ],
@@ -89312,7 +89733,7 @@ window.CONTENT = {
    "node": "p-d-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A proton travels at 2.00 × 106 m s−1 perpendicular to a uniform 0.400 Tmagnetic field. Find the radius of its path.",
+   "prompt": "A proton travels at 2.00 × 106 m s−1 perpendicular to a uniform 0.400 T magnetic field. Find the radius of its path.",
    "hints": [
     "Magnetic force supplies centripetal force: 𝑒𝑣𝐵 = 𝑚𝑝𝑣2/𝑟."
    ],
@@ -89397,7 +89818,7 @@ window.CONTENT = {
    "node": "p-d-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "Two long parallel wires carry currents 10.0 Aand 20.0 Aand are separated by 0.0500 m. Find the force magnitude per unit length.",
+   "prompt": "Two long parallel wires carry currents 10.0 A and 20.0 A and are separated by 0.0500 m. Find the force magnitude per unit length.",
    "hints": [
     "𝐹 /𝐿 = 𝜇0𝐼1𝐼2/(2𝜋𝑟)."
    ],
@@ -89485,7 +89906,7 @@ window.CONTENT = {
    "node": "p-d-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A 0.250 mstraight wire carries 3.00 A in a 0.800 Tmagnetic field. The wire makes 30.0∘ with the field direction. Find the force magnitude.",
+   "prompt": "A 0.250 m straight wire carries 3.00 A in a 0.800 T magnetic field. The wire makes 30.0∘ with the field direction. Find the force magnitude.",
    "hints": [
     "𝐹 = 𝐵𝐼𝐿 sin 𝜃 = (0.800)(3.00)(0.250)sin 30.0∘."
    ],
@@ -89508,7 +89929,7 @@ window.CONTENT = {
    "node": "p-d-3",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A particle moves at 4.00 × 105 m s−1 in a circle of radius 0.100 m in a perpendicular 0.200 Tmagnetic field. Find |𝑞|/𝑚.",
+   "prompt": "A particle moves at 4.00 × 105 m s−1 in a circle of radius 0.100 m in a perpendicular 0.200 T magnetic field. Find |𝑞|/𝑚.",
    "hints": [
     "From |𝑞|𝑣𝐵 = 𝑚𝑣 2/𝑟, |𝑞|/𝑚 = 𝑣/(𝐵𝑟)."
    ],
@@ -89557,14 +89978,14 @@ window.CONTENT = {
    "node": "p-d-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "An electron enters midway between horizontal plates with horizontal speed 3.00 × 106 m s−1. The uniform vertical field is 500 N C−1 and the field region is 0.0600 mlong. The plate gap is 0.0600 m. Find the magnitude of its vertical displacement on leaving.",
+   "prompt": "An electron enters midway between horizontal plates with horizontal speed 3.00 × 106 m s−1. The uniform vertical field is 500 N C−1 and the field region is 0.0600 m long. The plate gap is 0.0600 m. Find the magnitude of its vertical displacement on leaving.",
    "hints": [
     "The transit time is 𝑡 = 𝐿/𝑣𝑥 = 0.0600/(3.00 × 106) = 2.00 × 10−8 s."
    ],
    "solution": [
     "The transit time is 𝑡 = 𝐿/𝑣𝑥 = 0.0600/(3.00 × 106) = 2.00 × 10−8 s.",
     "Vertical acceleration has magnitude 𝑎 = 𝑒𝐸/𝑚𝑒.",
-    "Hence |𝑦| = 1 2 𝑎𝑡2 = 0.0176 m, less than the 0.0300 mhalf-gap."
+    "Hence |𝑦| = 1 2 𝑎𝑡2 = 0.0176 m, less than the 0.0300 m half-gap."
    ],
    "misconceptions": [],
    "format": "numeric",
@@ -89647,7 +90068,7 @@ window.CONTENT = {
    "node": "p-d-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A proton enters a uniform 0.200 Tfield at speed 3.00 × 106 m s−1, making 60.0∘ with the field direction. Find its advance parallel to the field during one complete turn of its helical path.",
+   "prompt": "A proton enters a uniform 0.200 T field at speed 3.00 × 106 m s−1, making 60.0∘ with the field direction. Find its advance parallel to the field during one complete turn of its helical path.",
    "hints": [
     "The parallel velocity remains 𝑣∥ = 𝑣 cos 60∘ = 1.50 × 106 m s−1."
    ],
@@ -89671,7 +90092,7 @@ window.CONTENT = {
    "node": "p-d-3",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Two long parallel wires are 0.500 mapart and carry currents 4.00 Aand 9.00 A in the same direction. A third parallel wire lies between them and carries current in that direction. Find its distance from the 4.00 Awire when its net magnetic force is zero.",
+   "prompt": "Two long parallel wires are 0.500 m apart and carry currents 4.00 A and 9.00 A in the same direction. A third parallel wire lies between them and carries current in that direction. Find its distance from the 4.00 A wire when its net magnetic force is zero.",
    "hints": [
     "The third wire is attracted towards each outer wire."
    ],
@@ -89731,7 +90152,7 @@ window.CONTENT = {
    "node": "p-d-4",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A flat loop has area 0.0200 m2 in a uniform 0.400 Tfield. The angle between its area normal and the field is 60.0∘. Find the magnetic flux.",
+   "prompt": "A flat loop has area 0.0200 m2 in a uniform 0.400 T field. The angle between its area normal and the field is 60.0∘. Find the magnetic flux.",
    "hints": [
     "Φ = 𝐵𝐴 cos 𝜃 = (0.400)(0.0200)cos 60.0∘."
    ],
@@ -89757,7 +90178,7 @@ window.CONTENT = {
    "node": "p-d-4",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "The magnetic flux through each turn of a 50-turn coil increases by 0.00300 Wbin 0.100 s. Find the magnitude of the average induced emf.",
+   "prompt": "The magnetic flux through each turn of a 50-turn coil increases by 0.00300 Wb in 0.100 s. Find the magnitude of the average induced emf.",
    "hints": [
     "Faraday’s law gives |𝜀| = 𝑁 |ΔΦ|/Δ𝑡."
    ],
@@ -89816,7 +90237,7 @@ window.CONTENT = {
    "node": "p-d-4",
    "difficulty": 1,
    "minutes": 2,
-   "prompt": "A 0.400 mconducting rod moves at 3.00 m s−1 perpendicular to a 0.500 Tmagnetic field. Its length, velocity and field directions are mutually perpendicular. Find the emf magnitude.",
+   "prompt": "A 0.400 m conducting rod moves at 3.00 m s−1 perpendicular to a 0.500 T magnetic field. Its length, velocity and field directions are mutually perpendicular. Find the emf magnitude.",
    "hints": [
     "For this geometry, 𝜀 = 𝐵𝑣𝐿 = (0.500)(3.00)(0.400)."
    ],
@@ -89875,7 +90296,7 @@ window.CONTENT = {
    "node": "p-d-4",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A 100-turn coil of area 0.0200 m2 rotates at 25.0 Hz in a uniform 0.300 Tfield. The rotation axis lies in the coil’s plane and is perpendicular to the field. Find its peak emf.",
+   "prompt": "A 100-turn coil of area 0.0200 m2 rotates at 25.0 Hz in a uniform 0.300 T field. The rotation axis lies in the coil’s plane and is perpendicular to the field. Find its peak emf.",
    "hints": [
     "The flux linkage varies as 𝑁 𝐵𝐴cos 𝜔𝑡, giving 𝜀max = 𝑁 𝐵𝐴𝜔 ."
    ],
@@ -89898,7 +90319,7 @@ window.CONTENT = {
    "node": "p-d-4",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A 200-turn coil of area 0.00500 m2 is turned in a 0.100 Tfield. Its area normal changes from parallel to perpendicular to the field in 0.0400 s. Find the magnitude of the average induced emf.",
+   "prompt": "A 200-turn coil of area 0.00500 m2 is turned in a 0.100 T field. Its area normal changes from parallel to perpendicular to the field in 0.0400 s. Find the magnitude of the average induced emf.",
    "hints": [
     "Flux per turn falls from 𝐵𝐴 to zero."
    ],
@@ -89980,7 +90401,7 @@ window.CONTENT = {
    "node": "p-d-4",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A rectangular single-turn loop enters a uniform 0.200 Tfield normally directed through its plane. The side crossing the straight field boundary is 0.150 mlong and moves at 0.400 m s−1. The loop resistance is 0.600 Ω. Find the induced-current magnitude during entry.",
+   "prompt": "A rectangular single-turn loop enters a uniform 0.200 T field normally directed through its plane. The side crossing the straight field boundary is 0.150 m long and moves at 0.400 m s−1. The loop resistance is 0.600 Ω. Find the induced-current magnitude during entry.",
    "hints": [
     "Flux changes at rate 𝐵𝐿𝑣, so |𝜀| = (0.200)(0.150)(0.400) = 0.0120 V."
    ],
@@ -90039,7 +90460,7 @@ window.CONTENT = {
    "node": "p-d-4",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A 50-turn coil of area 0.0100 m2 rotates at 20.0 Hz in a 0.200 Tfield. Its axis lies in the coil’s plane and is perpendicular to the field. Its signed flux is maximal and positive at 𝑡 = 0. Find the emf magnitude at 𝑡 = 𝑇 /12, where 𝑇 is the rotation period.",
+   "prompt": "A 50-turn coil of area 0.0100 m2 rotates at 20.0 Hz in a 0.200 T field. Its axis lies in the coil’s plane and is perpendicular to the field. Its signed flux is maximal and positive at 𝑡 = 0. Find the emf magnitude at 𝑡 = 𝑇 /12, where 𝑇 is the rotation period.",
    "hints": [
     "With Φ = 𝐵𝐴 cos 𝜔𝑡, 𝜀 = 𝑁 𝐵𝐴𝜔sin 𝜔𝑡."
    ],
@@ -90062,7 +90483,7 @@ window.CONTENT = {
    "node": "p-d-4",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A 30-turn coil has area 0.0100 m2. In 0.0500 s, the field changes from 0.200 to 0.400 Tand the angle between the area normal and field changes from 60.0∘ to 0∘. Find the magnitude of its average emf.",
+   "prompt": "A 30-turn coil has area 0.0100 m2. In 0.0500 s, the field changes from 0.200 to 0.400 T and the angle between the area normal and field changes from 60.0∘ to 0∘. Find the magnitude of its average emf.",
    "hints": [
     "The flux per turn changes from 0.200(0.0100)cos 60∘ = 0.00100 Wb to 0.400(0.0100) = 0.00400 Wb."
    ],
@@ -90085,12 +90506,12 @@ window.CONTENT = {
    "node": "p-d-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 0.400 mrod bridges parallel conducting rails at right angles and slides along them at 3.00 m s−1. A 0.500 Tfield is normal to the rails’ plane. The total circuit resistance is 2.00 Ω. Find the mechanical power needed to maintain this speed; neglect friction.",
+   "prompt": "A 0.400 m rod bridges parallel conducting rails at right angles and slides along them at 3.00 m s−1. A 0.500 T field is normal to the rails’ plane. The total circuit resistance is 2.00 Ω. Find the mechanical power needed to maintain this speed; neglect friction.",
    "hints": [
-    "The emf is 𝐵𝐿𝑣 = 0.600 Vand the current is 0.300 A."
+    "The emf is 𝐵𝐿𝑣 = 0.600 V and the current is 0.300 A."
    ],
    "solution": [
-    "The emf is 𝐵𝐿𝑣 = 0.600 Vand the current is 0.300 A.",
+    "The emf is 𝐵𝐿𝑣 = 0.600 V and the current is 0.300 A.",
     "The opposing force is 𝐵𝐼𝐿 = 0.0600 N.",
     "Hence the required power is 𝐹 𝑣 = 0.180 W, equal to 𝜀2/𝑅."
    ],
@@ -90109,7 +90530,7 @@ window.CONTENT = {
    "node": "p-d-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 0.500 mrod bridges parallel conducting rails at right angles and slides along them. A 0.400 Tfield is normal to the rails’ plane. The complete circuit resistance is 1.00 Ω. A 0.0200 Napplied force maintains steady motion. Find the speed, neglecting friction.",
+   "prompt": "A 0.500 m rod bridges parallel conducting rails at right angles and slides along them. A 0.400 T field is normal to the rails’ plane. The complete circuit resistance is 1.00 Ω. A 0.0200 N applied force maintains steady motion. Find the speed, neglecting friction.",
    "hints": [
     "Induction gives 𝐼 = 𝐵𝐿𝑣/𝑅, so the opposing magnetic force is 𝐵𝐼𝐿 = 𝐵2𝐿2𝑣/𝑅."
    ],
@@ -90133,7 +90554,7 @@ window.CONTENT = {
    "node": "p-d-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 50-turn rectangular coil of area 0.0200 m2 and total resistance 6.00 Ω is pulled completely out of a uniform 0.300 Tfield normal to its plane. Find the total charge that flows while it leaves; neglect self-induction.",
+   "prompt": "A 50-turn rectangular coil of area 0.0200 m2 and total resistance 6.00 Ω is pulled completely out of a uniform 0.300 T field normal to its plane. Find the total charge that flows while it leaves; neglect self-induction.",
    "hints": [
     "Using 𝐼 = 𝜀/𝑅 and Faraday’s law, the total transferred charge is 𝑄 = 𝑁 |ΔΦ|/𝑅."
    ],
@@ -90192,7 +90613,7 @@ window.CONTENT = {
    "node": "p-d-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A generator coil has 100 turns and area 0.0200 m2 in a 0.300 Tfield. Its rotation axis lies in the coil’s plane and is perpendicular to the field. Its sinusoidal emf has peak magnitude 60.0 V. Find the time between consecutive zero crossings of the emf.",
+   "prompt": "A generator coil has 100 turns and area 0.0200 m2 in a 0.300 T field. Its rotation axis lies in the coil’s plane and is perpendicular to the field. Its sinusoidal emf has peak magnitude 60.0 V. Find the time between consecutive zero crossings of the emf.",
    "hints": [
     "From 𝜀max = 𝑁 𝐵𝐴𝜔, 𝜔 = 60.0/[100(0.300)(0.0200)] = 100 rad s−1."
    ],
@@ -90215,7 +90636,7 @@ window.CONTENT = {
    "node": "p-d-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A 40-turn rectangular coil moves rightwards at 0.600 m s−1 across a straight boundary between fields 0.200 Tinto the page on the left and 0.300 Tout of the page on the right. The side parallel to the boundary is 0.100 mlong. Find the emf magnitude while the coil straddles the boundary.",
+   "prompt": "A 40-turn rectangular coil moves rightwards at 0.600 m s−1 across a straight boundary between fields 0.200 T into the page on the left and 0.300 T out of the page on the right. The side parallel to the boundary is 0.100 m long. Find the emf magnitude while the coil straddles the boundary.",
    "hints": [
     "Rightward motion removes inward flux and adds outward flux, so the signed flux-change rates add."
    ],
@@ -90558,7 +90979,7 @@ window.CONTENT = {
    "node": "p-e-1",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "An atom initially at −6.0 eVhas other bound levels at −3.0 eVand −1.0 eV. Which photon energy can produce a bound-to-bound excitation from this initial state?",
+   "prompt": "An atom initially at −6.0 eV has other bound levels at −3.0 eV and −1.0 eV. Which photon energy can produce a bound-to-bound excitation from this initial state?",
    "hints": [
     "Allowed excitation energies are (−3) − (−6) = 3 eV and (−1) − (−6) = 5 eV ."
    ],
@@ -90724,7 +91145,7 @@ window.CONTENT = {
    "node": "p-e-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "From the same ground state, an atom absorbs photons of wavelengths 400 nmand 600 nmto reach two different excited states. Find the wavelength emitted in a direct transition between those excited states.",
+   "prompt": "From the same ground state, an atom absorbs photons of wavelengths 400 nm and 600 nm to reach two different excited states. Find the wavelength emitted in a direct transition between those excited states.",
    "hints": [
     "The excited-state separation is ℎ𝑐/(400 nm) − ℎ𝑐/(600 nm)."
    ],
@@ -90749,14 +91170,14 @@ window.CONTENT = {
    "node": "p-e-1",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Gas R has lines at 420 and 510 nm, S at 450 and 590 nm, and T at 510 and 620 nm. Every gas present would produce both listed lines detectably. A mixture shows 420, 450, 510, 590 nm, with no 620 nmline. Which mixture fits?",
+   "prompt": "Gas R has lines at 420 and 510 nm, S at 450 and 590 nm, and T at 510 and 620 nm. Every gas present would produce both listed lines detectably. A mixture shows 420, 450, 510, 590 nm, with no 620 nm line. Which mixture fits?",
    "hints": [
-    "The 420 nmline requires R, and the 450 and 590 nmlines require S."
+    "The 420 nm line requires R, and the 450 and 590 nm lines require S."
    ],
    "solution": [
-    "The 420 nmline requires R, and the 450 and 590 nmlines require S.",
-    "T would produce a detectable 620 nmline, which is absent.",
-    "The shared 510 nmline is already supplied by R."
+    "The 420 nm line requires R, and the 450 and 590 nm lines require S.",
+    "T would produce a detectable 620 nm line, which is absent.",
+    "The shared 510 nm line is already supplied by R."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -91088,7 +91509,7 @@ window.CONTENT = {
    "node": "p-e-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A 1.50 mWbeam of 400 nmlight reaches a photoemitter above threshold. Exactly 10.0% of incident photons each release one collected electron. Find the current.",
+   "prompt": "A 1.50 mWbeam of 400 nm light reaches a photoemitter above threshold. Exactly 10.0% of incident photons each release one collected electron. Find the current.",
    "hints": [
     "Each photon carries ℎ𝑐/𝜆 = 4.9725 × 10−19 J, so the photon rate is 3.01659 × 1015 s−1."
    ],
@@ -91150,7 +91571,7 @@ window.CONTENT = {
    "node": "p-e-2",
    "difficulty": 2,
    "minutes": 3,
-   "prompt": "A non-relativistic 100 eVelectron beam passes through a slit of width 4.00 nm. Use 𝑎sin 𝜃 = 𝜆 to find the first-minimum angle in radians.",
+   "prompt": "A non-relativistic 100 eV electron beam passes through a slit of width 4.00 nm. Use 𝑎sin 𝜃 = 𝜆 to find the first-minimum angle in radians.",
    "hints": [
     "𝜆 = ℎ/√2𝑚𝑒𝐾 = 1.22795 × 10−10 m."
    ],
@@ -91197,7 +91618,7 @@ window.CONTENT = {
    "node": "p-e-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A photon of wavelength 0.0100 nmscatters through 120∘ from a free electron initially at rest. Find the electron kinetic energy after the collision, in kiloelectronvolts.",
+   "prompt": "A photon of wavelength 0.0100 nm scatters through 120∘ from a free electron initially at rest. Find the electron kinetic energy after the collision, in kiloelectronvolts.",
    "hints": [
     "Δ𝜆 = [ℎ/(𝑚 𝑒𝑐)](1 − cos 120∘) = 3.63886 pm, so 𝜆𝑓 = 13.6389 pm."
    ],
@@ -91242,13 +91663,13 @@ window.CONTENT = {
    "node": "p-e-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "For one metal, 300 nmlight gives stopping potential 1.50 V. What stopping potential is predicted for 450 nmlight on the same clean surface?",
+   "prompt": "For one metal, 300 nm light gives stopping potential 1.50 V. What stopping potential is predicted for 450 nm light on the same clean surface?",
    "hints": [
     "The first photon energy is 4.14375 eV, giving Φ = 4.14375 − 1.50 = 2.64375 eV."
    ],
    "solution": [
     "The first photon energy is 4.14375 eV, giving Φ = 4.14375 − 1.50 = 2.64375 eV.",
-    "The second photon has 2.76250 eV, so 𝐾max = 0.11875 eVand 𝑉𝑠 = 0.119 V."
+    "The second photon has 2.76250 eV, so 𝐾max = 0.11875 eV and 𝑉𝑠 = 0.119 V."
    ],
    "misconceptions": [],
    "format": "mcq",
@@ -91314,7 +91735,7 @@ window.CONTENT = {
    "node": "p-e-2",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Light of wavelength 250 nmejects electrons from a metal of work function 2.00 eV. The fastest electrons pass through a 20.0 nmslit. Treat them non-relativistically and use 𝑎sin 𝜃 = 𝜆 𝑒. Find the first-minimum angle in radians.",
+   "prompt": "Light of wavelength 250 nmejects electrons from a metal of work function 2.00 eV. The fastest electrons pass through a 20.0 nm slit. Treat them non-relativistically and use 𝑎sin 𝜃 = 𝜆 𝑒. Find the first-minimum angle in radians.",
    "hints": [
     "The photon has energy 4.97250 eV, so 𝐾max = 2.97250 eV."
    ],
@@ -92351,7 +92772,7 @@ window.CONTENT = {
    "node": "p-e-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "A reactor chain reaction is negligible after shutdown. Two groups of radioactive products initially release 12.0 and 8.00 MW, with half-lives 2.00 and 4.00 hrespectively. Four hours later, a cooling system can remove at most 6.00 MW. Which pair gives the remaining decay power and the adequacy of that cooling?",
+   "prompt": "A reactor chain reaction is negligible after shutdown. Two groups of radioactive products initially release 12.0 and 8.00 MW, with half-lives 2.00 and 4.00 h respectively. Four hours later, a cooling system can remove at most 6.00 MW. Which pair gives the remaining decay power and the adequacy of that cooling?",
    "hints": [
     "The first group passes through two half-lives, giving 12.0/4 = 3.00 MW."
    ],
@@ -92436,7 +92857,7 @@ window.CONTENT = {
    "node": "p-e-4",
    "difficulty": 3,
    "minutes": 5,
-   "prompt": "Just after shutdown, a 1.00 GWthermal reactor has decay heat equal to 3.00%of its previous power. In a simplified model this residual power halves every 2.00 h. At 8.00 h, what coolant mass-flow rate removes all the heat with a 20.0 Ktemperature rise? Use 𝑐𝑝 = 4200 J kg−1 K−1.",
+   "prompt": "Just after shutdown, a 1.00 GWthermal reactor has decay heat equal to 3.00%of its previous power. In a simplified model this residual power halves every 2.00 h. At 8.00 h, what coolant mass-flow rate removes all the heat with a 20.0 K temperature rise? Use 𝑐𝑝 = 4200 J kg−1 K−1.",
    "hints": [
     "The initial residual power is 0.0300(1.00×109) = 3.00×107 W."
    ],
