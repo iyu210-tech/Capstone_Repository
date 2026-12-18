@@ -87,36 +87,43 @@ def test_projectile_best_angle_matches():
 
 
 # --- Taylor -------------------------------------------------------------------
+# The web demo plots sin x only (taylorSin); the script also has cos, e^x and
+# ln(1+x), which tests/test_science_units.py checks on their own.
 def test_taylor_values_match():
     xs = (-3.0, -0.9, -0.5, 0.0, 0.3, 0.5, 1.0, 2.0, 5.0)
-    grid = [(x, n, name) for name in ts.SERIES for n in range(1, ts.MAX_TERMS + 1)
-            for x in xs]
-    got = js([("taylor", g) for g in grid])
-    for (x, n, name), value in zip(grid, got):
-        want = float(ts.taylor(np.array(x), n, name))
-        assert close(value, want, 1e-12), (name, n, x, value, want)
+    grid = [(x, n) for n in range(1, ts.MAX_TERMS + 1) for x in xs]
+    got = js([("taylorSin", g) for g in grid])
+    for (x, n), value in zip(grid, got):
+        want = float(ts.taylor(np.array(x), n, "sin(x)"))
+        assert close(value, want, 1e-12), (n, x, value, want)
 
 
 # --- Maxwell-Boltzmann -------------------------------------------------------
+def v_ea(ea_kj):
+    """The speed whose kinetic energy is Ea, as the web demo computes it."""
+    return float(np.sqrt(2 * (ea_kj * 1000 / mb.N_A) / mb.MASS))
+
+
+# The web demo shades the speed curve past the speed with kinetic energy Ea
+# and integrates it numerically (fractionAbove). That is the same area as the
+# script's exact energy-tail formula, so the two must agree.
 def test_fraction_above_ea_matches():
     grid = [(ea, T) for ea in (10, 25, 50, 80) for T in (250, 300, 310, 400, 600)]
-    got = js([("fractionAboveEa", g) for g in grid])
+    got = js([("fractionAbove", (v_ea(ea), T, mb.MASS)) for ea, T in grid])
     for (ea, T), value in zip(grid, got):
         want = mb.fraction_above_ea(T, ea)
-        # the JS erfc is a fit good to 1.2e-7; the erfc term is the small one
-        assert abs(value - want) <= 2e-7 * want, (ea, T, value, want)
+        # Simpson's rule with 2000 strips: the worst corner of the sliders
+        # (80 kJ/mol, 250 K) is 8.6e-7 out, and the readout shows 3 figures
+        assert abs(value - want) <= 1e-6 * want, (ea, T, value, want)
 
 
+# The web demo draws the speed curve only; the script's energy curve is
+# checked in tests/test_science_units.py.
 def test_distributions_match():
-    energies = (0.5, 1.2, 5.0, 20.0, 50.0, 80.0)
     speeds = (100.0, 400.0, 1000.0, 1890.0, 2500.0)
     temps = (250, 300, 600)
-    calls = [("mbEnergy", (E, T)) for E in energies for T in temps]
-    calls += [("mbDistribution", (v, T, mb.MASS)) for v in speeds for T in temps]
+    calls = [("mbDistribution", (v, T, mb.MASS)) for v in speeds for T in temps]
     got = iter(js(calls))
-    for E in energies:
-        for T in temps:
-            assert close(next(got), float(mb.energy_distribution(E, T)), 1e-12)
     for v in speeds:
         for T in temps:
             want = float(mb.speed_distribution(v, T))
@@ -139,11 +146,6 @@ def test_configurations_match_for_z_1_to_36():
     assert strings[28] == "[Ar] 4s1 3d10"   # Cu
 
 
-def test_ion_configurations_match():
-    ions = [(11, 1), (12, 2), (13, 3), (17, -1), (8, -2), (21, 3), (24, 3),
-            (25, 2), (26, 2), (26, 3), (27, 2), (29, 1), (29, 2), (30, 2), (31, 1)]
-    got = js([("configString", (eo.ion_config(z, q),)) for z, q in ions]
-             + [("ionConfig", (z, q)) for z, q in ions])
-    for (z, q), s, cfg in zip(ions, got[:len(ions)], got[len(ions):]):
-        assert cfg == eo.ion_config(z, q), (z, q)
-        assert s == eo.config_string(eo.ion_config(z, q)), (z, q)
+# Ions (Fe2+, Cu+ and so on): the script has ion_config, checked in
+# tests/test_science_units.py. The web demo has no ion view, so there is no
+# JS to compare it with.
