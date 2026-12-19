@@ -105,7 +105,7 @@
         var covered = S.covered().length;
         if (!covered) {
           card.append(h(hx, "Nothing to review yet"),
-            h("p", "You haven't tried anything yet! Start with a lesson:"),
+            h("p", "You haven't answered any questions yet! Start with a lesson:"),
             recList(), h("a.btn", { href: "#/map/all" }, "Explore the maps"));
         } else {
           var next = S.upcoming(30).findIndex(function (n) { return n > 0; });

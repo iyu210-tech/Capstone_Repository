@@ -17,9 +17,13 @@
   /* ----------------------------------------------------- numeric input */
   // Accepts what students actually type: 1.5e3, 1.5×10^3, 1.5 x 10^3, 3/4,
   // a Unicode minus, thousands commas, and a unit tacked on the end.
+  // A single comma with no dot is a decimal comma (0,25 or 1,5), unless it is
+  // followed by exactly three digits after a non-zero whole part (1,500).
   function parseNumber(raw) {
-    var s = String(raw || "").trim()
-      .replace(/[−–]/g, "-").replace(/,/g, "").replace(/\s+/g, "")
+    var s = String(raw || "").trim().replace(/[−–]/g, "-");
+    if (s.indexOf(".") === -1 && /^[-+]?\d+,\d+/.test(s) && !/,.*,/.test(s) &&
+        !/^[-+]?[1-9]\d{0,2},\d{3}(?!\d)/.test(s)) s = s.replace(",", ".");
+    s = s.replace(/,/g, "").replace(/\s+/g, "")
       .replace(/(?:×|x|\*)10\^?\(?([-+]?\d+)\)?/i, "e$1");
     var m = s.match(/^([-+]?(?:\d+\.?\d*|\.\d+)(?:e[-+]?\d+)?)(?:\/([-+]?(?:\d+\.?\d*|\.\d+)))?/i);
     if (!m) return NaN;

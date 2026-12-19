@@ -24,6 +24,12 @@
     return false;
   }
 
+  // A stray % (a link like #/search?q=50%) makes decodeURIComponent throw,
+  // which left the page on its loading boxes. Keep such text as typed.
+  function decode(s) {
+    try { return decodeURIComponent(s); } catch (e) { return s; }
+  }
+
   function parse() {
     var raw = location.hash.replace(/^#\/?/, "");
     var q = raw.indexOf("?"), path = q === -1 ? raw : raw.slice(0, q);
@@ -31,7 +37,7 @@
     if (q !== -1) {
       raw.slice(q + 1).split("&").forEach(function (kv) {
         var p = kv.split("=");
-        if (p[0]) params[decodeURIComponent(p[0])] = decodeURIComponent(p[1] || "");
+        if (p[0]) params[decode(p[0])] = decode(p[1] || "");
       });
     }
     return { parts: path.split("/").filter(Boolean), params: params };

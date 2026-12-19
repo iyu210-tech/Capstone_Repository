@@ -3,8 +3,10 @@
 -- Run once: Supabase -> SQL Editor -> paste this file -> Run. Safe to re-run.
 --
 -- Search finds a lanyard by display name and returns only the name and the
--- sprite. A pending request can read that profile. The chart (progress_public)
--- is readable only after the request is accepted. Answers never leave
+-- sprite, and needs at least 2 letters. A pending request sees only the name
+-- and sprite (request_cards in 20261219100000_friends_pending_private.sql);
+-- the profile and the chart (progress_public) are readable only after the
+-- request is accepted. Answers never leave
 -- learner_state, which stays private to the owner.
 
 create table if not exists public.friendships (
@@ -70,7 +72,7 @@ begin
       using (
         exists (
           select 1 from public.friendships f
-          where f.status in ('pending', 'accepted')
+          where f.status = 'accepted'
             and (
               (f.requester = (select auth.uid()) and f.addressee = profiles.user_id)
               or
@@ -114,9 +116,10 @@ as $$
   select p.user_id, p.display_name, p.sprite
   from public.profiles p
   where auth.uid() is not null
+    and char_length(trim(replace(replace(replace(coalesce(q, ''), '\', ''), '%', ''), '_', ''))) >= 2
     and p.user_id <> auth.uid()
     and char_length(trim(p.display_name)) > 0
-    and p.display_name ilike '%' || replace(replace(replace(coalesce(q, ''), '\', ''), '%', ''), '_', '') || '%'
+    and p.display_name ilike '%' || trim(replace(replace(replace(coalesce(q, ''), '\', ''), '%', ''), '_', '')) || '%'
   order by p.display_name
   limit 12;
 $$;

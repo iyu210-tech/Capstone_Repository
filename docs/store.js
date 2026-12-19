@@ -136,25 +136,29 @@
   }
   function startOfDay(t) { var d = new Date(t); d.setHours(0, 0, 0, 0); return d.getTime(); }
 
+  // The calendar day before a "YYYY-MM-DD" key. Steps by date, not by 24 hours,
+  // so a 23 or 25 hour day at a clock change does not skip or repeat a day.
+  function prevDayKey(k) {
+    var d = new Date(k + "T12:00:00");
+    d.setDate(d.getDate() - 1);
+    return dayKey(d.getTime());
+  }
+
   // Consecutive calendar days with any practice logged in state.daily.
   function streak() {
     var keys = Object.keys(state.daily).sort();
     var best = 0, run = 0, prev = null;
     keys.forEach(function (k) {
-      var t = startOfDay(new Date(k + "T12:00:00").getTime());
-      if (prev !== null && t - prev === DAY) run++;
+      if (prev !== null && prevDayKey(k) === prev) run++;
       else run = 1;
       if (run > best) best = run;
-      prev = t;
+      prev = k;
     });
     var today = dayKey(Date.now());
-    var yday = dayKey(Date.now() - DAY);
+    var yday = prevDayKey(today);
     var tip = state.daily[today] ? today : state.daily[yday] ? yday : null;
     var current = 0;
-    if (tip) {
-      var t = startOfDay(new Date(tip + "T12:00:00").getTime());
-      while (state.daily[dayKey(t)]) { current++; t -= DAY; }
-    }
+    for (var k = tip; k && state.daily[k]; k = prevDayKey(k)) current++;
     return { current: current, best: best, days: keys.length };
   }
 

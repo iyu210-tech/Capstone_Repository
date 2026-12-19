@@ -68,6 +68,18 @@
     return res;
   }
 
+  // Name and slime only, for people you have a request with. Before the
+  // 19 Dec SQL is run the function is missing; the profile read covers them then.
+  function cards(ids) {
+    if (!ids.length) return Promise.resolve({});
+    return sb.rpc("request_cards", { ids: ids }).then(function (res) {
+      var out = {};
+      if (res.error) { console.warn("account:", res.error.message); return out; }
+      (res.data || []).forEach(function (row) { out[row.user_id] = row; });
+      return out;
+    }, function () { return {}; });
+  }
+
   function push() {
     if (!sb || !user || Slime.store.ledger() !== "account") return Promise.resolve();
     var at = new Date(Slime.store.syncedAt() || Date.now()).toISOString();
@@ -276,7 +288,13 @@
             if (p.error) throw new Error(friendly(p.error));
             var profiles = {};
             (p.data || []).forEach(function (row) { profiles[row.user_id] = row; });
-            return { rows: rows, profiles: profiles };
+            // A pending request can't read the profile (friends_pending_private.sql),
+            // only the name and slime through request_cards.
+            var missing = list.filter(function (id) { return !profiles[id]; });
+            return cards(missing).then(function (extra) {
+              Object.keys(extra).forEach(function (id) { profiles[id] = extra[id]; });
+              return { rows: rows, profiles: profiles };
+            });
           });
       });
     },
@@ -323,9 +341,15 @@
       }).then(function (res) {
         res.forEach(function (r) { if (r.error) throw new Error(friendly(r.error)); });
         var link = (res[2].data || [])[0] || null;
+        if (res[0].data || !link) return { link: link, profile: res[0].data, share: res[1].data };
+        return cards([id]).then(function (extra) {
+          return { link: link, profile: extra[id] || null, share: res[1].data };
+        });
+      }).then(function (got) {
+        var link = got.link;
         return {
-          profile: res[0].data,
-          share: res[1].data ? res[1].data.share : null,
+          profile: got.profile,
+          share: got.share ? got.share.share : null,
           status: link ? link.status : null,
           incoming: link ? link.addressee === user.id : false
         };
