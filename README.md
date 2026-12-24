@@ -11,9 +11,9 @@ powers an interactive simulation in the app.
 ## What the app does
 
 - **Three subject maps** plus an all-subjects view. Topics are nodes grouped by
-  syllabus theme; connections are typed: *prerequisite*, *application* and
-  *similar idea*. Choosing a topic draws its links as solid arrows, whose
-  direction shows what it builds on and what it leads to, and every
+  syllabus theme; connections are typed: *prerequisite*, *application*,
+  *similar idea* and *next in the syllabus*. Choosing a topic draws its links as
+  arrows, whose direction shows what it builds on and what it leads to, and every
   cross-subject link carries a note saying why it exists. Pan, zoom, keyboard
   navigation, filters, and a list view for small screens.
 - **Lessons in one standard format**: objectives, explanation, interactive
@@ -29,6 +29,9 @@ powers an interactive simulation in the app.
   **mistake notebook** that saves every miss for labelling and retrying.
 
 Progress is saved in the browser (with export/import on the Progress page).
+Signed in, it follows the account: what was done on two devices or in two tabs
+is joined answer by answer. Resetting, importing or pouring a browser in is the
+exception and replaces the progress on every device.
 
 ## Content
 
@@ -43,7 +46,7 @@ typo in an id fails the build rather than leaving a dangling edge.
 | `content/questions/<subject>.json` | the question bank |
 
 The build checks, among other things: every edge type is `prerequisite`,
-`application` or `similarity`; cross-subject edges have a `note`; every
+`application`, `similarity` or `next`; cross-subject edges have a `note`; every
 question has at least one hint and a worked solution; every wrong MCQ choice
 says *why* it is wrong; numeric answers have a tolerance; and every lesson has
 practice questions.

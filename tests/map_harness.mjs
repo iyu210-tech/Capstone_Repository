@@ -73,7 +73,7 @@ const box = {
   history: { replaceState: (a, b, url) => { box.location.hash = url; } },
   requestAnimationFrame: (f) => { frames.push(f); return 1; },
   ResizeObserver: class { constructor(f) { this.f = f; observers.push(this); } observe() {} disconnect() {} },
-  addEventListener() {},
+  addEventListener() {}, dispatchEvent() {}, CustomEvent: class {},
 };
 Object.defineProperty(box, "innerWidth", { get: () => screen.innerWidth });
 box.window = box;
@@ -172,16 +172,40 @@ check("closing brings the earlier view back", () => {
   const a = JSON.stringify(m.view()); m.click("p-c-1"); m.close();
   return JSON.stringify(m.view()) === a || a + " " + JSON.stringify(m.view());
 });
-check("a link to a topic: closing it shows the whole map", () => {
-  const m = open("physics", PHONE, { focus: "p-a-1", view: "map" }); m.close();
-  const n = m.nodes().filter(m.inFrame).length;
-  return n === 24 || n;
+check("a link to a topic: closing it leaves that topic in the frame, large enough to read", () => {
+  const bad = [];
+  for (const size of [DESK, PHONE]) for (const id of ["p-a-1", "p-e-5", "m-5-19", "c-r3-4"]) {
+    const m = open(D.node(id).subject, size, { focus: id, view: "map" }); m.close();
+    if (!m.inFrame(m.node(id)) || m.view().k < 0.8) bad.push(id + " " + m.view().k);
+  }
+  return wrong(bad);
+});
+check("every map opens large enough to read, and the button shows all of it", () => {
+  const bad = [];
+  for (const sid of ["math", "physics", "chemistry", "all"]) for (const [size, other] of [[DESK, SIDE], [PHONE, SIDE]]) {
+    const m = open(sid, size, { view: "map" }), say = (what, ok) => { if (!ok) bad.push([sid, size.stageW, what, JSON.stringify(m.view())].join(" ")); };
+    const readable = () => m.view().k >= 0.8 && !m.svg.classList.contains("far");
+    say("opens small", readable()); say("starts elsewhere", m.inFrame(m.nodes()[0]));
+    m.press("Fit map to screen"); say("button", m.nodes().every(m.inFrame));
+    m.turn(other); say("turned", readable()); m.turn(size); say("turned back", readable() && m.nodes().some(m.inFrame));
+    m.type("energy"); m.type(""); say("search cleared", readable());
+  }
+  return wrong(bad);
+});
+check("a map starts at the next topic to learn", () => {
+  S.reset(); S.completeLesson("p-e-3");
+  const bad = [];
+  for (const sid of ["physics", "all"]) for (const size of [DESK, PHONE]) {
+    const m = open(sid, size, { view: "map" });
+    if (!m.nodes().some((n) => n.classList.contains("is-next") && m.inFrame(n))) bad.push(sid + " " + size.stageW);
+  }
+  S.reset();
+  return wrong(bad);
 });
 check("turning the phone keeps the open topic in the frame", () => {
   const m = open("physics", SIDE, { view: "map" }); m.click("p-c-1"); m.turn(PHONE);
   const inside = m.inFrame(m.node("p-c-1")); m.close();
-  const n = m.nodes().filter(m.inFrame).length;
-  return (inside && n === 24) || inside + " " + n;
+  return (inside && m.inFrame(m.node("p-c-1"))) || inside + " " + JSON.stringify(m.view());
 });
 check("on a phone a tap brings the details into view", () => {
   const m = open("math", SIDE, { view: "map" }); m.click("m-5-1");
@@ -266,6 +290,51 @@ check("list or map is not synced with the account", () => {
 check("the lesson button stands before the outside links", () => {
   const kids = map.panel(D.node("p-c-1"), () => {}, {}).kids.map((k) => k.className);
   return kids.indexOf("np-actions") < kids.indexOf("np-reading") || kids.join();
+});
+
+/* ------------------------------------------------ what a link is called */
+const heads = (id) => {
+  const out = {}; let rel = "";
+  map.panel(D.node(id), () => {}, {}).all("*").forEach((k) => {
+    if (k.tag === "h4") rel = k.textContent;
+    else if (k.classList.contains("conn-link")) (out[rel] = out[rel] || []).push(k.textContent);
+  });
+  return out;
+};
+const names = (id, rel) => (heads(id)[rel] || []).join(" | ");
+check("only what is needed first is called Builds on", () => {
+  const bad = [];
+  if (/Induction|Linear systems/.test(names("m-1-2", "Builds on"))) bad.push("1.2 builds on " + names("m-1-2", "Builds on"));
+  if (!/Induction/.test(names("m-1-2", "Uses ideas from"))) bad.push("1.2 lost Induction");
+  if (!/Arithmetic/.test(names("m-1-15", "Applied in"))) bad.push("1.15 lost arithmetic");
+  if (/Thermodynamics/.test(names("p-b-5", "Builds on"))) bad.push("circuits build on Thermodynamics");
+  if (!/Thermodynamics/.test(names("p-b-5", "Before it in the syllabus"))) bad.push("circuits lost Thermodynamics");
+  if (!/circuits/i.test(names("p-b-4", "Next in the syllabus"))) bad.push("Thermodynamics lost circuits");
+  D.edges.forEach((e) => { if (e.type === "prerequisite" && !e.note) bad.push(e.from + " needed for " + e.to + " without a reason"); });
+  return wrong(bad);
+});
+check("no topic loses a link and every link has a name in the panel", () => wrong(D.nodes.filter((n) => {
+  const all = Object.values(heads(n.id)).flat();
+  return !all.length || all.length !== D.links(n.id).length || Object.keys(heads(n.id)).some((k) => !k || k === "undefined");
+}).map((n) => n.id)));
+check("similar topics are joined without an arrow", () => {
+  const e = D.edges.find((x) => x.type === "similarity" && D.node(x.from).subject === D.node(x.to).subject);
+  const m = open(D.node(e.from).subject, DESK, { focus: e.from });
+  const shown = m.host.all("path").filter((p) => p.classList.contains("hot"));
+  const arrow = (p) => !!p.getAttribute("marker-end"), alike = shown.filter((p) => p.classList.contains("e-similarity"));
+  return (alike.length > 0 && !alike.some(arrow) && shown.filter((p) => !alike.includes(p)).every(arrow)) || "wrong arrows";
+});
+check("the order of the syllabus alone suggests no topic", () => {
+  const bad = [];
+  D.lessonIds.forEach((id) => {
+    S.reset(); S.completeLesson(id);
+    const next = S.nextUp(), only = D.links(id).filter((l) => l.type === "next").map((l) => l.other);
+    if (!next.length) bad.push(id + " suggests nothing");
+    if (next.some((n) => only.includes(n))) bad.push(id + " suggests the next one in the list");
+    if (!S.recommend(3).length) bad.push(id + ": home is empty");
+  });
+  S.reset();
+  return wrong(bad);
 });
 
 console.log(JSON.stringify(out));

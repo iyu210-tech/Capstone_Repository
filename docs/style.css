@@ -822,7 +822,7 @@ textarea { width: 100%; resize: vertical; }
 }
 .map-zoom:hover, .map-nav:hover { border-color: var(--accent); color: var(--ink); }
 .map-nav:disabled { opacity: .35; cursor: default; border-color: var(--border); color: var(--ink-soft); }
-.map-hint { position: absolute; left: .75rem; bottom: .5rem; margin: 0; font-size: .74rem; color: var(--ink-soft); pointer-events: none; }
+.map-hint { position: absolute; left: .75rem; bottom: .5rem; margin: 0; padding: .1rem .4rem; border-radius: 6px; background: var(--surface); font-size: .74rem; color: var(--ink-soft); pointer-events: none; }
 
 .cluster { fill: var(--subj-soft); stroke: var(--subj); stroke-opacity: .25; stroke-dasharray: 3 5; fill-opacity: .55; }
 .cluster-box { stroke-dasharray: none; stroke-opacity: .45; }
@@ -851,6 +851,7 @@ textarea { width: 100%; resize: vertical; }
 .edge.is-cross.shown { opacity: .7; }
 .map-legend .edge.shown { opacity: 1; }
 .edge.hot { stroke: var(--ink); stroke-width: 1.5; opacity: .92; }
+.edge.e-next { stroke-dasharray: 5 5; }
 .edge.flow { opacity: 1; }
 .arrow-n { fill: var(--edge); }
 .arrow-hot { fill: var(--ink); }
@@ -1159,7 +1160,7 @@ details.python[open] summary { margin-bottom: .6rem; }
   padding: .55rem .7rem; border: 1px solid var(--border); border-radius: 10px; background: var(--surface);
 }
 .friend-name { flex: 1 1 8rem; min-width: 0; overflow-wrap: anywhere; font-weight: 650; }
-.friend-actions { display: flex; gap: .4rem; margin-left: auto; }
+.friend-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .4rem; margin-left: auto; }
 .friend-sprite {
   width: 32px; height: 32px; flex: none;
   image-rendering: pixelated; image-rendering: crisp-edges;
@@ -1183,6 +1184,8 @@ details.python[open] summary { margin-bottom: .6rem; }
 .quiz-solution .steps { margin: 0; padding-left: 1.3rem; display: grid; gap: .3rem; }
 .quiz-solution ul { margin: 0; padding-left: 1.2rem; }
 .sol-answer { margin: .5rem 0 0 !important; }
+.same-box { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .7rem; margin-top: .7rem; }
+.same-box[hidden] { display: none; }
 
 /* question bank --------------------------------------------------------- */
 .bank-builder h2 { margin: 0 0 .75rem; }
@@ -1449,7 +1452,7 @@ details.python[open] summary { margin-bottom: .6rem; }
 }
 
 @media print {
-  .site-head, .site-foot, .mobile-nav, .demo-controls, .actions, .lesson-nav, .skip-link, .quiz-actions, .toast, .site-note { display: none !important; }
+  .site-head, .site-foot, .mobile-nav, .demo-controls, .actions, .lesson-nav, .skip-link, .quiz-actions, .search-more, .toast, .site-note { display: none !important; }
   body { background: #fff; color: #000; }
   .panel { break-inside: avoid; border-color: #ccc; }
   .code { max-height: none; overflow: visible; }

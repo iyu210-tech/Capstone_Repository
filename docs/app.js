@@ -64,6 +64,12 @@
     window.scrollTo(0, y);
   };
 
+  // Progress came in from another tab or device while the page was open. Only the
+  // pages that are all about progress are drawn again.
+  Slime.freshen = function () {
+    if (/^(#\/?(home|practice|mistakes|progress)?(\?.*)?)?$/.test(location.hash) && !Slime.midWork()) Slime.refresh();
+  };
+
   /* One line under the header for what the student has to know until it is
      over: Slime.note(key, text, button label, action). No text takes it away. */
   var notes = {}, noteBox = document.getElementById("note");

@@ -533,7 +533,8 @@ def build_graph(topics: list[dict]) -> dict:
             }
         )
 
-    # Sequential prerequisite edges within each cluster.
+    # The order of the syllabus within each cluster. Not a prerequisite: a topic
+    # that is needed first stands in connections.json, with the reason.
     edges = []
     by_cluster: dict[tuple[str, str], list[dict]] = {}
     for n in nodes:
@@ -542,7 +543,7 @@ def build_graph(topics: list[dict]) -> dict:
         # Sort by syllabus code naturally
         group.sort(key=lambda n: [int(x) if x.isdigit() else x for x in re.split(r"(\d+)", n["syllabus"])])
         for a, b in zip(group, group[1:]):
-            edges.append({"from": a["id"], "to": b["id"], "type": "prerequisite"})
+            edges.append({"from": a["id"], "to": b["id"], "type": "next"})
 
     # Links that are not just "next syllabus item": within a subject, and across STEM.
     # Cross-subject edges need a note (build_site.py).

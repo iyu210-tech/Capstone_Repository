@@ -10,10 +10,11 @@
 
   /* ----------------------------------------------------- session build */
   // One question from each topic in turn, so the counts differ by at most one
-  // whenever every topic still has questions left.
+  // whenever every topic still has questions left. Within a topic every kind of
+  // question comes once before a second one of any kind.
   function pickEven(ids, n) {
     var buckets = ids.map(function (id) {
-      return shuffle(D.questionsFor(id).slice());
+      return D.mixKinds(shuffle(D.questionsFor(id)));
     }).filter(function (list) { return list.length; });
     var picked = [];
     while (picked.length < n) {
@@ -48,7 +49,8 @@
     }
     S.due().forEach(function (id) { if (minutes < TARGET_MIN) take(D.question(id), "review"); });
 
-    // New questions from covered topics, round-robin by topic, easiest first.
+    // New questions from covered topics, round-robin by topic, easiest first and
+    // the kinds not asked yet before the ones that were.
     // The topic that has gone longest without a new question starts, so every
     // topic already met gets its turn.
     var known = {}, lastNew = {};
@@ -58,7 +60,8 @@
     var byNode = S.covered().sort(function (a, b) {
       return (lastNew[a] || 0) - (lastNew[b] || 0);
     }).map(function (nid) {
-      return D.questionsFor(nid).filter(function (q) { return !S.card(q.id); });
+      var all = D.questionsFor(nid);
+      return D.mixKinds(all.filter(function (q) { return !S.card(q.id); }), all.filter(function (q) { return S.card(q.id); }));
     }).filter(function (l) { return l.length; });
     var round = 0;
     while (minutes < TARGET_MIN && byNode.some(function (l) { return l[round]; })) {
@@ -108,10 +111,9 @@
     var offer = resumeOffer(place, function (qs, d) {
       run(qs.map(function (q, i) { return { q: q, kind: (d.kinds || [])[i] }; }), d);
     }, "set");
-    function doneToday() {
-      var today = S.dayKey(Date.now());
-      return S.setting("dailyDone") === today && !!S.get().daily[today];
-    }
+    // A finished set is noted with its day in the copy, so the other device
+    // knows it too. One answer in a lesson or a test is no finished set.
+    function doneToday() { return S.setting("dailyDone") === S.dayKey(Date.now()); }
     function dueLeft() {
       var left = S.due().length;
       return left ? U.plural(left, "more review") + (left === 1 ? " is" : " are") + " due." : "";
@@ -123,10 +125,12 @@
       var fresh = s.items.filter(function (i) { return i.kind === "new"; }).length;
       var allDue = S.due().length;
       var card = h("section.panel.daily-intro");
-      if (!extra && s.items.length && doneToday()) {
-        card.append(h(hx, "Done for today"),
-          h("p", "You finished today's set. " + dueLeft()),
-          h("div.actions", buttonTo("Another set", function () { intro(true); })));
+      var more = !extra && !allDue && doneToday() && buildSession(true).items;
+      if (more && more.length) {
+        var later = S.nextDue();
+        card.append(h(hx, "You're all caught up"),
+          h("p", "You finished today's set." + (later ? " Your next reviews are due " + U.relTime(later) + "." : "")),
+          h("div.actions", buttonTo("More practice", function () { run(more); }, "primary")));
       } else if (!s.items.length) {
         var covered = S.covered().length;
         if (!covered) {
@@ -159,6 +163,8 @@
     }
 
     function run(items, from) {
+      // A set that runs past midnight belongs to the day it was started on.
+      var day = from ? place.slice(6) : S.dayKey(Date.now());
       runSession(host, items, {
         againLabel: "Another set",
         onAgain: function () { intro(true); },
@@ -166,7 +172,7 @@
         nested: opts.nested,
         homeLabel: opts.homeLabel || "Back to today",
         onFinish: function (results) {
-          if (results.length) S.setting("dailyDone", S.dayKey(Date.now()));
+          if (results.length) S.setting("dailyDone", day);
         },
         after: dueLeft,
         draft: place
@@ -241,7 +247,7 @@
       box.appendChild(h("p", "You left a " + noun + " at question " + (d.i + 1) + " of " + d.n + "."));
       box.appendChild(buttonTo("Go on with your " + noun, function () {
         d.results = d.results.filter(function (r) { return D.question(r.q); }).map(function (r) {
-          return { q: D.question(r.q), correct: r.correct, hints: r.hints };
+          return { q: D.question(r.q), correct: r.correct, helped: r.helped || r.hints > 0 };
         });
         go(qs, d);
       }));
@@ -265,8 +271,8 @@
   function finishSession(host, results, opts, skipped) {
     opts = opts || {};
     if (opts.onFinish) opts.onFinish(results);
-    var right = results.filter(function (r) { return r.correct && !r.hints; }).length;
-    var helped = results.filter(function (r) { return r.correct && r.hints; }).length;
+    var right = results.filter(function (r) { return r.correct && !r.helped; }).length;
+    var helped = results.filter(function (r) { return r.correct && r.helped; }).length;
     var missed = results.length - right - helped;
     var after = opts.after ? opts.after() : "";
     var home = h("a.btn.primary", { href: opts.homeHref || "#/questions" }, opts.homeLabel || "Back");
@@ -280,7 +286,7 @@
       h(opts.nested ? "h3" : "h2", { tabindex: "-1" }, results.length ? "Session complete" : "Session skipped"),
       h("ul.tally",
         h("li", h("b", String(right)), " correct unaided"),
-        h("li", h("b", String(helped)), " correct with hints"),
+        h("li", h("b", String(helped)), " correct with hints or after another try"),
         h("li", h("b", String(missed)), " to revisit"),
         skipped ? h("li", h("b", String(skipped)), " skipped") : null),
       missed ? (opts.listBelow ? h("p", "Missed ones are in the list below.") :
@@ -305,7 +311,7 @@
       if (!opts.draft) return;
       draft(opts.draft, at >= n ? null : {
         ids: opts.ids, kinds: opts.kinds, n: n, i: at, skipped: skipped, done: done, topics: opts.topics,
-        results: results.map(function (r) { return { q: r.q.id, correct: r.correct, hints: r.hints }; })
+        results: results.map(function (r) { return { q: r.q.id, correct: r.correct, helped: r.helped }; })
       });
     }
     function show() {
@@ -363,6 +369,8 @@
     function rank(q, last, met) {
       var m = S.get().mistakes[q.id];
       var s = m && !m.resolved ? (m.count || 1) * 3 : 1;
+      // Of a topic, a kind that was asked in this set waits, an open mistake does not.
+      if (opts.spread && met[D.kind(q.id)] && s === 1) s -= 1000;
       var card = S.card(q.id);
       if (card && S.isDue(card)) s += 2;
       if (opts.spread && !met[q.node]) s += 10000;
@@ -371,15 +379,15 @@
         if (q.node === last.q.node) s += 6;
         if (q.skill === last.q.skill) s += 2;
         if (q.difficulty <= last.q.difficulty) s += 2;
-      } else if (!last.hints) {
+      } else if (!last.helped) {
         if (q.node !== last.q.node) s += 4;
         if (q.difficulty >= last.q.difficulty) s += 1;
       } else if (q.node !== last.q.node) s += 2;
       return s;
     }
     runSet(host, n, opts, function (results, done) {
-      var best = null, bestS = -1, met = {};
-      done.forEach(function (id) { if (D.question(id)) met[D.question(id).node] = true; });
+      var best = null, bestS = -Infinity, met = {};
+      done.forEach(function (id) { if (D.question(id)) met[D.question(id).node] = met[D.kind(id)] = true; });
       pool.forEach(function (q) {
         if (done.indexOf(q.id) !== -1) return;
         var s = rank(q, results[results.length - 1], met);
@@ -410,8 +418,10 @@
   function status(q) {
     var a = S.lastAttempt(q.id);
     if (!a) return { key: "new", label: "Not tried" };
-    if (a.correct && !a.revealed && !a.hints) return { key: "right", label: "✓ Correct" };
-    if (a.correct && !a.revealed) return { key: "helped", label: "Correct with hints" };
+    if (a.correct && !a.revealed && a.same) return { key: "helped", label: "Counted as right" };
+    if (a.correct && !a.revealed && a.hints) return { key: "helped", label: "Correct with hints" };
+    if (a.correct && !a.revealed && a.retry) return { key: "helped", label: "Correct after another try" };
+    if (a.correct && !a.revealed) return { key: "right", label: "✓ Correct" };
     return { key: "wrong", label: "✗ Missed last time" };
   }
 

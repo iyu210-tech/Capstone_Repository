@@ -39,9 +39,9 @@ function site({ hash = "#/", now = "2026-12-01T09:00:00", session = {}, user = n
     render(q, opts) {
       const el = h("article.quiz", { "data-q": q.id });
       el.focusFirst = (how) => { page.quizFocus = how; };
-      el.answer = (correct) => {
+      el.answer = (correct, helped = false) => {
         S.recordAttempt({ q: q.id, correct, given: "x" });
-        if (opts.onAttempt) opts.onAttempt({ q, correct, hints: 0 });
+        if (opts.onAttempt) opts.onAttempt({ q, correct, hints: 0, helped });
       };
       return el;
     },
@@ -95,6 +95,38 @@ const text = (el) => (el ? el.textContent : null);
 const syllabus = (s, ids) => ids.map((id) => s.D.node(id).syllabus);
 
 const scenarios = {
+  // The list of questions on a lesson page, with the real cards.
+  lessonList() {
+    const session = {}, mem = {}, id = "p-a-1", out = {};
+    const page = (spot) => {
+      const s = site({ hash: "#/topic/" + id, session, mem, quiz: true, spot });
+      s.w.hasDemo = () => false; s.w.TOPICS = [];
+      ["map.js", "lesson.js"].forEach((f) => vm.runInContext(fs.readFileSync(docs + "/" + f, "utf8"), s.w, { filename: f }));
+      s.open("topic", id);
+      return s;
+    };
+    const cards = (s) => s.view.querySelectorAll(".practice-list article.quiz");
+    const typing = (el) => el.querySelectorAll("input").find((e) => e.getAttribute("type") !== "radio" && e.getAttribute("type") !== "checkbox");
+    let s = page();
+    const all = s.D.questionsFor(id).map((q) => q.id);
+    out.all = all.length; out.first = cards(s).length; out.count = text(s.view.querySelector(".practice-count"));
+    out.order = s.view.querySelectorAll("section").map((e) => e.id || e.className).filter((x) => /practice|summary|finish/.test(x));
+    out.button = text(s.button("Show more"));
+    const kept = cards(s)[0], box = cards(s).map(typing).find(Boolean);
+    box.value = "12"; box.fire("input");
+    s.press("Show more");
+    out.after = [cards(s).length, text(s.button("Show more")), cards(s)[0] === kept, box.value];
+    out.focus = s.page.doc.activeElement === cards(s)[8];
+    out.back = cards(page(5)).length;
+    out.fresh = cards(page()).length;
+    while (s.button("Show more")) s.press("Show more");
+    out.open = cards(s).map((c) => c.dataset.q).join() === all.join();
+    const far = cards(s).map(typing).filter(Boolean).pop(), at = cards(s).findIndex((c) => typing(c) === far);
+    far.value = "3"; far.fire("input");
+    s = page();
+    out.halfTyped = [cards(s).length === at + 1, typing(cards(s)[at]).value];
+    return out;
+  },
   topics() {
     const texts = JSON.parse(fs.readFileSync(0, "utf8"));
     return Object.fromEntries(Object.entries(texts).map(([k, t]) => {
@@ -140,9 +172,77 @@ const scenarios = {
       s.finish(() => true);
       s.S.get().attempts.forEach((a) => { if (!before.includes(a.q)) fresh[a.node] = (fresh[a.node] || 0) + 1; });
       s.press("Back to today");
-      done = text(v); more = !!s.button("Another set");
+      done = text(v); more = !!s.button("More practice");
     }
     return { topics: met.length, withNew: Object.keys(fresh).length, done, more };
+  },
+  // R1222-Ian-52: a finished day is remembered, one answer elsewhere is no finished day.
+  caughtUp() {
+    const mem = {}, out = {}, ids = ["m-1-1", "m-1-2", "p-a-1", "p-a-2", "c-s1-1", "c-s1-2"];
+    let s = site({ mem });
+    ids.forEach((id) => s.S.recordAttempt({ q: s.D.questionsFor(id)[0].id, correct: true }));
+    const look = (x) => { const v = x.open("practice"); return [text(v.querySelector("h2")), !!x.button("Start"), !!x.button("More practice")]; };
+    out.oneAnswer = look(s);
+    s.press("Start");
+    s.finish(() => true);
+    out.finished = look(s);
+    s = site({ mem, now: "2026-12-01T20:00:00" });
+    out.reload = look(s);
+    s.press("More practice");
+    out.more = !!s.quiz();
+    // The same copy on another device, through the account.
+    const other = site({ now: "2026-12-01T21:00:00" });
+    other.S.importJSON(JSON.stringify(other.S.join(other.S.get(), JSON.parse(s.S.exportJSON()))));
+    out.device = look(other);
+    // The next day a new set; a review that is due comes before "caught up".
+    s = site({ mem, now: "2026-12-02T09:00:00" });
+    out.nextDay = look(s);
+    s.S.setting("dailyDone", "2026-12-02");
+    out.due = [s.S.due().length > 0].concat(look(s));
+    return out;
+  },
+  // A right answer after a wrong try is not among the unaided ones.
+  tally() {
+    const s = site(), v = s.open("practice");
+    s.D.questionsFor("m-1-1").slice(0, 4).forEach((q) => s.S.recordAttempt({ q: q.id, correct: true }));
+    s.pass(2 * DAY);
+    s.open("practice"); s.press("Start");
+    for (let i = 0; s.quiz(); i++) {
+      if (i === 0) { s.quiz().answer(false); s.quiz().answer(true, true); } else s.quiz().answer(i > 1);
+      s.press(s.button("Next question") ? "Next question" : "Finish");
+    }
+    return v.querySelectorAll(".tally li").map(text).slice(1);
+  },
+  // Daily set and practice test: every kind of a topic before a second of one.
+  mixedKinds() {
+    const s = site(), out = {}, D = s.D;
+    const kinds = (qs) => new Set(qs.map((q) => D.textOf(q.prompt).normalize("NFKC").replace(/[^a-z]+/gi, " "))).size;
+    const play = (root) => {
+      const ids = [];
+      for (let i = 0; s.quiz(root) && i < 40; i++) {
+        ids.push(s.quiz(root).dataset.q); s.quiz(root).answer(true);
+        s.press(s.button("Next question", root) ? "Next question" : "Finish", root);
+      }
+      return ids;
+    };
+    s.S.recordAttempt({ q: "m-1-9-01", correct: true });
+    s.open("practice");
+    s.press("Start");
+    const set = play();
+    out.daily = [set.length, kinds(["m-1-9-01"].concat(set).map(D.question))];
+    // A practice test from the topic, and one from a school test.
+    s.w.location.hash = "#/questions";
+    let v = s.open("questions", { node: "m-1-9" });
+    s.press("Start");
+    const test = play();
+    out.test = [test.length, kinds(test.map(D.question))];
+    s.w.location.hash = "#/mistakes";
+    v = s.open("mistakes");
+    v.querySelector(".assess-text").value = "Unit test on Friday. Topics: 1.9";
+    s.press("Build practice");
+    const school = play(v.querySelector(".assess-mount"));
+    out.school = [school.length, kinds(school.map(D.question))];
+    return out;
   },
   dueCount() {
     const s = site();
@@ -351,6 +451,7 @@ const scenarios = {
     const now = () => new Promise((r) => setTimeout(r, 0));
     Object.assign(s.w.Slime.account, {
       listFriends: () => Promise.resolve({ rows: [], profiles: {} }),
+      blockedPeople: () => Promise.resolve([]),
       searchPeople: () => Promise.resolve([{ user_id: "al", display_name: "Al" }]),
       requestFriend: () => Promise.resolve(true),
     });
@@ -369,7 +470,7 @@ const scenarios = {
   async friends() {
     const user = { id: "me" }, s = site({ hash: "#/friends", user }), waiting = [], calls = [];
     let rows = [{ requester: "zed", addressee: "me", status: "accepted" }, { requester: "bo", addressee: "me", status: "pending" }];
-    let people = [{ user_id: "al", display_name: "Al" }];
+    let people = [{ user_id: "al", display_name: "Al" }], blocked = null;
     const later = (v) => new Promise((ok) => waiting.push(() => ok(typeof v === "function" ? v() : v)));
     const settle = async () => { for (let i = 0; i < 6; i++) { waiting.splice(0).forEach((f) => f()); await new Promise((r) => setTimeout(r, 0)); } };
     Object.assign(s.w.Slime.account, {
@@ -378,6 +479,10 @@ const scenarios = {
       acceptFriend: (id) => { calls.push("accept " + id); return later(() => { rows.forEach((r) => { if (r.requester === id) r.status = "accepted"; }); }); },
       requestFriend: (id) => { calls.push("add " + id); return later(() => { rows.push({ requester: "me", addressee: id, status: "pending" }); }); },
       endFriend: (id) => { calls.push("end " + id); return later(() => { rows = rows.filter((r) => r.requester !== id && r.addressee !== id); }); },
+      blockedPeople: () => Promise.resolve(blocked),
+      declineFriend: (id) => { calls.push("decline " + id); return later(() => { rows = rows.filter((r) => r.requester !== id); }); },
+      blockPerson: (id) => { calls.push("block " + id); return later(() => { rows = rows.filter((r) => r.requester !== id && r.addressee !== id); blocked.push({ user_id: id, display_name: "Cy" }); }); },
+      unblockPerson: (id) => { calls.push("unblock " + id); return later(() => { blocked = []; }); },
       openFriend: () => later({ profile: null, share: { math: 0.62, physics: 0.4, chemistry: 7 }, status: "accepted", incoming: false }),
     });
     const v = s.open("friends"), out = { frame: v.querySelector(".auth-msg").hidden };
@@ -396,6 +501,19 @@ const scenarios = {
     const remove = v.querySelectorAll(".friend-lists button").filter((b) => b.textContent === "Remove");
     out.removable = remove.length; remove[0].click(); await settle();
     out.calls = calls.slice(); out.left = rows.length;
+    // The database knows about blocking from here on.
+    out.noBlock = !s.button("Block");
+    rows.push({ requester: "me", addressee: "dee", status: "declined" }, { requester: "cy", addressee: "me", status: "pending" }, { requester: "eve", addressee: "me", status: "pending" });
+    blocked = []; s.open("home"); const w = s.open("friends"); await settle();
+    const lines = () => w.querySelectorAll(".friend-lists li").map(text), heads = () => w.querySelectorAll(".friend-lists h2").map(text);
+    out.lines = lines();
+    calls.length = 0; const asked = []; s.w.confirm = (m) => { asked.push(m); return true; };
+    const all = (l) => w.querySelectorAll(".friend-lists button").filter((b) => b.textContent === l);
+    all("Decline")[1].click(); await settle(); all("Block")[0].click(); await settle();
+    out.blocked = [heads(), text(w.querySelector(".auth-msg")), asked[0]];
+    all("Unblock")[0].click(); await settle();
+    out.blockCalls = calls.slice(); out.after = heads();
+    rows = rows.filter((r) => r.status !== "declined");
     const f = s.open("friend", "zed"); await settle();
     out.page = text(f); out.chart = f.querySelector("svg").getAttribute("aria-label");
     s.button("Remove friend").click(); await settle(); out.pageCall = calls[calls.length - 1];

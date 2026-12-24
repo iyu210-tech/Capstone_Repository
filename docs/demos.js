@@ -410,30 +410,83 @@
   }
 
   /* --------------------------------------------------------- 1. Taylor */
+  // Every factorial up to 22! is exact in a double, so these coefficients
+  // are the same numbers Python gets from math.factorial.
   var FACT = [1];
   for (var f = 1; f < 30; f++) FACT[f] = FACT[f - 1] * f;
 
-  function taylorSin(x, nTerms) {
-    var total = 0;
+  /* Same registry as SERIES in taylor_series.py. term(k) gives
+     [coefficient, power] of the k-th NON-ZERO term, all centred on x = 0.
+     radius is how far from 0 the series converges. */
+  var SERIES = {
+    "sin(x)": {
+      exact: Math.sin,
+      term: function (k) { return [Math.pow(-1, k) / FACT[2 * k + 1], 2 * k + 1]; },
+      xlim: [-4 * Math.PI, 4 * Math.PI], ylim: [-3, 3], radius: Infinity
+    },
+    "cos(x)": {
+      exact: Math.cos,
+      term: function (k) { return [Math.pow(-1, k) / FACT[2 * k], 2 * k]; },
+      xlim: [-4 * Math.PI, 4 * Math.PI], ylim: [-3, 3], radius: Infinity
+    },
+    "e^x": {
+      exact: Math.exp,
+      term: function (k) { return [1 / FACT[k], k]; },
+      xlim: [-6, 6], ylim: [-5, 30], radius: Infinity
+    },
+    "ln(1+x)": {
+      // ln(1+x) only exists for x > -1; NaN leaves a gap in the curve
+      exact: function (x) { return x > -1 ? Math.log1p(x) : NaN; },
+      term: function (k) { return [Math.pow(-1, k) / (k + 1), k + 1]; },
+      xlim: [-2, 3], ylim: [-4, 3], radius: 1
+    }
+  };
+
+  function taylor(x, nTerms, name) {
+    var total = 0, term = SERIES[name].term;
     for (var k = 0; k < nTerms; k++) {
-      var p = 2 * k + 1;
-      total += Math.pow(-1, k) * Math.pow(x, p) / FACT[p];
+      var cp = term(k);
+      total += cp[0] * Math.pow(x, cp[1]);
     }
     return total;
   }
 
+  // What the readout says about convergence, per function.
+  var SERIES_NOTE = {
+    "sin(x)": "The series for sin(x) converges for <b>every</b> x, so extra terms push that edge further out. It takes more terms the further you go.",
+    "cos(x)": "Like sin(x), the series for cos(x) converges for <b>every</b> x: more terms always widen the good region.",
+    "e^x": "The series for e<sup>x</sup> converges for <b>every</b> x too. The further from 0 you go, the more terms it takes to get close.",
+    "ln(1+x)": "This series converges only for <b>−1 &lt; x ≤ 1</b> (shaded). Past x = 1 more terms do not help: however many you add, the polynomial never settles on the curve."
+  };
+
   function demoTaylor(ctx) {
     var MAX_TERMS = 10;
+    var name = "sin(x)";
     var plot = new Plot(ctx.canvas, {
       xmin: -4 * Math.PI, xmax: 4 * Math.PI, ymin: -3, ymax: 3,
       xlabel: "x", ylabel: "y", xticks: 8, yticks: 6
     });
 
-    var xs = [];
-    for (var i = 0; i <= 700; i++) xs.push(-4 * Math.PI + (8 * Math.PI) * i / 700);
-    var exact = xs.map(Math.sin);
+    var xs = [], exact = [];
+    function setFunction(which) {
+      name = which;
+      var s = SERIES[name];
+      plot.set({
+        xmin: s.xlim[0], xmax: s.xlim[1], ymin: s.ylim[0], ymax: s.ylim[1],
+        xlabel: "x", ylabel: "y", xticks: 8, yticks: 6
+      });
+      xs = [];
+      for (var i = 0; i <= 700; i++) xs.push(s.xlim[0] + (s.xlim[1] - s.xlim[0]) * i / 700);
+      exact = xs.map(s.exact);
+      fnButtons.forEach(function (b) { b.setAttribute("aria-pressed", String(b.textContent === name)); });
+    }
 
     var n = 1, playing = !REDUCED, lastStep = 0;
+
+    var fnRow = buttonRow(ctx.controls);
+    var fnButtons = Object.keys(SERIES).map(function (key) {
+      return button(fnRow, key, function () { setFunction(key); draw(); });
+    });
 
     var nSlider = slider(ctx.controls, {
       label: "Terms", min: 1, max: MAX_TERMS, value: 1,
@@ -446,34 +499,55 @@
       function () { return playing; },
       function (v) { playing = v; });
     button(row, "Reset", function () {
-      n = 1; nSlider.set(1); play.stop(); draw();
+      n = 1; nSlider.set(1); play.stop(); setFunction("sin(x)"); draw();
     });
 
-    function draw() {
-      plot.frame();
-      plot.line(xs, exact, cssVar("--ink", "#000"), 2);
-      var approx = xs.map(function (x) { return taylorSin(x, n); });
-      plot.line(xs, approx, cssVar("--accent", "#b4341f"), 2.5);
-      plot.legend([
-        { label: "sin(x)", color: cssVar("--ink", "#000") },
-        { label: n + " term" + (n === 1 ? "" : "s"), color: cssVar("--accent", "#b4341f") }
-      ]);
+    function fmtX(v) { return (Math.abs(v) < 0.05 ? 0 : v).toFixed(1); }
 
-      var good = 0;
-      for (var i = 0; i < xs.length; i++) {
-        if (xs[i] < 0) continue;
-        if (Math.abs(approx[i] - exact[i]) > 0.05) break;
-        good = xs[i];
+    function draw() {
+      var s = SERIES[name];
+      var accent = cssVar("--accent", "#b4341f"), ink = cssVar("--ink", "#000");
+      plot.frame();
+      if (s.radius < Infinity) {
+        // shade where the series converges, so the boundary is not a guess
+        var c = plot.ctx, p = plot.pad;
+        plot.clip(function () {
+          c.fillStyle = cssVar("--plot-fill", "rgba(180,52,31,.3)");
+          c.fillRect(plot.px(-s.radius), p.t,
+            plot.px(s.radius) - plot.px(-s.radius), plot.h - p.t - p.b);
+        });
+        plot.vline(-s.radius, cssVar("--ink-soft", "#666"));
+        plot.vline(s.radius, cssVar("--ink-soft", "#666"), "|x| = " + s.radius);
       }
+      plot.line(xs, exact, ink, 2);
+      var approx = xs.map(function (x) { return taylor(x, n, name); });
+      plot.line(xs, approx, accent, 2.5);
+      plot.legend([
+        { label: name, color: ink },
+        { label: n + " term" + (n === 1 ? "" : "s"), color: accent }
+      ], name === "e^x" || name === "ln(1+x)" ? { left: plot.pad.l + 8 } : null);
+
+      // The good region: walk out from x = 0 both ways until the error
+      // first passes 0.05.
+      var i0 = 0, lo, hi, i;
+      for (i = 1; i < xs.length; i++) if (Math.abs(xs[i]) < Math.abs(xs[i0])) i0 = i;
+      function ok(j) { return isFinite(exact[j]) && Math.abs(approx[j] - exact[j]) <= 0.05; }
+      for (i = i0; i < xs.length && ok(i); i++) hi = xs[i];
+      for (i = i0; i >= 0 && ok(i); i--) lo = xs[i];
+      var highest = s.term(n - 1)[1];
+      var region = lo === undefined
+        ? "It is not within 0.05 of " + name + " even at x = 0."
+        : "It tracks " + name + " to within 0.05 from <b>x = " + fmtX(lo) +
+          "</b> to <b>x = " + fmtX(hi) + "</b>.";
       ctx.say(
-        "Polynomial up to <b>x<sup>" + (2 * n - 1) + "</sup></b>. " +
-        "It tracks sin(x) to within 0.05 out to about <b>x = ±" + good.toFixed(1) + "</b>. " +
-        "Then it escapes to infinity."
+        (highest ? "Polynomial up to <b>x<sup>" + highest + "</sup></b>. " : "The first term is the constant <b>1</b>. ") + region + " " + SERIES_NOTE[name]
       );
       ctx.setAlt(
-        "Plot of sin(x) against its Maclaurin polynomial with " + n +
-        " term" + (n === 1 ? "" : "s") + ". The polynomial follows the curve out to " +
-        "about x = plus or minus " + good.toFixed(1) + ", then diverges."
+        "Plot of " + name + " against its Maclaurin polynomial with " + n +
+        " term" + (n === 1 ? "" : "s") + "." +
+        (lo === undefined ? "" : " The polynomial stays within 0.05 of the curve from x = " +
+          fmtX(lo) + " to x = " + fmtX(hi) + ", then moves away from it.") +
+        (s.radius < Infinity ? " The series only converges for x between -1 and 1." : "")
       );
     }
 
@@ -486,6 +560,7 @@
       draw();
     }
 
+    setFunction(name);
     draw();
     return { draw: draw, tick: tick, plot: plot };
   }
@@ -684,53 +759,82 @@
   }
 
   /* ------------------------------------------------------- 3. Boltzmann */
-  var K_B = 1.380649e-23, N_A = 6.02214076e23;
+  var K_B = 1.380649e-23, N_A = 6.02214076e23, R_GAS = K_B * N_A;
 
+  // Speed distribution f(v), a fraction of molecules per (m s^-1).
   function mbDistribution(v, T, mass) {
     var a = mass / (2 * K_B * T);
     return 4 * Math.PI * v * v * Math.pow(a / Math.PI, 1.5) * Math.exp(-a * v * v);
   }
 
-  function fractionAbove(vEa, T, mass) {
-    var hi = Math.max(vEa * 4, 6000), n = 2000;
-    var h = (hi - vEa) / n, s = mbDistribution(vEa, T, mass) + mbDistribution(hi, T, mass);
-    for (var i = 1; i < n; i++) {
-      s += mbDistribution(vEa + i * h, T, mass) * (i % 2 ? 4 : 2);
-    }
-    return s * h / 3;
+  /* Energy distribution f(E), a fraction per (kJ mol^-1) - the IB curve.
+     f(E) dE = f(v) dv with E = mv^2/2 gives 2 sqrt(E/pi) (RT)^-3/2 e^(-E/RT);
+     the mass cancels, so every gas shares this curve at a given T. */
+  function mbEnergy(E, T) {
+    var RT = R_GAS * T / 1000;
+    return 2 * Math.sqrt(E / Math.PI) * Math.pow(RT, -1.5) * Math.exp(-E / RT);
+  }
+
+  /* JavaScript has no erfc. This is the Chebyshev fit from Numerical
+     Recipes (erfcc): fractional error below 1.2e-7 for every x, far finer
+     than the three figures the readout shows. */
+  function erfc(x) {
+    var z = Math.abs(x), t = 1 / (1 + 0.5 * z);
+    var r = t * Math.exp(-z * z - 1.26551223 + t * (1.00002368 + t * (0.37409196 +
+      t * (0.09678418 + t * (-0.18628806 + t * (0.27886807 + t * (-1.13520398 +
+      t * (1.48851587 + t * (-0.82215223 + t * 0.17087277)))))))));
+    return x >= 0 ? r : 2 - r;
+  }
+
+  // The shaded area past Ea, in closed form - the same formula as
+  // fraction_above_ea in maxwell_boltzmann.py, with x = Ea / RT.
+  function fractionAboveEa(eaKJ, T) {
+    var x = eaKJ * 1000 / (R_GAS * T);
+    return erfc(Math.sqrt(x)) + 2 * Math.sqrt(x / Math.PI) * Math.exp(-x);
   }
 
   function demoBoltzmann(ctx) {
     var MASS = 0.028 / N_A;
     var D = { T: 300, eaKJ: 50 };
     var T = D.T, eaKJ = D.eaKJ, playing = !REDUCED, dir = 1, logY = true;
-    var FLOOR = -14;
+    var energyView = true;   // IB draws energy on the x-axis; speed is the extra
+    var FLOOR_V = -14, FLOOR_E = -18;
+
+    function xmaxNow() {
+      if (!energyView) return 2500;
+      // On a linear axis the peak sits near RT/2 (~1.2 kJ/mol), so a fixed
+      // 90 kJ/mol axis would squash the whole curve into a spike at the left.
+      return logY ? 90 : Math.max(20, eaKJ * 1.25);
+    }
 
     function applyScale() {
+      var xl = energyView ? "kinetic energy / kJ mol⁻¹" : "molecular speed / m s⁻¹";
+      var per = energyView ? "per kJ mol⁻¹" : "per m s⁻¹";
       if (logY) {
         plot.set({
-          xmin: 0, xmax: 2500, ymin: FLOOR, ymax: -2,
-          xlabel: "molecular speed / m s⁻¹",
-          ylabel: "fraction of molecules (log scale)",
-          ylabelShort: "fraction (log)",
+          xmin: 0, xmax: xmaxNow(), ymin: energyView ? FLOOR_E : FLOOR_V,
+          ymax: energyView ? 0 : -2,
+          xlabel: xl,
+          ylabel: "fraction of molecules " + per + " (log scale)",
+          ylabelShort: "fraction " + per + " (log)",
           xticks: 5, yticks: 6, yIntegral: true,
           fmtY: function (v) { return "10" + sup(Math.round(v)); }
         });
       } else {
         plot.set({
-          xmin: 0, xmax: 2500, ymin: 0, ymax: 0.0022,
-          xlabel: "molecular speed / m s⁻¹",
-          ylabel: "fraction of molecules",
-          ylabelShort: "fraction",
+          xmin: 0, xmax: xmaxNow(), ymin: 0, ymax: energyView ? 0.25 : 0.0022,
+          xlabel: xl,
+          ylabel: "fraction of molecules " + per,
+          ylabelShort: "fraction " + per,
           xticks: 5, yticks: 4,
-          fmtY: function (v) { return v === 0 ? "0" : sciText(v, 1); }
+          fmtY: energyView ? null : function (v) { return v === 0 ? "0" : sciText(v, 1); }
         });
       }
     }
 
     var plot = new Plot(ctx.canvas, {
-      xmin: 0, xmax: 2500, ymin: 0, ymax: 0.0022,
-      xlabel: "molecular speed / m s⁻¹", ylabel: "fraction of molecules",
+      xmin: 0, xmax: 90, ymin: FLOOR_E, ymax: 0,
+      xlabel: "kinetic energy / kJ mol⁻¹", ylabel: "fraction of molecules per kJ mol⁻¹",
       xticks: 5, yticks: 4
     });
     applyScale();
@@ -739,14 +843,11 @@
     // must not be pressed onto the axis. log(0) has no value: any depth will do.
     function ymap(y) {
       if (!logY) return y;
-      return y <= 0 ? 3 * FLOOR : Math.log(y) / Math.LN10;
+      return y <= 0 ? 3 * FLOOR_E : Math.log(y) / Math.LN10;
     }
     function times(r) {
       return r >= 1000 || r < 0.01 ? sciHTML(r) + "</b> times" : r.toFixed(2) + "×</b>";
     }
-
-    var vs = [];
-    for (var i = 0; i <= 600; i++) vs.push(2500 * i / 600);
 
     var tSlider = slider(ctx.controls, {
       label: "Temperature", min: 250, max: 600, value: T,
@@ -756,13 +857,20 @@
     var eSlider = slider(ctx.controls, {
       label: "Activation energy", min: 10, max: 80, value: eaKJ,
       format: function (v) { return v + " kJ/mol"; },
-      onInput: function (v) { eaKJ = v; draw(); }
+      onInput: function (v) { eaKJ = v; if (energyView && !logY) applyScale(); draw(); }
     });
 
     var row = buttonRow(ctx.controls);
     var play = playButton(row, ctx,
       function () { return playing; },
       function (v) { playing = v; });
+    var viewBtn = button(row, "Speed axis", function (b) {
+      energyView = !energyView;
+      b.setAttribute("aria-pressed", String(!energyView));
+      applyScale();
+      draw();
+    });
+    viewBtn.setAttribute("aria-pressed", "false");
     var logBtn = button(row, "Log scale", function (b) {
       logY = !logY;
       b.setAttribute("aria-pressed", String(logY));
@@ -773,46 +881,57 @@
     button(row, "Reset", function () {
       T = D.T; eaKJ = D.eaKJ; dir = 1;
       tSlider.set(T); eSlider.set(eaKJ);
+      applyScale();
       play.stop(); draw();
     });
 
     function vEa() { return Math.sqrt(2 * (eaKJ * 1000 / N_A) / MASS); }
 
     function draw() {
-      var ve = vEa();
+      var xs = [], xmax = xmaxNow(), i;
+      for (i = 0; i <= 600; i++) xs.push(xmax * i / 600);
+      var f = energyView
+        ? function (x, Tk) { return mbEnergy(x, Tk); }
+        : function (x, Tk) { return mbDistribution(x, Tk, MASS); };
+      var edge = energyView ? eaKJ : vEa();
       plot.frame();
 
       [300, 500].forEach(function (Tref) {
-        var ysr = vs.map(function (v) { return ymap(mbDistribution(v, Tref, MASS)); });
-        plot.line(vs, ysr, cssVar("--plot-ref", "#999"), 1.5);
+        var ysr = xs.map(function (x) { return ymap(f(x, Tref)); });
+        plot.line(xs, ysr, cssVar("--plot-ref", "#999"), 1.5);
       });
 
-      var ys = vs.map(function (v) { return ymap(mbDistribution(v, T, MASS)); });
+      var ys = xs.map(function (x) { return ymap(f(x, T)); });
       // --plot-fill, not --accent-soft: the old fill measured 1.1:1 against
       // the canvas, so the one thing this topic exists to show was invisible.
-      plot.fillUnder(vs, ys, cssVar("--plot-fill", "rgba(180,52,31,.3)"), ve);
-      plot.line(vs, ys, cssVar("--accent", "#b4341f"), 2.5);
-      plot.vline(ve, cssVar("--ink", "#000"), "Ea = " + eaKJ + " kJ/mol");
+      plot.fillUnder(xs, ys, cssVar("--plot-fill", "rgba(180,52,31,.3)"), edge);
+      plot.line(xs, ys, cssVar("--accent", "#b4341f"), 2.5);
+      plot.vline(edge, cssVar("--ink", "#000"),
+        energyView ? "Ea = " + eaKJ + " kJ/mol" : "KE = Ea at " + Math.round(edge) + " m/s");
       plot.legend([
         { label: Math.round(T) + " K", color: cssVar("--accent", "#b4341f") },
         { label: "300 K / 500 K", color: cssVar("--plot-ref", "#999"), width: 1.5 }
       ]);
 
-      var frac = fractionAbove(ve, T, MASS);
-      var base = fractionAbove(ve, 300, MASS);
+      var Tn = Math.round(T);
+      var frac = fractionAboveEa(eaKJ, Tn);
+      var base = fractionAboveEa(eaKJ, 300);
+      var tenK = fractionAboveEa(eaKJ, Tn + 10) / frac;
       ctx.say(
-        "At <b>" + Math.round(T) + " K</b>, <b>" + sciHTML(frac) +
-        "</b> of molecules clear the barrier. That is <b>" +
-        times(frac / base) + " the fraction at 300 K. " +
+        "At <b>" + Tn + " K</b>, <b>" + sciHTML(frac) +
+        "</b> of molecules have at least Ea. That is <b>" +
+        times(frac / base) + " the fraction at 300 K. Another 10 K would multiply it by <b>" +
+        tenK.toFixed(2) + "</b>. " +
         (logY
           ? "Each step of 1 in the power on this axis is a factor of 10. Watch the shaded tail climb. " +
             "On this scale you cannot compare areas. Read the number."
           : frac < 0.01
             ? "The tail past Ea is far too small to see here, which is exactly why it needs a log axis."
-            : "The shaded tail is the part that can react.")
+            : "The shaded tail is the part that can react.") +
+        (energyView ? "" : " The fraction past the line is the same as on the energy axis: these are the molecules fast enough to carry Ea.")
       );
       ctx.setAlt(
-        "Maxwell-Boltzmann speed distribution at " + Math.round(T) +
+        "Maxwell-Boltzmann " + (energyView ? "kinetic energy" : "speed") + " distribution at " + Tn +
         " kelvin, with the area past the activation energy shaded. " +
         frac.toExponential(2) + " of molecules exceed the barrier, " +
         (frac / base >= 1000 || frac / base < 0.01 ? (frac / base).toExponential(2) : (frac / base).toFixed(2)) +
@@ -895,6 +1014,25 @@
     return config;
   }
 
+  /* Positive ions lose electrons from the highest shell n first (and within
+     it p before s) - NOT in reverse fill order. So Fe2+ is [Ar] 3d6, not
+     [Ar] 4s2 3d4: once 3d is occupied, the 4s electrons are the outermost.
+     Mirrors ion_config in electron_orbitals.py. */
+  function ionConfig(z, charge) {
+    if (charge <= 0) return fillAufbau(z - charge, false);
+    var config = fillAufbau(z, true), i, best, rank;
+    for (i = 0; i < charge; i++) {
+      best = null;
+      Object.keys(config).forEach(function (key) {
+        var r = parseInt(key.charAt(0), 10) * 10 + "spdf".indexOf(key.charAt(1));
+        if (best === null || r > rank) { best = key; rank = r; }
+      });
+      config[best] -= 1;
+      if (config[best] === 0) delete config[best];
+    }
+    return config;
+  }
+
   function configString(config) {
     var cores = [[2, "[He]"], [10, "[Ne]"], [18, "[Ar]"], [36, "[Kr]"]];
     var z = 0, i, k, coreZ = 0, coreLabel = "";
@@ -957,16 +1095,18 @@
     var accent = cssVar("--accent", "#b4341f");
     var pCol = "#2f6f8f";
     g.clearRect(0, 0, w, h);
-    // Leave room for axis labels at the edges (esp. x on px).
-    var cx = w / 2 - 2, cy = h / 2 + 4;
+    // Leave room for axis labels at the edges (x on the right, z bottom-left).
+    var cx = w / 2 + 2, cy = h / 2 - 2;
     var S = Math.min(w, h);
 
     // x and y form a square of half-side L; z runs to that square's corner.
+    // z is drawn down-left, i.e. out of the page towards you, so the axes
+    // are right-handed (x × y = z). Up-right would make them left-handed.
     var inv = 1 / Math.SQRT2;
     var axes = {
       x: { dx: 1, dy: 0, label: "x", scale: 1 },
       y: { dx: 0, dy: -1, label: "y", scale: 1 },
-      z: { dx: inv, dy: -inv, label: "z", scale: Math.SQRT2 }
+      z: { dx: -inv, dy: inv, label: "z", scale: Math.SQRT2 }
     };
 
     function drawAxisLines(len, emphasize) {
@@ -1013,9 +1153,9 @@
           g.textBaseline = "bottom";
           g.fillText(a.label, x2, y2 - 6);
         } else {
-          g.textAlign = "left";
-          g.textBaseline = "bottom";
-          g.fillText(a.label, x2 + 4, y2 - 2);
+          g.textAlign = "right";
+          g.textBaseline = "top";
+          g.fillText(a.label, Math.max(10, x2 - 3), Math.min(h - 14, y2 + 2));
         }
       });
     }
@@ -1325,7 +1465,7 @@
         return "<b>p<sub>y</sub></b>: lobes along the <b>y</b>-axis. Same energy as p<sub>x</sub> and p<sub>z</sub> in a free atom. " +
           "Holds up to <b>two electrons of opposite spin</b>.";
       }
-      return "<b>p<sub>z</sub></b>: lobes along the <b>z</b>-axis. The three p orbitals are mutually perpendicular. " +
+      return "<b>p<sub>z</sub></b>: lobes along the <b>z</b>-axis, which points out of the screen towards you. The three p orbitals are mutually perpendicular. " +
         "Holds up to <b>two electrons of opposite spin</b>.";
     }
 
@@ -1341,8 +1481,9 @@
     /* ---------- 2. two electrons ---------- */
     var s2 = section(
       "2. Two electrons per orbital",
-      "Each orbital is one box. <b>Pauli</b>: at most two electrons, opposite spins (↑↓). " +
-      "Click the box to add or clear. <b>Hund</b>: for p/d/f, one electron per box before pairing."
+      "Each orbital is one box. <b>Pauli</b>: an orbital holds at most two electrons, and they must " +
+      "have opposite spins (↑↓). Click the box to add or clear. <b>Hund</b>: orbitals of the same " +
+      "sublevel (the three p, the five d) fill singly, with parallel spins, before any electrons pair up."
     );
     var pairWrap = document.createElement("div");
     pairWrap.className = "orb-pair-wrap";
@@ -1557,7 +1698,8 @@
           "Step " + fillStep + ": filling <b>" + key + "</b> (" + els + ", up to " + cap + " e⁻).<br>" +
           "<span class='orb-path'>" + path + "</span>" +
           (key === "4s" ? "<br>↑ This is why Ca is <code>[Ar] 4s²</code> and Sc begins the d-block with 3d." :
-           key === "3d" ? "<br>↑ d-block starts: Sc → Zn fill 3d while 4s is already occupied." : "");
+           key === "3d" ? "<br>↑ d-block starts: Sc → Zn fill 3d while 4s is already occupied. " +
+             "(When these metals form ions, though, the 4s electrons are lost first. See part 4.)" : "");
       }
       nextBtn.disabled = fillStep >= FILL_ORDER.length;
       backBtn.disabled = fillStep <= 0;
@@ -1602,26 +1744,29 @@
       "<div class='orb-why-grid'>" +
         "<div class='orb-why-card'>" +
           "<strong>1. 4s and 3d are almost the same energy</strong>" +
-          "<p>Once the atom has more than 20 electrons, 3d drops close to 4s. " +
-          "Shifting one electron between them costs very little, so a small " +
+          "<p>In the first-row transition metals the 4s and 3d sublevels are very close " +
+          "in energy. Shifting one electron between them costs very little, so a small " +
           "stabilising effect can tip the balance.</p>" +
         "</div>" +
         "<div class='orb-why-card'>" +
-          "<strong>2. Exchange energy (Hund)</strong>" +
-          "<p>Electrons in different orbitals with the <em>same</em> spin avoid each other " +
-          "better (exchange stabilisation). A half-full d⁵ has <b>five</b> unpaired, " +
-          "parallel-spin electrons, for maximum exchange for the d set. A full d¹⁰ is a " +
-          "closed sublevel with a symmetrical, low-repulsion cloud.</p>" +
+          "<strong>2. Half-filled and full sublevels are especially stable</strong>" +
+          "<p>That is what IB asks for. Going further (beyond the syllabus): electrons " +
+          "with <em>parallel</em> spins in different orbitals keep further apart, which lowers " +
+          "their repulsion. This is the <em>exchange energy</em> behind Hund's rule. A half-filled d⁵ " +
+          "has five parallel spins, the most a d sublevel can hold. Why a full d¹⁰ is favoured " +
+          "is subtler, and IB does not ask for it.</p>" +
         "</div>" +
         "<div class='orb-why-card'>" +
           "<strong>3. The energy tradeoff</strong>" +
-          "<p>Promoting / moving one e⁻ from 4s → 3d costs a little. Reaching d⁵ or d¹⁰ " +
-          "pays that back (and more) via exchange + lower repulsion. For Cr and Cu the " +
-          "payback wins; for neighbours like V, Mn, Ni, Zn it does not.</p>" +
+          "<p>Moving one e⁻ from 4s to 3d costs a little energy. Reaching d⁵ or d¹⁰ " +
+          "pays it back, so for Cr and Cu the 4s¹ arrangement is lower in energy overall. " +
+          "For V and Ni the move would not reach d⁵ or d¹⁰; Mn (d⁵) and Zn (d¹⁰) are " +
+          "there already.</p>" +
         "</div>" +
       "</div>" +
-      "<p class='orb-why-note'>IB shorthand: <b>half-full and full sublevels are especially stable</b>, " +
-      "but only Cr (d⁵) and Cu (d¹⁰) in period 4 gain enough to rewrite the configuration.</p>";
+      "<p class='orb-why-note'>IB shorthand: <b>half-filled and full d sublevels are especially stable, " +
+      "and 4s and 3d are close in energy</b>. In period 4 only Cr (d⁵) and Cu (d¹⁰) gain " +
+      "enough to rewrite the configuration.</p>";
     s4.appendChild(whyPrimer);
 
     var metalRow = document.createElement("div");
@@ -1705,6 +1850,20 @@
       panel.appendChild(up);
     }
 
+    // Common ions of each metal, for the "4s is lost first" note.
+    var METAL_IONS = { 21: [3], 24: [3], 26: [2, 3], 29: [1, 2], 30: [2] };
+    var SUP_CHARGE = { 1: "⁺", 2: "²⁺", 3: "³⁺" };
+
+    function ionsHTML(m) {
+      var list = (METAL_IONS[m.z] || []).map(function (q) {
+        return m.sym + SUP_CHARGE[q] + " <code>" + configText(ionConfig(m.z, q)) + "</code>";
+      }).join(", ");
+      return "<p class='orb-ions'><b>Ions: 4s is lost first.</b> " + list + ". 4s fills " +
+        "before 3d, but once 3d holds electrons the 4s electrons are the outermost, so a " +
+        "positive ion loses them first. A classic exam trap: Fe²⁺ is <code>[Ar] 3d⁶</code>, " +
+        "not <code>[Ar] 4s² 3d⁴</code>.</p>";
+    }
+
     function paintMetals() {
       Array.prototype.forEach.call(metalRow.children, function (b, i) {
         b.setAttribute("aria-pressed", String(i === selectedMetal));
@@ -1733,12 +1892,13 @@
             "<li><b>Aufbau guess:</b> <code>4s² 3d⁴</code>. Four 3d orbitals have one e⁻ each; " +
             "one 3d orbital is empty; 4s is paired. That is <b>4 unpaired</b> in 3d, and the " +
             "d set is neither half-full nor full.</li>" +
-            "<li><b>What actually happens:</b> one 4s electron drops into the empty 3d orbital → " +
+            "<li><b>What actually happens:</b> one 4s electron moves into the empty 3d orbital → " +
             "<code>4s¹ 3d⁵</code>. Now every 3d orbital has exactly one electron (↑↑↑↑↑). " +
             "That is <b>5 unpaired</b> in 3d (half-full).</li>" +
-            "<li><b>Why that wins:</b> five parallel-spin d electrons maximise exchange energy. " +
-            "The 4s–3d gap is tiny, so the exchange payoff outweighs leaving 4s half-occupied. " +
-            "Count the unpaired electrons in the panels above: Aufbau gives fewer.</li>" +
+            "<li><b>Why that wins:</b> a half-filled 3d sublevel is especially stable, and 4s and " +
+            "3d are so close in energy that the move costs very little. (Beyond IB: six unpaired, " +
+            "parallel spins instead of four means more exchange stabilisation. Count the unpaired " +
+            "electrons in the panels above.)</li>" +
             "<li><b>Exam line:</b> Cr is <code>[Ar] 4s¹ 3d⁵</code> because a half-full d sublevel " +
             "is particularly stable.</li>" +
             "</ul>";
@@ -1751,13 +1911,14 @@
             "a full d set.</li>" +
             "<li><b>What actually happens:</b> one 4s electron fills that hole → " +
             "<code>4s¹ 3d¹⁰</code>. The 3d sublevel is completely full; 4s keeps one electron.</li>" +
-            "<li><b>Why that wins:</b> a full d¹⁰ sublevel is a closed, symmetrical shell with " +
-            "lower electron–electron repulsion. Again 4s and 3d are close in energy, so " +
-            "completing d¹⁰ is worth thinning 4s to one electron.</li>" +
+            "<li><b>Why that wins:</b> a completely filled 3d sublevel is especially stable, and " +
+            "again 4s and 3d are close enough in energy that moving one electron costs little. " +
+            "Unlike Cr this is not about unpaired spins: both arrangements have just one.</li>" +
             "<li><b>Exam line:</b> Cu is <code>[Ar] 4s¹ 3d¹⁰</code> because a full d sublevel " +
             "is particularly stable (the Cu analogue of Cr’s half-full case).</li>" +
             "</ul>";
         }
+        metalNote.innerHTML += ionsHTML(m);
       } else {
         transfer.innerHTML =
           "<div class='orb-transfer-eq orb-transfer-ok'>" +
@@ -1766,12 +1927,12 @@
         var extra = "";
         if (m.z === 21) {
           extra =
-            "<p><b>Why Sc does not exception:</b> Aufbau gives <code>4s² 3d¹</code>. Moving the " +
+            "<p><b>Why Sc is not an exception:</b> Aufbau gives <code>4s² 3d¹</code>. Moving the " +
             "4s pair into 3d would not create d⁵ or d¹⁰. There is no half-full/full prize to " +
             "claim, so the atom keeps the Aufbau arrangement.</p>";
         } else if (m.z === 26) {
           extra =
-            "<p><b>Why Fe does not exception:</b> <code>4s² 3d⁶</code> already has a paired d " +
+            "<p><b>Why Fe is not an exception:</b> <code>4s² 3d⁶</code> already has a paired d " +
             "orbital. Shifting one 4s electron into 3d would give <code>4s¹ 3d⁷</code>, still " +
             "not d⁵ or d¹⁰, so there is no special stability jackpot. Aufbau wins.</p>";
         } else if (m.z === 30) {
@@ -1782,6 +1943,7 @@
         metalNote.innerHTML =
           "<p><b>" + m.sym + " (Z = " + m.z + ")</b>. " + m.blurb + "</p>" +
           extra +
+          ionsHTML(m) +
           "<p>Open <b>Cr★</b> or <b>Cu★</b> to see the cases where the half-full / full payoff " +
           "is large enough to rewrite the configuration.</p>";
       }

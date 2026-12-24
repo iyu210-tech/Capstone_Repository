@@ -120,7 +120,24 @@ def test_practice_from_a_school_test_asks_about_every_topic():
 def test_daily_practice_reaches_every_topic_and_says_when_it_is_done():
     r = run("daily")
     assert r["withNew"] == r["topics"] == 18
-    assert "Done for today" in r["done"] and r["more"]
+    assert "You're all caught up" in r["done"] and r["more"]
+
+
+def test_a_finished_daily_set_is_remembered():
+    r = run("caughtUp")
+    fresh, done = ["Today's set", True, False], ["You're all caught up", False, True]
+    assert r["oneAnswer"] == fresh          # one answer in a lesson is no finished set
+    assert r["finished"] == r["reload"] == r["device"] == done and r["more"]
+    assert r["nextDay"] == fresh and r["due"] == [True] + fresh
+
+
+def test_summary_does_not_count_a_second_try_as_unaided():
+    assert run("tally") == ["1 correct with hints or after another try", "1 to revisit"]
+
+
+def test_sets_ask_every_kind_of_question_before_a_second_of_one():
+    r = run("mixedKinds")
+    assert r["daily"] == [3, 4] and r["test"] == r["school"] == [5, 5]
 
 
 def test_daily_practice_counts_all_due_reviews():
@@ -217,6 +234,14 @@ def test_friends_page():
     assert "first 12 names" in r["twelve"]
     assert r["removable"] == 2 and r["left"] == 2
     assert r["calls"] == ["accept bo", "add al", "end zed"]
+    # No Block button while the database does not know about it. Then: a declined request
+    # still reads as sent, and a block asks first, is listed and can be lifted.
+    assert r["noBlock"] and r["lines"][0].endswith("AcceptDeclineBlock") and "A slimeRequest sent" in r["lines"]
+    heads, said, asked = r["blocked"]
+    assert heads[-1] == "Blocked" and said == "A slime is blocked."
+    assert asked == "Block A slime? You will not see each other any more, and A slime cannot ask again."
+    assert r["blockCalls"] == ["decline eve", "block cy", "unblock cy"] and "Blocked" not in r["after"]
+    assert "count the topics that are done" in r["page"]
     # A friend without a lanyard still has a page, both numbers and a way to remove them.
     assert "Math: you 0%, A slime 62%" in r["page"] and "Chemistry: you 0%, A slime 100%" in r["page"]
     assert "A slime, Math 62%" in r["chart"] and r["pageCall"] == "end zed"
@@ -246,6 +271,7 @@ def test_the_friend_search_reads_letters_without_an_accent_as_plain_ones():
     # translate() drops a letter that has no partner, so both lists are the same length.
     old, new = re.search(r"'(\u0142[^']*)', '([a-z]+)'", last).groups()
     assert dict(zip(old, new)).items() >= dict(zip("łøđðı", "loddi")).items() and len(old) == len(new)
+    assert "friend_blocks" in last
     assert all("'%s', '%s'" % pair in last for pair in [("ß", "ss"), ("æ", "ae"), ("œ", "oe"), ("þ", "th")])
 
 
@@ -262,3 +288,16 @@ def test_home_waits_for_the_account_and_then_shows_the_bars():
 def test_adding_somebody_who_already_asked_connects_at_once():
     r = run("addBack")
     assert r["said"] == "Connected." and "Compare" in r["row"] and "Request sent" not in r["row"]
+
+
+def test_a_lesson_shows_its_first_questions_and_opens_the_rest():
+    r = run("lessonList")
+    n = r["all"]
+    assert n > 50 and r["first"] == 8 and f"of {n} attempted" in r["count"]
+    assert r["order"] == ["part-practice", "part-summary", "panel finish"]
+    assert r["button"] == f"Show more ({n - 8} left)"
+    # what was begun stays as it was, and the keyboard goes on at the first new question
+    assert r["after"] == [16, f"Show more ({n - 16} left)", True, "12"] and r["focus"]
+    assert r["back"] == 16 and r["fresh"] == 8
+    assert r["open"]
+    assert r["halfTyped"] == [True, "3"]

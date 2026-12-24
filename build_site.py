@@ -19,7 +19,7 @@ ROOT = Path(__file__).parent
 CONTENT = ROOT / "content"
 REPO = "https://github.com/iyu210-tech/Capstone_Repository"
 
-EDGE_TYPES = {"prerequisite", "application", "similarity"}
+EDGE_TYPES = {"prerequisite", "application", "similarity", "next"}
 SPECS = {"current", "extension", "legacy"}
 FORMATS = {"mcq", "numeric", "short"}
 SKILLS = {"concept", "calculation", "interpretation", "multi-step"}

@@ -86,8 +86,10 @@ function timedFetch(input, init) {
     else outer.addEventListener("abort", () => stop.abort());
   }
   // A whole history on a slow line takes longer, see sendMs() in account.js.
+  // It ends its reading of a long history by itself.
   const size = init && typeof init.body === "string" ? init.body.length : 0;
-  const timer = setTimeout(() => stop.abort(), REQUEST_MS + size / 5);
+  const reads = outer && !size && /\/learner_state\?/.test(String(input));
+  const timer = setTimeout(() => stop.abort(), reads ? 300000 : REQUEST_MS + size / 5);
   return fetch(input, Object.assign({}, init, { signal: stop.signal })).finally(() => clearTimeout(timer));
 }
 

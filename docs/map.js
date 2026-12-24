@@ -126,7 +126,8 @@
       var rel = D.relation(l);
       (groups[rel] = groups[rel] || []).push(l);
     });
-    var order = ["Builds on", "Leads to"];
+    var order = ["Builds on", "Uses ideas from", "Leads to", "Applied in", "Similar to",
+      "Before it in the syllabus", "Next in the syllabus"];
     var conn = h("div.np-conn", h("h3", "Connections"));
     order.forEach(function (rel) {
       if (!groups[rel]) return;
@@ -410,7 +411,7 @@
       return R + 10 + (wrapLabel(D.node(id).title).length - 1) * 15;
     }
 
-    // What this topic builds on sits above it. Where it leads sits below.
+    // What this topic builds on or uses sits above it. Where it leads sits below.
     // mindDir records which way the one solid arrow should point.
     var mindDir = {};
     function layoutMind(id) {
@@ -513,7 +514,9 @@
     function refilter() {
       if (selected) deselect({ fromTrail: true });
       applyFilters();
-      if (viewMode === "map") fit();
+      if (viewMode !== "map") return;
+      if (filters.q || filters.theme) fit();
+      else openView();
     }
 
     function applyFilters() {
@@ -546,7 +549,7 @@
         var show = !!selected && (p.__e.from === selected || p.__e.to === selected);
         p.classList.toggle("shown", show);
         p.classList.toggle("hot", show);
-        if (show) p.setAttribute("marker-end", "url(#arrow-hot-" + sid + ")");
+        if (show && p.__e.type !== "similarity") p.setAttribute("marker-end", "url(#arrow-hot-" + sid + ")");
         else p.removeAttribute("marker-end");
         if (show) visible.push(p);
         else p.setAttribute("d", edgeD(p.__e, p.__e.from, 0));
@@ -672,8 +675,8 @@
         var before = savedView;
         savedView = null;
         frame = frameSize();
-        // Turned meanwhile: the old view belongs to another frame, so show the whole map.
-        if (before.frame !== frame) fit();
+        // Turned meanwhile: the old view belongs to another frame, so start again at this topic.
+        if (before.frame !== frame) openView(was);
         else { view.x = before.x; view.y = before.y; view.k = before.k; apply(); }
       }
       paintNav();
@@ -801,6 +804,28 @@
       view.k = wholeK();
       view.x = w / 2 - view.k * (b.x0 + b.x1) / 2;
       view.y = hgt / 2 - view.k * (b.y0 + b.y1) / 2;
+      apply();
+    }
+
+    // The first look, and the look after the window changed: never so small that
+    // the names are gone. If the whole map does not fit at that zoom, it starts at
+    // the topic given, else at the next one to learn, else at the top left.
+    function openView(id) {
+      if ((selected && mindIds) || wholeK() >= MIND_K) { fit(); return; }
+      frame = frameSize();
+      var b = bounds(), w = svgEl.clientWidth || 800, hgt = svgEl.clientHeight || 600;
+      var inUse = filters.q || filters.theme ? found : nodes;
+      var next = inUse.filter(function (n) { return nexts[n.id]; })[0] || (filters.q ? found[0] : null);
+      var p = id || next ? pos[id || next.id] : { x: -Infinity, y: -Infinity };
+      function place(size, at, from, to) {
+        var len = (to - from) * MIND_K;
+        if (len <= size) return size / 2 - MIND_K * (from + to) / 2;
+        return Math.max(size - to * MIND_K, Math.min(-from * MIND_K, size / 2 - at * MIND_K));
+      }
+      view.k = MIND_K;
+      view.x = place(w, p.x, b.x0, b.x1);
+      // Above the first row there is room for the buttons, so they do not hide the name of a theme.
+      view.y = place(hgt, p.y, b.y0 - 48 / MIND_K, b.y1);
       apply();
     }
 
@@ -993,7 +1018,7 @@
       viewBtn.textContent = m === "list" ? "Show as map" : "Show as list";
       viewBtn.setAttribute("aria-label", m === "list" ? "Switch to map view" : "Switch to list view");
       if (m === "list") paintList();
-      else requestAnimationFrame(function () { fit(); });
+      else requestAnimationFrame(function () { openView(); });
     }
     viewBtn.addEventListener("click", function () { setMode(viewMode === "list" ? "map" : "list", true); });
 
@@ -1005,7 +1030,7 @@
       if (viewMode !== "map" || frameSize() === frame) return;
       var turned = parseInt(frame, 10) !== svgEl.clientWidth;
       if (selected) { layoutMind(selected); paintEdges(); }
-      fit();
+      openView();
       if (selected && turned && stacked()) side.scrollIntoView({ block: "start" });
     }) : null;
     if (ro) ro.observe(svgEl);
@@ -1019,7 +1044,7 @@
           return;
         }
         if (viewMode === "list") setMode("map", false);
-        fit();                      // the view to come back to when the topic closes
+        openView(opts.focus);       // the view to come back to when the topic closes
         select(opts.focus, { reveal: false });
         if (opts.justDone) celebrate(opts.focus);
       });
@@ -1035,10 +1060,11 @@
     function celebrate(id) {
       nodeEls[id].classList.add("celebrate");
       edgeEls.forEach(function (p) {
+        if (p.__e.type === "next") return;
         if (p.__e.from === id || (p.__e.type === "similarity" && p.__e.to === id)) p.classList.add("flow");
       });
       D.links(id).forEach(function (l) {
-        if (nodeEls[l.other] && nexts[l.other]) nodeEls[l.other].classList.add("celebrate");
+        if (l.type !== "next" && nodeEls[l.other] && nexts[l.other]) nodeEls[l.other].classList.add("celebrate");
       });
     }
 
@@ -1047,12 +1073,13 @@
   }
 
   function legend(sid) {
-    function flowSample(outward) {
+    function flowSample(outward, type) {
       var s = svg("svg", { width: 16, height: 28, "aria-hidden": "true" });
       s.appendChild(svg("path", {
         d: outward ? "M8,11 L8,22" : "M8,6 L8,17",
-        class: "edge shown"
+        class: "edge shown" + (type ? " e-" + type : "")
       }));
+      if (type === "similarity") return s;
       s.appendChild(svg("path", {
         d: outward ? "M4,18 L8,25 L12,18 z" : "M4,13 L8,20 L12,13 z",
         class: "arrow-n"
@@ -1072,8 +1099,10 @@
       h("summary", "How to read the map"),
       h("div.legend-grid",
         h("div", h("h3", "Connections"), h("ul",
-          h("li", flowSample(false), " Builds on: above, arrow in"),
-          h("li", flowSample(true), " Leads to: below, arrow out"),
+          h("li", flowSample(false), " Builds on, uses ideas from: above, arrow in"),
+          h("li", flowSample(true), " Leads to, applied in: below, arrow out"),
+          h("li", flowSample(true, "similarity"), " Similar to: no arrow"),
+          h("li", flowSample(true, "next"), " Before it, next in the syllabus: broken line"),
           h("li", "Select a topic to see its connections"))),
         h("div", h("h3", "Difficulty"), h("ul",
           h("li", h("span.diff-sample", sideSample(0)), " Circle: foundation"),

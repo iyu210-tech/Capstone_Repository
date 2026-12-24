@@ -92,3 +92,10 @@ def test_a_stored_question_is_never_overwritten_and_a_damaged_new_one_is_hidden(
     assert got[0] == stored[0]
     assert "two numbers side by side" in got[1]["hidden"]
     assert "hidden" not in got[2]
+
+
+def test_the_order_of_the_syllabus_is_not_a_prerequisite():
+    topics = [{"node_id": f"p-b-{i}", "subject": "physics", "cluster": "B", "title": f"T{i}",
+               "syllabus": f"B.{i}", "level_label": "SL"} for i in (10, 4, 5)]
+    edges = [e for e in imp.build_graph(topics)["edges"] if "note" not in e]
+    assert edges == [{"from": "p-b-4", "to": "p-b-5", "type": "next"}, {"from": "p-b-5", "to": "p-b-10", "type": "next"}]

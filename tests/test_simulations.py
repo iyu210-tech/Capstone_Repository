@@ -57,7 +57,7 @@ def test_log_scale_says_what_can_be_compared():
 
 
 def test_log_curve_leaves_the_graph_instead_of_running_along_the_axis():
-    shot = run("boltzmann", theme=LIGHT)[0]
+    shot = run("boltzmann", [{"button": "Speed axis"}], theme=LIGHT)[1]
     curve = max(paths(shot, LIGHT["--accent"]), key=len)
     assert len(curve) == 601
     assert max(y for _, y in curve[-20:]) > shot["h"]           # well below the axis, so clipped
@@ -76,6 +76,56 @@ def test_very_large_and_small_factors_are_readable():
                               {"slider": "Temperature", "value": 250}])
     assert "6.61 × 10<sup>6</sup></b> times the fraction" in shots[2]["say"]
     assert "0.00×" not in shots[3]["say"] and "10<sup>-3</sup></b> times" in shots[3]["say"]
+
+
+def test_boltzmann_opens_on_kinetic_energy():
+    shots = run("boltzmann", [{"button": "Speed axis"}, {"button": "Speed axis"}], width=900)
+    labels = [[w[0] for w in words(s)] for s in shots]
+    assert "kinetic energy / kJ mol⁻¹" in labels[0] and "Ea = 50 kJ/mol" in labels[0]
+    assert "molecular speed / m s⁻¹" in labels[1] and "KE = Ea at 1890 m/s" in labels[1]
+    assert "kinetic energy / kJ mol⁻¹" in labels[2]
+    # by the formula in maxwell_boltzmann.py, on both axes
+    x = 50000 / (1.380649e-23 * 6.02214076e23 * 300)
+    share = math.erfc(math.sqrt(x)) + 2 * math.sqrt(x / math.pi) * math.exp(-x)
+    power = math.floor(math.log10(share))
+    for shot in shots:
+        assert f"<b>{share / 10 ** power:.2f} × 10<sup>{power}</sup></b> of molecules have at least Ea" in shot["say"]
+
+
+# --------------------------------------------------------------------- Maclaurin
+
+def test_ln_shows_its_interval_of_convergence():
+    theme = {"--plot-fill": "#fedcba"}
+    shots = run("taylor", [{"slider": "Terms", "value": 10}, {"button": "ln(1+x)"}, {"slider": "Terms", "value": 5}], theme=theme)
+    band = [[c["args"] for c in s["calls"] if c["op"] == "fillRect" and c["fill"] == "#fedcba"] for s in shots]
+    assert not band[1] and len(band[2]) == 1
+    # x runs from -2 to 3 there, so the band from -1 to 1 is two fifths of the graph
+    assert band[2][0][2] == pytest.approx((900 - 62 - 18) * 2 / 5)
+    assert "<b>x = 1.0</b>" in shots[2]["say"] and "−1 &lt; x ≤ 1" in shots[2]["say"]
+    ends = [float(re.search(r"to <b>x = ([\d.]+)", s["say"]).group(1)) for s in shots[2:]]
+    assert max(ends) <= 1.0
+
+
+def test_each_function_can_be_chosen():
+    names = ["cos(x)", "e^x", "ln(1+x)", "sin(x)"]
+    shots = run("taylor", [{"button": n} for n in names])
+    assert "sin(x)" in shots[0]["say"]
+    for name, shot in zip(names, shots[1:]):
+        assert name in shot["alt"] and "escapes to infinity" not in shot["say"]
+    assert "x<sup>0" not in shots[1]["say"]
+
+
+# --------------------------------------------------------------------- orbitals
+
+def test_ions_lose_4s_first():
+    shots = run("orbitals", [{"button": b} for b in ("Fe", "Cu ★", "Cr ★", "Sc", "Zn")])
+    fe, cu, cr, sc, zn = (s["text"] for s in shots[1:])
+    assert "Fe²⁺ <code>[Ar] 3d⁶</code>, Fe³⁺ <code>[Ar] 3d⁵</code>" in fe
+    assert "Cu⁺ <code>[Ar] 3d¹⁰</code>, Cu²⁺ <code>[Ar] 3d⁹</code>" in cu
+    assert "Cr³⁺ <code>[Ar] 3d³</code>" in cr and "Zn²⁺ <code>[Ar] 3d¹⁰</code>" in zn
+    assert "Sc³⁺" in sc
+    for text in (fe, cu, cr, sc, zn):
+        assert "low-repulsion" not in text and "does not exception" not in text and "lower electron" not in text
 
 
 # ------------------------------------------------------------------- fill order

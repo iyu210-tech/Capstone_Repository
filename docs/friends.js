@@ -1,6 +1,7 @@
 /* Friends: find an account, request access, and lay their chart over yours.
    Scores live in progress_public, which only an accepted friend can read.
-   The SQL is supabase/migrations/20261213100000_friends.sql. */
+   The SQL is supabase/migrations/20261213100000_friends.sql; declining for good and
+   blocking came with 20261224200000_friends_decline_and_block.sql. */
 (function () {
   "use strict";
 
@@ -73,14 +74,16 @@
     var paintNo = 0, searchNo = 0;
     function paint() {
       var no = ++paintNo;
-      Slime.account.listFriends().then(function (pack) {
+      Promise.all([Slime.account.listFriends(), Slime.account.blockedPeople()]).then(function (got) {
         if (no !== paintNo) return;
+        var pack = got[0], blocked = got[1];
         lists.innerHTML = "";
         var incoming = [], outgoing = [], accepted = [];
         pack.rows.forEach(function (row) {
           var id = otherId(row, user.id);
           var person = pack.profiles[id] || { user_id: id, display_name: "A slime", sprite: "" };
           person.user_id = id;
+          person.declined = row.status === "declined";
           if (row.status === "accepted") accepted.push(person);
           else if (row.addressee === user.id) incoming.push(person);
           else outgoing.push(person);
@@ -92,15 +95,25 @@
               return paintPerson(p, actionFor(p));
             })) : h("p.muted", empty));
         }
+        // No list, no button: the database does not know about blocking yet.
+        function block(p) {
+          var name = p.display_name || "Unnamed slime";
+          return blocked && action("Block", ".ghost", function () {
+            if (!confirm("Block " + name + "? You will not see each other any more, and " + name + " cannot ask again.")) return Promise.resolve(false);
+            return Slime.account.blockPerson(p.user_id).then(function () { results.innerHTML = ""; say(name + " is blocked."); });
+          }, function () {});
+        }
         lists.append(
           section("Requests", incoming, "No requests waiting.", function (p) {
             return h("span.friend-actions",
               action("Accept", ".primary", function () { return Slime.account.acceptFriend(p.user_id); },
                 function () { say("Connected."); }),
-              action("Decline", ".ghost", function () { return Slime.account.endFriend(p.user_id); },
-                function () { say("Request declined."); }));
+              action("Decline", ".ghost", function () { return Slime.account.declineFriend(p.user_id); },
+                function () { say("Request declined."); }),
+              block(p));
           }),
           section("Waiting on them", outgoing, "You have not sent a request.", function (p) {
+            if (p.declined) return h("span.muted", "Request sent");
             return action("Cancel", ".ghost", function () { return Slime.account.endFriend(p.user_id); },
               function () { say("Request cancelled."); });
           }),
@@ -110,8 +123,15 @@
               action("Remove", ".ghost", function () {
                 if (!confirm("Remove " + name + " from your friends?")) return Promise.resolve(false);
                 return Slime.account.endFriend(p.user_id).then(function () { say("Removed."); });
-              }, function () {}));
+              }, function () {}),
+              block(p));
           }));
+        if (blocked && blocked.length) {
+          lists.append(section("Blocked", blocked, "", function (p) {
+            return action("Unblock", ".ghost", function () { return Slime.account.unblockPerson(p.user_id); },
+              function () { say("Unblocked."); });
+          }));
+        }
       }, function (err) { if (no === paintNo) say(err.message); });
     }
 

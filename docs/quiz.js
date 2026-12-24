@@ -210,7 +210,8 @@
   // A single comma with no dot is a decimal comma (0,25 or 1,5). Followed by
   // exactly three digits after a non-zero whole part (1,500) it can be both,
   // so both readings are given, thousands first.
-  function readNumbers(raw) {
+  // Gives every reading { x, rest }: rest is what stands behind the number.
+  function typedNumbers(raw) {
     var s = tidyMaths(raw), out = [], texts = [s];
     if (s.indexOf(".") === -1 && /^[-+]?\d+,\d+/.test(s) && !/,.*,/.test(s)) {
       if (/^[-+]?[1-9]\d{0,2},\d{3}(?!\d)/.test(s)) texts.push(s.replace(",", "."));
@@ -220,18 +221,271 @@
       t = t.replace(/(\d),(?=(?:\d\d,|\d{3},)*\d{3}(?!\d))/g, "$1")
         .replace(/(\d) (?=\d{3}(?![\d\/]| ?\/))/g, "$1");
       var r = calc(t, { typed: true });
-      if (r && isTail(r.rest)) out.push(r.v[0]);
+      if (r && isTail(r.rest)) out.push({ x: r.v[0], rest: r.rest });
       if (r && r.unclear) {
         r = calc(t, { typed: true, tight: true });
-        if (r && isTail(r.rest)) out.push(r.v[0]);
+        if (r && isTail(r.rest)) out.push({ x: r.v[0], rest: r.rest });
       }
     });
     return out;
   }
+  function readNumbers(raw) { return typedNumbers(raw).map(function (r) { return r.x; }); }
 
   function parseNumber(raw) {
     var all = readNumbers(raw);
     return all.length ? all[0] : NaN;
+  }
+
+  /* ------------------------------------------------------------ units */
+  // What each unit is worth: [size, powers of m kg s A K mol, tag, prefixes].
+  // A tag tells units apart that have the same powers (Hz and rad/s, K and °C).
+  var PREFIX = { f: 1e-15, p: 1e-12, n: 1e-9, u: 1e-6, "μ": 1e-6, m: 1e-3, c: 0.01, d: 0.1, h: 100, k: 1000, M: 1e6, G: 1e9, T: 1e12 };
+  var ATOMS = {
+    m: [1, [1], "", "fpnuμmcdk"], g: [0.001, [0, 1], "", "nuμmk"], s: [1, [0, 0, 1], "", "pnuμm"],
+    A: [1, [0, 0, 0, 1], "", "nuμmk"], K: [1, [0, 0, 0, 0, 1], "kelvin", "m"], mol: [1, [0, 0, 0, 0, 0, 1], "", "nuμmk"],
+    N: [1, [1, 1, -2], "", "nuμmkM"], J: [1, [2, 1, -2], "", "nuμmkMG"], W: [1, [2, 1, -3], "", "uμmkMGT"],
+    V: [1, [2, 1, -3, -1], "", "uμmkM"], C: [1, [0, 0, 1, 1], "", "pnuμm"], "Ω": [1, [2, 1, -3, -2], "", "mkM"],
+    Pa: [1, [-1, 1, -2], "", "mhkMG"], Hz: [1, [0, 0, -1], "Hz", "mkMGT"], Bq: [1, [0, 0, -1], "Bq", "kMGT"],
+    T: [1, [0, 1, -2, -1], "", "nuμm"], Wb: [1, [2, 1, -2, -1], "", "uμm"], F: [1, [-2, -1, 4, 2], "", "pnuμm"],
+    eV: [1.602e-19, [2, 1, -2], "", "mkMG"], L: [0.001, [3], "", "uμmcd"], M: [1000, [-3, 0, 0, 0, 0, 1], "", "nuμm"],
+    bar: [1e5, [-1, 1, -2], "", "m"], atm: [101325, [-1, 1, -2], "", ""], "Å": [1e-10, [1], "", ""],
+    AU: [1.496e11, [1], "", ""], pc: [3.086e16, [1], "", "kMG"], ly: [9.461e15, [1], "", ""], t: [1000, [0, 1], "", ""],
+    min: [60, [0, 0, 1], "", ""], h: [3600, [0, 0, 1], "", ""], d: [86400, [0, 0, 1], "", ""], yr: [31557600, [0, 0, 1], "", ""],
+    "°C": [1, [0, 0, 0, 0, 1], "°C", ""], "°": [1, [], "°", ""], rad: [1, [], "rad", ""], "%": [1, [], "%", ""],
+    $: [1, [], "$", ""], cent: [1, [], "cent", ""], euro: [1, [], "€", ""], pound: [1, [], "£", ""], c: [2.998e8, [1, 0, -1], "", ""]
+  };
+  // Names and other short forms, without a plural s.
+  var UNIT_NAME = { metre: "m", meter: "m", gram: "g", gramme: "g", second: "s", sec: "s", minute: "min", hour: "h", hr: "h",
+    day: "d", year: "yr", y: "yr", ampere: "A", amp: "A", kelvin: "K", mole: "mol", newton: "N", joule: "J", watt: "W", volt: "V",
+    coulomb: "C", ohm: "Ω", pascal: "Pa", hertz: "Hz", becquerel: "Bq", tesla: "T", weber: "Wb", farad: "F", electronvolt: "eV",
+    litre: "L", liter: "L", l: "L", molar: "M", angstrom: "Å", au: "AU", parsec: "pc", tonne: "t", celsius: "°C", degree: "°", deg: "°",
+    radian: "rad", kohm: "kΩ", percent: "%", dollar: "$", usd: "$" };
+  var PREFIX_NAME = { femto: "f", pico: "p", nano: "n", micro: "μ", milli: "m", centi: "c", deci: "d", hecto: "h", kilo: "k", mega: "M", giga: "G", tera: "T" };
+  // SYMBOL: exact letters. ANYCASE: small letters -> the symbols they can mean.
+  var SYMBOL = Object.create(null), ANYCASE = Object.create(null);
+  (function () {
+    function add(name, a, size) {
+      SYMBOL[name] = { k: a[0] * size, p: a[1], tag: a[2] };
+      // mM, mPa and mHz are rare: "mm", "mpa" and "mhz" do not mean them.
+      if (/^[nuμm]?M$|^m(?:Pa|Hz)$|^c$/.test(name)) return;
+      var low = name.toLowerCase();
+      (ANYCASE[low] = ANYCASE[low] || []).push(name);
+    }
+    Object.keys(ATOMS).forEach(function (n) {
+      add(n, ATOMS[n], 1);
+      ATOMS[n][3].split("").forEach(function (x) { add(x + n, ATOMS[n], PREFIX[x]); });
+    });
+    Object.keys(UNIT_NAME).forEach(function (w) {
+      var n = UNIT_NAME[w], a = ATOMS[n];
+      ANYCASE[w] = [n];
+      if (w.length > 1) ANYCASE[w + "s"] = [n];
+      if (w.length > 2 && a) Object.keys(PREFIX_NAME).forEach(function (x) {
+        if (a[3].indexOf(PREFIX_NAME[x]) >= 0) ANYCASE[x + w] = ANYCASE[x + w + "s"] = [PREFIX_NAME[x] + n];
+      });
+    });
+  })();
+
+  // The ways to read letters written without a space (kgms, Jkg, moldm).
+  function glued(w, any) {
+    var out = [];
+    (function go(at, list) {
+      if (at === w.length) { if (list.length > 1) out.push(list); return; }
+      if (list.length > 4 || out.length > 40) return;
+      for (var n = 1; n <= 4 && at + n <= w.length; n++) {
+        var bit = w.slice(at, at + n);
+        if (/^[cM]$/.test(bit) || (!at && bit === "K")) continue;
+        var one = !any ? SYMBOL[bit] && bit : (ANYCASE[bit.toLowerCase()] || []).length === 1 && ANYCASE[bit.toLowerCase()][0];
+        if (one) go(at + n, list.concat(one));
+      }
+    })(0, []);
+    return out;
+  }
+
+  // One word of a unit: every list of symbols it can stand for, none for a word
+  // that is no unit. mj is none: it can be mJ or MJ. unsure: only good when it
+  // is the unit that was asked for.
+  function unitWord(w, power) {
+    if (/^(?:kmh|kph|kmph)$/i.test(w)) return [["km", "/h"]];
+    var out = SYMBOL[w] ? [[w]] : [], any = out.length ? [] : ANYCASE[w.toLowerCase()] || [];
+    any = any.filter(function (s, i) { return any.indexOf(s) === i; });
+    // Mj is mega, whatever the j is.
+    if (any.length > 1 && w.charAt(0) === "M") any = any.filter(function (s) { return s.charAt(0) === "M"; });
+    if (any.length > 1) return [];
+    // 25 C is 25 °C where degrees are asked for.
+    if (/^c$/i.test(w)) out.push(["C"], ["°C"]);
+    if (w.length > 2 && /s$/.test(w) && SYMBOL[w.slice(0, -1)]) out.push([w.slice(0, -1)]);
+    // ms^-1 is m s^-1, but ms alone is a millisecond.
+    if (!SYMBOL[w] || power < 0) out = out.concat(glued(w));
+    // Nm is never a nanometre.
+    if (any.length && !(out.length && w.charAt(0) === "N")) out.push([any[0]]);
+    if (!out.length || (any.length && power < 0)) {
+      out.unsure = !out.length;
+      glued(w, true).forEach(function (list) { out.push(list); });
+    }
+    return out;
+  }
+
+  // Reads a whole text as a unit: m/s, m s-1, ms⁻¹, metres per second, kJ/mol,
+  // J/(kg K). Gives every meaning { k: size, p: powers, tags, n }, none for a
+  // text that is no unit; .unsure as above.
+  function readUnit(text) {
+    var s = raisedToCaret(String(text || "")).normalize("NFKC").replace(/[−–—]/g, "-").replace(/[∘º]/g, "°")
+      .replace(/(?:°|\bdeg(?:rees?)?) ?(?:celsius|centigrade|c)(?![a-z])/gi, "°C").replace(/\bper cent\b/gi, "%").replace(/\bcc\b/gi, "cm^3").replace(/[{]/g, "(").replace(/[}]/g, ")")
+      .replace(/\belectron[ -]volt/gi, "electronvolt").replace(/[×⋅·∙]/g, "*").replace(/\s+/g, " ").trim().replace(/[.,;]$/, "");
+    var ways = [{ k: 1, p: [0, 0, 0, 0, 0, 0], tags: {}, n: 0 }], i = 0, m;
+    // under: the next one stands below the line. after: J/kg K, is the K above
+    // or below? Both are read.
+    var under = false, after = false, open = 0, square = 0, unsure = false;
+    if (!s || s.length > 60) return [];
+    function times1(way, list, e, sign) {
+      var out = { k: way.k, p: way.p.slice(), tags: Object.assign({}, way.tags), n: way.n + 1 };
+      list.forEach(function (name, j) {
+        // The power belongs to the last letter: ms^-1 is m and s^-1.
+        var g = (j === list.length - 1 ? e : 1) * sign, a = SYMBOL[name.replace("/", "")];
+        if (name.charAt(0) === "/") g = -g;
+        out.k *= Math.pow(a.k, g);
+        a.p.forEach(function (x, d) { out.p[d] += x * g; });
+        if (a.tag) out.tags[a.tag] = (out.tags[a.tag] || 0) + g;
+        if (j) out.n++;
+      });
+      return out;
+    }
+    while (i < s.length) {
+      var t = s.slice(i);
+      if ((m = /^[ *]+|^\.(?=[A-Za-z])/.exec(t)) || (/[A-Za-z]/.test(s.charAt(i - 1)) && (m = /^-(?=[A-Za-z])/.exec(t)))) { i += m[0].length; continue; }
+      if ((m = /^(?:\/|per(?![A-Za-z]))/i.exec(t))) { under = true; after = false; i += m[0].length; continue; }
+      if ((m = /^(?:square|sq|cubic)(?![A-Za-z])\.?/i.exec(t))) { square = /^c/i.test(m[0]) ? 3 : 2; i += m[0].length; continue; }
+      if (t.charAt(0) === "(" && !open) { open = under ? -1 : 1; i++; continue; }
+      if (t.charAt(0) === ")" && open) { open = 0; under = false; i++; continue; }
+      if (!(m = /^(?:°C|[A-Za-zμΩÅ]+|[°%$])/.exec(t))) return [];
+      i += m[0].length;
+      var word = m[0], e = 1;
+      if ((m = /^ ?\^ ?\(? ?([-+]?\d) ?\)?|^([-+]?\d)(?![\d.])|^ (-\d)(?![\d.])/.exec(s.slice(i)))) {
+        e = +(m[1] || m[2] || m[3]);
+        i += m[0].length;
+      } else if ((m = /^ ?(squared|cubed)(?![A-Za-z])/i.exec(s.slice(i)))) {
+        e = /s/i.test(m[1].charAt(0)) ? 2 : 3;
+        i += m[0].length;
+      }
+      if (square) { e = square; square = 0; }
+      var names = unitWord(word, e), all = [];
+      if (!names.length) return [];
+      if (names.unsure) unsure = true;
+      (open ? [open] : under ? [-1] : after ? [1, -1] : [1]).forEach(function (sign) {
+        ways.forEach(function (w) { names.forEach(function (list) { if (all.length < 200) all.push(times1(w, list, e, sign)); }); });
+      });
+      ways = all;
+      if (under && !open) { under = false; after = true; }
+    }
+    if (open || square || under || !ways[0].n) return [];
+    ways.unsure = unsure;
+    return ways;
+  }
+
+  // How many of unit b one a is, or 0 when a is another kind of quantity.
+  // Hz, Bq and rad may be left out (s^-1); °, %, $ and °C must be as asked.
+  function unitRatio(a, b, change) {
+    if (a.p.some(function (x, d) { return x !== b.p[d]; })) return 0;
+    function tags(u, strict) {
+      return Object.keys(u.tags).filter(function (t) {
+        if (!u.tags[t] || (/^(?:kelvin|°C)$/.test(t) && (u.n > 1 || change))) return false;
+        return strict ? !/^(?:Hz|Bq|rad)$/.test(t) || !u.p.some(Boolean) : true;
+      }).sort().join();
+    }
+    if (tags(a, true) !== tags(b, true)) return 0;
+    if (tags(a) && tags(b) && tags(a) !== tags(b)) return 0;
+    return a.k / b.k;
+  }
+
+  // What is left behind a number once a remark on the rounding is gone.
+  var ROUNDED = "(?:(?:to|correct to|rounded to|approx(?:imately)?\\.?|rounded|nearest) ?)*(?:\\d+ ?(?:s\\.? ?f\\.?|d\\.? ?p\\.?|sig(?:nificant)?\\.? ?(?:fig(?:ure)?s?|digits?)?\\.?|dec(?:imal)?s?\\.? ?(?:places?)?))?";
+  var ROUNDING = new RegExp("(?: ?\\(" + ROUNDED + "\\)|(?:^|[,;]|[,;]? )" + ROUNDED + ")[ .,;]*$", "i");
+  var LOOSE_WORD = /^(?:of|in|the|answer|approx|approximately|about|rounded|units?|solar|square|sq|cubic|squareunits?|squared|cubed)$/i;
+
+  // The unit in a tail: { units, words }. Words of the question may stand there
+  // too ("16 electrons", "5 g of water"). null: something else, like a second
+  // number or "maybe".
+  function readTail(tail, prompt, label) {
+    var t = tail.replace(ROUNDING, "").replace(/^[ ,;]+|[ ,;.]+$/g, "");
+    function flat(x) { return x.replace(/[⊙☉]/g, "sun").replace(/[\s_()]/g, "").toLowerCase(); }
+    // "1 Rsun" for a label like R⊙, which is no unit of the table.
+    if (!t || (!readUnit(label).length && flat(t) === flat(label))) return { units: [] };
+    var known = " " + bareWords(prompt + " " + label) + " ", bits = t.split(" ");
+    for (var n = bits.length; n >= 0; n--) {
+      var rest = bits.slice(n), units = n ? readUnit(bits.slice(0, n).join(" ")) : [];
+      if (n && !units.length) continue;
+      if (rest.every(function (w) {
+        w = w.replace(/[.,;()]/g, "");
+        return !w || LOOSE_WORD.test(w) || (/^[A-Za-z-]+$/.test(w) && !/^(?:or|and|not|no|nor|to|is|than|maybe)$/i.test(w) && known.indexOf(" " + bareWords(w).trim() + " ") >= 0);
+      })) return { units: units };
+    }
+    return null;
+  }
+
+  // Small letters, no plural s, one space between: for looking a word up.
+  function bareWords(s) {
+    return plainText(s).normalize("NFKC").toLowerCase().replace(/[^a-z]+/g, " ").trim().split(" ")
+      .map(function (w) { return w.replace(/s$/, ""); }).join(" ");
+  }
+
+  // "Find its velocity, in metres per second." names the unit in the question.
+  function promptUnit(prompt) {
+    var m = /\bin ([A-Za-z°%][^,.;?]{0,40}?)[.?]?\s*$/.exec(prompt);
+    return m && readUnit(m[1]).length ? m[1] : "";
+  }
+
+  // Marks a typed number. label: the unit that is asked for, "" when there is
+  // none beside the box. fits(x): is x the value? The result has state "right", "wrong",
+  // "unit" (another kind of unit) or "note" with a text (nothing is saved);
+  // x is the number in the unit asked for; bare: no unit was typed though one
+  // belongs there. A label that is no real unit ("balloons") is not checked.
+  function checkNumber(raw, label, prompt, fits) {
+    raw = String(raw === undefined || raw === null ? "" : raw);
+    prompt = plainText(prompt);
+    label = String(label || "") || promptUnit(prompt);
+    var asked = label ? readUnit(label)[0] : null;
+    // $1200 or 1200 $, where the question is about dollars.
+    var money = /^(\s*[-−+]?)\s*([$€£])\s*(?=[\d.])/.exec(raw) || /(\d)\s*([$€£])\s*$/.exec(raw);
+    if (money && (prompt.indexOf(money[2]) >= 0 || (money[2] === "$" && /dollar/i.test(prompt + label)))) raw = raw.replace(/[$€£]/, "");
+    else money = null;
+    // 47° for 47 °C: the scale is missing, as when no unit is written.
+    if (asked && asked.n === 1 && asked.tags["°C"]) raw = raw.replace(/(\d) ?(?:[°∘º˚]|deg(?:rees?)?)[ .]*$/i, "$1");
+    var best = null, rank = { right: 3, note: 2, wrong: 1, unit: 0 };
+    typedNumbers(raw).forEach(function (r) {
+      var out = { x: r.x, state: "wrong", bare: false }, tail = readTail(r.rest, prompt, label);
+      if (!tail) {
+        out.state = "note";
+        out.text = "“" + r.rest.replace(/^[,;.] ?/, "") + "” could not be read. Type one number only, with its unit if you like. Nothing is saved yet.";
+      } else if (!asked || !tail.units.length) {
+        out.bare = !!asked && !money;
+        if (fits(r.x)) out.state = "right";
+      } else {
+        var sizes = tail.units.map(function (u) { return unitRatio(u, asked, /temperature[- ](?:change|rise|difference|increase|drop|fall)|change in temperature|(?:warm|cool|heat)(?:s|ed)? by/i.test(prompt)); }).filter(Boolean);
+        if (!sizes.length || tail.units.unsure && sizes.every(function (k) { return Math.abs(k - 1) > 1e-9; })) {
+          out.state = "unit";
+          // M/S: only the capitals are in the way.
+          if (tail.units.unsure || readUnit(r.rest.toLowerCase()).some(function (u) { return unitRatio(u, asked); })) {
+            out.state = "note";
+            out.text = "The unit “" + r.rest + "” could not be read. Check its capitals and try again. Nothing is saved yet.";
+          }
+        } else {
+          sizes.forEach(function (k) {
+            if (out.state === "right") return;
+            var x = Math.abs(k - 1) < 1e-9 ? r.x : r.x * k;
+            out.x = x;
+            if (!fits(x)) return;
+            out.state = "right";
+            // "Convert 5 km to metres" is not answered by 5 km or by 0.5 Mm.
+            if (x !== r.x && /^\s*(?:convert|express|change)\b/i.test(prompt)) {
+              out.state = "note";
+              out.text = "The question asks for the value in " + label + ". Nothing is saved yet.";
+            }
+          });
+        }
+      }
+      if (!best || rank[out.state] > rank[best.state]) best = out;
+    });
+    return best;
   }
 
   // Typing the question back ("ln 7" for "Evaluate ln(7)") is not an answer.
@@ -269,14 +523,15 @@
   // kJ mol−1", "− 3", "0.100". The question import flattened powers of ten,
   // so "× 10" followed by digits is read as the exponent (6 × 10−3 = 0.006).
   // A unit after the number is allowed, as numeric questions allow it.
-  // Anything else (words, formulas, lists, "1 2") is not a number: NaN.
-  function answerNumber(text) {
+  // Anything else (words, formulas, lists, "1 2") is not a number: null.
+  function storedNumber(text) {
     var s = String(text || "").normalize("NFKC").replace(/ ?[∘º°]/g, " °")
       .replace(/[−–]/g, "-").replace(/[×⋅·]/g, "x").replace(/\s+/g, " ").replace(/(\d)\.$/, "$1").trim();
     var m = s.match(/^([-+]?) ?(\d+(?:\.\d+)?)(?: ?[x*] ?10 ?\^? ?\(?([-+]?\d{1,3})\)?)?((?: [A-Za-zµμΩÅ°%]+(?:-?\d+)?\.?)*)$/);
-    if (!m || /(?:^| )(?:and|or|to|then|x)\b/i.test(m[4])) return NaN;
-    return parseFloat(m[1] + m[2] + (m[3] ? "e" + m[3] : ""));
+    if (!m || /(?:^| )(?:and|or|to|then|x)\b/i.test(m[4])) return null;
+    return { value: parseFloat(m[1] + m[2] + (m[3] ? "e" + m[3] : "")), units: m[4].trim() };
   }
+  function answerNumber(text) { var n = storedNumber(text); return n ? n.value : NaN; }
 
   // tol is purely relative: tiny answers (3.32 × 10⁻¹⁹) never accept 0.
   function sameNumber(x, v, tol) {
@@ -490,13 +745,13 @@
   function exactValue(t, typed, k) {
     t = t.trim();
     var r = calc(t, { typed: typed, i: true, k: k });
-    if (!r || (r.rest && !UNIT.test(r.rest.replace(/[∘º]/g, "°")))) return null;
+    if (!r || (r.rest && !UNIT.test(r.rest.replace(/[∘º]/g, "°")) && !(typed && readUnit(r.rest).length))) return null;
     if (typed && Math.abs(r.v[1]) > 1e-12) {
       // One term or a + bi, not a sum that still has to be worked out.
       if (/\) ?[\^*\/(]? ?\(|\) ?\^|\/[^-+]*\([^)]*i|\/ ?i/.test(t.replace(/e ?\^ ?\((?:[^()]|\([^()]*\))*\)/g, "e")) ||
           t.replace(/pi|sin/g, "").split("i").length > 2) return null;
     }
-    return { v: r.v, unit: r.rest.replace(/[\s^()*]/g, ""), polar: /e ?\^/.test(t) };
+    return { v: r.v, unit: r.rest.replace(/[\s^()*]/g, ""), unitText: r.rest, polar: /e ?\^/.test(t) };
   }
 
   function sameExact(a, b) {
@@ -523,7 +778,13 @@
     var b = exactValue(need, false), a = b && exactValue(g, true);
     if (!a) return false;
     // "π/3 rad" where the question says "in radians" and the key has the number only.
-    if (a.unit && a.unit !== b.unit && !(!b.unit && /^rad(?:ians?)?$/.test(a.unit) && /radian/i.test(plainText(prompt)))) return false;
+    if (a.unit && a.unit !== b.unit && !(!b.unit && /^rad(?:ians?)?$/.test(a.unit) && /radian/i.test(plainText(prompt)))) {
+      // √0.05 km for √50000 m, 3 metres per second for 3 m s^-1.
+      var asked = b.unit && readUnit(b.unitText)[0], size = 0;
+      if (asked) readUnit(a.unitText).forEach(function (u) { size = size || unitRatio(u, asked); });
+      if (!size) return false;
+      if (Math.abs(size - 1) > 1e-9) a = { v: [a.v[0] * size, a.v[1] * size], polar: a.polar };
+    }
     // a + bi and r e^(iθ) are two different things to ask for.
     if (Math.abs(b.v[1]) > 1e-12 && a.polar !== b.polar) return false;
     if (roundedMatch(g, need, prompt, a.v, b.v)) return true;
@@ -823,8 +1084,8 @@
   function oneMatch(given, text, prompt, tol) {
     text = noStop(plainText(text).trim());
     // A number is checked as a number, so 6 × 10^-3, 6e-3 and 0.006 all match.
-    var v = answerNumber(text);
-    if (!isNaN(v)) return readNumbers(noName(given, prompt)).some(function (x) { return sameNumber(x, v, tol); });
+    var v = shortNumber(given, text, prompt, tol);
+    if (v) return v.state === "right";
     if (isShells(text) ? partsMatch(shells(given), shells(text)) : partsMatch(given, text) || ionMatch(given, text)) return true;
     var need = mathsText(text), g = mathsText(given);
     // "f′(3) ≈ 3": an estimate may be given with = or alone.
@@ -842,6 +1103,15 @@
       return bare !== given && oneMatch(bare, text, prompt, tol);
     }
     return !/±/.test(g + need) && valueMatch(g, need, prompt);
+  }
+
+  // A typed answer whose key is a number with a unit ("4.50 × 10^3 J"), marked by
+  // checkNumber; null for every other key.
+  function shortNumber(given, text, prompt, tol) {
+    var key = storedNumber(noStop(plainText(text).replace(/^\s*[A-D]:\s+/, "").trim()));
+    if (!key) return null;
+    return checkNumber(noName(given, prompt), key.units, prompt, function (x) { return sameNumber(x, key.value, tol); }) ||
+      { state: "wrong", x: NaN, bare: false };
   }
 
   // Does the question name an unknown at all? "a line", "I", e and i are none.
@@ -885,6 +1155,7 @@
     return "Not quite. Try a hint, or compare your working with the solution.";
   }
 
+  var WRONG_UNIT = "The unit does not fit what is asked for. Check the unit, then the number.";
   var NOT_A_NUMBER = "That doesn't look like a number. Try something like 0.25, 1/4 or 2.5e-1.";
 
   function genericWhy(why) {
@@ -900,13 +1171,16 @@
       out.push("1 mark, all or nothing, for the option that answers the stem.");
       out.push("A close option is still no mark. No working is entered.");
     } else if (q.format === "short" && hasParts(q)) {
-      out.push("Each box is checked on its own. Numbers have to fall within " + partTolText(q) + " of the answer, in the unit beside the box.");
+      out.push("Each box is checked on its own. Numbers have to fall within " + partTolText(q) + " of the answer, in the unit beside the box or in the one you type with it.");
       out.push("The mark needs every box right. Any written explanation is in the worked solution, not marked here.");
     } else if (q.format === "short") {
       out.push("1 mark for the term, symbol, or short phrase.");
-      out.push("Case does not matter. The wrong unit, charge, or state symbol is no mark.");
+      out.push("Capitals do not matter, except where they change a unit (mJ and MJ). The wrong unit, charge, or state symbol is no mark.");
+      if (storedNumber(noStop(plainText(q.answer.text).trim()))) out.push("A number may have another prefix, if the value is the same (4.5 kJ for 4500 J).");
+      if (isWords(q)) out.push("Your own words can be right and still not match. Then open the explanation, compare, and correct the mark yourself.");
     } else {
-      var units = q.answer && q.answer.units ? " The unit beside the box is " + q.answer.units + "." : "";
+      var units = q.answer && q.answer.units ? " The unit beside the box is " + q.answer.units + "." +
+        (readUnit(q.answer.units).length ? " You can type it too, also with another prefix if the value is the same (4.5 kJ for 4500 J). A wrong unit is no mark." : "") : "";
       out.push("This check scores the final number only. There is no place to enter working, so a correct method on its own does not score.");
       out.push("The number has to fall inside the allowed tolerance." + units);
       out.push("A right method with an arithmetic slip is marked wrong when the final number is outside that range.");
@@ -914,7 +1188,7 @@
         out.push("Several steps may be needed. Only the final number is checked.");
       }
     }
-    out.push("Hints are allowed, and recorded. A correct answer after a hint counts for less than an unaided one.");
+    out.push("Hints are allowed, and recorded. A correct answer after a hint or a wrong try counts for less than an unaided one.");
     out.push("The explanation comes after this guide. You can retry first.");
     return out;
   }
@@ -933,9 +1207,26 @@
     return t ? Math.round(t * 1000) / 10 + "%" : "rounding";
   }
 
-  function partRight(p, raw) {
-    if (p.choices) return raw === p.correct;
-    return readNumbers(raw).some(function (x) { return within(x, p); });
+  function checkPart(p, raw, prompt) {
+    if (p.choices) return { state: raw === p.correct ? "right" : "wrong" };
+    return checkNumber(raw, p.units, prompt, function (x) { return within(x, p); }) || { state: "note", text: NOT_A_NUMBER };
+  }
+
+  // Is the stored answer in words, so that a student can say the same in other
+  // words? Not a number, formula, unit or point, and not one of the A to D
+  // options: there must be more letters in words than other signs.
+  function isWords(q) {
+    if (q.format !== "short" || hasParts(q) || !q.answer) return false;
+    var text = plainText(q.answer.text);
+    if (/^\s*[A-D]:\s/.test(text)) return false;
+    var letters = 0;
+    // Letters of maths (𝑥) are signs here.
+    var rest = text.replace(/\uD835[\uDC00-\uDFFF]/g, "#").normalize("NFKC").replace(/(^|[^A-Za-z])([A-Za-z]?[a-z]{2,})(?![A-Za-z])/g, function (all, before, w) {
+      if (w.length < 3 || FUNC.test(w.toLowerCase()) || /^(?:and|the|are|for|with|only|sqrt|respectively|uniquely)$/.test(w) || SYMBOL[w]) return all;
+      letters += w.length;
+      return before;
+    });
+    return letters > rest.replace(/[\s.,;:()'’-]/g, "").length;
   }
 
   function shuffle(a) {
@@ -965,7 +1256,7 @@
     opts = opts || {};
     var id = "q" + (++uid);
     var started = Date.now();
-    var hintsUsed = 0, recorded = false, solved = false, revealed = false, guideShown = false, guideAt = 0;
+    var missed = null, sameEl = null, hintsUsed = 0, recorded = false, solved = false, revealed = false, guideShown = false, guideAt = 0;
     var hintBank = (opts.assist
       ? ["Name what the question is asking before you reach for a formula. The marking guide says what this check scores."]
       : []).concat(q.hints || []);
@@ -1001,7 +1292,7 @@
       });
       form.appendChild(partBox);
       form.appendChild(h("p.num-help", { id: id + "-fmt" },
-        "One value per box, in the unit shown. Decimals and powers of ten (2.1e-3) work; small rounding differences are fine."));
+        "One value per box, in the unit shown. You can type the unit too; a wrong one is no mark. Decimals and powers of ten (2.1e-3) work; small rounding differences are fine."));
     } else if (q.format === "short") {
       input = h("input.num-input", {
         type: "text", autocomplete: "off", autocapitalize: "off", autocorrect: "off", spellcheck: "false", id: id + "-in",
@@ -1012,7 +1303,7 @@
         input
       ));
       form.appendChild(h("p.num-help", { id: id + "-fmt" },
-        "Spelling and units matter; spaces and capitals do not. You can type pi, inf, sqrt, <=, mu, and ^ for a power."));
+        "Spelling and units matter; spaces do not, and capitals only in units. You can type pi, inf, sqrt, <=, mu, and ^ for a power."));
     } else {
       input = h("input.num-input", {
         type: "text", autocomplete: "off", autocapitalize: "off", autocorrect: "off", spellcheck: "false", id: id + "-in",
@@ -1023,7 +1314,8 @@
         input,
         q.answer && q.answer.units ? h("span.num-units", q.answer.units) : null
       ));
-      form.appendChild(h("p.num-help", { id: id + "-fmt" }, "Decimals, fractions (3/4), powers of ten (2.1e-3 or 2.1×10^-3) and exact values (2sqrt(3), pi/6) all work."));
+      form.appendChild(h("p.num-help", { id: id + "-fmt" }, "Decimals, fractions (3/4), powers of ten (2.1e-3 or 2.1×10^-3) and exact values (2sqrt(3), pi/6) all work." +
+        (q.answer && readUnit(q.answer.units).length ? " You can type the unit too; a wrong one is no mark." : "")));
     }
 
     var checkBtn = h("button.btn.primary", { type: "submit" }, "Check");
@@ -1091,17 +1383,22 @@
       // A later correct retry is stored. A second miss, or anything after the
       // explanation, is not: the first miss already counts.
       if (recorded && !(correct && !revealed)) return null;
+      var again = recorded;
       recorded = true;
       draft(null);
-      var out = { q: q, correct: correct && !revealed, hints: hintsUsed, revealed: revealed, card: null };
+      // helped: right, but with a hint or after a wrong try on this card.
+      var out = { q: q, correct: correct && !revealed, hints: hintsUsed, helped: hintsUsed > 0 || again, revealed: revealed, card: null };
       if (!opts.ephemeral) {
         var res = S.recordAttempt({
-          q: q.id, correct: correct, hints: hintsUsed, revealed: revealed,
+          q: q.id, correct: correct, hints: hintsUsed, revealed: revealed, retry: again,
           ms: Date.now() - started, given: g === null || g === undefined ? "" : givenText(g)
         });
         out.card = res.card;
+        out.t = res.t;
       }
       if (opts.onAttempt) opts.onAttempt(out);
+      // A wrong answer in words can be corrected once the right one is shown.
+      missed = !correct && !revealed && isWords(q) ? out : null;
       return out;
     }
 
@@ -1181,6 +1478,7 @@
       }
       if (q.format === "short") {
         solution.appendChild(h("p.sol-answer", "Answer: ", h("b", { html: q.answer.text })));
+        if (missed) solution.appendChild(sameBox());
       }
       if (q.misconceptions && q.misconceptions.length) {
         solution.appendChild(h("h3", "Common misconceptions"));
@@ -1188,6 +1486,41 @@
       }
       solution.hidden = false;
       solBtn.hidden = true;
+    }
+
+    // "My answer says the same": the student corrects the mark of an answer in
+    // words, and can take that back. It never counts as unaided.
+    function sameBox() {
+      var mine = missed, before = null;
+      var btn = h("button.btn", { type: "button" }, "My answer says the same");
+      // The mark itself stands above the solution, off the screen on a phone.
+      var done = h("span", { "aria-hidden": "true" });
+      var box = h("div.same-box", btn, done);
+      sameEl = box;
+      btn.addEventListener("click", function () {
+        var on = !before;
+        if (!opts.ephemeral) S.sayTheSame(q.id, mine.t, on);
+        if (on) {
+          before = { cls: feedback.className, kids: Array.prototype.slice.call(feedback.childNodes), box: mistakeBox.hidden };
+          feedback.innerHTML = "";
+          feedback.className = "quiz-feedback is-right";
+          feedback.append(h("b", "✓ Counted as right."), " You said your answer means the same.");
+          mistakeBox.hidden = true;
+        } else {
+          feedback.innerHTML = "";
+          feedback.className = before.cls;
+          before.kids.forEach(function (k) { feedback.appendChild(k); });
+          mistakeBox.hidden = before.box;
+          before = null;
+        }
+        solved = on;
+        checkBtn.disabled = on;
+        if (input) input.readOnly = on;
+        btn.textContent = on ? "Undo" : "My answer says the same";
+        done.textContent = on ? "Counted as right." : "";
+        if (opts.onAttempt) opts.onAttempt(Object.assign({}, mine, { correct: on, helped: on || mine.helped }));
+      });
+      return box;
     }
 
     function askCategory() {
@@ -1221,7 +1554,11 @@
         return;
       }
 
-      var correct, why = "";
+      var correct, why = "", bare = false;
+      function showNote(text) {
+        feedback.className = "quiz-feedback is-info";
+        feedback.textContent = text;
+      }
       if (q.format === "mcq") {
         var choice = q.choices[g];
         correct = !!choice.correct;
@@ -1231,44 +1568,50 @@
       } else if (q.format === "short" && hasParts(q)) {
         // Text that is no number gets the same note as a single box, and
         // nothing is saved.
-        var odd = q.answer.parts.map(function (p, i) { return !p.choices && !readNumbers(g[i]).length; });
+        var marks = q.answer.parts.map(function (p, i) { return checkPart(p, g[i], q.prompt); });
+        var odd = marks.map(function (m) { return m.state === "note"; });
         if (odd.indexOf(true) >= 0) {
           partInputs.forEach(function (el, i) {
             el.parentNode.classList.remove("is-right");
             el.parentNode.classList.toggle("is-wrong", odd[i]);
           });
           feedback.className = "quiz-feedback is-info";
-          feedback.textContent = NOT_A_NUMBER;
+          feedback.textContent = marks[odd.indexOf(true)].text;
           partInputs[odd.indexOf(true)].focus();
           return;
         }
         var bad = 0;
         q.answer.parts.forEach(function (p, i) {
-          var ok = partRight(p, g[i]);
+          var ok = marks[i].state === "right";
           if (!ok) bad++;
           partInputs[i].parentNode.classList.toggle("is-wrong", !ok);
           partInputs[i].parentNode.classList.toggle("is-right", ok);
         });
         correct = !bad;
+        bare = marks.some(function (m) { return m.bare; });
         if (!correct) why = bad + " of " + q.answer.parts.length + " boxes " + (bad === 1 ? "is" : "are") + " not right yet (marked). Check the sign, the unit and your rounding.";
       } else if (q.format === "short") {
         // Physics and chemistry answers are rounded: the same 0.5 % as in the number boxes.
-        correct = shortMatch(g, q.answer, q.prompt, /^[pc]-/.test(q.id) ? 0.005 : 0);
-        if (!correct) why = "Check spelling, notation and units, then try again.";
+        var tol = q.answer.tol !== undefined ? q.answer.tol : /^[pc]-/.test(q.id) ? 0.005 : 0;
+        var num = shortNumber(g, q.answer.text, q.prompt, tol);
+        correct = shortMatch(g, q.answer, q.prompt, tol);
+        bare = !!(num && num.bare);
+        if (!correct && num && num.state === "note") return showNote(num.text);
+        if (!correct) why = num && num.state === "unit" ? WRONG_UNIT : "Check spelling, notation and units, then try again.";
       } else {
         g = askedNumber(g, q.prompt);
-        var xs = readNumbers(g), echo = isEcho(g, q.prompt);
-        if (!xs.length || echo) {
-          feedback.className = "quiz-feedback is-info";
-          feedback.textContent = echo ? "That is still the question. Work out its value first." : NOT_A_NUMBER;
-          return;
-        }
-        correct = xs.some(function (x) { return within(x, q.answer); });
-        if (!correct) why = numericNudge(xs[0], q.answer, q.prompt);
+        if (isEcho(g, q.prompt)) return showNote("That is still the question. Work out its value first.");
+        var res1 = checkNumber(g, q.answer.units, q.prompt, function (x) { return within(x, q.answer); });
+        if (!res1 || res1.state === "note") return showNote(res1 ? res1.text : NOT_A_NUMBER);
+        correct = res1.state === "right";
+        bare = res1.bare;
+        if (!correct) why = res1.state === "unit" ? WRONG_UNIT : numericNudge(res1.x, q.answer, q.prompt);
       }
 
       var firstTime = !recorded;
       var res = record(correct, g);
+      // The button was about the answer before this one.
+      if (sameEl) sameEl.hidden = true;
 
       if (correct) {
         solved = true;
@@ -1281,7 +1624,8 @@
           !firstTime ? " Got there. It will come back for review, since the first try missed." :
           hintsUsed ? " With " + Slime.ui.plural(hintsUsed, "hint") + ". Next time, try it unaided." :
           " Unaided, too.";
-        feedback.append(h("b", "✓ Correct."), note);
+        // The unit counts in the exam; here the number alone is enough.
+        feedback.append(h("b", bare ? "✓ Right." : "✓ Correct."), bare ? " In the exam, write the unit." : "", note);
         if (res && res.card && !revealed) {
           feedback.append(" ", h("span.muted", "Next review " + Slime.ui.relTime(S.dueDay(res.card)) + "."));
         }
@@ -1324,6 +1668,7 @@
 
   Slime.quiz = {
     render: render, parseNumber: parseNumber, normalizeShort: normalizeShort,
-    readNumbers: readNumbers, answerNumber: answerNumber, shortMatch: shortMatch, SKILL_LABEL: SKILL_LABEL
+    readNumbers: readNumbers, answerNumber: answerNumber, checkNumber: checkNumber, readUnit: readUnit,
+    shortMatch: shortMatch, isWords: isWords, SKILL_LABEL: SKILL_LABEL
   };
 })();

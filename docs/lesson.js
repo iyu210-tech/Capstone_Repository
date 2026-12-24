@@ -141,7 +141,7 @@
       {
         id: "sim-taylor-one", node: "m-5-19", difficulty: 2, minutes: 1, skill: "concept", syllabus: "5.19",
         format: "mcq",
-        prompt: "Set the slider to the extreme of a single term. What approximation is that?",
+        prompt: "Keep sin x and set the slider to the extreme of a single term. What approximation is that?",
         hints: ["The first term of sin x is the small-angle result."],
         solution: ["With one term, sin x ≈ x.", "That is the straight line through the origin."],
         choices: [
@@ -189,7 +189,7 @@
         solution: ["A small temperature rise barely moves the peak.", "The shaded fraction beyond the activation energy grows by much more."],
         choices: [
           { text: "The shaded fraction grows a lot, while the peak barely moves.", correct: true },
-          { text: "The peak leaps to a much higher speed and the shaded area stays put.", why: "The peak is sluggish. The tail, which is the shaded area, is the sensitive part." },
+          { text: "The peak leaps to a much higher energy and the shaded area stays put.", why: "The peak is sluggish. The tail, which is the shaded area, is the sensitive part." },
           { text: "The area under the whole curve increases.", why: "The curve is a distribution. Its total area stays 1. Only the shape changes." },
           { text: "Nothing visible happens until the temperature has doubled.", why: "The tail is exponential in 1/T, so a small rise already multiplies the shaded area." }
         ]
@@ -198,11 +198,11 @@
         id: "sim-bolt-ea", node: "c-r2-2", difficulty: 2, minutes: 1, skill: "concept", syllabus: "R2.2",
         format: "mcq",
         prompt: "Slide the activation energy down, the way a catalyst does, and leave temperature alone. What happens?",
-        hints: ["A catalyst changes the threshold, not the speeds the molecules already have."],
+        hints: ["A catalyst changes the threshold, not the energies the molecules already have."],
         solution: ["Lowering Ea moves the shading threshold left.", "The curve itself is unchanged because the temperature did not change."],
         choices: [
           { text: "The shaded area grows, and the curve stays the same.", correct: true },
-          { text: "The whole curve shifts to lower speeds.", why: "Speeds depend on temperature. Ea is a threshold drawn on the same curve." },
+          { text: "The whole curve shifts to lower energies.", why: "The spread of energies depends on temperature. Ea is a threshold drawn on the same curve." },
           { text: "The total area under the curve shrinks.", why: "The distribution is still normalized. You only shade a different portion of it." },
           { text: "Nothing is shaded unless you also heat the gas.", why: "Heating and lowering Ea both increase the shaded fraction. Either one is enough." }
         ]
@@ -343,6 +343,36 @@
     return bits.join(" · ");
   }
 
+  // A lesson shows its first questions, so that the takeaways and the finish
+  // button are near; "Show more" adds the next ones below and leaves the ones
+  // on the page alone. As many are open as Back, a reload or a half-typed
+  // answer needs.
+  var PER_STEP = 8;
+  function practiceList(id, qs, onAttempt) {
+    var draft = Slime.practice.draft, place = "lesson-open:" + id;
+    var list = h("div.practice-list"), shown = 0;
+    var more = h("button.btn.search-more", { type: "button" });
+    function open(n) {
+      qs.slice(shown, n).forEach(function (q) { list.appendChild(Slime.quiz.render(q, { onAttempt: onAttempt })); });
+      shown = Math.max(shown, Math.min(qs.length, n));
+      more.textContent = "Show more (" + (qs.length - shown) + " left)";
+      more.hidden = shown >= qs.length;
+    }
+    more.addEventListener("click", function () {
+      var first = shown;
+      open(shown + PER_STEP);
+      draft(place, shown);
+      var card = list.childNodes[first];
+      card.setAttribute("tabindex", "-1");
+      card.focus({ preventScroll: true });
+      Slime.practice.ignoreDoubleTap(list);
+    });
+    var need = history.state && history.state.spot ? Number(draft(place)) || 0 : 0;
+    qs.forEach(function (q, i) { if (draft("answer:" + q.id)) need = Math.max(need, i + 1); });
+    open(Math.max(PER_STEP, need));
+    return [list, more];
+  }
+
   /* ------------------------------------------------------- the page */
   views.topic = function (view, id) {
     var node = D.node(id);
@@ -448,12 +478,9 @@
       tried.textContent = n + " of " + qs2.length + " attempted. Each answer moves your progress ring. Hints and revealed solutions count for less.";
     }
     paintTried();
-    var plist = h("div.practice-list");
-    qs2.forEach(function (q) {
-      plist.appendChild(Slime.quiz.render(q, { onAttempt: function () {
-        paintTried(); paintStage();
-        if (!S.node(id).lessonDone) paintFinish();
-      } }));
+    var plist = practiceList(id, qs2, function () {
+      paintTried(); paintStage();
+      if (!S.node(id).lessonDone) paintFinish();
     });
     parts.push(section("practice", "Independent practice",
       h("p", "Questions get harder as you go down. Use hints when you're stuck. Each one you don't need is stronger evidence that you've got it."),
@@ -499,7 +526,7 @@
       } else {
         var nexts = S.nextUp().filter(function (n) {
           return D.links(id).some(function (l) {
-            return l.other === n && (l.dir === "out" || l.type === "similarity");
+            return l.other === n && l.type !== "next" && (l.dir === "out" || l.type === "similarity");
           });
         });
         finish.append(h("h2", { tabindex: "-1" }, "✓ Lesson complete"),

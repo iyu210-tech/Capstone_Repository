@@ -14,12 +14,13 @@
   var LEGACY_KEY = "slimeib:v1";
   var DAY = 86400000;
   var MAX_ATTEMPTS = 3000;
+  var MAX_ASSESSMENTS = 50;
 
   var STAGES = [
     { key: "none", label: "Not started", blurb: "Nothing yet." },
     { key: "explored", label: "Explored", blurb: "You have opened the lesson or tried the topic." },
     { key: "practicing", label: "Practicing", blurb: "You have attempted questions on it." },
-    { key: "independent", label: "Independent", blurb: "You answer several different questions correctly without hints." },
+    { key: "independent", label: "Independent", blurb: "You answer different kinds of question correctly at the first try, without hints." },
     { key: "retained", label: "Retained", blurb: "You still answer correctly, unaided, a week or more later." }
   ];
 
@@ -33,7 +34,7 @@
     return {
       version: 1,
       nodes: {},      // id -> { visited, lessonDone, confidence, confidenceAt }
-      attempts: [],   // { q, node, t, correct, hints, revealed, ms, given }
+      attempts: [],   // { q, node, t, z, correct, hints, revealed, ms, given }; z: minutes behind UTC
       cards: {},      // question id -> spaced-repetition card
       mistakes: {},   // question id -> notebook entry
       daily: {},      // YYYY-MM-DD -> { n, correct }
@@ -41,7 +42,8 @@
       settings: {},
       lastCompleted: null,
       repair: {},     // day -> question ids for that day's mistake set
-      assessments: [] // { id, title, at, nodes, excerpt } from a pasted formative
+      assessments: [], // { id, title, at, nodes, excerpt } from a pasted formative
+      levels: 2       // the rule for "Independent" this copy knows, see keepLevels()
     };
   }
 
@@ -63,18 +65,26 @@
   var here = sessionUser();
   var activeKey = here ? accountKey(here) : GUEST_KEY;
   migrateLegacy();
+  var lastRaw = null;   // what the storage held when this tab last read or wrote it
   var state = readRaw(activeKey);
 
   // An account's copy is held until account.js has read what the account itself
-  // has. Work done before that is noted in state.early, to be repeated on top.
+  // has. Work done before that is kept here and joined with it then.
   var held = activeKey !== GUEST_KEY;
-  // Something a page noted by itself (a topic opened, the last map) is not sent yet.
-  var drawn = false;
-  // When the student last chose to replace everything: import, reset or pour.
-  // state.chosen says the same and stays, also through a reload, until the
-  // account has the choice.
-  var chosenAt = 0;
   var storageFailed = false;
+
+  /* Next to the progress a copy carries a few notes about itself:
+       syncedAt  its time stamp, later with every change
+       markedAt  the stamp of its last real work, a page that was opened is none
+       sent      the stamp of the copy that the account had: the same as
+                 syncedAt when nothing is waiting to be sent
+       sentT     when that was, by the clock of this device
+       wish      the last import, reset or pour: { n, at, cut }, see join()
+       chosen    when that was, until the account has it
+       times     when a rating or a setting was changed
+     The ones in LOCAL never leave this browser. */
+  var LOCAL = { early: 1, chosen: 1, sent: 1, sentT: 1 };
+  var JUST = 60000;   // work and choices younger than this are "just now"
 
   function migrateLegacy() {
     try {
@@ -91,11 +101,33 @@
 
   function normalize(s) {
     if (!s || typeof s !== "object") return blank();
-    var b = blank();
-    Object.keys(b).forEach(function (k) { if (s[k] === undefined) s[k] = b[k]; });
+    var b = blank(), countsIds = s.levels !== b.levels;
+    Object.keys(b).forEach(function (k) {
+      var fits = s[k] !== undefined && (!b[k] || typeof b[k] !== "object" ||
+        (s[k] && typeof s[k] === "object" && Array.isArray(s[k]) === Array.isArray(b[k])));
+      if (!fits) s[k] = b[k];
+    });
     if (!s.syncedAt) s.syncedAt = 0;
-    if (s.early && !Array.isArray(s.early.acts)) delete s.early;
+    delete s.early;   // the site before 24 December: what it says is in the copy anyway
+    // An entry of a damaged file must not cost the student the whole copy.
+    if (countsIds) try { keepLevels(s); } catch (e) { /* the levels are counted by the new rule */ }
     return s;
+  }
+
+  // Up to 24 December three different questions were enough for "Independent",
+  // now they must be of different kinds (stage). A copy from before keeps the
+  // levels it had: once per copy, wherever it comes from.
+  function keepLevels(s) {
+    s.levels = blank().levels;
+    var at = {};
+    s.attempts.forEach(function (a) { (at[a.node] || (at[a.node] = [])).push(a); });
+    Object.keys(Object.assign({}, at, s.nodes)).forEach(function (id) {
+      if (!D.node || !D.node(id)) return;
+      var rec = s.nodes[id] || {}, i = levelOf(id, rec, at[id] || [], true);
+      if (i < 3) return;
+      rec.kept = STAGES[i].key;
+      s.nodes[id] = rec;
+    });
   }
 
   function readRaw(key) {
@@ -109,7 +141,11 @@
   }
 
   function persist() {
-    try { localStorage.setItem(activeKey, JSON.stringify(state)); } catch (e) {
+    try {
+      var raw = JSON.stringify(state);
+      localStorage.setItem(activeKey, raw);
+      lastRaw = raw;
+    } catch (e) {
       // Private mode, or the storage is full. app.js says so once.
       if (!storageFailed) {
         storageFailed = true;
@@ -138,20 +174,27 @@
     return Math.min(last, s.syncedAt || 0);
   }
 
-  // For everything that is not new work: another tab may have saved more since.
-  function persistUnlessOlder() {
-    if (workedAt(readRaw(activeKey)) <= workedAt(state)) persist();
+  // Before anything is changed or saved: join what another tab of this browser
+  // has saved since. True when there was something this tab did not have.
+  function catchUp() { return fromStorage().gained; }
+
+  function fromStorage() {
+    var raw = null;
+    try { raw = localStorage.getItem(activeKey); } catch (e) { /* private mode */ }
+    if (!raw || raw === lastRaw) return { gained: false, more: false };
+    lastRaw = raw;
+    return take(readRaw(activeKey), 0);
   }
 
-  // Before a page notes something: go on from what another tab of this browser
-  // has saved since. True when there was something newer.
-  function catchUp() {
-    var s = readRaw(activeKey), theme = state.settings && state.settings.theme;
-    if (workedAt(s) <= workedAt(state) || (s.early && !held)) return false;
-    Object.keys(state).forEach(function (k) { delete state[k]; });
-    Object.keys(s).forEach(function (k) { state[k] = s[k]; });
-    if (theme) state.settings.theme = theme;
-    return true;
+  function keep() { catchUp(); persist(); }
+
+  // Another tab has just saved. A tab that still runs the site from before
+  // 24 December writes its own copy whole: what it lacks is put back.
+  function fromTab() {
+    var got = fromStorage();
+    if (got.more) persist();
+    if (got.gained) window.dispatchEvent(new CustomEvent("slime:progress"));
+    return got.gained;
   }
 
   // Always later than the copy it follows, also when this clock runs behind
@@ -164,23 +207,17 @@
     window.dispatchEvent(new CustomEvent("slime:progress"));
   }
 
-  // For what a page notes while it is drawn. It is kept here, but the copy does
-  // not count as newer: opening a page must never replace what the account has.
+  // For what a page notes while it is drawn: it is kept and sent, but it is no work.
   function saveQuietly() {
-    drawn = true;
-    persistUnlessOlder();
+    state.syncedAt = stamp();
+    persist();
     window.dispatchEvent(new CustomEvent("slime:progress"));
   }
 
-  // Everything a student does goes through act(), so that work from before the
-  // account's own progress arrived can be repeated on top of it (adopt).
+  // Everything a student does goes through act(), on top of what other tabs saved.
   function act(name, args) {
-    var now = Date.now();
-    if (held) {
-      if (!state.early) state.early = { from: baseAt(), acts: [] };
-      state.early.acts.push([name, args, now]);
-    }
-    var out = ACTS[name](args, now);
+    catchUp();
+    var out = ACTS[name](args, Date.now());
     save();
     return out;
   }
@@ -203,11 +240,10 @@
     opts = opts || {};
     if (key === activeKey) return false;
     var theme = state.settings && state.settings.theme;
-    if (!opts.discard) persistUnlessOlder();
+    if (!opts.discard) keep();
     activeKey = key;
     held = key !== GUEST_KEY;
-    drawn = false;
-    chosenAt = 0;
+    lastRaw = null;
     state = readRaw(key);
     if (theme) {
       state.settings = state.settings || {};
@@ -218,58 +254,379 @@
     return true;
   }
 
+  // Import, reset and pour: a wish. It wins as a whole over everything that was
+  // done before it, here and on every other device, see join().
   function replaceState(s) {
-    var at = stamp();
+    catchUp();
+    var at = stamp(), now = Date.now(), old = state;
     state = normalize(s);
-    delete state.early;
-    chosenAt = Date.now();
-    delete state.chosen;
-    if (activeKey !== GUEST_KEY) state.chosen = chosenAt;
+    state.wish = {
+      n: Math.max(old.wish ? old.wish.n : 0, state.wish ? state.wish.n : 0) + 1,
+      at: now, cut: Math.max(now, latest(old))
+    };
+    Object.keys(LOCAL).forEach(function (k) { delete state[k]; });
+    if (activeKey !== GUEST_KEY) state.chosen = now;
     state.syncedAt = state.markedAt = at;
     persist();
     window.dispatchEvent(new CustomEvent("slime:progress"));
   }
 
-  // The time stamp of this copy without the work of state.early.
-  function baseAt() { return state.early ? state.early.from : workedAt(state); }
+  // Nothing in this copy is waiting to be sent.
+  function clean(s) { return (s.sent || 0) === (s.syncedAt || 0); }
 
   // Gives this copy a stamp later than the row on the account.
-  function restamp(after) {
-    state.syncedAt = state.markedAt = Math.max(stamp(), after + 1);
-    persistUnlessOlder();
+  function restamp(after) { state.syncedAt = Math.max(stamp(), after + 1); }
+
+  // The account's row has been read. s: what it holds, null without a row; at: its stamp.
+  function fromAccount(s, at) {
+    var got = { gained: false, more: true };
+    catchUp();
+    held = false;
+    if (s) {
+      s = normalize(s);
+      Object.keys(LOCAL).forEach(function (k) { delete s[k]; });
+      s.syncedAt = at;
+      got = take(s, at);
+    } else state.sent = 0;
+    persist();
+    if (got.gained) window.dispatchEvent(new CustomEvent("slime:progress"));
+    return got.gained;
   }
 
-  // The account's progress has been read and is newer than this copy: take it,
-  // then repeat what was done here before it arrived. Its mark stays as it is:
-  // a row that only a visit has stamped must not turn into real work here.
-  function adopt(s, at) {
-    var early = state.early, mine = state.settings || {};
-    held = false;
-    drawn = false;
-    state = normalize(s);
-    delete state.early;
-    delete state.chosen;
-    state.syncedAt = at;
-    Object.keys(mine).forEach(function (k) { state.settings[k] = mine[k]; });
-    if (!early) {
-      persistUnlessOlder();
-      window.dispatchEvent(new CustomEvent("slime:progress"));
-      return;
+  // The account has the copy with the stamp `at`, which was written at the time `t`.
+  function arrived(at, t) {
+    state.sentT = t;
+    if (state.syncedAt === at) { state.sent = at; delete state.chosen; }
+    keep();
+  }
+
+  /* ---------------------------------------------------- joining two copies
+     Two devices or two tabs that both went on are joined entry by entry, so
+     nothing a student did is dropped. Joining the same two again changes
+     nothing, and which one comes first does not matter.
+       attempts     one entry per question and time; of the same attempt the one
+                    corrected last (ed) counts
+       daily        what either copy counted, and the answers it did not know
+       cards, mistakes   from the copy that knows every answer to the question;
+                    when neither does, from the answers themselves
+       the rest     the newest entry; without a time the one of the newer copy
+     A wish (n, then at) wins as a whole: from a copy without it only what was
+     done after `cut` is joined. */
+  function take(s, rowAt) {
+    var mine = content(state), theirs = content(s), theme = state.settings && state.settings.theme;
+    var j = state, all = mine;
+    if (mine !== theirs) { j = join(state, s, rowAt); all = content(j); }
+    var gained = all !== mine, more = all !== theirs;
+    var isClean = rowAt ? !more : (!gained && clean(state)) || (!more && clean(s));
+    var notes = {
+      syncedAt: Math.max(state.syncedAt || 0, s.syncedAt || 0),
+      markedAt: Math.max(workedAt(state), workedAt(s)),
+      sentT: rowAt && !more ? Date.now() : Math.max(state.sentT || 0, s.sentT || 0),
+      chosen: isClean ? 0 : Math.max(state.chosen || 0, s.chosen || 0)
+    };
+    // What neither side had like this gets a stamp of its own.
+    if (gained && (more || notes.syncedAt === state.syncedAt)) notes.syncedAt++;
+    if (rowAt && more) notes.syncedAt = Math.max(notes.syncedAt, rowAt + 1, Date.now());
+    notes.sent = isClean ? notes.syncedAt : 0;
+    if (j !== state) {
+      // The same object stays, so a page that holds on to it goes on working.
+      Object.keys(state).forEach(function (k) { delete state[k]; });
+      Object.keys(j).forEach(function (k) { state[k] = j[k]; });
+      if (theme) state.settings.theme = theme;
     }
-    early.acts.forEach(function (x) { if (ACTS[x[0]]) ACTS[x[0]](x[1], x[2]); });
-    state.attempts.sort(function (a, b) { return a.t - b.t; });
-    save();
+    Object.keys(notes).forEach(function (k) {
+      if (notes[k] || !LOCAL[k]) state[k] = notes[k]; else delete state[k];
+    });
+    return { gained: gained, more: more };
   }
 
-  // The account's progress has been read and this copy already stands on it.
-  function settle() {
-    held = false;
-    if (state.early) { delete state.early; persistUnlessOlder(); }
+  // The database refuses half a character (a text cut inside an emoji or an
+  // italic maths letter) and the character 0, and with them the whole save.
+  function whole(text) {
+    return text.replace(/[\uD800-\uDBFF][\uDC00-\uDFFF]|[\uD800-\uDFFF]|\u0000/g, function (c) {
+      return c.length === 2 ? c : "";
+    });
   }
 
-  // The account has the choice now.
-  function choiceSaved() {
-    if (state.chosen) { delete state.chosen; persistUnlessOlder(); }
+  // The same text for the same value, in whatever order its keys stand.
+  function canon(v) {
+    if (v === null || v === undefined) return "null";
+    if (typeof v === "string") return JSON.stringify(/[\uD800-\uDFFF\u0000]/.test(v) ? whole(v) : v);
+    if (typeof v !== "object") return JSON.stringify(v);
+    if (Array.isArray(v)) return "[" + v.map(canon).join() + "]";
+    return "{" + Object.keys(v).filter(function (k) { return v[k] !== undefined; }).sort()
+      .map(function (k) { return k + ":" + canon(v[k]); }).join() + "}";
+  }
+
+  function byTime(a, b) { return a.t - b.t || (a.q < b.q ? -1 : a.q > b.q ? 1 : 0); }
+
+  // Everything in a copy that another one could lack. The theme belongs to the screen.
+  function content(s) {
+    var out = {};
+    Object.keys(s).forEach(function (k) {
+      if (!LOCAL[k] && k !== "syncedAt" && k !== "markedAt") out[k] = s[k];
+    });
+    // Question and time name an answer, ed its last correction.
+    out.attempts = s.attempts.slice().sort(byTime).map(function (a) { return a.t + " " + a.q + " " + (a.ed || 0); }).join();
+    out.settings = Object.assign({}, s.settings);
+    delete out.settings.theme;
+    return canon(out);
+  }
+
+  // The latest time that stands anywhere in a copy.
+  function latest(s) {
+    var last = 0;
+    function seen(t) { if (t > last) last = t; }
+    s.attempts.forEach(function (a) { seen(a.t); });
+    s.assessments.forEach(function (a) { seen(a.at); });
+    Object.keys(s.nodes).forEach(function (id) {
+      var r = s.nodes[id] || {};
+      seen(r.visited); seen(r.lessonDone); seen(r.confidenceAt); seen(r.old && r.old.last);
+    });
+    Object.keys(s.mistakes).forEach(function (id) {
+      var m = s.mistakes[id] || {};
+      seen(m.t); seen(m.resolved);
+      LABELS.forEach(function (k) { seen(timeOf(m, k)); });
+    });
+    Object.keys(s.times || {}).forEach(function (k) { seen(s.times[k]); });
+    return last;
+  }
+
+  function join(a, b, rowAt) {
+    var x = a.wish || { n: 0, at: 0, cut: 0 }, y = b.wish || { n: 0, at: 0, cut: 0 };
+    var d = x.n - y.n || x.at - y.at, now = Date.now();
+    if (!d) return merge(a, b);
+    if (d > 0) {
+      // Chosen a moment ago, and the account holds something from a clock that
+      // runs ahead: all of it was there before the choice.
+      if (rowAt && a.chosen && now - a.chosen < JUST && latest(b) > now) {
+        a.wish.cut = Math.max(a.wish.cut, latest(b));
+      }
+      return merge(a, after(b, function (t) { return t > a.wish.cut; }));
+    }
+    // This copy did not know of the wish. When that seems to lie ahead, the clocks
+    // differ: what was done here a moment ago and is not sent yet comes after it.
+    var from = rowAt && !clean(a) && b.wish.cut > now ? Math.max(a.sentT || 0, now - JUST) : Infinity;
+    return merge(b, after(a, function (t) { return t > b.wish.cut || (t > from && t <= now); }));
+  }
+
+  // The part of a copy that counts beside a newer wish.
+  function after(s, late) {
+    var out = blank();
+    out.syncedAt = s.syncedAt; out.markedAt = s.markedAt;
+    out.attempts = s.attempts.filter(function (a) { return late(a.t); }).sort(byTime);
+    out.attempts.forEach(function (a) {
+      var day = dayOf(a), n = out.daily[day] || (out.daily[day] = { n: 0, correct: 0 });
+      n.n++;
+      if (right(a)) n.correct++;
+      out.cards[a.q] = cardAfter(out.cards[a.q], a);
+      out.mistakes[a.q] = entryAfter(out.mistakes[a.q], a);
+      if (!out.mistakes[a.q]) delete out.mistakes[a.q];
+    });
+    Object.keys(out.mistakes).forEach(function (q) {
+      LABELS.forEach(function (k) {
+        if (s.mistakes[q] && late(timeOf(s.mistakes[q], k))) label(out.mistakes[q], k, s.mistakes[q][k], timeOf(s.mistakes[q], k));
+      });
+    });
+    Object.keys(s.nodes).forEach(function (id) {
+      var r = s.nodes[id] || {}, n = {};
+      if (late(r.visited)) n.visited = r.visited;
+      if (late(r.lessonDone)) n.lessonDone = r.lessonDone;
+      if (late(r.confidenceAt)) { n.confidence = r.confidence; n.confidenceAt = r.confidenceAt; }
+      if (Object.keys(n).length) out.nodes[id] = n;
+    });
+    out.assessments = s.assessments.filter(function (x) { return late(x.at); });
+    if (s.lastCompleted && late(s.lastCompleted.t)) out.lastCompleted = s.lastCompleted;
+    Object.keys(s.times || {}).forEach(function (k) {
+      if (!late(s.times[k])) return;
+      var dot = k.indexOf("."), group = k.slice(0, dot), key = k.slice(dot + 1);
+      if (!out.times) out.times = {};
+      out.times[k] = s.times[k];
+      if (s[group] && s[group][key] !== undefined) out[group][key] = s[group][key];
+    });
+    return out;
+  }
+
+  function merge(a, b) {
+    var newer = workedAt(a) - workedAt(b), out = blank();
+
+    // One of two values that carry no time.
+    function pick(x, y) {
+      if (x === undefined || x === null) return y;
+      if (y === undefined || y === null || x === y) return x;
+      if (newer) return newer > 0 ? x : y;
+      return canon(x) >= canon(y) ? x : y;
+    }
+    // The later one of two values with a time.
+    function newest(x, y, time) {
+      if (!x || !y) return x || y;
+      return (time(x) || 0) > (time(y) || 0) ? x : (time(x) || 0) < (time(y) || 0) ? y : pick(x, y);
+    }
+    // Every key of either side, joined one by one.
+    function each(x, y, fn) {
+      var res = {};
+      x = x || {}; y = y || {};
+      Object.keys(Object.assign({}, x, y)).forEach(function (k) {
+        var v = fn(x[k], y[k], k);
+        if (v !== undefined) res[k] = v;
+      });
+      return res;
+    }
+
+    Object.keys(Object.assign({}, a, b)).forEach(function (k) { if (!LOCAL[k]) out[k] = pick(a[k], b[k]); });
+    out.syncedAt = Math.max(a.syncedAt || 0, b.syncedAt || 0);
+    out.markedAt = Math.max(workedAt(a), workedAt(b));
+    if (a.wish && b.wish && a.wish.n === b.wish.n && a.wish.at === b.wish.at && b.wish.cut > a.wish.cut) out.wish = b.wish;
+    else out.wish = a.wish || b.wish;
+    if (!out.wish) delete out.wish;
+
+    /* answers: fold is the time up to which one of the two has put its oldest
+       answers away on the topics, see forget() */
+    var fold = Math.max(folded(a), folded(b)), found = {}, list = [];
+    function put(side) {
+      return function (rec) {
+        var key = rec.t + " " + rec.q, e = found[key];
+        if (!e) list.push(e = found[key] = { a: null, b: null, rec: rec });
+        e[side] = rec;
+        if ((rec.ed || 0) > (e.rec.ed || 0)) e.rec = rec;
+      };
+    }
+    a.attempts.forEach(put("a"));
+    b.attempts.forEach(put("b"));
+    list.sort(function (x, y) { return byTime(x.rec, y.rec); });
+
+    /* what each side does not know: numbers per day, answers per question */
+    var extra = { a: {}, b: {} }, miss = { a: {}, b: {} }, all = {};
+    list.forEach(function (e) {
+      if (e.rec.t <= fold) return;
+      ["a", "b"].forEach(function (side) {
+        var had = e[side];
+        if (had && (had.ed || 0) === (e.rec.ed || 0)) return;
+        var day = dayOf(e.rec), n = extra[side][day] || (extra[side][day] = { n: 0, correct: 0 });
+        if (!had) n.n++;
+        n.correct += (right(e.rec) ? 1 : 0) - (had && right(had) ? 1 : 0);
+        (miss[side][e.rec.q] || (miss[side][e.rec.q] = [])).push(e);
+      });
+    });
+    var torn = Object.keys(miss.a).filter(function (q) { return miss.b[q]; });
+    torn.forEach(function (q) { all[q] = []; });
+    if (torn.length) list.forEach(function (e) { if (all[e.rec.q]) all[e.rec.q].push(e); });
+
+    out.daily = each(a.daily, b.daily, function (x, y, day) {
+      function sum(side, had, key) { return ((had && had[key]) || 0) + (extra[side][day] ? extra[side][day][key] : 0); }
+      return {
+        n: Math.max(sum("a", x, "n"), sum("b", y, "n")),
+        correct: Math.max(sum("a", x, "correct"), sum("b", y, "correct"))
+      };
+    });
+
+    out.cards = {};
+    out.mistakes = {};
+    var qs = {};
+    [a.cards, b.cards, a.mistakes, b.mistakes, miss.a, miss.b].forEach(function (o) {
+      Object.keys(o || {}).forEach(function (q) { qs[q] = true; });
+    });
+    Object.keys(qs).forEach(function (q) {
+      var ca = a.cards[q], cb = b.cards[q], ma = a.mistakes[q], mb = b.mistakes[q];
+      var card, m;
+      if (!miss.a[q] && !miss.b[q]) {
+        card = newest(ca, cb, function (c) { return c.last; });
+        m = newest(ma, mb, function (x) { return Math.max(x.t || 0, x.resolved || 0); });
+      } else if (!miss.a[q]) { card = ca || cb; m = ma || mb; }
+      else if (!miss.b[q]) { card = cb || ca; m = mb || ma; }
+      else {
+        // Both have an answer the other does not know: go on from the side whose
+        // last answer came before all of them, or else go through them all.
+        var from = goesOn("a", ca, q) ? "a" : goesOn("b", cb, q) ? "b" : "";
+        if (!from && fold) {
+          card = newest(ca, cb, function (c) { return c.last; });
+          m = newest(ma, mb, function (x) { return Math.max(x.t || 0, x.resolved || 0); });
+        } else {
+          card = from === "a" ? ca : from === "b" ? cb : undefined;
+          m = from === "a" ? ma : from === "b" ? mb : undefined;
+          card = card && Object.assign({}, card);
+          m = m && Object.assign({}, m);
+          (from ? miss[from][q] : all[q]).forEach(function (e) {
+            card = cardAfter(card, e.rec);
+            m = entryAfter(m, e.rec);
+          });
+        }
+      }
+      if (card) out.cards[q] = card;
+      if (m) {
+        // The kind of mistake and the note each have a time of their own.
+        out.mistakes[q] = m = Object.assign({}, m);
+        LABELS.forEach(function (k) {
+          var ta = timeOf(ma, k), tb = timeOf(mb, k), x = (ma && ma[k]) || null, y = (mb && mb[k]) || null;
+          label(m, k, ta === tb ? pick(x, y) : ta > tb ? x : y, Math.max(ta, tb));
+        });
+      }
+    });
+    function goesOn(side, card, q) {
+      var last = (card && card.last) || 0;
+      all[q].forEach(function (e) { if (e[side] && e.rec.t > last) last = e.rec.t; });
+      return Boolean(card) && miss[side][q].every(function (e) { return !e[side] && e.rec.t > last; });
+    }
+
+    out.nodes = each(a.nodes, b.nodes, function (x, y) {
+      if (!x || !y) return x || y;
+      var sure = newest(x, y, function (r) { return r.confidenceAt; });
+      return each(x, y, function (v, w, k) {
+        if (k === "visited") return Math.min(v || w, w || v);
+        if (k === "lessonDone") return Math.max(v || 0, w || 0);
+        if (k === "confidence" || k === "confidenceAt") return sure[k];
+        if (k === "kept") return level(v) >= level(w) ? v : w;
+        if (k === "old") return joinOld(v, w);
+        return pick(v, w);
+      });
+    });
+
+    // Past the limit the oldest go, and so does what one side has put away already.
+    var over = Math.max(0, list.length - MAX_ATTEMPTS);
+    while (over < list.length && list[over].rec.t <= fold) over++;
+    list.slice(0, over).forEach(function (e) { forget(e.rec, out); });
+    if (over) fold = Math.max(fold, list[over - 1].rec.t);
+    if (fold) out.folded = fold;
+    out.attempts = list.slice(over).map(function (e) { return e.rec; });
+
+    // Ratings and settings: the one changed last, where the time is known.
+    ["ratings", "settings"].forEach(function (group) {
+      out[group] = each(a[group], b[group], function (x, y, k) {
+        var ta = (a.times || {})[group + "." + k] || 0, tb = (b.times || {})[group + "." + k] || 0;
+        return x !== undefined && y !== undefined && ta !== tb ? (ta > tb ? x : y) : pick(x, y);
+      });
+    });
+    if (a.times || b.times) out.times = each(a.times, b.times, function (x, y) { return Math.max(x || 0, y || 0); });
+    out.lastCompleted = newest(a.lastCompleted, b.lastCompleted, function (x) { return x.t; }) || null;
+    out.repair = each(a.repair, b.repair, pick);
+
+    var tests = {};
+    a.assessments.concat(b.assessments).forEach(function (x) { tests[x.id] = tests[x.id] ? pick(tests[x.id], x) : x; });
+    out.assessments = Object.keys(tests).map(function (id) { return tests[id]; })
+      .sort(function (x, y) { return y.at - x.at || (x.id < y.id ? 1 : -1); }).slice(0, MAX_ASSESSMENTS);
+    return out;
+  }
+
+  // The level in nodes[..].kept, as a number.
+  function level(v) {
+    if (typeof v === "number") return v;
+    for (var i = 0; i < STAGES.length; i++) if (STAGES[i].key === v) return i;
+    return -1;
+  }
+
+  // What the student writes on an entry of the notebook, and when: m.at[label].
+  var LABELS = ["category", "note"];
+  function timeOf(m, k) { return (m && m.at && m.at[k]) || 0; }
+  function label(m, k, value, t) {
+    m[k] = value || (k === "note" ? "" : null);
+    if (!t) return;
+    m.at = Object.assign({}, m.at);
+    m.at[k] = t;
+  }
+  // An earlier state of an entry, with what was written on it since.
+  function relabel(m, since) {
+    LABELS.forEach(function (k) { if (timeOf(since, k) > timeOf(m, k)) label(m, k, since[k], timeOf(since, k)); });
+    return m;
   }
 
   function nodeRec(id) {
@@ -317,7 +674,7 @@
   function quality(a, q) {
     if (a.revealed) return 1;
     if (!a.correct) return 2;
-    if (a.hints > 0) return 3;
+    if (!unaided(a)) return 3;
     var quick = q && a.ms && a.ms < q.minutes * 60000 * 0.6;
     return quick ? 5 : 4;
   }
@@ -350,72 +707,164 @@
   /* -------------------------------------------------------------- attempts */
   function recordAttempt(a) {
     return act("attempt", {
-      q: a.q, correct: !!a.correct, hints: a.hints || 0, revealed: !!a.revealed,
+      q: a.q, correct: !!a.correct, hints: a.hints || 0, revealed: !!a.revealed, retry: !!a.retry,
       ms: a.ms || 0, given: a.given == null ? "" : String(a.given)
     });
   }
 
+  // The review card and the notebook entry from before each answer of this
+  // visit, by time and question: "My answer says the same" starts from there.
+  var before = {};
+  function copy(v) { return v ? JSON.parse(JSON.stringify(v)) : null; }
+
+  // The student says that a wrong answer meant the same as the right one
+  // (on), or takes that back. The attempt keeps its time; ed is the time of the
+  // change, was holds the card and the entry to go back to.
+  function saySame(x, now) {
+    var a = state.attempts.filter(function (r) { return r.q === x.q && r.t === x.t; })[0];
+    if (!a || a.revealed || (x.on ? a.correct : !a.same)) return false;
+    // After a later answer to the question, only that one plans the review.
+    var latest = !state.attempts.some(function (r) { return r.q === x.q && r.t > x.t; });
+    var day = state.daily[dayOf(a)], was = x.on ? { card: copy(state.cards[x.q]), mistake: copy(state.mistakes[x.q]) } : a.was;
+    a.correct = !!x.on;
+    a.ed = Math.max(now, (a.ed || 0) + 1);
+    if (day) day.correct = Math.max(0, day.correct + (x.on ? 1 : -1));
+    if (x.on) {
+      a.same = true;
+      a.was = was;
+      if (!latest) return true;
+      var had = before[x.t + " " + x.q] || { card: null, mistake: null }, m = state.mistakes[x.q];
+      state.cards[x.q] = cardAfter(copy(had.card), a);
+      if (had.mistake) state.mistakes[x.q] = entryAfter(relabel(copy(had.mistake), m), a);
+      else if (m) { entryAfter(m, a); m.count = 0; }
+    } else {
+      delete a.same;
+      delete a.was;
+      if (!latest || !was) return true;
+      if (was.card) state.cards[x.q] = copy(was.card);
+      if (was.mistake) state.mistakes[x.q] = relabel(copy(was.mistake), state.mistakes[x.q]);
+    }
+    return true;
+  }
+
   // The oldest answers go once there are too many. What the stage of a topic
-  // needs to know about them stays on the topic.
-  function forget(a) {
-    var r = nodeRec(a.node);
-    var old = r.old || (r.old = { right: [], recent: [], first: null, last: null });
+  // needs to know about them stays on the topic. Two devices may put the same
+  // answer away: old.five has the times of old.recent, so it counts once.
+  function forget(a, s) {
+    var r = s.nodes[a.node] = Object.assign({}, s.nodes[a.node]);
+    var old = r.old = Object.assign({ right: [], recent: [], first: null, last: null }, r.old);
     var ok = unaided(a);
     if (ok) {
-      if (old.right.length < 3 && old.right.indexOf(a.q) === -1) old.right.push(a.q);
-      if (old.first === null) old.first = a.t;
-      old.last = a.t;
+      if (!old.right.some(function (q) { return D.kind(q) === D.kind(a.q); })) old.right = old.right.concat(a.q);
+      old.first = old.first === null ? a.t : Math.min(old.first, a.t);
+      old.last = Math.max(old.last || 0, a.t);
     }
-    old.recent = old.recent.concat(ok ? 1 : 0).slice(-5);
+    lastFive(old, fiveOf(old).concat([[a.t, ok ? 1 : 0]]));
+  }
+
+  // [time, right without help] of the last five answers that were put away. The
+  // site before 24 December kept no times; those stand before all others.
+  function fiveOf(old) {
+    var five = old.five || [];
+    if (five.length === old.recent.length && five.every(function (x, i) { return x[1] === old.recent[i]; })) return five;
+    return old.recent.map(function (ok, i) { return [i - old.recent.length, ok]; });
+  }
+  function lastFive(old, list) {
+    var seen = {};
+    old.five = list.filter(function (x) { return !seen[x[0]] && (seen[x[0]] = true); })
+      .sort(function (x, y) { return x[0] - y[0]; }).slice(-5);
+    old.recent = old.five.map(function (x) { return x[1]; });
+  }
+
+  function joinOld(x, y) {
+    if (!x || !y) return x || y;
+    var out = Object.assign({}, x);
+    out.right = x.right.concat(y.right.filter(function (q) { return x.right.indexOf(q) === -1; })).sort();
+    out.first = x.first === null ? y.first : y.first === null ? x.first : Math.min(x.first, y.first);
+    out.last = x.last === null ? y.last : y.last === null ? x.last : Math.max(x.last, y.last);
+    lastFive(out, fiveOf(x).concat(fiveOf(y)));
+    return out;
+  }
+
+  // The time up to which this copy has put its answers away, 0 if it never did.
+  function folded(s) {
+    if (s.folded) return s.folded;
+    var last = 0, first = Infinity;
+    Object.keys(s.nodes).forEach(function (id) {
+      var old = (s.nodes[id] || {}).old;
+      if (old) last = Math.max(last, old.last || 1);
+    });
+    if (last) s.attempts.forEach(function (a) { if (a.t < first) first = a.t; });
+    return last && first < Infinity ? Math.max(1, first - 1) : last;
+  }
+
+  // Right on the day's count, and the day it was given on, where it was given.
+  function right(a) { return a.correct && !a.revealed; }
+  function dayOf(a) { return a.z === undefined ? dayKey(a.t) : new Date(a.t - a.z * 60000).toISOString().slice(0, 10); }
+
+  /* What one stored answer does to the review card and to the notebook entry of
+     its question. join() goes through stored answers again with these two, so
+     they may look at nothing but the entry and the answer. */
+  function cardAfter(card, rec) { return schedule(card, quality(rec, D.question(rec.q)), rec.t); }
+  function entryAfter(m, rec) {
+    if (!rec.correct || rec.revealed) {
+      if (!m || m.resolved) {
+        var had = m;
+        m = {
+          q: rec.q, node: rec.node, t: rec.t, given: rec.given, category: had ? had.category : null,
+          note: had ? had.note : "", resolved: null, count: (had ? had.count : 0) + 1
+        };
+        if (had && had.at) m.at = had.at;
+      } else {
+        m.count++; m.given = rec.given; m.t = rec.t;
+      }
+    } else if (m && !m.resolved && (unaided(rec) || rec.same)) {
+      m.resolved = rec.t;
+    }
+    return m;
   }
 
   function addAttempt(a, now) {
     var q = D.question(a.q);
-    // Another tab may have repeated this early answer already.
     if (!q || state.attempts.some(function (x) { return x.t === now && x.q === a.q; })) return null;
     var rec = {
-      q: a.q, node: q.node, t: now, correct: !!a.correct, hints: a.hints || 0,
+      q: a.q, node: q.node, t: now, z: new Date(now).getTimezoneOffset(), correct: !!a.correct, hints: a.hints || 0,
       revealed: !!a.revealed, ms: a.ms || 0, given: a.given == null ? "" : String(a.given)
     };
+    if (a.retry) rec.retry = true;   // right after a wrong try on the same card
+    before[now + " " + a.q] = { card: copy(state.cards[a.q]), mistake: copy(state.mistakes[a.q]) };
     state.attempts.push(rec);
     if (state.attempts.length > MAX_ATTEMPTS) {
-      state.attempts.splice(0, state.attempts.length - MAX_ATTEMPTS).forEach(forget);
+      state.attempts.sort(byTime);
+      state.attempts.splice(0, state.attempts.length - MAX_ATTEMPTS).forEach(function (x) {
+        forget(x, state);
+        state.folded = Math.max(state.folded || 0, x.t);
+      });
     }
 
-    state.cards[a.q] = schedule(state.cards[a.q], quality(rec, q), now);
+    state.cards[a.q] = cardAfter(state.cards[a.q], rec);
     nodeRec(q.node).visited = nodeRec(q.node).visited || now;
 
     var day = state.daily[dayKey(now)] || (state.daily[dayKey(now)] = { n: 0, correct: 0 });
     day.n++;
-    if (rec.correct && !rec.revealed) day.correct++;
+    if (right(rec)) day.correct++;
 
-    var m = state.mistakes[a.q];
-    var newMistake = false;
-    if (!rec.correct || rec.revealed) {
-      if (!m || m.resolved) {
-        state.mistakes[a.q] = {
-          q: a.q, node: q.node, t: now, given: rec.given, category: m ? m.category : null,
-          note: m ? m.note : "", resolved: null, count: (m ? m.count : 0) + 1
-        };
-        newMistake = true;
-      } else {
-        m.count++; m.given = rec.given; m.t = now;
-      }
-    } else if (m && !m.resolved && rec.hints === 0) {
-      m.resolved = now;
-    }
-
-    return { card: state.cards[a.q], newMistake: newMistake, mistake: state.mistakes[a.q] || null };
+    var had = state.mistakes[a.q], m = entryAfter(had, rec);
+    if (m) state.mistakes[a.q] = m;
+    return { t: now, card: state.cards[a.q], newMistake: Boolean(m && m !== had), mistake: m || null };
   }
 
   function attemptsFor(nodeId) {
     return state.attempts.filter(function (a) { return a.node === nodeId; });
   }
 
-  function unaided(a) { return a.correct && !a.revealed && a.hints === 0; }
+  // Right at the first try and without a hint. retry: there was a wrong try
+  // before; same: the student said that the answer meant the same.
+  function unaided(a) { return a.correct && !a.revealed && a.hints === 0 && !a.retry && !a.same; }
 
   var ACTS = {
     attempt: addAttempt,
+    same: saySame,
     lesson: function (id, now) {
       var r = nodeRec(id);
       r.lessonDone = r.lessonDone || now;
@@ -424,51 +873,65 @@
     },
     confidence: function (a, now) {
       var r = nodeRec(a.id);
-      r.confidence = a.v; r.confidenceAt = now;
+      r.confidence = a.v; r.confidenceAt = later(r.confidenceAt, now);
     },
-    rating: function (a) { state.ratings[a.id] = a.v; },
+    rating: function (a, now) { state.ratings[a.id] = a.v; changed("ratings." + a.id, now); },
     assessment: function (rec) {
-      if (!Array.isArray(state.assessments)) state.assessments = [];
       if (state.assessments.some(function (x) { return x.id === rec.id; })) return;
       state.assessments.unshift(rec);
-      state.assessments = state.assessments.slice(0, 12);
+      state.assessments = state.assessments.slice(0, MAX_ASSESSMENTS);
     },
-    mistake: function (a) {
+    mistake: function (a, now) {
       var m = state.mistakes[a.q];
-      if (m) Object.keys(a.patch).forEach(function (k) { m[k] = a.patch[k]; });
+      if (!m) return;
+      Object.keys(a.patch).forEach(function (k) { label(m, k, a.patch[k], later(timeOf(m, k), now)); });
     }
   };
 
+  // The last choice counts, also when the one before came from a clock ahead of this one.
+  function later(before, now) { return Math.max(now, (before || 0) + 1); }
+  function changed(key, now) {
+    if (!state.times) state.times = {};
+    state.times[key] = later(state.times[key], now);
+  }
+
   /* ----------------------------------------------------------------- stage */
   function stage(nodeId) {
-    var rec = state.nodes[nodeId] || {};
-    var at = attemptsFor(nodeId);
+    var i = levelOf(nodeId, state.nodes[nodeId] || {}, attemptsFor(nodeId)), s = STAGES[i];
+    return { index: i, key: s.key, label: s.label, blurb: s.blurb };
+  }
+
+  // The level of a topic from its entry and its answers. byId: the rule up to
+  // 24 December, any three questions.
+  function levelOf(nodeId, rec, at, byId) {
     var old = rec.old;   // answers dropped at the limit, see forget()
     var i = 0;
     if (rec.visited || rec.lessonDone) i = 1;
     if (at.length || old) i = 2;
 
     if (i === 2) {
-      var available = D.questionsFor(nodeId).length;
+      var available = byId ? D.questionsFor(nodeId).length : D.kindCount(nodeId);
       var need = Math.max(1, Math.min(3, available));
       var distinct = {}, first = null, last = null;
+      // Three questions that differ only in their numbers are one kind.
+      var kindOf = byId ? function (q) { return q; } : D.kind;
       if (old) {
-        old.right.forEach(function (q) { distinct[q] = true; });
+        old.right.forEach(function (q) { distinct[kindOf(q)] = true; });
         first = old.first; last = old.last;
       }
       at.forEach(function (a) {
         if (!unaided(a)) return;
-        distinct[a.q] = true;
+        distinct[kindOf(a.q)] = true;
         if (first === null) first = a.t;
         last = Math.max(last || 0, a.t);
       });
       var recent = (old ? old.recent : []).concat(at.map(function (a) { return unaided(a) ? 1 : 0; })).slice(-5);
       var rate = recent.reduce(function (sum, x) { return sum + x; }, 0) / recent.length;
-      if (Object.keys(distinct).length >= need && rate >= 0.6) i = 3;
+      // kept: this level was reached when any three questions were enough.
+      if ((rec.kept || Object.keys(distinct).length >= need) && rate >= 0.6) i = 3;
       if (i === 3 && last - first >= 7 * DAY && recent[recent.length - 1]) i = 4;
     }
-    var s = STAGES[i];
-    return { index: i, key: s.key, label: s.label, blurb: s.blurb };
+    return i;
   }
 
   function nodeStats(nodeId) {
@@ -528,6 +991,7 @@
     D.nodes.forEach(function (n) { if ((state.nodes[n.id] || {}).lessonDone) done[n.id] = true; });
     Object.keys(done).forEach(function (id) {
       D.links(id).forEach(function (l) {
+        if (l.type === "next") return;   // only the order of the syllabus
         var forward = l.dir === "out" || l.type === "similarity";
         if (forward && !done[l.other] && stage(l.other).index === 0) out[l.other] = true;
       });
@@ -771,8 +1235,9 @@
   }
 
   // Up to eight questions, one per topic before any topic gets a second. Within
-  // a topic: open mistakes, then questions not answered yet with the levels
-  // mixed, then the ones answered longest ago.
+  // a topic: open mistakes, then every kind of question once before a second one
+  // of a kind: questions not answered yet with the levels mixed, then the ones
+  // answered longest ago.
   function questionsForHits(hits) {
     var qs = [], seen = {}, tried = lastTried();
     var topics = hits.slice();
@@ -784,7 +1249,7 @@
     }
     var lists = topics.map(function (hit, turn) {
       var perLevel = {};
-      return D.questionsFor(hit.id).map(function (q) {
+      var list = D.questionsFor(hit.id).map(function (q) {
         var m = state.mistakes[q.id], open = m && !m.resolved;
         var level = ((q.difficulty - 1 - turn) % 3 + 3) % 3;
         var round = open || tried[q.id] ? 0 : (perLevel[level] = (perLevel[level] || 0) + 1);
@@ -793,11 +1258,13 @@
         return a.group - b.group || a.at - b.at || a.round - b.round || a.level - b.level ||
           a.q.difficulty - b.q.difficulty;
       });
+      var open = list.filter(function (it) { return !it.group; }).map(function (it) { return it.q; });
+      return open.concat(D.mixKinds(list.slice(open.length).map(function (it) { return it.q; }), open));
     });
     for (var r = 0; r < 8 && qs.length < 8; r++) {
       lists.forEach(function (list) {
-        var it = list[r];
-        if (it && !seen[it.q.id] && qs.length < 8) { seen[it.q.id] = true; qs.push(it.q); }
+        var q = list[r];
+        if (q && !seen[q.id] && qs.length < 8) { seen[q.id] = true; qs.push(q); }
       });
     }
     return qs;
@@ -824,14 +1291,24 @@
     return questionsForHits(rec.nodes.map(function (id) { return { id: id, score: 1 }; }));
   }
 
+  // Topics done, started and not started, of one subject or of all. Home, the
+  // Lanyard and the numbers for friends all count with this.
+  function counts(subject) {
+    var out = { total: 0, slimed: 0, working: 0, idle: 0 };
+    D.nodes.forEach(function (n) {
+      if (subject && n.subject !== subject) return;
+      var i = stage(n.id).index;
+      out.total++;
+      out[i >= 3 ? "slimed" : i >= 1 ? "working" : "idle"]++;
+    });
+    return out;
+  }
+
   // What a friend is allowed to compare: four scores, no answers.
   function progressShare() {
     function score(subject) {
-      var nodes = D.nodes.filter(function (n) { return n.subject === subject; });
-      if (!nodes.length) return 0;
-      var sum = 0;
-      nodes.forEach(function (n) { sum += stage(n.id).index; });
-      return Math.round(1000 * sum / (nodes.length * 4)) / 1000;
+      var c = counts(subject);
+      return c.total ? Math.round(1000 * c.slimed / c.total) / 1000 : 0;
     }
     var st = streak();
     return {
@@ -862,6 +1339,7 @@
     setConfidence: function (id, v) { act("confidence", { id: id, v: v }); },
     rateLesson: function (id, v) { act("rating", { id: id, v: v }); },
     recordAttempt: recordAttempt,
+    sayTheSame: function (qid, t, on) { return act("same", { q: qid, t: t, on: !!on }); },
     attemptsFor: attemptsFor,
     stage: stage,
     nodeStats: nodeStats,
@@ -880,7 +1358,8 @@
     },
     mistakes: function () {
       return Object.keys(state.mistakes).map(function (k) { return state.mistakes[k]; })
-        .filter(function (m) { return D.question(m.q); })
+        // 0: the one answer it came from was counted as right, see saySame().
+        .filter(function (m) { return D.question(m.q) && m.count !== 0; })
         .sort(function (a, b) { return b.t - a.t; });
     },
     repairPack: repairPack,
@@ -888,6 +1367,7 @@
     similarQuestion: similarQuestion,
     saveAssessment: saveAssessment,
     assessmentQuestions: assessmentQuestions,
+    counts: counts,
     progressShare: progressShare,
     setMistake: function (qid, patch) {
       if (state.mistakes[qid]) act("mistake", { q: qid, patch: patch });
@@ -895,36 +1375,36 @@
     setting: function (k, v) {
       if (arguments.length === 1) return state.settings[k];
       catchUp();
-      state.settings[k] = v;
       if (k === "theme") {
         try { localStorage.setItem("slimeib:theme", v); } catch (e) { /* private mode */ }
-      }
+      } else if (state.settings[k] === v) return;
+      else changed("settings." + k, Date.now());
+      state.settings[k] = v;
       saveQuietly();
     },
+    ledgerKey: function () { return activeKey; },
     ledger: function () { return activeKey === GUEST_KEY ? "browser" : "account"; },
     ledgerUser: function () { return activeKey === GUEST_KEY ? "" : activeKey.slice(accountKey("").length); },
     hasWork: function () { return busy(state); },
     guestHasWork: function () { return busy(readRaw(GUEST_KEY)); },
     syncedAt: function () { return state.syncedAt || 0; },
+    workedAt: function () { return workedAt(state); },
     held: function () { return held; },
-    hasEarly: function () { return Boolean(state.early); },
-    baseAt: baseAt,
-    workedAt: workedAt,
+    waits: function (s) { return !clean(s || state); },
     catchUp: catchUp,
+    fromTab: fromTab,
+    fromAccount: fromAccount,
+    arrived: arrived,
     restamp: restamp,
-    chosenAt: function () { return Math.max(chosenAt, state.chosen || 0); },
-    choiceWaits: function () { return Boolean(state.chosen); },
-    choiceSaved: choiceSaved,
-    adopt: adopt,
-    settle: settle,
-    drawn: function (v) { if (v !== undefined) drawn = v; return drawn; },
+    join: function (a, b) { return join(normalize(a), normalize(b), 0); },
+    whole: whole,
     accountKey: accountKey,
     useLedger: useLedger,
     replace: replaceState,
     readLedger: function (key) { return readRaw(key); },
     guestKey: function () { return GUEST_KEY; },
     exportJSON: function () {
-      return JSON.stringify(state, function (k, v) { return this === state && (k === "early" || k === "chosen") ? undefined : v; }, 1);
+      return JSON.stringify(state, function (k, v) { return this === state && LOCAL[k] ? undefined : v; }, 1);
     },
     // Reads and checks a file without changing anything.
     readExport: function (text) {
@@ -936,7 +1416,8 @@
     importJSON: function (text) { replaceState(Slime.store.readExport(text)); },
     reset: function () {
       var s = blank();
-      s.settings = state.settings;
+      s.settings = Object.assign({}, state.settings);
+      delete s.settings.dailyDone;   // after a reset today's set starts again
       replaceState(s);
     }
   };

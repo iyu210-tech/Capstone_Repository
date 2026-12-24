@@ -22,6 +22,35 @@
     qByNode[k].sort(function (a, b) { return a.difficulty - b.difficulty; });
   });
 
+  // The kind of a question: its text without numbers and signs. "Find the
+  // coefficient of x² in (1 + 2x)⁵" and "... of x in (1 + 3x)⁶" are one kind.
+  // A question that is no longer in the bank is a kind of its own.
+  var kinds = {}, kindsByNode = {};
+  function kind(id) {
+    if (!qById[id]) return id;
+    return kinds[id] || (kinds[id] = textOf(qById[id].prompt).normalize("NFKC").toLowerCase()
+      .replace(/[^a-z\u0370-\u03ff]+/g, " ").trim() || id);
+  }
+  function kindCount(nodeId) {
+    var seen = {};
+    if (!kindsByNode[nodeId]) {
+      (qByNode[nodeId] || []).forEach(function (q) { seen[kind(q.id)] = true; });
+      kindsByNode[nodeId] = Object.keys(seen).length;
+    }
+    return kindsByNode[nodeId];
+  }
+  // The same questions, every kind once before a second one of any kind.
+  // first: the ones that count as asked already.
+  function mixKinds(qs, first) {
+    var met = {}, rounds = [];
+    (first || []).forEach(function (q) { met[kind(q.id)] = (met[kind(q.id)] || 0) + 1; });
+    qs.forEach(function (q) {
+      var n = met[kind(q.id)] = (met[kind(q.id)] || 0) + 1;
+      (rounds[n] || (rounds[n] = [])).push(q);
+    });
+    return rounds.reduce(function (all, r) { return all.concat(r); }, []);
+  }
+
   // Each edge is stored once per end, tagged with the direction it is seen from,
   // so "builds on" and "leads to" fall out of a single list.
   C.edges.forEach(function (e) {
@@ -30,9 +59,15 @@
     links[e.to].push({ other: e.from, type: e.type, dir: "in", cross: cross, note: e.note || "" });
   });
 
-  // One direction is enough to read the map: ideas flow in (builds on)
-  // or out (leads to). The note on each link still says how they connect.
-  function relation(link) { return link.dir === "in" ? "Builds on" : "Leads to"; }
+  // "Builds on" is only for what is needed first. The other links say what they
+  // are: an idea that is used, a similar one, or just the order of the syllabus.
+  var RELATIONS = {
+    prerequisite: { "in": "Builds on", out: "Leads to" },
+    application: { "in": "Uses ideas from", out: "Applied in" },
+    similarity: { "in": "Similar to", out: "Similar to" },
+    next: { "in": "Before it in the syllabus", out: "Next in the syllabus" }
+  };
+  function relation(link) { return RELATIONS[link.type][link.dir]; }
 
   /* ------------------------------------------------------------ search */
   // Everyday words and named laws that the titles, overviews and tags do not
@@ -288,6 +323,9 @@
     questions: C.questions,
     question: function (id) { return qById[id]; },
     questionsFor: function (nodeId) { return qByNode[nodeId] || []; },
+    kind: kind,
+    kindCount: kindCount,
+    mixKinds: mixKinds,
     links: function (id) { return links[id] || []; },
     relation: relation,
     edges: C.edges,

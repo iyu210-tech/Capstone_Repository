@@ -65,25 +65,25 @@ def test_early_work_survives_a_reload_and_is_added_once():
 def test_a_failed_save_is_told_and_sent_again():
     r = play("sync", "failed_write_is_sent_again")
     assert r == {"during": [30, SAVE], "back": [33, ""], "after500": [34, ""]}
-    assert play("sync", "retry_does_not_erase_newer_work") == 38
+    assert play("sync", "retry_does_not_erase_newer_work") == 39
 
 
-def test_nothing_lands_on_an_account_that_is_newer():
+def test_a_failed_save_is_added_to_an_account_that_is_newer():
     # [answers on the account, note about saving, what Sign out was told]
     for how, got in play("sync", "lost_answer_then_other_device").items():
-        assert got == [31, "", False if how == "signout" else None], how
+        assert got == [31, "", True if how == "signout" else None], how
     for how, got in play("sync", "failed_save_then_other_device").items():
-        assert got == [50, "", False if how == "signout" else None], how
-    assert play("sync", "slow_older_save_arrives_late") == 15
-    assert play("sync", "first_save_of_two") == [3, ""]
+        assert got == [53, "", True if how == "signout" else None], how
+    assert play("sync", "slow_older_save_arrives_late") == 16
+    assert play("sync", "first_save_of_two") == [5, ""]
 
 
 def test_a_copy_stamped_by_a_visit_does_not_count_as_newer():
     # The copy on this device was written by the site before 24 December.
     r = play("sync", "copy_stamped_by_a_visit")
     assert r["empty"] == [60, 60] and r["older"] == [60, 60]
-    # Real work that is newer than the account still wins as a whole, as before.
-    assert r["real work"] == [21, 21]
+    # Real work that the account does not have is added to it.
+    assert r["real work"] == [61, 61]
 
 
 def test_a_second_tab_that_only_looks_keeps_the_work_of_the_first():
@@ -96,13 +96,72 @@ def test_friends_get_new_numbers_only_with_a_save():
     assert play("sync", "share_goes_with_a_save") == [0, 1]
 
 
+def test_declining_and_blocking_with_the_old_and_the_new_database():
+    r = play("sync", "decline_and_block")
+    # Before the SQL file: no list of blocked people, and Decline deletes as it always did.
+    assert r["before"] == [None, "done", ["accepted"]]
+    # After it the request stays, declined. A block ends the friendship and can be lifted.
+    assert r["after"] == [[], "done", ["declined", "accepted"], "done", 1, 1,
+                          "This person is no longer on your list.", "done", 0]
+
+
+def test_the_chart_counts_finished_topics_like_home():
+    # One wrong answer in every chemistry topic is 0%, all of them done is 100%.
+    assert play("sync", "chart_counts_finished_topics") == [0, True, 1, 0, True]
+
+
 def test_a_lanyard_that_was_not_saved_says_so():
     assert play("sync", "lanyard_without_a_line") == "Your lanyard is not saved yet. Stay on this page and try again."
 
 
-def test_two_devices_that_both_saved_newest_copy_wins():
-    # Unchanged on purpose: whether to join the two copies is still open.
-    assert play("sync", "both_saved") == 31
+def test_two_devices_that_both_answered_keep_every_answer():
+    # 30 answers, 8 more on the phone and one on the laptop that stayed open:
+    # on the account, on the laptop, on the phone when it is looked at again, the day's count
+    assert play("sync", "both_saved") == [39, 39, 39, 39]
+    # Six on a phone without a line, one on the laptop, and what else each did.
+    assert play("sync", "offline_then_reloaded") == [37, True, 4, 3, ["Laptop", "Phone"], False]
+    assert play("sync", "sign_out_with_a_late_save") == [True, 15, False]
+
+
+def test_two_tabs_that_both_answer_keep_every_answer():
+    # [answers the second tab heard of, in the browser, on the account, still to be sent]
+    assert play("sync", "two_tabs_answer") == {
+        "guest": [6, 10, 0, True], "guest, no word": [0, 10, 0, True],
+        "account": [6, 0, 10, False], "account, no word": [0, 0, 10, False]}
+    assert play("sync", "old_tab_writes_over") == {"browser": 6, "account": 6}
+
+
+def test_a_reset_an_import_and_a_pour_hold_on_every_device():
+    # [account right after it, at the end, first device, second device, old lessons]
+    # Afterwards the phone answers three (none when it was only opened), the laptop one.
+    r = play("sync", "a_wish_on_one_of_two")
+    assert len(r) == 9
+    for how, got in r.items():
+        left = 0 if how.startswith("reset") else 1
+        end = left + (1 if "week" in how else 4)
+        assert got == [left, end, end, end, 0], how
+
+
+def test_a_clock_that_is_a_day_off_loses_nothing():
+    # [all answers, after a reset on the laptop and two on the phone, after a reset there and three here]
+    assert play("sync", "wrong_clocks") == {"1": [14, 2, 3], "-1": [14, 2, 3]}
+
+
+def test_the_rules_of_joining():
+    assert play("sync", "join_rules") == {"order": 0, "again": 0, "three": 0, "lower": 0, "twice": 0, "lost": 0}
+    assert play("sync", "join_entries") == {
+        "right": [True, True, True], "x": {"visited": 5, "confidence": 2, "confidenceAt": 20},
+        "y": {"lessonDone": 7, "kept": 4}, "settings": {"lastMap": "math", "dailyDone": "2026-12-24"},
+        "ratings": {"l": 2, "m": 1}, "note": ["mine", "misread"], "resolved": True, "tests": ["a2", "a1"], "last": "y"}
+    assert play("sync", "last_choice_with_a_slow_clock") == [5, 3, "second", 5]
+    # Right, right, wrong on two devices: the plan starts again, on both.
+    assert play("sync", "same_question_on_both") == [0, 1, True, True, True]
+
+
+def test_joining_past_the_limit_counts_nothing_twice():
+    r = play("sync", "join_past_the_limit")
+    assert r["kept"] == 3000 and r["days"] == [4000, 4000, 4000]
+    assert len(set(r["recent"])) == 1 and r["fast"]
 
 
 def test_stored_session_opens_the_account_at_once():
@@ -146,8 +205,8 @@ def test_a_confirmed_choice_wins_over_a_clock_that_is_ahead():
     r = play("sync", "chosen_beside_a_fast_clock")
     assert r["import"] == [1, 1, "", ""] and r["reset"] == [0, 0, "", ""]
     assert r["pour"] == [3, 3, "poured", ""]
-    # A day later the other device's new work counts more.
-    assert r["import, then a day offline"][:2] == [7, 7]
+    # Sent a day later, only the clocks can tell what came first: nothing is lost.
+    assert r["import, then a day offline"][:2] == [8, 8]
 
 
 def test_a_choice_survives_a_reload_before_it_was_sent():

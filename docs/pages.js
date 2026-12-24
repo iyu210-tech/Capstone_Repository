@@ -12,19 +12,8 @@
       h("li", h("i.swatch.swatch-working"), " Started"));
   }
 
-  function slimeCounts() {
-    var total = D.nodes.length, slimed = 0, working = 0, idle = 0;
-    D.nodes.forEach(function (n) {
-      var i = S.stage(n.id).index;
-      if (i >= 3) slimed++;
-      else if (i >= 1) working++;
-      else idle++;
-    });
-    return { total: total, slimed: slimed, working: working, idle: idle };
-  }
-
   function slimeProgressPanel() {
-    var c = slimeCounts();
+    var c = S.counts();
     var pct = c.total ? Math.round(100 * c.slimed / c.total) : 0;
     var wSlimed = c.total ? (100 * c.slimed / c.total) : 0;
     var wWorking = c.total ? (100 * c.working / c.total) : 0;
@@ -300,7 +289,7 @@
     }
     reset.addEventListener("click", function () {
       if (notLoaded()) return;
-      var where = onAccount ? "this account" : "this browser";
+      var where = onAccount ? "this account, on every device" : "this browser";
       if (confirm("Delete all progress on " + where + "? This cannot be undone.")) {
         S.reset(); U.toast("Progress reset."); Slime.route();
       }
@@ -320,21 +309,14 @@
     { id: "chemistry", label: "Chemistry" }
   ];
 
-  function subjectScore(id) {
-    var nodes = D.nodes.filter(function (n) { return n.subject === id; });
-    if (!nodes.length) return 0;
-    var sum = 0;
-    nodes.forEach(function (n) { sum += S.stage(n.id).index; });
-    return sum / (nodes.length * 4);
-  }
-
   function radarChart(overlay) {
-    var streak = S.streak();
+    // The same numbers that friends get.
+    var streak = S.streak(), mine = S.progressShare();
     var axes = [
-      { id: "math", label: "Math", score: subjectScore("math") },
-      { id: "physics", label: "Physics", score: subjectScore("physics") },
-      { id: "chemistry", label: "Chemistry", score: subjectScore("chemistry") },
-      { id: "grit", label: "Perseverance", score: Math.min(1, streak.current / 14) }
+      { id: "math", label: "Math", score: mine.math },
+      { id: "physics", label: "Physics", score: mine.physics },
+      { id: "chemistry", label: "Chemistry", score: mine.chemistry },
+      { id: "grit", label: "Perseverance", score: mine.grit }
     ];
     var cx = 100, cy = 100, R = 78;
     var svg = U.svg("svg", {
@@ -403,6 +385,7 @@
         h("span.rl.rl-chem", label(2))),
       h("figcaption",
         (overlay && overlay.name ? "Filled shape: you. Dashed outline: " + overlay.name + ". " : "") +
+        "The percentages count the topics that are done, as on Home. " +
         (streak.current
           ? "Perseverance is your " + streak.current + "-day streak. The point fills at 14 days."
           : "Perseverance is your streak. Practice today and the left point starts to grow.")));
