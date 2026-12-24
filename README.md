@@ -135,6 +135,14 @@ Each deployed origin has to be registered twice before sign-in works:
 2. **Supabase -> Authentication -> URL Configuration**: set Site URL, and add
    `<origin>/**` to Redirect URLs.
 
+Sign-up by email and "Forgot your password?" need Supabase to send an email.
+Without a mail service of its own a project sends only a few emails an hour, and
+only to the people in the project's own team. Everybody else reads "No email can
+be sent right now". To see whether this project needs one, let a friend who is
+not in the Supabase team make an account by email on the live site, once. If no
+email arrives, connect a mail service in **Supabase -> Authentication -> Emails
+-> SMTP**. Sign-in with Google does not need it.
+
 ### After changing any topic
 
 The site does not keep its own copy of the code. `docs/topics.js` is generated

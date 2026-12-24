@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- boot.js adds the fonts: a stylesheet linked here keeps the page white until it arrives. -->
-<noscript><link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
+<noscript><link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&family=Comic+Neue:wght@400;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="style.css">
 <!-- Set the theme before first paint, so a dark-mode reader never sees a white flash. -->
 <script>
@@ -168,6 +168,8 @@
   <h2 id="auth-title">Sign in</h2>
   <p class="auth-lede">Everything stays free to use either way &mdash;
      an account just remembers you between visits.</p>
+  <!-- Always here: the Google button makes a new account also under "Sign in". -->
+  <p id="auth-age" class="auth-lede">Accounts are for students aged 16 or over.</p>
 
   <p id="auth-setup" class="auth-setup" hidden>
     Sign-in is not switched on yet: add the project URL and anon key to
@@ -227,6 +229,7 @@
 <script src="account.js"></script>
 <script src="friends.js"></script>
 <script src="prompt.js"></script>
+<script src="privacy.js"></script>
 <script src="app.js"></script>
 <script src="nav.js"></script>
 <script type="module" src="auth.js"></script>

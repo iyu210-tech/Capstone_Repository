@@ -1057,6 +1057,9 @@
       var flatUnit = unslash(given);
       if (flatUnit !== String(given) && shortMatch(flatUnit, a, prompt, tol)) return true;
     }
+    // also: a second right answer, marked in every way as the first one is
+    // (worked out with g = 9.8). accept[] only holds other ways to write it.
+    if (a.also && shortMatch(given, { text: a.also }, prompt, tol)) return true;
     // Typed answers to the imported A–D questions are stored as "A: <option>".
     // The letter on its own, or the option itself, is the same answer. A key
     // with a second label ("A: 8.00 g; B: 0 g") is a list of results, not an option.
@@ -1195,8 +1198,8 @@
 
   // A short question that asks for several values at once can list them in
   // answer.parts, one box each: { label, value, tol, units } for a number,
-  // { label, choices: [...], correct } for a pick. answer.text stays the
-  // model answer shown with the solution.
+  // { label, choices: [...], correct } for a pick. also: a second right value
+  // with the same tol. answer.text stays the model answer shown with the solution.
   function hasParts(q) {
     return !!(q.answer && Array.isArray(q.answer.parts) && q.answer.parts.length);
   }
@@ -1209,7 +1212,9 @@
 
   function checkPart(p, raw, prompt) {
     if (p.choices) return { state: raw === p.correct ? "right" : "wrong" };
-    return checkNumber(raw, p.units, prompt, function (x) { return within(x, p); }) || { state: "note", text: NOT_A_NUMBER };
+    return checkNumber(raw, p.units, prompt, function (x) {
+      return within(x, p) || p.also !== undefined && within(x, { value: p.also, tol: p.tol, abs: p.abs });
+    }) || { state: "note", text: NOT_A_NUMBER };
   }
 
   // Is the stored answer in words, so that a student can say the same in other
@@ -1257,12 +1262,12 @@
     var id = "q" + (++uid);
     var started = Date.now();
     var missed = null, sameEl = null, hintsUsed = 0, recorded = false, solved = false, revealed = false, guideShown = false, guideAt = 0;
-    var hintBank = (opts.assist
-      ? ["Name what the question is asking before you reach for a formula. The marking guide says what this check scores."]
-      : []).concat(q.hints || []);
+    var hintBank = q.hints || [];
 
     var root = h("article.quiz", { "aria-labelledby": id + "-p", "data-q": q.id });
     if (opts.showMeta !== false) root.appendChild(meta(q, opts.showNode));
+    // The same for every question, so it is no hint and is not counted.
+    if (opts.assist) root.appendChild(h("p.quiz-tip", "Name what the question is asking before you reach for a formula. The marking guide says what this check scores."));
     root.appendChild(h("div.quiz-prompt", { id: id + "-p", html: q.prompt }));
 
     var form = h("form.quiz-form", { novalidate: true });

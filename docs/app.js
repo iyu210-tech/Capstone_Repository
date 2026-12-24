@@ -126,6 +126,7 @@
     else if (name === "friend" && p[1]) current = V.friend(view, p[1]);
     else if (name === "prompt") current = V.prompt(view);
     else if (name === "profile") current = V.profile(view);
+    else if (name === "privacy" && V.privacy) current = V.privacy(view);   // see privacy.js
     else current = V.missing(view, location.hash);
 
     var navKey = name === "friend" ? "friends" : name;

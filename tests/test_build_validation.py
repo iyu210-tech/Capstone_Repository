@@ -90,6 +90,7 @@ def test_missing_script(tmp_path, monkeypatch):
     (lambda d: question(d, "q-mcq")["choices"][1].pop("why"), "question q-mcq: wrong choice 'three' needs a 'why'"),
     (lambda d: question(d, "q-short")["answer"].pop("text"), "question q-short: short answers need answer.text"),
     (lambda d: question(d, "q-short")["answer"].update(accept="2"), "question q-short: answer.accept must be a list"),
+    (lambda d: question(d, "q-short")["answer"].update(also=["2"]), "question q-short: answer.also must be"),
     (lambda d: question(d, "q-short")["answer"]["parts"][0].pop("label"), "question q-short part 1: needs a label"),
     (lambda d: question(d, "q-short")["answer"]["parts"][0].update(value="2"),
      "question q-short part 1: numeric parts need a value"),

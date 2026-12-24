@@ -107,7 +107,7 @@ def question_faults(q):
     out = []
     answer = q.get("answer") or {}
     choices = [plain(c.get("text", "")) for c in q.get("choices") or []]
-    answers = [plain(t) for t in [answer.get("text", ""), *(answer.get("accept") or [])]]
+    answers = [plain(t) for t in [answer.get("text", ""), answer.get("also", ""), *(answer.get("accept") or [])]]
     prompt = plain(q.get("prompt", ""))
     steps = [plain(t) for t in [*(q.get("hints") or []), *(q.get("solution") or [])]]
 
@@ -303,6 +303,8 @@ def build_content(topic_ids):
             accept = a.get("accept", [])
             if accept is not None and not isinstance(accept, list):
                 errors.append(f"{where}: answer.accept must be a list of strings")
+            if "also" in a and (not isinstance(a["also"], str) or not a["also"].strip()):
+                errors.append(f"{where}: answer.also must be a second full answer")
             for i, part in enumerate(a.get("parts") or []):
                 pw = f"{where} part {i + 1}"
                 if not str(part.get("label", "")).strip():
@@ -310,7 +312,8 @@ def build_content(topic_ids):
                 if "choices" in part:
                     if part.get("correct") not in part["choices"]:
                         errors.append(f"{pw}: correct must be one of the choices")
-                elif not isinstance(part.get("value"), (int, float)) or not ("tol" in part or "abs" in part):
+                elif not isinstance(part.get("value"), (int, float)) or not ("tol" in part or "abs" in part) \
+                        or not isinstance(part.get("also", 0), (int, float)):
                     errors.append(f"{pw}: numeric parts need a value and a tol or abs")
         if "hidden" in q:
             # Left out of the site until its source is read; the value says why.

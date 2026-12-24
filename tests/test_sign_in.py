@@ -35,6 +35,7 @@ def test_a_library_that_fails_once_does_not_block_sign_in():
     assert r["failed"]["says"].startswith("Sign-in could not be loaded")
     assert r["failed"]["dead"] is False and r["failed"]["button"] == "Sign in"
     assert r["signedIn"] == "in" and r["addresses"] and r["version"]
+    assert r["failed"]["age"], "Google makes a new account from here too"
 
 
 def test_back_from_google():
@@ -48,6 +49,7 @@ def test_back_from_google():
 def test_links_from_mail():
     r = play("links_from_mail")
     assert r["recover"]["open"] and r["recover"]["title"] == "Choose a new password"
+    assert not r["recover"]["age"], "a new password makes no account"
     assert r["saved"] == [True, False, ["Password updated."]]
     for case in ("hash", "query", "device"):
         opened, says, address = r[case]
@@ -66,6 +68,13 @@ def test_signing_out():
 def test_sign_up_covers_an_address_that_is_taken():
     r = play("sign_up")
     assert "Account created" not in r["says"] and "already have an account" in r["says"]
+    assert r["age"]
+
+
+def test_when_no_email_can_be_sent_the_window_says_what_to_do():
+    none = "No email can be sent right now. Use Continue with Google, or try again in an hour."
+    wait = "Too many attempts. Wait a minute and try again."
+    assert play("no_mail") == [[none, none], [none, none], [wait, wait], [wait, wait]]
 
 
 def test_router():

@@ -14,7 +14,9 @@ const configured = Boolean(cfg.url && cfg.anonKey);
 // A reader who never signs in should not pay for the sign-in library, so
 // supabase-js is fetched on demand: when the dialog opens, or (checked
 // synchronously below, without loading anything) when a stored session says
-// this browser is already signed in.
+// this browser is already signed in. From then on the browser asks esm.sh for
+// the library and Supabase for the account. The one request to another company
+// on every visit is boot.js: the fonts, from Google. privacy.js tells students.
 //
 // One exact version, so the code that handles passwords only changes when
 // somebody changes this line and tries sign-in, sign-out and password reset.
@@ -70,6 +72,7 @@ const orRow = document.getElementById("auth-or");
 const switchRow = document.getElementById("auth-switch-row");
 const emailLabel = document.getElementById("auth-email-label");
 const passLabel = document.getElementById("auth-password-label");
+const ageLine = document.getElementById("auth-age");
 
 let supabase = null;
 let loading = null;
@@ -203,7 +206,7 @@ function setMode(next) {
   passLabel.textContent = recover ? "New password" : "Password";
   resetBtn.hidden = !signin;
   // Choosing a new password is one field and one button.
-  [googleBtn, orRow, switchRow, emailEl, emailLabel].forEach((el) => { el.style.display = recover ? "none" : ""; });
+  [ageLine, googleBtn, orRow, switchRow, emailEl, emailLabel].forEach((el) => { el.style.display = recover ? "none" : ""; });
   say("");
 }
 
@@ -216,6 +219,9 @@ function friendly(error) {
   if (/email not confirmed/i.test(m)) return "Check your email and click the confirmation link first.";
   if (/user already registered/i.test(m)) return "There is already an account with that email. Try signing in.";
   if (/password should be at least/i.test(m)) return "Passwords need to be at least 6 characters.";
+  // The project's own limit for emails lasts an hour, and without a mail service
+  // only its team gets any (README, Sign-in). Before the line for all limits.
+  if (/email rate limit|email.* not authorized/i.test(m)) return "No email can be sent right now. Use Continue with Google, or try again in an hour.";
   if (/rate limit|too many|only request this after/i.test(m)) return "Too many attempts. Wait a minute and try again.";
   if (/validate email|email address .*invalid/i.test(m)) return "That email address does not look right.";
   return window.Slime && Slime.account ? Slime.account.friendly(error) : "That did not work. Try again.";

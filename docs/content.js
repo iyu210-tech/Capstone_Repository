@@ -78150,7 +78150,8 @@ window.CONTENT = {
    ],
    "solution": [
     "At terminal speed, (𝜌_𝑠 − 𝜌_𝑓)𝑉𝑔 = 6𝜋𝜂𝑟𝑣 with 𝑉 = 4𝜋𝑟^3/3.",
-    "Therefore 𝑣 = 2𝑟^2(𝜌_𝑠 − 𝜌_𝑓)𝑔/(9𝜂) = 2(5.00 × 10^(−4))^2(1500)(9.81)/(9[0.200]) = 4.09 × 10^(−3) m s⁻¹."
+    "Therefore 𝑣 = 2𝑟^2(𝜌_𝑠 − 𝜌_𝑓)𝑔/(9𝜂) = 2(5.00 × 10^(−4))^2(1500)(9.81)/(9[0.200]) = 4.09 × 10^(−3) m s⁻¹.",
+    "With g = 9.8 you get 4.08 × 10^(−3) m s⁻¹."
    ],
    "misconceptions": [],
    "format": "short",
@@ -78340,7 +78341,8 @@ window.CONTENT = {
     "To stay at rest the upward friction would need to equal 𝑚𝑔 = 39.24 N, but its maximum static value is 𝜇𝑠𝑁 = 30.0 N.",
     "The block therefore slides downwards.",
     "Dynamic friction is then 𝜇𝑘𝑁 = 24.0 N upwards.",
-    "Taking downwards as positive, 𝑎 = (39.24 − 24.0)/4.00 = 3.81 m s⁻²."
+    "Taking downwards as positive, 𝑎 = (39.24 − 24.0)/4.00 = 3.81 m s⁻².",
+    "With g = 9.8 you get an acceleration of 3.80 m s⁻²."
    ],
    "misconceptions": [],
    "format": "short",
@@ -78350,7 +78352,8 @@ window.CONTENT = {
     "accept": [
      "It slides downwards with acceleration 3.81 m s-2",
      "It slides downwards with acceleration 3.81 m s^-2"
-    ]
+    ],
+    "also": "It slides downwards with acceleration 3.80 m s⁻²"
    },
    "syllabus": "A.2"
   },
@@ -78367,14 +78370,16 @@ window.CONTENT = {
     "If the common extension is 𝑥, equilibrium requires (𝑘_1 + 𝑘_2)𝑥 = 𝑚𝑔.",
     "Hence 𝑥 = 3.00(9.81)/(120+180) = 0.0981 m.",
     "Hooke's law then gives 𝐹_1 = 120(0.0981) = 11.772 N and 𝐹_2 = 180(0.0981) = 17.658 N.",
-    "Their sum is 29.43 N, equal to the weight."
+    "Their sum is 29.43 N, equal to the weight.",
+    "With g = 9.8 you get an extension of 0.0980 m and forces of 11.8 N and 17.6 N."
    ],
    "misconceptions": [],
    "format": "short",
    "skill": "calculation",
    "answer": {
     "text": "Extension 0.0981 m; spring forces 11.8 N and 17.7 N",
-    "accept": []
+    "accept": [],
+    "also": "Extension 0.0980 m; spring forces 11.8 N and 17.6 N"
    },
    "syllabus": "A.2"
   },
@@ -78392,14 +78397,16 @@ window.CONTENT = {
     "With upwards positive, 𝑇 + 𝐵 − 𝑚𝑔 = 𝑚𝑎.",
     "At rest, 𝑇 = 𝑚𝑔 − 𝐵 = 8.2404 N.",
     "With upward acceleration, 𝑇 = 𝑚(𝑔 + 0.800) − 𝐵 = 9.3924 N.",
-    "The buoyancy is unchanged because the displaced volume is unchanged."
+    "The buoyancy is unchanged because the displaced volume is unchanged.",
+    "With g = 9.8 you get 8.23 N at rest and 9.38 N when it accelerates upwards."
    ],
    "misconceptions": [],
    "format": "short",
    "skill": "calculation",
    "answer": {
     "text": "At rest: 8.24 N; accelerating upwards: 9.39 N",
-    "accept": []
+    "accept": [],
+    "also": "At rest: 8.23 N; accelerating upwards: 9.38 N"
    },
    "syllabus": "A.2"
   },
@@ -78478,7 +78485,8 @@ window.CONTENT = {
     "Zero vertical acceleration gives 𝑁 + 50.0 sin 30.0∘ − 𝑚𝑔 = 0, so 𝑁 = 78.48 − 25.0 = 53.48 N.",
     "The friction force is 𝜇_𝑘𝑁 = 13.37 N to the left.",
     "Therefore 𝑎 = (50.0 cos 30.0∘ − 13.37)/8.00 = 3.74 m s⁻².",
-    "Using 𝑁 = 𝑚𝑔 would incorrectly ignore the upward component of the rope force."
+    "Using 𝑁 = 𝑚𝑔 would incorrectly ignore the upward component of the rope force.",
+    "With g = 9.8 you get 𝑁 = 53.4 N and the same acceleration, 3.74 m s⁻²."
    ],
    "misconceptions": [],
    "format": "short",
@@ -78488,7 +78496,8 @@ window.CONTENT = {
     "accept": [
      "𝑁 = 53.5 N; 𝑎 = 3.74 m s-2 to the right",
      "𝑁 = 53.5 N; 𝑎 = 3.74 m s^-2 to the right"
-    ]
+    ],
+    "also": "𝑁 = 53.4 N; 𝑎 = 3.74 m s⁻² to the right"
    },
    "syllabus": "A.2"
   },
@@ -78579,14 +78588,16 @@ window.CONTENT = {
     "Horizontal equilibrium requires 𝑇_𝐿 cos 35.0∘ = 𝑇_𝑅 cos 55.0∘.",
     "Vertical equilibrium requires 𝑇_𝐿 sin 35.0∘ + 𝑇_𝑅 sin 55.0∘ = 5.00(9.81).",
     "Substituting 𝑇_𝑅 = 𝑇_𝐿 cos 35.0∘/cos 55.0∘ into the second equation gives 𝑇_𝐿 = 28.1339 N, then 𝑇_𝑅 = 40.1794 N.",
-    "The more nearly vertical string carries the larger tension."
+    "The more nearly vertical string carries the larger tension.",
+    "With g = 9.8 you get 28.1 N on the left and 40.1 N on the right."
    ],
    "misconceptions": [],
    "format": "short",
    "skill": "calculation",
    "answer": {
     "text": "Left tension 28.1 N; right tension 40.2 N",
-    "accept": []
+    "accept": [],
+    "also": "Left tension 28.1 N; right tension 40.1 N"
    },
    "syllabus": "A.2"
   },
@@ -78672,7 +78683,8 @@ window.CONTENT = {
     "Initially 𝑎 = (−6.00 + 3.924)/2.00 = −1.038 m s⁻².",
     "At 𝑥 = +0.0300 m, the spring force is −3.00 N, while friction remains +3.924 N.",
     "Thus 𝑎 = (−3.00 + 3.924)/2.00 = +0.462 m s⁻².",
-    "The block is then moving towards −𝑥 but slowing down."
+    "The block is then moving towards −𝑥 but slowing down.",
+    "With g = 9.8 you get −1.04 m s⁻² and then +0.460 m s⁻²."
    ],
    "misconceptions": [],
    "format": "short",
@@ -78684,7 +78696,8 @@ window.CONTENT = {
      "Initial acceleration −1.04 m s^-2; later acceleration +0.462 m s^-2",
      "Initial acceleration -1.04 m s⁻²; later acceleration +0.462 m s⁻²",
      "Initial acceleration -1.04 m s^-2; later acceleration +0.462 m s^-2"
-    ]
+    ],
+    "also": "Initial acceleration −1.04 m s⁻²; later acceleration +0.460 m s⁻²"
    },
    "syllabus": "A.2"
   },
@@ -78764,7 +78777,8 @@ window.CONTENT = {
     "Static friction can balance this, acting downhill.",
     "With a 2.50 kg hanging mass, the driving difference becomes 9.81 N, exceeding the static limit.",
     "Once moving, 𝑎 = (2.50𝑔 − 3.00𝑔 sin 30.0∘ − 0.200𝑁)/(3.00 + 2.50) = 0.856832 m s⁻².",
-    "For the descending mass, 2.50𝑔 − 𝑇 = 2.50𝑎, giving 𝑇 = 22.3829 N."
+    "For the descending mass, 2.50𝑔 − 𝑇 = 2.50𝑎, giving 𝑇 = 22.3829 N.",
+    "With g = 9.8 you get a friction force of 4.90 N, then 0.856 m s⁻² and 22.4 N."
    ],
    "misconceptions": [],
    "format": "short",
@@ -78773,7 +78787,8 @@ window.CONTENT = {
     "text": "Initially at rest, with friction 4.91 N down the incline; after adding mass, acceleration 0.857 m s⁻² with the hanging mass descending, and tension 22.4 N",
     "accept": [
      "Initially at rest, with friction 4.91 N down the incline; after adding mass, acceleration 0.857 m s^-2 with the hanging mass descending, and tension 22.4 N"
-    ]
+    ],
+    "also": "Initially at rest, with friction 4.90 N down the incline; after adding mass, acceleration 0.856 m s⁻² with the hanging mass descending, and tension 22.4 N"
    },
    "syllabus": "A.2"
   },
@@ -78822,7 +78837,8 @@ window.CONTENT = {
     "Lift-off begins when 𝑁 = 0, at 𝑡_0 = 19.62/10.0 = 1.962 s.",
     "After lift-off, the resultant rises linearly from zero to 30.0 − 19.62 = 10.38 N.",
     "Its triangular force–time area is 𝐽 = (1/2)(3.00 − 1.962)(10.38) = 5.38722 N s.",
-    "The upward speed at 3.00 s is J/m = 5.38722/2.00 = 2.69 m s⁻¹."
+    "The upward speed at 3.00 s is J/m = 5.38722/2.00 = 2.69 m s⁻¹.",
+    "With g = 9.8 you get 9.60 N, 1.96 s and 2.70 m s⁻¹."
    ],
    "misconceptions": [],
    "format": "short",
@@ -78832,7 +78848,8 @@ window.CONTENT = {
     "accept": [
      "Platform force 9.62 N; lift-off at 1.96 s; speed 2.69 m s-1",
      "Platform force 9.62 N; lift-off at 1.96 s; speed 2.69 m s^-1"
-    ]
+    ],
+    "also": "Platform force 9.60 N; lift-off at 1.96 s; speed 2.70 m s⁻¹"
    },
    "syllabus": "A.2"
   },
@@ -79131,7 +79148,8 @@ window.CONTENT = {
     "It is perpendicular to the tangential acceleration, so the required friction magnitude is 𝐹 = 𝑚√(𝑎_𝑟^2 + 𝑎_𝑡^2) = 900√(5.625^2 + 2.00^2) = 5372.98 N.",
     "Since 𝑁 = 𝑚𝑔, the friction limit is 𝜇_𝑠𝑚𝑔 = 5738.85 N; the required force does not exceed it.",
     "At the limit, 𝑎_𝑟^2 + 𝑎_(𝑡,max)^2 = (𝜇_𝑠𝑔)^2.",
-    "Thus 𝑎_(𝑡,max) = √((0.650 × 9.81)^2 − 5.625^2) = 3.00 m s⁻²."
+    "Thus 𝑎_(𝑡,max) = √((0.650 × 9.81)^2 − 5.625^2) = 3.00 m s⁻².",
+    "With g = 9.8 you get a limit of 5.73 kN and a deceleration of 2.99 m s⁻²."
    ],
    "misconceptions": [],
    "format": "short",
@@ -79140,7 +79158,8 @@ window.CONTENT = {
     "text": "Required friction 5.37 kN, below the 5.74 kN limit; maximum tangential deceleration 3.00 m s⁻²",
     "accept": [
      "Required friction 5.37 kN, below the 5.74 kN limit; maximum tangential deceleration 3.00 m s^-2"
-    ]
+    ],
+    "also": "Required friction 5.37 kN, below the 5.73 kN limit; maximum tangential deceleration 2.99 m s⁻²"
    },
    "syllabus": "A.2"
   },
@@ -79159,7 +79178,8 @@ window.CONTENT = {
     "The supplied identity shows that the denominator is largest at 𝜃 = tan^(−1) 𝜇_𝑠 = 30.9638∘, where it equals √(1 + 𝜇_𝑠^2).",
     "Thus 𝐹_(min) = 0.600(12.0)(9.81)/√(1 + 0.600^2) = 60.5664 N.",
     "At this force and angle, 𝑁 = 86.5588 N > 0.",
-    "Once sliding begins, friction becomes 𝜇_𝑘𝑁, so 𝑎 = [𝐹 cos 𝜃 − 0.400𝑁]/12.0 = 1.44265 m s⁻²."
+    "Once sliding begins, friction becomes 𝜇_𝑘𝑁, so 𝑎 = [𝐹 cos 𝜃 − 0.400𝑁]/12.0 = 1.44265 m s⁻².",
+    "With g = 9.8 you get 31.0∘, 60.5 N and 1.44 m s⁻²."
    ],
    "misconceptions": [],
    "format": "short",
@@ -79169,7 +79189,8 @@ window.CONTENT = {
     "accept": [
      "Optimal angle 31.0∘; minimum limiting force 60.6 N; initial sliding acceleration 1.44 m s-2",
      "Optimal angle 31.0∘; minimum limiting force 60.6 N; initial sliding acceleration 1.44 m s^-2"
-    ]
+    ],
+    "also": "Optimal angle 31.0∘; minimum limiting force 60.5 N; initial sliding acceleration 1.44 m s⁻²"
    },
    "syllabus": "A.2"
   },
@@ -79822,7 +79843,8 @@ window.CONTENT = {
    "solution": [
     "The spring initially stores (1/2) (160)(0.200)^2 = 3.20 J.",
     "At the summit, 𝐾 = 3.20 − 1.00 − (0.400)(9.81)(0.500) = 0.238 J > 0.",
-    "It therefore reaches the summit; 𝑣 = √(2(0.238)/0.400) = 1.09 m s⁻¹."
+    "It therefore reaches the summit; 𝑣 = √(2(0.238)/0.400) = 1.09 m s⁻¹.",
+    "With g = 9.8 you get 1.10 m s⁻¹."
    ],
    "misconceptions": [],
    "format": "short",
@@ -79832,7 +79854,8 @@ window.CONTENT = {
     "accept": [
      "It reaches the summit at 1.09 m s-1",
      "It reaches the summit at 1.09 m s^-1"
-    ]
+    ],
+    "also": "It reaches the summit at 1.10 m s⁻¹"
    },
    "syllabus": "A.3"
   },
@@ -79970,14 +79993,16 @@ window.CONTENT = {
     "The descending load transfers (600)(4.00) = 2400 J through the cable, so the electrical output is 0.800(2400) = 1920 J.",
     "Constant speed requires guide friction 𝑓 = 𝑚𝑔 − 600 = 135.75 N upward.",
     "It dissipates 𝑓(4.00) = 543 J.",
-    "Gravity supplies 2943 J, equal to the cable transfer plus the guide dissipation."
+    "Gravity supplies 2943 J, equal to the cable transfer plus the guide dissipation.",
+    "With g = 9.8 you get a guide dissipation of 540 J."
    ],
    "misconceptions": [],
    "format": "short",
    "skill": "calculation",
    "answer": {
     "text": "Electrical energy 1.92 kJ; guide dissipation 543 J",
-    "accept": []
+    "accept": [],
+    "also": "Electrical energy 1.92 kJ; guide dissipation 540 J"
    },
    "syllabus": "A.3"
   },
@@ -80381,7 +80406,8 @@ window.CONTENT = {
     "Descent releases 𝑚𝑔ℎ = (1200)(9.81)(40.0) = 470880 J.",
     "The generator receives 350000/0.800 = 437500 J, so guide friction dissipates 33380 J and 𝑓 = 33380/40.0 = 834.5 N.",
     "Ascent requires mechanical work 470880 + 33380 = 504260 J, drawing 504260/0.850 = 593247 J electrically.",
-    "Subtract the recovered 350000 J: the net consumption is 243 kJ."
+    "Subtract the recovered 350000 J: the net consumption is 243 kJ.",
+    "With g = 9.8 you get 823 N and 242 kJ."
    ],
    "misconceptions": [],
    "format": "short",
@@ -80394,7 +80420,8 @@ window.CONTENT = {
       "label": "Guide-friction force",
       "value": 835,
       "tol": 0.01,
-      "units": "N"
+      "units": "N",
+      "also": 823
      },
      {
       "label": "Net electrical energy",
@@ -81155,14 +81182,16 @@ window.CONTENT = {
     "Taking moments about the hinge eliminates the hinge force: (𝑇 sin 30.0∘)(3.00) = (12.0)(9.81)(1.50) + (18.0)(9.81)(2.50).",
     "This gives 𝑇 = 412.02 N.",
     "Horizontal equilibrium gives 𝐻_𝑥 = 𝑇 cos 30.0∘ = 356.82 N rightward.",
-    "Vertical equilibrium gives 𝐻_𝑦 = (12.0 + 18.0)(9.81) − 𝑇 sin 30.0∘ = 88.29 N upward."
+    "Vertical equilibrium gives 𝐻_𝑦 = (12.0 + 18.0)(9.81) − 𝑇 sin 30.0∘ = 88.29 N upward.",
+    "With g = 9.8 you get 𝑇 = 412 N and hinge force components of 356 N and 88.2 N."
    ],
    "misconceptions": [],
    "format": "short",
    "skill": "calculation",
    "answer": {
     "text": "𝑇 = 412 N; hinge force 357 N rightward and 88.3 N upward",
-    "accept": []
+    "accept": [],
+    "also": "𝑇 = 412 N; hinge force 356 N rightward and 88.2 N upward"
    },
    "syllabus": "A.4"
   },
@@ -81486,14 +81515,16 @@ window.CONTENT = {
    "solution": [
     "Initially, 𝐾 = (1/2)𝑀𝑣^2 + (1/2)((2/5)𝑀𝑅^2)(𝑣/𝑅)^2 = (7/10)𝑀𝑣^2.",
     "At the greatest height, both translational and angular speeds are zero, so 𝑀𝑔ℎ = (7/10)𝑀𝑣^2, giving ℎ = 0.700(3.00)^2/9.81 = 0.642 m.",
-    "In ideal rolling on a stationary surface the instantaneous contact point is at rest, so static friction transfers energy between translation and rotation without dissipating their total."
+    "In ideal rolling on a stationary surface the instantaneous contact point is at rest, so static friction transfers energy between translation and rotation without dissipating their total.",
+    "With g = 9.8 you get ℎ = 0.643 m."
    ],
    "misconceptions": [],
    "format": "short",
    "skill": "calculation",
    "answer": {
     "text": "ℎ = 0.642 m; ideal static friction does no work at the stationary contact point",
-    "accept": []
+    "accept": [],
+    "also": "ℎ = 0.643 m; ideal static friction does no work at the stationary contact point"
    },
    "syllabus": "A.4"
   },
@@ -81510,7 +81541,8 @@ window.CONTENT = {
     "Taking downward as positive for the mass, 𝑚𝑔 − 𝑇 = 𝑚𝑎, giving 𝑇 = 0.400(9.81 − 1.20) = 3.444 N.",
     "The pulley has 𝛼 = 𝑎/𝑅 = 1.20/0.0800 = 15.0 rad s⁻².",
     "Its resultant torque is 𝑇𝑅 − 0.0300 = 0.24552 N m, so 𝐼 = 0.24552/15.0 = 0.0164 kg m².",
-    "Using 𝑚𝑔𝑅 as the driving torque would incorrectly ignore the mass’s acceleration."
+    "Using 𝑚𝑔𝑅 as the driving torque would incorrectly ignore the mass’s acceleration.",
+    "With g = 9.8 you get 𝐼 = 0.0163 kg m²."
    ],
    "misconceptions": [],
    "format": "short",
@@ -81519,7 +81551,8 @@ window.CONTENT = {
     "text": "𝐼 = 0.0164 kg m²",
     "accept": [
      "𝐼 = 0.0164 kg m^2"
-    ]
+    ],
+    "also": "𝐼 = 0.0163 kg m²"
    },
    "syllabus": "A.4"
   },
@@ -81614,7 +81647,8 @@ window.CONTENT = {
     "Adding gives 𝑎 = (3.00 − 2.00)𝑔/[3.00 + 2.00 + 𝐼/𝑅^2] = 9.81/9.00 = 1.09 m s⁻².",
     "Thus 𝑇_𝐻 = 3.00(9.81 − 1.09) = 26.16 N and 𝑇_𝐿 = 2.00(9.81 + 1.09) = 21.8 N.",
     "Finally 𝑣 = √(2𝑎(0.500)) = 1.04 m s⁻¹.",
-    "The unequal tensions provide the pulley’s resultant torque."
+    "The unequal tensions provide the pulley’s resultant torque.",
+    "With g = 9.8 you get the same acceleration and speed, and tensions of 26.1 N and 21.8 N."
    ],
    "misconceptions": [],
    "format": "short",
@@ -81624,7 +81658,8 @@ window.CONTENT = {
     "accept": [
      "𝑎 = 1.09 m s-2; tensions 26.2 N on the heavy side and 21.8 N on the light side; 𝑣 = 1.04 m s-1",
      "𝑎 = 1.09 m s^-2; tensions 26.2 N on the heavy side and 21.8 N on the light side; 𝑣 = 1.04 m s^-1"
-    ]
+    ],
+    "also": "𝑎 = 1.09 m s⁻²; tensions 26.1 N on the heavy side and 21.8 N on the light side; 𝑣 = 1.04 m s⁻¹"
    },
    "syllabus": "A.4"
   },

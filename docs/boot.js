@@ -4,12 +4,13 @@
 (function () {
   "use strict";
 
-  // The two fonts. Linked in the page they keep it white while Google is slow or
-  // silent. Safari waits for a stylesheet added by script too, but not for one
-  // that is only for print, so it is made one for the screen when it is there.
+  // The three fonts; Comic Neue is for phones, which have no Comic Sans. Linked
+  // in the page they keep it white while Google is slow or silent. Safari
+  // waits for a stylesheet added by script too, but not for one that is only for
+  // print, so it is made one for the screen when it is there.
   var fonts = document.createElement("link");
   fonts.rel = "stylesheet";
-  fonts.href = "https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap";
+  fonts.href = "https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&family=Comic+Neue:wght@400;700&family=Montserrat:wght@400;500;600;700&display=swap";
   fonts.media = "print";
   fonts.addEventListener("load", function () { fonts.media = "all"; });
   document.head.appendChild(fonts);

@@ -45,9 +45,9 @@ def store(scenario):
     return json.loads(out.stdout)
 
 
-def cards(*items):
+def cards(*items, **more):
     data = [{"q": {"id": "p-t-1", "node": "p-t", "prompt": "Find it.", "solution": ["Work it out."],
-                   "hints": ["Think."], **q}, "steps": steps} for q, steps in items]
+                   "hints": ["Think."], **q}, "steps": steps, **more} for q, steps in items]
     out = subprocess.run(["node", "tests/quiz_harness.mjs"], input=json.dumps(data), capture_output=True,
                          text=True, encoding="utf-8", cwd=ROOT)
     assert out.returncode == 0, out.stderr[-800:]
@@ -214,6 +214,56 @@ def test_right_after_a_wrong_try_is_right_but_not_unaided():
     assert [r[k][3] for k in ("first", "again", "hint")] == [False, True, False]
     card, = cards((NUMBER, [["type", "15 kJ"], ["check"], ["retry"], ["type", "16 kJ"], ["check"]]))
     assert card["retried"] == [False, True] and card["told"] == [[False, False], [True, True]]
+
+
+# ----------------------------------------------- the general tip is no hint
+
+def test_the_tip_of_a_set_from_mistakes_is_not_counted_as_a_hint():
+    right = [["type", "16 kJ"], ["check"]]
+    review = {"opts": {"assist": True}, "mistakes": {"p-t-1": {"resolved": False}}}
+    plain, = cards((NUMBER, right))
+    tip, = cards((NUMBER, right), **review)
+    hint, = cards((NUMBER, [["hint"], *right]), **review)
+    assert plain["tip"] == [] and len(tip["tip"]) == 1
+    # It stands above the question, and Hint 1 is the question's own.
+    assert tip["order"][:2] == ["quiz-tip", "quiz-prompt"]
+    assert tip["hints"] == ["Hint 1 of 1"] and hint["hints"] == ["No more hints", "Think."]
+    assert tip["hinted"] == [0] and tip["told"] == [[True, False]] and not tip["open"]
+    assert hint["hinted"] == [1] and hint["told"] == [[True, True]] and hint["open"]
+
+
+# ------------------------------------------------- g = 9.8 as well as 9.81
+
+G = r"""
+const mark = (id, typed) => { const q = BANK.find((x) => x.id === id);
+  return Q.shortMatch(typed, q.answer, q.prompt, 0.005); };
+say({ marks: input.map(([id, typed]) => mark(id, typed)),
+  also: BANK.filter((q) => q.answer && q.answer.also).map((q) => [q.id, mark(q.id, q.answer.text), mark(q.id, q.answer.also),
+    q.solution[q.solution.length - 1]]) });
+"""
+
+
+def test_an_answer_worked_out_with_9_8_is_right_too():
+    cases = [("p-a-3-25", "It reaches the summit at 1.09 m s^-1", True),
+             ("p-a-3-25", "it reaches the summit at 1.10 m/s", True),
+             ("p-a-3-25", "It reaches the summit at 1.00 m s^-1", False),     # g = 10
+             ("p-a-2-24", "at rest 8.23 N, accelerating upwards 9.38 N", True),
+             ("p-a-2-24", "at rest 8.23 N, accelerating upwards 9.39 N", False),
+             ("p-a-2-24", "at rest 8.40 N, accelerating upwards 9.55 N", False),
+             ("p-a-4-22", "412 N; hinge force 356 N rightward and 88.2 N upward", True),
+             ("p-a-4-34", "0.0163 kg m^2", True), ("p-a-4-34", "I = 163 kg cm^2", True),
+             ("p-a-4-34", "0.0163 kg m", False), ("p-a-4-34", "0.0168 kg m^2", False)]
+    r = node(G, [c[:2] for c in cases])
+    assert r["marks"] == [c[2] for c in cases]
+    assert len(r["also"]) == 16
+    assert all(a and b and last.startswith("With g = 9.8 you get ") for _, a, b, last in r["also"]), r["also"]
+
+
+def test_a_box_can_hold_a_second_value():
+    q = next(q for q in json.loads((ROOT / "content/questions/physics.json").read_text(encoding="utf-8")) if q["id"] == "p-a-3-44")
+    r = cards(*[(q, [["type", a, b], ["check"]]) for a, b in
+                (("835", "243"), ("823", "242"), ("0.823 kN", "242 kJ"), ("1060", "250"), ("835", "250"), ("823 J", "242"))])
+    assert [c["attempts"][0] for c in r] == [True, True, True, False, False, False]
 
 
 # ------------------------------------------------------------------- kinds

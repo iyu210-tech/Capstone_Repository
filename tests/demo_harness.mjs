@@ -123,5 +123,5 @@ for (const s of job.steps || []) {
   } else for (let i = 0; i < (s.times || 1); i++) { calls = []; frame((clock += s.tick)); }
   out.push(snap());
 }
-process.stdout.write(JSON.stringify(out));
-process.exit(0);
+// Ends only after all of it is written: a pipe on Linux does not wait.
+process.stdout.write(JSON.stringify(out), () => process.exit(0));

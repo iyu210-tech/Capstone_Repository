@@ -58,7 +58,8 @@ function page(opt = {}) {
     },
     async signInWithPassword() { me.calls.push("password"); local.m[KEY] = SESSION; me.emit("SIGNED_IN", { user: USER }); return {}; },
     async signInWithOAuth() { me.calls.push("google"); return {}; },
-    async signUp() { return { data: { session: null, user: { identities: [] } } }; },
+    async signUp() { return me.errors.mail ? { data: {}, error: me.errors.mail } : { data: { session: null, user: { identities: [] } } }; },
+    async resetPasswordForEmail() { return { error: me.errors.mail || null }; },
     async updateUser(x) { me.calls.push("update:" + x.password); return {}; },
     async signOut(x) { me.calls.push("out:" + ((x && x.scope) || "global")); if (me.errors.signOut) return { error: new Error("offline") }; drop(); return { error: null }; },
   };
@@ -78,7 +79,7 @@ function page(opt = {}) {
   vm.runInContext("(function () {" + code + "\n}());", box);
   me.open = async () => { el("account").querySelector("button").click(); await tick(); };
   me.signIn = async () => { el("auth-email").value = "a@b.c"; el("auth-password").value = "secret12"; el("auth-form").submit(); await tick(30); };
-  me.window = () => ({ open: Boolean(el("auth-dialog").open), title: el("auth-title").textContent, button: el("auth-submit").textContent, dead: el("auth-submit").disabled, says: el("auth-msg").textContent });
+  me.window = () => ({ open: Boolean(el("auth-dialog").open), title: el("auth-title").textContent, button: el("auth-submit").textContent, dead: el("auth-submit").disabled, says: el("auth-msg").textContent, age: el("auth-age").style.display !== "none" });
   return me;
 }
 
@@ -157,6 +158,25 @@ const SCENARIOS = {
     p.el("auth-switch").click();
     await p.signIn();
     return p.window();
+  },
+  // R1222-Ian-136: what each refusal says, on sign-up and on the password reset
+  async no_mail() {
+    const out = [];
+    for (const m of ["email rate limit exceeded", "Email address \"a@b.c\" cannot be used as it is not authorized",
+      "Request rate limit reached", "For security purposes, you can only request this after 52 seconds."]) {
+      const p = page();
+      p.errors.mail = new Error(m);
+      await p.open();
+      p.el("auth-switch").click();
+      await p.signIn();
+      const says = p.window().says;
+      p.el("auth-switch").click();
+      p.el("auth-email").value = "a@b.c";
+      p.el("auth-reset").click();
+      await tick(30);
+      out.push([says, p.window().says]);
+    }
+    return out;
   },
   // R1222-Ian-147, 331, 05
   async router() {
