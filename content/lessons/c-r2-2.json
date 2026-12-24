@@ -62,19 +62,19 @@
       "answer": "More particles have E ≥ Ea, so successful collisions are more frequent."
     },
     {
-      "title": "Putting a number on it",
+      "title": "HL only: putting a number on it",
       "problem": "The fraction of particles with energy ≥ Ea is approximately e<sup>−Ea/RT</sup>. For Ea = 50 kJ mol⁻¹, by what factor does that fraction increase from 300 K to 310 K?",
       "steps": [
         {
-          "do": "At 300 K: e<sup>−50000 / (8.31 × 300)</sup> = e<sup>−20.05</sup> = 1.97 × 10⁻⁹",
+          "do": "At 300 K: e<sup>−50000 / (8.31 × 300)</sup> = e<sup>−20.056</sup> = 1.95 × 10⁻⁹",
           "why": "Convert Ea to J mol⁻¹ so it matches R."
         },
         {
-          "do": "At 310 K: e<sup>−19.41</sup> = 3.76 × 10⁻⁹",
-          "why": ""
+          "do": "At 310 K: e<sup>−50000 / (8.31 × 310)</sup> = e<sup>−19.409</sup> = 3.72 × 10⁻⁹",
+          "why": "The simulation shows the exact fraction, about 5 times larger; the ratio is nearly the same."
         },
         {
-          "do": "Ratio = 3.76 / 1.97 = 1.91",
+          "do": "Ratio = 3.72 / 1.95 = 1.91",
           "why": "Almost double, for a 3% rise in absolute temperature."
         }
       ],

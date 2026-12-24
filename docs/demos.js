@@ -1,6 +1,9 @@
-/* Browser ports of the Python visualizations.
-   The math here deliberately mirrors the .py files line for line, so the
-   animation and the code you download agree with each other. */
+/* Browser versions of the Python visualizations.
+   The science is the same as in the .py files, and tests/test_science_parity.py
+   checks that the numbers agree. The code is not a line-for-line copy: the best
+   launch angle is found by climbing instead of trying every angle, the reaction
+   rate curve is drawn against speed (the .py file draws it against energy too),
+   and the electron lesson is a page of its own, not a set of figures. */
 (function () {
   "use strict";
 
@@ -732,9 +735,14 @@
     });
     applyScale();
 
+    // Below the floor the curve leaves the graph (the plot clips it), so it
+    // must not be pressed onto the axis. log(0) has no value: any depth will do.
     function ymap(y) {
       if (!logY) return y;
-      return y <= 0 ? FLOOR : Math.max(FLOOR, Math.log(y) / Math.LN10);
+      return y <= 0 ? 3 * FLOOR : Math.log(y) / Math.LN10;
+    }
+    function times(r) {
+      return r >= 1000 || r < 0.01 ? sciHTML(r) + "</b> times" : r.toFixed(2) + "×</b>";
     }
 
     var vs = [];
@@ -795,16 +803,20 @@
       ctx.say(
         "At <b>" + Math.round(T) + " K</b>, <b>" + sciHTML(frac) +
         "</b> of molecules clear the barrier. That is <b>" +
-        (frac / base).toFixed(2) + "×</b> the fraction at 300 K. " +
+        times(frac / base) + " the fraction at 300 K. " +
         (logY
-          ? "On this log axis every gridline is 10×. Watch the shaded tail climb."
-          : "Notice how little the peak moves. The tail past Ea is far too small to see here, which is exactly why it needs a log axis.")
+          ? "Each step of 1 in the power on this axis is a factor of 10. Watch the shaded tail climb. " +
+            "On this scale you cannot compare areas. Read the number."
+          : frac < 0.01
+            ? "The tail past Ea is far too small to see here, which is exactly why it needs a log axis."
+            : "The shaded tail is the part that can react.")
       );
       ctx.setAlt(
         "Maxwell-Boltzmann speed distribution at " + Math.round(T) +
         " kelvin, with the area past the activation energy shaded. " +
         frac.toExponential(2) + " of molecules exceed the barrier, " +
-        (frac / base).toFixed(2) + " times the fraction at 300 kelvin."
+        (frac / base >= 1000 || frac / base < 0.01 ? (frac / base).toExponential(2) : (frac / base).toFixed(2)) +
+        " times the fraction at 300 kelvin."
       );
     }
 
@@ -828,7 +840,8 @@
   var AUFBAU = [
     [1, "s", 2], [2, "s", 2], [2, "p", 6], [3, "s", 2], [3, "p", 6],
     [4, "s", 2], [3, "d", 10], [4, "p", 6], [5, "s", 2], [4, "d", 10],
-    [5, "p", 6], [6, "s", 2], [4, "f", 14], [5, "d", 10], [6, "p", 6]
+    [5, "p", 6], [6, "s", 2], [4, "f", 14], [5, "d", 10], [6, "p", 6],
+    [7, "s", 2], [5, "f", 14], [6, "d", 10], [7, "p", 6]
   ];
   var ORB_EXCEPTIONS = { 24: { "4s": 1, "3d": 5 }, 29: { "4s": 1, "3d": 10 } };
 
@@ -896,6 +909,11 @@
       if (config[k] && config[k] !== (coreCfg[k] || 0)) parts.push(k + config[k]);
     }
     return (coreLabel ? coreLabel + " " : "") + parts.join(" ");
+  }
+
+  // The same string for the page, with raised numbers: 4s² 3d⁶.
+  function configText(config) {
+    return configString(config).replace(/([spdf])(\d+)/g, function (m, l, n) { return l + sup(n); });
   }
 
   function valenceKeys(config) {
@@ -1065,6 +1083,7 @@
     var ink = cssVar("--ink", "#000");
     var soft = cssVar("--ink-soft", "#666");
     var accent = cssVar("--accent", "#b4341f");
+    var onAccent = cssVar("--on-accent", "#fff");
     var border = cssVar("--border", "#ddd");
     var surface = cssVar("--surface", "#fff");
     var accentSoft = cssVar("--accent-soft", "#fbeeeb");
@@ -1089,10 +1108,12 @@
     fillOrder.forEach(function (k, i) { orderIndex[k] = i + 1; });
 
     var colOf = { s: 0, p: 1, d: 2, f: 3 };
-    var bw = 58, bh = 40;
-    var gapX = 26, gapY = 16;
+    // Four columns need 350 px at full size. On a phone the boxes share the width.
+    var small = w < 350;
+    var bw = small ? Math.floor((w - 52) / 4) : 58, bh = 40;
+    var gapX = small ? 8 : 26, gapY = 16;
     var gridW = 4 * bw + 3 * gapX;
-    var left = Math.max(40, (w - gridW) / 2);
+    var left = small ? 24 : Math.max(40, (w - gridW) / 2);
     var top = 28;
 
     var pos = {};
@@ -1112,40 +1133,22 @@
       return { done: idx < fillStep, cur: fillStep > 0 && idx === fillStep - 1 };
     }
 
+    // The lines go under the boxes; the heads are drawn after them.
+    function lineAlpha(group) {
+      return group.some(function (k) { return cellState(k).done; }) ? 0.95 : 0.45;
+    }
     diagonals.forEach(function (group) {
       if (group.length < 2) return;
       var a = pos[group[0]];
       var b = pos[group[group.length - 1]];
-      var dx = b.x - a.x, dy = b.y - a.y;
-      var len = Math.hypot(dx, dy) || 1;
-      var ux = dx / len, uy = dy / len;
-      var reach = Math.hypot(bw, bh) * 0.5;
-      var x0 = a.x - ux * reach;
-      var y0 = a.y - uy * reach;
-      var x1 = b.x + ux * reach;
-      var y1 = b.y + uy * reach;
-
-      var lit = group.some(function (k) {
-        return cellState(k).done || cellState(k).cur;
-      });
-
       g.save();
       g.strokeStyle = accent;
-      g.fillStyle = accent;
-      g.globalAlpha = lit ? 0.95 : 0.45;
+      g.globalAlpha = lineAlpha(group);
       g.lineWidth = 2.2;
-      g.lineCap = "round";
       g.beginPath();
-      g.moveTo(x0, y0);
-      g.lineTo(x1, y1);
+      g.moveTo(a.x, a.y);
+      g.lineTo(b.x, b.y);
       g.stroke();
-      var ang = Math.atan2(uy, ux);
-      g.beginPath();
-      g.moveTo(x1, y1);
-      g.lineTo(x1 - 10 * Math.cos(ang - 0.4), y1 - 10 * Math.sin(ang - 0.4));
-      g.lineTo(x1 - 10 * Math.cos(ang + 0.4), y1 - 10 * Math.sin(ang + 0.4));
-      g.closePath();
-      g.fill();
       g.restore();
     });
 
@@ -1181,25 +1184,44 @@
       var by = p.y - 6;
       g.beginPath();
       g.arc(bx, by, 8, 0, Math.PI * 2);
-      g.fillStyle = st.cur ? "#fff" : accent;
-      g.globalAlpha = st.cur || st.done ? 1 : 0.85;
+      g.fillStyle = st.cur ? onAccent : accent;
       g.fill();
-      g.globalAlpha = 1;
-      g.fillStyle = st.cur ? accent : "#fff";
+      g.fillStyle = st.cur ? accent : onAccent;
       g.font = "700 8px ui-sans-serif, system-ui, sans-serif";
       g.textAlign = "center";
       g.textBaseline = "middle";
       g.fillText(String(ord), bx, by + 0.5);
 
-      g.fillStyle = st.cur ? "#fff" : ink;
+      g.fillStyle = st.cur ? onAccent : ink;
       g.font = "700 12px ui-sans-serif, system-ui, sans-serif";
       g.textAlign = "center";
       g.textBaseline = "middle";
       g.fillText(key, p.x + 6, p.y - 7);
 
-      g.fillStyle = st.cur ? "rgba(255,255,255,0.9)" : soft;
+      g.fillStyle = st.cur ? onAccent : soft;
       g.font = "600 9px ui-sans-serif, system-ui, sans-serif";
       g.fillText(els, p.x + 2, p.y + 10);
+    });
+
+    // One arrow head per step, with its tip at the edge of the next box.
+    diagonals.forEach(function (group) {
+      for (var i = 1; i < group.length; i++) {
+        var a = pos[group[i - 1]], b = pos[group[i]];
+        var dx = b.x - a.x, dy = b.y - a.y;
+        var edge = Math.min(bw / 2 / Math.abs(dx), bh / 2 / Math.abs(dy));
+        var tx = b.x - dx * edge, ty = b.y - dy * edge;
+        var ang = Math.atan2(dy, dx);
+        g.save();
+        g.fillStyle = accent;
+        g.globalAlpha = lineAlpha(group);
+        g.beginPath();
+        g.moveTo(tx, ty);
+        g.lineTo(tx - 10 * Math.cos(ang - 0.4), ty - 10 * Math.sin(ang - 0.4));
+        g.lineTo(tx - 10 * Math.cos(ang + 0.4), ty - 10 * Math.sin(ang + 0.4));
+        g.closePath();
+        g.fill();
+        g.restore();
+      }
     });
   }
 
@@ -1238,7 +1260,7 @@
     }
 
     function configHTML(z, applyEx) {
-      return configString(fillAufbau(z, applyEx));
+      return configText(fillAufbau(z, applyEx));
     }
 
     function endingSubshell(z) {
@@ -1246,7 +1268,7 @@
       var keys = valenceKeys(cfg);
       if (!keys.length) return "";
       var last = keys[keys.length - 1];
-      return last + cfg[last];
+      return last + sup(cfg[last]);
     }
 
     /* ---------- 1. shapes ---------- */
@@ -1266,9 +1288,16 @@
       card.dataset.kind = kind;
       var label = document.createElement("span");
       label.className = "orb-shape-label";
-      label.textContent = { s: "s", px: "pₓ", py: "pᵧ", pz: "p_z" }[kind];
+      label.innerHTML = { s: "s", px: "p<sub>x</sub>", py: "p<sub>y</sub>", pz: "p<sub>z</sub>" }[kind];
       var c = document.createElement("canvas");
       c.width = 200; c.height = 160;
+      c.setAttribute("role", "img");
+      c.setAttribute("aria-label", {
+        s: "Drawing: a sphere around the nucleus.",
+        px: "Drawing: two lobes along the x-axis, left and right of the nucleus.",
+        py: "Drawing: two lobes along the y-axis, above and below the nucleus.",
+        pz: "Drawing: two lobes along the z-axis, drawn as a diagonal through the nucleus."
+      }[kind]);
       card.append(c, label);
       card.addEventListener("click", function () {
         selectedShape = kind;
@@ -1289,14 +1318,14 @@
           "Holds up to <b>two electrons of opposite spin</b> (↑↓).";
       }
       if (kind === "px") {
-        return "<b>pₓ</b>: lobes along the <b>x</b>-axis. With pᵧ and p_z → the p sublevel " +
+        return "<b>p<sub>x</sub></b>: lobes along the <b>x</b>-axis. With p<sub>y</sub> and p<sub>z</sub> → the p sublevel " +
           "(3 orbitals × 2 e⁻ = <b>6</b>). Each orbital holds two electrons of opposite spin.";
       }
       if (kind === "py") {
-        return "<b>pᵧ</b>: lobes along the <b>y</b>-axis. Same energy as pₓ and p_z in a free atom. " +
+        return "<b>p<sub>y</sub></b>: lobes along the <b>y</b>-axis. Same energy as p<sub>x</sub> and p<sub>z</sub> in a free atom. " +
           "Holds up to <b>two electrons of opposite spin</b>.";
       }
-      return "<b>p_z</b>: lobes along the <b>z</b>-axis. The three p orbitals are mutually perpendicular. " +
+      return "<b>p<sub>z</sub></b>: lobes along the <b>z</b>-axis. The three p orbitals are mutually perpendicular. " +
         "Holds up to <b>two electrons of opposite spin</b>.";
     }
 
@@ -1320,7 +1349,6 @@
     var pairBtn = document.createElement("button");
     pairBtn.type = "button";
     pairBtn.className = "orb-box-big";
-    pairBtn.setAttribute("aria-label", "Toggle electrons in orbital");
     var pairCap = document.createElement("canvas");
     pairCap.width = 120; pairCap.height = 140;
     pairBtn.appendChild(pairCap);
@@ -1356,6 +1384,11 @@
       g.textAlign = "center"; g.textBaseline = "top";
       g.fillText(paired + " / 2 electrons", w / 2, by + bh + 10);
 
+      pairBtn.setAttribute("aria-label", [
+        "One orbital, drawn as an empty box. Press to add an electron.",
+        "One orbital, drawn as a box with one arrow pointing up. Press to add the second electron.",
+        "One orbital, drawn as a box with two arrows, one up and one down. Press to clear it."
+      ][paired]);
       if (paired === 0) pairHint.innerHTML = "Empty orbital. Click to add the first electron (↑).";
       else if (paired === 1) pairHint.innerHTML = "One electron. A second is allowed only with <b>opposite spin</b> (↓). Click again.";
       else pairHint.innerHTML = "Full. Two electrons, paired spins. This orbital is done. Click to clear.";
@@ -1370,7 +1403,8 @@
       "3. Blocks, configurations, and the diagonal fill order",
       "Click an element to see its <b>electron configuration</b>. Color = which block is " +
       "being filled (s / p / d). Below that, step through the <b>diagonal Aufbau rule</b>. " +
-      "electrons do not fill in simple left-to-right table order."
+      "Electrons do not fill shell by shell: 4s comes before 3d. Read the table row by row, " +
+      "from left to right, and you get the fill order. Cr and Cu are the exceptions."
     );
 
     var legend = document.createElement("div");
@@ -1432,11 +1466,11 @@
           "<span class='orb-config-sym'>" + el.sym + "</span>" +
           "<span class='orb-config-z'>Z = " + el.z + " · " + el.block + "-block</span>" +
         "</div>" +
-        "<code class='orb-config-str'>" + configString(actual) + "</code>" +
+        "<code class='orb-config-str'>" + configText(actual) + "</code>" +
         "<p class='orb-config-end'>Last filled: <b>" + end + "</b>" +
           (isEx
             ? " · <span class='orb-warn'>exception</span>. Aufbau alone would give <code>" +
-              configString(naive) + "</code>"
+              configText(naive) + "</code>"
             : " · matches Aufbau") +
         "</p>";
 
@@ -1490,13 +1524,15 @@
     var diagHint = document.createElement("p");
     diagHint.className = "orb-diag-hint";
     diagHint.innerHTML =
-      "Follow the red arrows ↘. Circled numbers = fill order. " +
+      "Follow the green lines down to the left ↙. Circled numbers = fill order. " +
       "Each box also shows which elements fill that subshell. " +
       "Click any box, or use <b>Next</b> / <b>Previous</b>.";
     s3.appendChild(diagHint);
 
     var diagCanvas = document.createElement("canvas");
     diagCanvas.className = "orb-diag-canvas";
+    diagCanvas.setAttribute("role", "img");
+    diagCanvas.setAttribute("aria-label", "Diagonal chart: the order in which the subshells fill, from 1s upwards.");
     diagCanvas.width = 720;
     diagCanvas.height = 460;
     diagCanvas.style.cursor = "pointer";
@@ -1510,7 +1546,7 @@
       drawDiagonalChart(diagCanvas, fillStep);
       if (fillStep === 0) {
         diagNote.innerHTML =
-          "Start at <b>1s</b> (H–He). Read ↘ along each arrow, then jump to the next diagonal. " +
+          "Start at <b>1s</b> (H–He). Read ↙ along each arrow, then jump to the next diagonal. " +
           "Critical step: <b>4s (K–Ca) before 3d (Sc–Zn)</b>.";
       } else {
         var key = FILL_ORDER[fillStep - 1];
@@ -1584,7 +1620,7 @@
           "payback wins; for neighbours like V, Mn, Ni, Zn it does not.</p>" +
         "</div>" +
       "</div>" +
-      "<p class='orb-why-note'>IB shorthand: <b>half-full and full sublevels are especially stable</b>. " +
+      "<p class='orb-why-note'>IB shorthand: <b>half-full and full sublevels are especially stable</b>, " +
       "but only Cr (d⁵) and Cu (d¹⁰) in period 4 gain enough to rewrite the configuration.</p>";
     s4.appendChild(whyPrimer);
 
@@ -1661,7 +1697,7 @@
       });
       panel.appendChild(row);
       var cfg = document.createElement("code");
-      cfg.textContent = configString(config);
+      cfg.textContent = configText(config);
       panel.appendChild(cfg);
       var up = document.createElement("p");
       up.className = "orb-unpaired";
@@ -1682,8 +1718,8 @@
       drawBoxes(actualPanel, actual, "Real ground state", isEx ? ["4s", "3d"] : null);
 
       if (isEx) {
-        var from = configString(naive).replace("[Ar] ", "");
-        var to = configString(actual).replace("[Ar] ", "");
+        var from = configText(naive).replace("[Ar] ", "");
+        var to = configText(actual).replace("[Ar] ", "");
         transfer.innerHTML =
           "<div class='orb-transfer-eq'>" +
             "<code>[Ar] " + from + "</code>" +

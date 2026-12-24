@@ -5,6 +5,7 @@
   docs/content.js: the subject graph, lessons and question bank from content/,
                      validated so a typo in an id fails the build instead of
                      quietly leaving a dangling edge or an unanswerable question.
+                     A question with "hidden": "<reason>" stays in content/ only.
 
 Run:  python build_site.py
 """
@@ -70,6 +71,128 @@ def text_cleaner():
 
     clean.stats = stats
     return clean
+
+
+# Faults that copying from a PDF leaves in a question. build_content stops on them;
+# scripts/import_qbank.py brings a new question that has one in as hidden.
+# A unit is a row of these, each with a prefix and a power if it needs them: "kJ mol⁻¹", "V m⁻¹".
+UNITS = ("m|g|s|L|J|W|V|A|N|Pa|eV|Hz|C|F|H|T|Wb|Ω|mol|K|Bq|Gy|Sv|pc|bar|cal|"
+         "%|°|°C|rad|sr|cd|min|h|minutes|hours|day|days|yr|years|litres|u|c|ly|AU|atm|R⊙|L⊙|M⊙")
+UNIT_WORDS = {"unit", "units", "square unit", "square units", "cubic units", "dollars", "balloons"}
+UNIT_RE = re.compile(rf"(?:[fpnμmcdhkMGT]?(?:{UNITS})(?:\^?\(?-?\d\)?)?(?: ?[/·] ?| |$))+")
+# "the diagram below", "the graph is shown", never "the curve lies below the x-axis".
+PICTURE_RE = re.compile(
+    r"\b(?:graphs?|diagrams?|histograms?|box plots?|figures?|curves?|plots?|charts?|circuits?)(?: of [^ .]+)? (?:(?:is|are|as|given|drawn) )?"
+    r"(?:(?:shown )?below\b(?!:| (?:the|an?|its?|that|this|each|both|all|zero|[a-z]|\d+)\b)|shown\b(?! (?:to|that|below)\b))")
+LETTER_RE = re.compile(r"\b(?:[Oo]ption|[Aa]nswer|[Cc]hoice) [A-D]\b|\b[A-D] is (?:in)?correct\b|\bgiving [A-D]\.")
+
+
+def plain(x):
+    """The text with maths letters, raised digits and long minus signs made plain."""
+    return unicodedata.normalize("NFKC", str(x)).replace("\u2212", "-")
+
+
+def known_unit(unit):
+    u = plain(unit).strip()
+    return u in UNIT_WORDS or bool(UNIT_RE.fullmatch(u))
+
+
+def raised_unit(unit):
+    """m s-1 as the site prints it: m s⁻¹."""
+    return re.sub(r"(?<=[A-Za-zΩ])\^?\(?(-?\d)\)?", lambda m: m[1].translate(str.maketrans("-0123456789", "⁻⁰¹²³⁴⁵⁶⁷⁸⁹")), plain(unit))
+
+
+def question_faults(q):
+    """What is certainly wrong in this question's text or answer, as short sentences."""
+    out = []
+    answer = q.get("answer") or {}
+    choices = [plain(c.get("text", "")) for c in q.get("choices") or []]
+    answers = [plain(t) for t in [answer.get("text", ""), *(answer.get("accept") or [])]]
+    prompt = plain(q.get("prompt", ""))
+    steps = [plain(t) for t in [*(q.get("hints") or []), *(q.get("solution") or [])]]
+
+    for part in [answer, *(answer.get("parts") or [])]:
+        if part.get("units") and not known_unit(part["units"]):
+            out.append(f"unknown unit '{part['units']}' (if it is right, add it to UNITS in build_site.py)")
+    if q.get("format") == "numeric" and answer.get("value") == 0 and "abs" not in answer:
+        out.append("an answer of 0 needs an abs: a share of 0 leaves no room")
+    for t in answers + choices:
+        # Open intervals are also written ]1, 5].
+        t = re.sub(r"[\[\]]((?:[^\[\]()]|\([^()]*\))*,(?:[^\[\]()]|\([^()]*\))*)[\[\]]", r"[\1]", t)
+        if sum(map(t.count, "([")) != sum(map(t.count, ")]")):
+            out.append(f"a bracket stays open in '{t}'")
+        if re.search(r"[=(\[,/×^√]\s*$", t):
+            out.append(f"'{t}' is cut off")
+    if q.get("format") == "mcq":
+        if len(choices) not in (2, 4):   # 2: true or false
+            out.append(f"{len(choices)} choices instead of 4")
+        if len({re.sub(r"\s", "", c) for c in choices}) != len(choices):
+            out.append("two choices are the same")
+        out.extend(f"names a choice by letter, but the choices are shuffled: '{t[:60]}'"
+                   for t in steps if LETTER_RE.search(t))
+    if PICTURE_RE.search(prompt) and not re.search(r"<(?:img|svg)\b", prompt):
+        out.append("asks about a picture that is not there")
+    if any(re.search(r"\d ?m in(?:-1|[.,;)]|$)", t) for t in [prompt, *steps, *answers, *choices]):
+        out.append("'m in' instead of 'min'")
+    out.extend(f"a step is cut at '!': '{t[-40:]}'" for t in steps
+               if t.rstrip().endswith("!") and not re.search(r"[×*/+-] ?\d+!\s*$", t))
+    if str(q.get("id", "")).startswith("m-") and re.search(r"[)\]][2-9](?![\d.])", prompt):
+        out.append("a power behind a bracket is flat")
+    return out
+
+
+def question_doubts(q):
+    """True when two whole numbers stand side by side: a fraction bar may be lost there."""
+    texts = [q.get("prompt", ""), *(q.get("hints") or []), *(q.get("solution") or [])]
+    return any(re.search(r"(?<![\d./^×])\d{1,4} \d{1,4}(?![\d.]|/\d)", plain(t)) for t in texts)
+
+
+# A power, the limits of an integral or a sum, or the base of a logarithm that the
+# copying set flat: "× 104", "x2", "x 2", "e−x", "(x − 2) 2", "sec2(", "∫ 2 0", "i37",
+# "f −1(x)", "log 125(25)". Terms such as u4 and P3 are names, and so is x2 next to x1.
+FLAT_RE = re.compile("|".join((
+    r"× ?10(?:[1-9]|[−-]\d)",
+    r"(?<![A-Za-z_^\d])\d*[xyzthvw][2-9](?![\d.])",
+    r"(?<![A-Za-z])\d*r?e(?:[−-]?(?:\d|[xyt]\b)|i[(θπ])",
+    r"(?<![A-Za-z^])\d*e(?!at\b)(?:[a-z][xyt]\b|[a-z]x?\()",
+    r"(?<![A-Za-z_^])i\d",
+    r"\b(?:sin|cos|tan|sec|csc|cot)[2-9]",
+    r"\b(?:sin|cos|tan) [2-9] [xyz]\b",
+    r"\blog ?\d+ ?\(|\blog\d+ [a-z]\b|\blog[a-z]\b",
+    r"∫ ?[−-]?[\dπ][\dπ/]* [−-]?[\daπ]+ |∫ ?[A-Zab] [−-]?[\daπ]+ ",
+    r"\d ?[∑∏]|[∑∏] ?[a-z] ?=",
+    r"\bd[yfs]? d[xt]\b",
+    r"(?<!\([a-d])[)\]] [2-9](?=[ ,.)]|$)(?! (?:times|or|to|more|roots|values|solutions|points|decimal|significant|marks)\b)",
+    r"[)\]][−-]\d(?=[ ,.;)]|$)",
+    r"(?<![A-Za-z])[fgh] ?[−-]1 ?\(",
+    r"(?<![A-Za-z])[fgh]\(\d+\)(?:\(|= ?[−-]?\d*[fgh])",
+    r"(?<![A-Za-z])[cdkm]m[23]\b|(?<=\d) ?m[23]\b|\b(?:min|cm|kg|mol|s)[−-]\d\b",
+    r"(?<![A-Za-z_^\d])[xyz] [2-9](?=[ ,.)]|$)(?! ?=)(?! (?:mm|cm|km|m)\b(?! ?[=+−-]))",
+    r"(?<![A-Za-z^])e [2-9]?x(?![A-Za-z])",
+)))
+LETTERS_RE = re.compile("[\U0001d400-\U0001d7ff\u210e]")
+
+
+def flat_powers(q):
+    """Where the prompt or the printed answer still shows a flat power: a list of finds."""
+    if not str(q.get("id", "")).startswith("m-"):
+        return []
+    texts = [q.get("prompt", ""), (q.get("answer") or {}).get("text", "")]
+    texts = [LETTERS_RE.sub(lambda c: unicodedata.normalize("NFKC", c.group(0)), str(t)) for t in texts]
+
+    def is_name(t, m):
+        """x2 beside an x1, "v2 be the final velocity", "the event e2", the part "(ii) 4 people"."""
+        if m.group(0)[0] == ")" and re.search(r"(?<![A-Za-z\d)])\([iv]+$", t[:m.start()]):
+            return "(i)" in t and "(ii)" in t
+        # "z2 = 1 + i" gives a number. A square would ask for z itself.
+        if (re.fullmatch(r"z[2-9]", m.group(0)) and re.match(r" ?= ?[^,.;?=]*(?<![A-Za-z])\d*i\b", t[m.end():])
+                and not re.search(r"(?<![A-Za-z])z(?![A-Za-z_\d])|\b(?:solv|solution|root|equation)", " ".join(texts), re.I)):
+            return True
+        index = re.fullmatch(r"([a-z])[2-9]", m.group(0))
+        return index and (re.search(rf"(?<![A-Za-z]){index[1]}_?1(?!\d)", " ".join(texts))
+                          or re.match(r" (?:be|denotes?|is the)\b", t[m.end():])
+                          or re.search(r"\bevents? $", t[:m.start()]))
+    return [m.group(0) for t in texts for m in FLAT_RE.finditer(t) if not is_name(t, m)]
 
 
 def load(path):
@@ -189,7 +312,20 @@ def build_content(topic_ids):
                         errors.append(f"{pw}: correct must be one of the choices")
                 elif not isinstance(part.get("value"), (int, float)) or not ("tol" in part or "abs" in part):
                     errors.append(f"{pw}: numeric parts need a value and a tol or abs")
+        if "hidden" in q:
+            # Left out of the site until its source is read; the value says why.
+            if not str(q["hidden"]).strip():
+                errors.append(f"{where}: hidden needs a reason")
+        else:
+            errors.extend(f"{where}: {fault}" for fault in question_faults(q))
         q.setdefault("syllabus", nodes.get(q["node"], {}).get("syllabus", ""))
+
+    hidden = [q["id"] for q in questions if "hidden" in q]
+    questions = [q for q in questions if "hidden" not in q]
+    doubts = [q["id"] for q in questions if question_doubts(q)]
+    flat = [q for q in questions if flat_powers(q)]
+    # One power raised and the next one flat reads as a right line: those come first.
+    flat.sort(key=lambda q: "^" not in q["prompt"])
 
     lessons = {}
     for path in sorted((CONTENT / "lessons").glob("*.json")):
@@ -220,6 +356,14 @@ def build_content(topic_ids):
         "lessons": lessons,
         "questions": questions,
     }))
+    if hidden:
+        print(f"{len(hidden)} questions left out (hidden): {', '.join(hidden)}")
+    if doubts:
+        print(f"warning: {len(doubts)} questions still show two numbers side by side, "
+              f"often a lost fraction bar: {', '.join(doubts[:12])} ...")
+    if flat:
+        print(f"warning: {len(flat)} questions show a flat power in the prompt or the answer: "
+              + ", ".join(f"{q['id']} ({flat_powers(q)[0].strip()})" for q in flat))
     print("text clean-up: {ligatures} ligature characters, {words} broken words, "
           "{strings} whole strings, {glued} units run into words".format(**clean.stats))
 

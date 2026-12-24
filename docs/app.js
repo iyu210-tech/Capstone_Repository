@@ -19,6 +19,8 @@
   // That must not be treated as a page route.
   function isAuthCallback() {
     var h = location.hash || "", s = location.search || "";
+    // A page chosen from the menu while the address still carries the sign-in part.
+    if (/^#\/./.test(h)) return false;
     if (/(?:^|[?&#])(?:access_token|refresh_token|code|error|error_description|type)=/.test(h + s)) return true;
     if (/^#(?:access_token|error)=/.test(h)) return true;
     return false;
@@ -43,9 +45,50 @@
     return { parts: path.split("/").filter(Boolean), params: params };
   }
 
+  // True while somebody is in the middle of a question or a test on this page.
+  var typed = false;
+  function quizTouched(e) {
+    if (e.target.closest && e.target.closest(".quiz, textarea")) typed = true;
+  }
+  view.addEventListener("input", quizTouched);
+  view.addEventListener("click", quizTouched);
+  Slime.midWork = function () { return typed || Boolean(view.querySelector(".session-head")); };
+
+  // The Lanyard and Friends are about the account, so they wait for nobody else.
+  Slime.needsUser = function () { return /^#\/(profile|friends?)(\/|$)/.test(location.hash); };
+
+  // Draws the same page again, for new data, without losing the place on it.
+  Slime.refresh = function () {
+    var y = window.scrollY;
+    route();
+    window.scrollTo(0, y);
+  };
+
+  /* One line under the header for what the student has to know until it is
+     over: Slime.note(key, text, button label, action). No text takes it away. */
+  var notes = {}, noteBox = document.getElementById("note");
+  Slime.note = function (key, text, label, action) {
+    if (text) notes[key] = { text: text, label: label, action: action };
+    else delete notes[key];
+    if (!noteBox) return;
+    var n = notes.load || notes.save || notes.out || notes.storage;
+    noteBox.hidden = !n;
+    noteBox.textContent = "";
+    if (!n) return;
+    noteBox.appendChild(Slime.ui.h("p", n.text,
+      n.label ? " " : null,
+      n.label ? Slime.ui.h("button.btn", { type: "button", onclick: n.action }, n.label) : null));
+  };
+  window.addEventListener("slime:nostorage", function () {
+    if (Slime.store.ledger() === "browser") {
+      Slime.note("storage", "This browser cannot save your progress. Sign in, or export it on the Progress page.");
+    }
+  });
+
   function route() {
     if (current && current.destroy) current.destroy();
     current = null;
+    typed = false;
 
     // Auth tokens live in the hash until auth.js consumes them. Show home
     // rather than a 404 that prints the token string on screen.
@@ -89,6 +132,9 @@
       if (navKey === "prompt" || navKey === "progress" || navKey === "friends") moreBtn.setAttribute("aria-current", "page");
       else moreBtn.removeAttribute("aria-current");
     }
+    // The two buttons of the phone bar stand for the pages behind them.
+    markButton("mnav-more-btn", navKey === "questions" || navKey === "prompt" || navKey === "friends");
+    markButton("mnav-account", navKey === "profile");
     var brand = document.querySelector(".brand");
     if (brand) {
       if (!p[0] || name === "home") brand.setAttribute("aria-current", "page");
@@ -104,6 +150,22 @@
     booted = true;
   }
   Slime.route = route;
+
+  function markButton(id, on) {
+    var b = document.getElementById(id);
+    if (!b) return;
+    if (on) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");
+  }
+
+  // The skip link must not go through the address: every #... there is a page.
+  var skip = document.querySelector(".skip-link");
+  if (skip) {
+    skip.addEventListener("click", function (e) {
+      e.preventDefault();
+      view.focus({ preventScroll: true });
+      window.scrollTo(0, 0);
+    });
+  }
 
   /* header search */
   var form = document.getElementById("head-search");
@@ -130,6 +192,32 @@
   if (themeBtn) themeBtn.addEventListener("click", Slime.ui.cycleTheme);
   Slime.ui.applyTheme();
 
-  window.addEventListener("hashchange", route);
-  route();
+  /* Back and Forward return to the place on the page; a clicked link starts at
+     the top. Each entry of the history carries a number, its place is kept here. */
+  var SPOTS_KEY = "slimeib:spots";
+  var spots = {}, spot = 0;
+  try { spots = JSON.parse(sessionStorage.getItem(SPOTS_KEY)) || {}; } catch (e) { /* private mode */ }
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+
+  function enter() {
+    var known = history.state && history.state.spot;
+    route();
+    if (known) spot = known;
+    else {
+      spot = Date.now();
+      while (spots[spot] !== undefined) spot++;
+      spots[spot] = 0;
+      history.replaceState({ spot: spot }, "");
+    }
+    if (known && spots[spot]) window.scrollTo(0, spots[spot]);
+  }
+  window.addEventListener("hashchange", function () {
+    spots[spot] = window.scrollY;
+    enter();
+  });
+  window.addEventListener("pagehide", function () {
+    spots[spot] = window.scrollY;
+    try { sessionStorage.setItem(SPOTS_KEY, JSON.stringify(spots)); } catch (e) { /* private mode */ }
+  });
+  enter();
 })();

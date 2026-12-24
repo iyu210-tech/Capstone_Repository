@@ -20,8 +20,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT))
-import build_site  # noqa: E402  (after the path fix, so it runs from anywhere)
+
+# A topic's name is its folder, its id and its address: lowercase words joined by hyphens.
+ID_PATTERN = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
 # The subject names the site already uses, so a new topic lands under the
 # same filter chip as the others in its folder.
@@ -162,7 +163,7 @@ def main(argv=None):
 
     root = args.root.resolve()
     name, group = args.topic_name, args.subject_folder.strip("/")
-    if not build_site.ID_PATTERN.match(name):
+    if not ID_PATTERN.match(name):
         raise SystemExit(f"topic name {name!r} must be lowercase words joined by hyphens "
                          "- it becomes the folder, the id and the URL t/<name>/")
     if not re.match(r"^[a-z0-9][a-z0-9-]*$", group):
@@ -206,9 +207,6 @@ def main(argv=None):
             "hard_bit": "TODO: what students can do mechanically but do not actually see.",
             "shows": "TODO: what the figure or animation makes visible.",
         }
-        # The same check the build runs, before topics.json is touched, so a
-        # scaffold that would break the site never gets as far as the file.
-        build_site.validate(topics + [entry], root)
     except BaseException:
         shutil.rmtree(folder)
         raise
@@ -228,7 +226,4 @@ def main(argv=None):
 
 
 if __name__ == "__main__":
-    try:
-        sys.exit(main())
-    except build_site.BuildError as e:
-        sys.exit(f"new_topic.py: {e}")
+    sys.exit(main())

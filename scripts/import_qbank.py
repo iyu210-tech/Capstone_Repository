@@ -4,17 +4,28 @@
 Reads extracted text from /tmp/qbank/{math,physics,chemistry}.txt when present,
 otherwise extracts from the PDF paths below with pypdf.
 
+A question that content/questions already holds is never overwritten: its text
+was repaired by hand after the first import. Only new ids are added, and a new
+question whose text came out damaged is added with "hidden".
+
 Run:  python3 scripts/import_qbank.py
 """
 
 from __future__ import annotations
 
 import json
+import math
 import re
 import shutil
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+import build_site  # noqa: E402  (the units and the text checks)
+
 CONTENT = ROOT / "content"
 TMP = Path("/tmp/qbank")
 
@@ -139,10 +150,8 @@ def clean_prompt(text: str) -> str:
         t,
         flags=re.I,
     )
-    t = re.sub(r"(\d(?:\.\d+)?\s*m)in\b", r"\1 in", t)  # 16.0 min → 16.0 m in
     t = re.sub(r"(\d(?:\.\d+)?\s*m)to\b", r"\1 to", t)
-    # Formula glued to "in a/the": NaClin a → NaCl in a
-    t = re.sub(r"([A-Za-z0-9\)])in\s+(a|an|the)\b", r"\1 in \2", t)
+    # Never split "in" off here: it broke "min", "explain the" and "contain a".
     # Unit glued to "of": 5.585 gof → 5.585 g of
     t = re.sub(r"\b(g|kg|mg|mol|cm3|dm3|kJ|J)of\b", r"\1 of", t)
     for a, b in TITLE_FIXES:
@@ -210,7 +219,7 @@ def first_sentence(text: str) -> str:
     text = re.sub(r"\s+", " ", text).strip()
     if not text:
         return "Use the definitions and methods from this topic."
-    m = re.search(r"(.+?[.!?])(\s|$)", text)
+    m = re.search(r"(.+?[.?])(\s|$)", text)  # not at "!": 4! is a factorial
     s = m.group(1).strip() if m else text
     if len(s) > 220:
         s = s[:217].rstrip() + "…"
@@ -219,13 +228,14 @@ def first_sentence(text: str) -> str:
 
 def parse_numeric_answer(ans: str):
     """Return (value, units, tol) or None if not a plain numeric answer."""
-    s = ans.strip()
-    s = s.replace("−", "-").replace("–", "-").replace(",", "")
+    s = ans.strip().rstrip(".")
+    s = s.replace("−", "-").replace("–", "-")
+    s = re.sub(r"(?<=\d),(?=\d{3}(?!\d))", "", s)  # 12,000 but not "3, 4" or "2,2-"
     # Strip trailing MC letter decorations like "B: 50.0 m east"
     if re.match(r"^[A-D]\s*:", s, re.I):
         return None
     # Pure scientific notation kept as short (exact form).
-    if re.search(r"10\s*[−\-]?\s*\d|×\s*10|x\s*10", s, re.I):
+    if re.search(r"(?<![\d.])10\s*[-^]\s*\d|×\s*10|x\s*10", s, re.I):
         return None
     # Number optionally with units; reject if lots of letters that aren't unit-like.
     m = re.match(
@@ -236,11 +246,11 @@ def parse_numeric_answer(ans: str):
         return None
     value = float(m.group(1).replace(" ", ""))
     units = m.group(2).strip()
-    # Reject multi-word conceptual answers mistaken for units.
-    if units and re.search(r"\b(and|or|the|of|is|are|which|when)\b", units, re.I):
+    # What follows the number must be a unit we know: "1/3", "3, 4", "8/ln 3" and
+    # "2-methylpropane" are typed answers, not the number they begin with.
+    if units and not build_site.known_unit(units):
         return None
-    if len(units) > 24:
-        return None
+    units = build_site.raised_unit(units)
     # Relative tolerance suited to 3 s.f. answers.
     tol = 0.005 if value != 0 else None
     abs_tol = 0.01 if value == 0 else None
@@ -250,18 +260,36 @@ def parse_numeric_answer(ans: str):
     else:
         out["abs"] = abs_tol
     if units:
-        # Keep compact unit tokens; drop trailing prose after first clause.
-        units = re.split(r"\s{2,}|;", units)[0].strip()
         out["units"] = units
     return out
 
 
-def short_accepts(text: str) -> list[str]:
+_PLACES = {w: n for n, w in enumerate("one two three four five six".split(), 1)}
+
+
+def asked_precision(prompt: str, value: float) -> float | None:
+    """One unit of the place the question asks for ("to the nearest 0.01" -> 0.01)."""
+    t = build_site.plain(prompt)
+    m = re.search(r"nearest (0\.0*1)\b", t)
+    if m:
+        return float(m.group(1))
+    m = re.search(r"\b(one|two|three|four|five|six|[1-6]) (decimal|d\.?p|significant)", t)
+    if m:
+        n = _PLACES.get(m.group(1)) or int(m.group(1))
+        if m.group(2) != "significant":
+            return round(10.0 ** -n, n)
+        return 10.0 ** (math.floor(math.log10(abs(value))) - n + 1) if value else None
+    return 1.0 if re.search(r"nearest (?:whole|integer|currency unit|degree|year|month|day)", t) else None
+
+
+def short_accepts(text: str, prompt: str = "") -> list[str]:
     accepts = []
     t = text.strip()
     # (aq) ↔ aq
     if t.startswith("(") and t.endswith(")"):
-        accepts.append(t[1:-1])
+        # The brackets of an interval are part of the answer.
+        if not re.search(r"∞|[<>≤≥]|\b(?:interval|domain|range|values)\b", t + " " + prompt):
+            accepts.append(t[1:-1])
     elif re.fullmatch(r"[a-zA-Z]{1,4}", t):
         accepts.append(f"({t})")
     # × / x / * between powers of ten
@@ -274,12 +302,14 @@ def short_accepts(text: str) -> list[str]:
 
 
 def split_mc_choices(body: str) -> list[dict] | None:
-    # Prefer lettered choices A. … B. …
-    parts = re.split(r"(?=(?:^|\s)([A-D])\.\s)", body)
-    # Manual scan
-    matches = list(re.finditer(r"(?:^|\s)([A-D])\.\s+", body))
-    if len(matches) < 2:
+    # The choices are the last "A. B. C. D." in this order: an "A." or "C." in the
+    # prompt itself ("the balls A. and B.") is not one of them.
+    found = list(re.finditer(r"(?:^|\s)([A-D])\.\s+", body))
+    runs = [found[i:i + 4] for i in range(len(found) - 3)
+            if "".join(m.group(1) for m in found[i:i + 4]) == "ABCD"]
+    if not runs:
         return None
+    matches = runs[-1]
     choices = []
     for i, m in enumerate(matches):
         letter = m.group(1)
@@ -288,7 +318,7 @@ def split_mc_choices(body: str) -> list[dict] | None:
         text = clean_prompt(body[start:end])
         text = re.sub(r"\s*Solution p\.\s*\d+\s*$", "", text, flags=re.I).strip()
         if text:
-            choices.append({"letter": letter, "text": text})
+            choices.append({"letter": letter, "text": text, "start": m.start()})
     return choices if len(choices) >= 2 else None
 
 
@@ -537,24 +567,40 @@ def build_graph(topics: list[dict]) -> dict:
     }
 
 
+# A line that only goes on with the answer: digits and signs, no words ("7 15", "(x − 2)").
+_ANSWER_GOES_ON = re.compile(r"[\d\s.,;:()\[\]{}|+\-−±×⋅/=<>≤≥√π∞∪∩%]*(?:[^\W\d_](?![^\W\d_])[\d\s.,;:()\[\]{}|+\-−±×⋅/=<>≤≥√π∞∪∩%]*)*$")
+
+
+def split_answer(body: str) -> tuple[str, str]:
+    """(answer, reasoning). An answer with a fraction, a root or an open bracket
+    runs on over the next lines of the PDF text."""
+    am = re.search(r"Answer:\s*(.+?)(?:\n|$)", body)
+    if not am:
+        return "", body
+    answer, rest = am.group(1), body[am.end():].strip().split("\n")
+    while rest and rest[0].strip():
+        t = build_site.plain(answer)
+        cut = (sum(map(t.count, "([{")) > sum(map(t.count, ")]}"))
+               or re.search(r"[=(\[,+\-/×⋅^√]\s*$", t))
+        if not cut and not _ANSWER_GOES_ON.match(build_site.plain(rest[0]).strip()):
+            break
+        answer += " " + rest.pop(0).strip()
+    return clean_prompt(answer), "\n".join(rest).strip()
+
+
 def parse_solution_map(text: str, header_re: re.Pattern) -> dict[tuple[str, str], dict]:
     blocks = parse_blocks(text, header_re)
     out = {}
     for b in blocks:
         code, num = b["code"], b["num"]
         body = b["body"]
-        # Answer line
-        am = re.search(r"Answer:\s*(.+?)(?:\n|$)", body)
-        answer = clean_prompt(am.group(1)) if am else ""
-        reason = body
-        if am:
-            reason = body[am.end() :].strip()
+        answer, reason = split_answer(body)
         reason = clean_prompt(reason)
         # Split into solution steps by sentences (keep compact).
         steps = []
         if reason:
-            parts = re.split(r"(?<=[.!?])\s+", reason)
-            steps = [p.strip() for p in parts if p.strip()][:6]
+            parts = re.split(r"(?<=[.?])\s+", reason)  # all of them, and not at 4!
+            steps = [p.strip() for p in parts if p.strip()]
         if not steps:
             steps = [f"The answer is {answer}."] if answer else ["See the worked solution in the source book."]
         out[(code, num)] = {
@@ -639,6 +685,10 @@ def classify_and_build_question(
     # Strip leading "A:" style from non-mc solutions that reuse letter form.
     numeric = parse_numeric_answer(answer_text)
     if numeric and kind != "force_short":
+        place = asked_precision(prompt, numeric["value"])
+        if place:
+            numeric.pop("tol", None)
+            numeric["abs"] = place
         base.update(
             {
                 "format": "numeric",
@@ -652,7 +702,7 @@ def classify_and_build_question(
         {
             "format": "short",
             "skill": "calculation" if re.search(r"\d", answer_text) else "concept",
-            "answer": {"text": answer_text, "accept": short_accepts(answer_text)},
+            "answer": {"text": answer_text, "accept": short_accepts(answer_text, prompt)},
         }
     )
     return base
@@ -736,9 +786,7 @@ def import_science(text: str, topics: list[dict], subject: str) -> list[dict]:
         prompt = body
         if choices:
             # Prompt is text before first choice.
-            m = re.search(r"(?:^|\s)([A-D])\.\s+", body)
-            if m:
-                prompt = body[: m.start()]
+            prompt = body[: choices[0]["start"]]
         q = classify_and_build_question(
             qid=f"{topic['node_id']}-{num}",
             node_id=topic["node_id"],
@@ -819,6 +867,25 @@ def fix_prompts(questions: list[dict]) -> list[dict]:
     return questions
 
 
+def keep_known(imported: list[dict], stored: list[dict]) -> list[dict]:
+    """The questions to write: what content/questions holds stays as it is, with
+    every repair, answer box and "hidden" mark; only questions with a new id are
+    added. A new one whose text or answer came out damaged is added hidden."""
+    known = {q["id"] for q in stored}
+    out = list(stored)
+    for q in imported:
+        if q["id"] in known:
+            continue
+        faults = build_site.question_faults(q)
+        if re.search(r"\d \d", build_site.plain((q.get("answer") or {}).get("text", ""))):
+            faults.append("two numbers side by side in the answer")
+        if faults:
+            q = {**q, "hidden": "Import: " + "; ".join(faults)}
+            print(f"  hidden {q['id']}: {'; '.join(faults)}")
+        out.append(q)
+    return out
+
+
 def write_json(path: Path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
@@ -861,8 +928,11 @@ def main():
         for q in extra:
             if q["id"] not in have:
                 imported.append(q)
-        write_json(CONTENT / "questions" / f"{subject}.json", fix_prompts(drop_question_headings(imported)))
-        print(f"  {subject}: {len(imported)} questions")
+        path = CONTENT / "questions" / f"{subject}.json"
+        stored = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+        questions = keep_known(fix_prompts(drop_question_headings(imported)), stored)
+        write_json(path, questions)
+        print(f"  {subject}: {len(questions)} questions, {len(questions) - len(stored)} new")
 
     migrate_lessons()
     print("done. Next: python3 build_site.py")

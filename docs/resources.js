@@ -23,9 +23,9 @@
 
     { subjects: ["physics"], clusters: ["A"], name: "The Physics Classroom: 1-D kinematics", url: "https://www.physicsclassroom.com/class/1DKin", note: "Motion graphs and the equations of motion." },
     { subjects: ["physics"], clusters: ["A"], name: "PhET: Projectile Motion", url: "https://phet.colorado.edu/en/simulations/projectile-motion", note: "Launch angle, speed, and air resistance." },
-    { subjects: ["physics"], clusters: ["B"], name: "The Physics Classroom: Thermal physics", url: "https://www.physicsclassroom.com/class/thermalP", note: "Heat, temperature, and the gas laws." },
-    { subjects: ["physics"], clusters: ["C"], name: "PhET: Waves Intro", url: "https://phet.colorado.edu/en/simulations/waves-intro", note: "Frequency, amplitude, and interference." },
-    { subjects: ["physics"], clusters: ["C"], name: "PhET: Hooke's Law", url: "https://phet.colorado.edu/en/simulations/hookes-law", note: "Mass, spring constant, and period." },
+    { subjects: ["physics"], clusters: ["B"], name: "The Physics Classroom: Thermal physics", url: "https://www.physicsclassroom.com/class/thermalP", note: "Heat and temperature." },
+    { subjects: ["physics"], clusters: ["C"], name: "PhET: Waves Intro", url: "https://phet.colorado.edu/en/simulations/waves-intro", note: "Frequency, wavelength, and amplitude." },
+    { subjects: ["physics"], clusters: ["C"], name: "PhET: Masses and Springs", url: "https://phet.colorado.edu/en/simulations/masses-and-springs", note: "Mass, spring constant, and period." },
     { subjects: ["physics"], clusters: ["D"], name: "HyperPhysics", url: "http://hyperphysics.phy-astr.gsu.edu/hbase/index.html", note: "Short reference pages, with the formula and a diagram." },
     { subjects: ["physics"], clusters: ["E"], name: "PhET: Alpha Decay", url: "https://phet.colorado.edu/en/simulations/alpha-decay", note: "Random decay beside a smooth half-life curve." },
     { subjects: ["physics"], name: "OpenStax University Physics Volume 1", url: "https://openstax.org/details/books/university-physics-volume-1", note: "A free textbook for mechanics and waves." },
@@ -33,10 +33,11 @@
     { subjects: ["chemistry"], clusters: ["S1"], name: "PhET: Build an Atom", url: "https://phet.colorado.edu/en/simulations/build-an-atom", note: "Protons, neutrons, electrons, and the symbol." },
     { subjects: ["chemistry"], clusters: ["S1"], name: "Chemguide: electronic structure", url: "https://www.chemguide.co.uk/atoms/properties/elstructs.html", note: "Orbitals and the order they fill." },
     { subjects: ["chemistry"], clusters: ["S2"], name: "Chemguide: bonding menu", url: "https://www.chemguide.co.uk/atoms/bondingmenu.html", note: "Ionic, covalent, and intermolecular bonds." },
-    { subjects: ["chemistry"], clusters: ["R1"], name: "Chemguide: energetics menu", url: "https://www.chemguide.co.uk/physical/energeticsmenu.html", note: "Enthalpy, Hess's law, and entropy." },
+    { subjects: ["chemistry"], clusters: ["R1"], name: "Chemguide: energetics menu", url: "https://www.chemguide.co.uk/physical/energeticsmenu.html", note: "Enthalpy, Hess's law, and bond enthalpies." },
+    { subjects: ["chemistry"], clusters: ["R1"], name: "Chemguide: entropy menu", url: "https://www.chemguide.co.uk/physical/entropymenu.html", note: "Entropy and Gibbs free energy." },
     { subjects: ["chemistry"], clusters: ["R2"], name: "PhET: Gas Properties", url: "https://phet.colorado.edu/en/simulations/gas-properties", note: "Speed distributions and temperature." },
     { subjects: ["chemistry"], clusters: ["R2"], name: "PhET: Reactions and Rates", url: "https://phet.colorado.edu/en/simulations/reactions-and-rates", note: "Activation energy and the fraction that reacts." },
-    { subjects: ["chemistry"], clusters: ["R3"], name: "Chemguide: equilibria menu", url: "https://www.chemguide.co.uk/physical/equilibmenu.html", note: "Equilibrium constants and Le Chatelier." },
+    { subjects: ["chemistry"], clusters: ["R2"], name: "Chemguide: equilibria menu", url: "https://www.chemguide.co.uk/physical/equilibmenu.html", note: "Equilibrium constants and Le Chatelier." },
     { subjects: ["chemistry"], name: "OpenStax Chemistry 2e", url: "https://openstax.org/details/books/chemistry-2e", note: "A free chemistry textbook." }
   ];
 

@@ -12,13 +12,25 @@
   function fmt(v, d) {
     if (!isFinite(v)) return "-";
     var s = v.toFixed(d === undefined ? 3 : d);
-    return s === "-0.000" ? "0.000" : s.replace("-", "−");
+    return s.replace("-", Number(s) === 0 ? "" : "−");
   }
 
   function pressed(row, active) {
     row.querySelectorAll("button[data-choice]").forEach(function (b) {
       b.setAttribute("aria-pressed", String(b === active));
     });
+  }
+
+  // The top of the y-range that leaves a key of n lines above the value peak.
+  function roomForKey(plot, n, peak, ymin) {
+    var need = n * (plot.fs + 8) + 18;
+    var k = Math.min(0.6, need / (plot.h - plot.pad.t - plot.pad.b));
+    return (peak - k * ymin) / (1 - k);
+  }
+  function raiseTop(plot, ymax) {
+    if (plot.ymax === ymax) return;
+    plot.ymax = ymax;
+    plot.retick();
   }
 
   /* -------------------------------------------- secant to tangent */
@@ -45,6 +57,7 @@
         key = k; F = FUNCS[k]; a = F.a;
         aSlider.el.min = F.x[0] + 0.5; aSlider.el.max = F.x[1] - 0.5;
         aSlider.set(a);
+        a = aSlider.get();    // the slider snaps to its own steps
         plot.set({ xmin: F.x[0], xmax: F.x[1], ymin: F.y[0], ymax: F.y[1], xlabel: "x", ylabel: "y" });
         pressed(row, b);
         draw();
@@ -90,6 +103,11 @@
       var ink = cssVar("--ink", "#000"), second = cssVar("--plot-2", "#3b6fd6");
       var fa = F.f(a), tangent = F.d(a);
 
+      // On a phone the key would cover Q in the top right corner, so it moves
+      // left; sin x reaches the top there, so its graph gets room for the key.
+      var narrow = plot.w < 480;
+      raiseTop(plot, narrow && key === "sin" ? roomForKey(plot, 3, 1, F.y[0]) : F.y[1]);
+
       plot.frame();
       plot.line(xs, ys, ink, 2);
       var t = lineAcross(tangent, a, fa);
@@ -111,7 +129,9 @@
         legend.splice(1, 0, { label: "secant PQ", color: accent });
       }
       plot.dot(a, fa, accent, 5.5);
-      plot.legend(legend);
+      plot.legend(legend, narrow
+        ? { left: plot.pad.l + (key === "sq" ? 0.15 * (plot.w - plot.pad.l - plot.pad.r) : 4) }
+        : null);
 
       if (tooSmall) {
         ctx.say("h is essentially zero, so P and Q coincide and the secant is undefined " +
@@ -181,7 +201,7 @@
       var cx = (left + right) / 2, top = p.t + 4;
       var mid = p.t + (plot.h - p.t - p.b) * 0.55;
       var amp = (plot.h - p.t - p.b) * 0.22 * (x0 / 0.1);
-      var y = mid + phase * amp;        // drawn with positive displacement downwards
+      var y = mid - phase * amp;        // positive displacement is up, as on the graph
       var boxW = Math.min(44, right - left), boxH = 30;
 
       g.save();
@@ -201,17 +221,18 @@
 
       g.fillStyle = cssVar("--accent", "#2f7a2a");
       g.fillRect(cx - boxW / 2, y - boxH / 2, boxW, boxH);
-      g.fillStyle = "#fff"; g.font = "600 11px ui-sans-serif, system-ui, sans-serif";
+      g.fillStyle = cssVar("--on-accent", "#fff"); g.font = "600 11px ui-sans-serif, system-ui, sans-serif";
       g.textAlign = "center"; g.textBaseline = "middle";
       g.fillText(m.toFixed(2) + " kg", cx, y);
       g.fillStyle = cssVar("--ink-soft", "#666"); g.textBaseline = "bottom";
-      g.fillText("equilibrium", cx, mid - 4);
+      if (plot.w >= 480) g.fillText("equilibrium", cx, mid - 4);
       g.restore();
     }
 
     function draw() {
       var w = omega(), T = period();
       plot.pad.r = plot.w < 560 ? 76 : 120;
+      raiseTop(plot, plot.w < 480 ? roomForKey(plot, 3, 1, -1.2) : 1.2);
       var xs = [], xn = [], vn = [], an = [];
       for (var i = 0; i <= 400; i++) {
         var tt = plot.xmax * i / 400;
@@ -234,8 +255,8 @@
       if (showA) plot.dot(tc, -phase, ref, 4.5);
 
       var items = [{ label: "x / x₀", color: accent }];
-      if (showV) items.push({ label: "v / v_max", color: second });
-      if (showA) items.push({ label: "a / a_max", color: ref, dash: [6, 5] });
+      if (showV) items.push({ label: "v / vₘₐₓ", color: second });
+      if (showA) items.push({ label: "a / aₘₐₓ", color: ref, dash: [6, 5] });
       plot.legend(items);
       drawSpring(phase);
 
@@ -293,7 +314,11 @@
       playing = v;
       if (v && done) restart();
     });
-    button(row, "Restart", function () { restart(); });
+    button(row, "Restart", function () {
+      var ended = done;
+      restart();
+      if (ended) play.el.click();   // the end pressed "Pause", so start again
+    });
     var lnBtn = button(row, "Show ln N", function () {
       logView = !logView; lnBtn.setAttribute("aria-pressed", String(logView));
       rescale(); draw();

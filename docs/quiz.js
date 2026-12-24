@@ -15,21 +15,233 @@
   };
 
   /* ----------------------------------------------------- numeric input */
-  // Accepts what students actually type: 1.5e3, 1.5×10^3, 1.5 x 10^3, 3/4,
-  // a Unicode minus, thousands commas, and a unit tacked on the end.
-  // A single comma with no dot is a decimal comma (0,25 or 1,5), unless it is
-  // followed by exactly three digits after a non-zero whole part (1,500).
+  // Raised digits and signs (10⁵, s⁻¹) become ^(5), ^(-1) before NFKC would
+  // flatten them to 105 and s-1.
+  var RAISED = "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻";
+  function raisedToCaret(s) {
+    return String(s).replace(/[⁰¹²³⁴-⁹⁺⁻]+/g, function (run) {
+      return "^(" + run.split("").map(function (c) { return "0123456789+-".charAt(RAISED.indexOf(c)); }).join("") + ")";
+    });
+  }
+
+  // sqrtx, 2pit, xsqrt(2), ipi, arctansqrt2: names typed without a space.
+  function unglue(s) {
+    return s.replace(/(^|[^A-Za-z])([a-z]|arcsin|arccos|arctan|sin|cos|tan|ln)(sqrt|pi)(?![A-Za-z])/g, "$1$2 $3")
+      .replace(/(^|[^A-Za-z])(sqrt|pi|delta)([A-Za-z])(?![A-Za-z])/g, "$1$2 $3")
+      .replace(/(^|[^A-Za-z])([xyzt])(ln|log|exp|sin|cos|tan)(?![A-Za-z])/g, "$1$2 $3");
+  }
+
+  // The signs students type, brought to one form for calc().
+  function tidyMaths(raw) {
+    return unglue(raisedToCaret(String(raw === undefined || raw === null ? "" : raw)
+      .replace(/(\d)\s*([¼-¾⅐-⅞])/g, "$1 $2"))
+      .normalize("NFKC")).replace(/⁄/g, "/").replace(/[−–—]/g, "-")
+      .replace(/\*\*/g, "^").replace(/[×⋅·∙]/g, "*").replace(/\^\{([^{}]*)\}/g, "^($1)")
+      .replace(/√/g, " √").replace(/(\d\.?|\))\s*x\s*(?=\d)/gi, "$1*")
+      // 1.5*10^3, 1.5*10-3 and 1.5*103 (a power copied from flat text).
+      .replace(/(\d\.?)\s*\*\s*10\s*(?:\^\s*\(\s*([-+]?\s*\d+)\s*\)|\^\s*([-+]?\s*\d+)|\(\s*([-+]?\s*\d+)\s*\)|([-+]\s*\d+|[1-9]\d*)(?![\d.]))/g,
+        function (x, n, a, b, c, d) { return n + "e" + (a || b || c || d).replace(/\s/g, ""); })
+      .replace(/(\d\.?)\s*e\s*([-+]?\d)/gi, "$1e$2")
+      .replace(/\s+/g, " ").trim();
+  }
+
+  function isRatio(x) {
+    for (var d = 1; d <= 60; d++) if (Math.abs(x * d - Math.round(x * d)) < 1e-10 * Math.max(1, Math.abs(x * d))) return true;
+    return false;
+  }
+
+  function times(a, b) { return [a[0] * b[0] - a[1] * b[1], a[0] * b[1] + a[1] * b[0]]; }
+  function over(a, b) {
+    var d = b[0] * b[0] + b[1] * b[1];
+    return [(a[0] * b[0] + a[1] * b[1]) / d, (a[1] * b[0] - a[0] * b[1]) / d];
+  }
+  function power(a, b) {
+    if (!a[1] && !b[1] && (a[0] >= 0 || b[0] === Math.round(b[0]))) return [Math.pow(a[0], b[0]), 0];
+    var ln = [Math.log(Math.sqrt(a[0] * a[0] + a[1] * a[1])), Math.atan2(a[1], a[0])], p = times(ln, b), r = Math.exp(p[0]);
+    return [r * Math.cos(p[1]), r * Math.sin(p[1])];
+  }
+  var FN = { ln: Math.log, log: function (x) { return Math.log(x) / Math.LN10; }, exp: Math.exp,
+    sin: Math.sin, cos: Math.cos, tan: Math.tan, arcsin: Math.asin, arccos: Math.acos, arctan: Math.atan };
+  var FN_START = /^(?:sqrt|√|∛|cbrt|pi|π|ln|log|exp|sin|cos|tan|arcsin|arccos|arctan)(?![A-Za-z])/i;
+
+  // Reads an exact value at the start of s: numbers, fractions, mixed numbers,
+  // powers, √, π, e, ln and the trig functions, with + - * / and brackets.
+  // Never eval. Returns { v: [real, imaginary], rest, exact, unclear } or null.
+  // opt.i: "i" is the imaginary unit. opt.k: the value of the letter k.
+  // opt.tight: 1/2π means 1/(2π); "unclear" says that such a place was met.
+  // opt.typed: a sum that is not worked out (2 + 3, 10 * 9.8, √25, sin(π/6),
+  // ln(e^2)) is no answer yet, so it is null.
+  function calc(s, opt) {
+    opt = opt || {};
+    var i = 0, exact = false, sums = 0, bars = 0, unclear = false, pis = 0, es = 0, bad = false;
+
+    function skip() { while (s.charAt(i) === " ") i++; }
+    function sign() {
+      var g = 1, m = /^(?: ?[-+])+/.exec(s.slice(i));
+      if (m) { i += m[0].length; if (m[0].split("-").length % 2 === 0) g = -1; }
+      return g;
+    }
+    function primary() {
+      skip();
+      var t = s.slice(i), m;
+      // 13 1/2 is thirteen and a half.
+      if ((m = /^(\d+) (\d+) ?\/ ?(\d+)(?![\d.])/.exec(t)) && +m[2] < +m[3]) {
+        i += m[0].length; return [+m[1] + m[2] / m[3], 0];
+      }
+      if ((m = /^(?:\d+(?:\.\d*)?|\.\d+)(?:e[-+]?\d+)?/i.exec(t))) { i += m[0].length; return [parseFloat(m[0]), 0]; }
+      if (t.charAt(0) === "(" || t.charAt(0) === "[") {
+        i++;
+        var v = sum(); skip();
+        if (!v || s.charAt(i) !== (t.charAt(0) === "(" ? ")" : "]")) return null;
+        i++; return v;
+      }
+      if ((m = /^(√|∛|(?:sqrt|cbrt)(?![A-Za-z]))/i.exec(t))) {
+        i += m[0].length;
+        var r = primary(), third = /^(?:∛|cbrt)$/i.test(m[1]);
+        if (!r || r[1] || (r[0] < 0 && !third)) return null;
+        r = third ? (r[0] < 0 ? -1 : 1) * Math.pow(Math.abs(r[0]), 1 / 3) : Math.sqrt(r[0]);
+        exact = true;
+        if (opt.typed && isRatio(r)) bad = true;
+        return [r, 0];
+      }
+      if ((m = /^(?:π|pi(?![A-Za-z]))/i.exec(t))) { i += m[0].length; exact = true; pis++; return [Math.PI, 0]; }
+      if ((m = /^(ln|log|exp|sin|cos|tan|arcsin|arccos|arctan)(?![A-Za-z])/i.exec(t))) {
+        var name = m[1].toLowerCase(), p0 = pis, e0 = es, a;
+        i += m[0].length; skip();
+        if (s.charAt(i) === "(") a = primary();
+        else {
+          // ln 2, arctan √2, sin 2π: up to the next sign, bracket or function.
+          a = raised();
+          while (a && /^ ?(?:√|sqrt|π|pi(?![A-Za-z]))/i.test(s.slice(i))) { var b = raised(); a = b && times(a, b); }
+        }
+        if (!a || a[1]) return null;
+        var y = FN[name](a[0]);
+        if (!isFinite(y)) return null;
+        exact = true;
+        if (opt.typed && ((/^(?:sin|cos|tan)$/.test(name) && (pis > p0 || /^ ?[°∘º]/.test(s.slice(i)))) || (/^arc/.test(name) && isRatio(y / Math.PI)) ||
+            (/^l/.test(name) && (es > e0 || isRatio(y))))) bad = true;
+        return [y, 0];
+      }
+      if (/^e(?![A-Za-z])/.test(t)) { i++; exact = true; es++; return [Math.E, 0]; }
+      if (opt.i && /^i(?![A-Za-z])/.test(t)) { i++; exact = true; return [0, 1]; }
+      if (opt.k !== undefined && /^k(?![A-Za-z])/.test(t)) { i++; return [opt.k, 0]; }
+      return null;
+    }
+    function raised() {
+      var a = primary();
+      if (!a) return null;
+      var at = i;
+      skip();
+      if (s.charAt(i) !== "^") { i = at; return a; }
+      i++;
+      var g = sign(), b = raised();
+      if (!b) { i = at; return a; }
+      if (!(a[0] === 10 && !a[1])) sums++;
+      return power(a, [g * b[0], g * b[1]]);
+    }
+    function product() {
+      var a = raised();
+      while (a) {
+        var at = i, b, op;
+        skip();
+        var c = s.charAt(i);
+        if (c === "*" || c === "/") {
+          i++;
+          var g = sign();
+          b = raised();
+          if (!b) { i = at; break; }
+          op = c; b = [g * b[0], g * b[1]];
+          if (c === "/") bars++;
+          else if (!/^10 ?\^/.test(s.slice(at).replace(/^ ?\* ?/, ""))) sums++;
+          // 1/2π and 1/5ln 5: is the last factor above or below the line?
+          while (c === "/" && /^(?:[(√π]| √|(?:sqrt|pi|ln|log|e|i)(?![A-Za-z]))/i.test(s.slice(i)) && !/[) ]/.test(s.charAt(i - 1))) {
+            unclear = true;
+            if (!opt.tight) break;
+            var n = raised();
+            if (!n) break;
+            b = times(b, n);
+          }
+        } else if (c && !/[\d.]/.test(c)) {
+          b = raised();
+          if (!b) { i = at; break; }
+          op = "*"; sums++;
+        } else {
+          // "1 2", "π2", ")2": two numbers side by side are not a value.
+          if (/^(?:\d|\.\d)/.test(s.slice(i))) bad = true;
+          i = at; break;
+        }
+        a = op === "/" ? over(a, b) : times(a, b);
+      }
+      return a;
+    }
+    function sum() {
+      var g = sign(), a = product();
+      if (!a) return null;
+      a = [g * a[0], g * a[1]];
+      for (;;) {
+        var at = i;
+        skip();
+        if (!/[-+]/.test(s.charAt(i))) { i = at; break; }
+        var h1 = sign(), b = product();
+        if (!b) { i = at; break; }
+        sums++;
+        a = [a[0] + h1 * b[0], a[1] + h1 * b[1]];
+      }
+      return a;
+    }
+
+    // No exact value is this long; a page of brackets must not hang the check.
+    var v = s.length < 300 ? sum() : null;
+    if (!v || bad || !isFinite(v[0]) || !isFinite(v[1])) return null;
+    if (opt.typed && !exact && (sums || bars > 1)) return null;
+    return { v: v, rest: s.slice(i).trim(), exact: exact, unclear: unclear };
+  }
+
+  // What may stand behind a typed number: a unit or a remark, never the rest
+  // of a sum, an inequality or a second value.
+  function isTail(rest) {
+    return !rest || /^\(\d+ ?(?:s\.? ?f|d\.? ?p|sig|dec)[^\d]*$/i.test(rest) || (/^[A-Za-zΑ-ωµÅ°∘%"'′″(\/.,;*]/.test(rest) && !/^[.,;*\/(]\s*(?:$|[-\d(])/.test(rest) &&
+      !/[√∛π∞=<>≤≥≠±+|!∪∖]/.test(rest) && !/\s-\s/.test(rest) && !FN_START.test(rest) && rest !== "i") || /^[.;,]$/.test(rest);
+  }
+
+  // Accepts what students actually type: 1.5e3, 1.5×10^3, 1.5 x 10⁵, 3/4,
+  // 13 1/2, 13½, a Unicode minus, thousands commas, a unit tacked on the end,
+  // and exact values: 10√3, 32π/3, 1 - ln 2, e^2/2.
+  // A single comma with no dot is a decimal comma (0,25 or 1,5). Followed by
+  // exactly three digits after a non-zero whole part (1,500) it can be both,
+  // so both readings are given, thousands first.
+  function readNumbers(raw) {
+    var s = tidyMaths(raw), out = [], texts = [s];
+    if (s.indexOf(".") === -1 && /^[-+]?\d+,\d+/.test(s) && !/,.*,/.test(s)) {
+      if (/^[-+]?[1-9]\d{0,2},\d{3}(?!\d)/.test(s)) texts.push(s.replace(",", "."));
+      else texts = [s.replace(",", ".")];
+    }
+    texts.forEach(function (t) {
+      t = t.replace(/(\d),(?=(?:\d\d,|\d{3},)*\d{3}(?!\d))/g, "$1")
+        .replace(/(\d) (?=\d{3}(?![\d\/]| ?\/))/g, "$1");
+      var r = calc(t, { typed: true });
+      if (r && isTail(r.rest)) out.push(r.v[0]);
+      if (r && r.unclear) {
+        r = calc(t, { typed: true, tight: true });
+        if (r && isTail(r.rest)) out.push(r.v[0]);
+      }
+    });
+    return out;
+  }
+
   function parseNumber(raw) {
-    var s = String(raw || "").trim().replace(/[−–]/g, "-");
-    if (s.indexOf(".") === -1 && /^[-+]?\d+,\d+/.test(s) && !/,.*,/.test(s) &&
-        !/^[-+]?[1-9]\d{0,2},\d{3}(?!\d)/.test(s)) s = s.replace(",", ".");
-    s = s.replace(/,/g, "").replace(/\s+/g, "")
-      .replace(/(?:×|x|\*)10\^?\(?([-+]?\d+)\)?/i, "e$1");
-    var m = s.match(/^([-+]?(?:\d+\.?\d*|\.\d+)(?:e[-+]?\d+)?)(?:\/([-+]?(?:\d+\.?\d*|\.\d+)))?/i);
-    if (!m) return NaN;
-    var v = parseFloat(m[1]);
-    if (m[2] !== undefined) v = v / parseFloat(m[2]);
-    return v;
+    var all = readNumbers(raw);
+    return all.length ? all[0] : NaN;
+  }
+
+  // Typing the question back ("ln 7" for "Evaluate ln(7)") is not an answer.
+  function isEcho(raw, prompt) {
+    function flat(x) {
+      return tidyMaths(String(x || "").replace(/<\/?[a-z][^>]*>/gi, "")).toLowerCase()
+        .replace(/sqrt/g, "√").replace(/pi/g, "π").replace(/[\s()*_]/g, "");
+    }
+    var t = flat(raw);
+    return t.length > 1 && /√|∛|\^|ln|log|exp|sin|cos|tan/.test(t) && flat(prompt).indexOf(t) >= 0;
   }
 
   function within(x, a) {
@@ -41,7 +253,7 @@
   // Short-answer matching: case-insensitive, unicode punctuation folded,
   // whitespace collapsed. Accepts the canonical text plus any accept[] aliases.
   function normalizeShort(raw) {
-    return String(raw || "")
+    return raisedToCaret(raw || "")
       .normalize("NFKC")
       .replace(/[−–—]/g, "-")
       .replace(/[×⋅·]/g, "x")
@@ -59,16 +271,17 @@
   // A unit after the number is allowed, as numeric questions allow it.
   // Anything else (words, formulas, lists, "1 2") is not a number: NaN.
   function answerNumber(text) {
-    var s = String(text || "").normalize("NFKC")
-      .replace(/[−–]/g, "-").replace(/[×⋅·]/g, "x").replace(/\s+/g, " ").trim();
+    var s = String(text || "").normalize("NFKC").replace(/ ?[∘º°]/g, " °")
+      .replace(/[−–]/g, "-").replace(/[×⋅·]/g, "x").replace(/\s+/g, " ").replace(/(\d)\.$/, "$1").trim();
     var m = s.match(/^([-+]?) ?(\d+(?:\.\d+)?)(?: ?[x*] ?10 ?\^? ?\(?([-+]?\d{1,3})\)?)?((?: [A-Za-zµμΩÅ°%]+(?:-?\d+)?\.?)*)$/);
     if (!m || /(?:^| )(?:and|or|to|then|x)\b/i.test(m[4])) return NaN;
     return parseFloat(m[1] + m[2] + (m[3] ? "e" + m[3] : ""));
   }
 
-  function sameNumber(x, v) {
+  // tol is purely relative: tiny answers (3.32 × 10⁻¹⁹) never accept 0.
+  function sameNumber(x, v, tol) {
     if (!isFinite(x) || !isFinite(v)) return false;
-    return x === v || Math.abs(x - v) <= 1e-9 * Math.max(Math.abs(x), Math.abs(v));
+    return x === v || Math.abs(x - v) <= Math.max(1e-9 * Math.max(Math.abs(x), Math.abs(v)), (tol || 0) * Math.abs(v));
   }
 
   // A long answer with several parts can be right in the student's own words:
@@ -95,7 +308,7 @@
   var PREP = /^(?:to|by|from|into|onto|in|on)$/;
   var FILLER = /^(?:answer|answers|going|goes|gives|giving|hence|therefore|thus)$/;
   // Words that are maths, so they must match exactly like a sign.
-  var MATH_WORD = Object.assign(Object.create(null), { pi: "π", sqrt: "√", inf: "∞", infinity: "∞",
+  var MATH_WORD = Object.assign(Object.create(null), { pi: "π", sqrt: "√", cbrt: "∛", inf: "∞", infinity: "∞", infty: "∞",
     approx: "≈", approximately: "≈", deg: "°", degree: "°", degrees: "°", alpha: "α", delta: "δ",
     theta: "θ", lambda: "λ", mu: "μ", tau: "τ", omega: "ω", or: "or", zero: 0, one: 1, two: 2,
     three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10 });
@@ -125,10 +338,26 @@
   // bracket, function, "not", "or"), {w} a word. In a stored answer {m: "^",
   // opt} marks a power the import wrote flat (x2, e−x, s−1, 10−3): the student
   // may type the ^ there or leave it out.
+  // A charge (Al^(2+)) and the power of a unit (s^(−1), cm^(2)) may be typed
+  // flat, as they are printed: Al2+, s-1, cm2. In front of a letter (e^(−x))
+  // or behind a variable (x^(−3)) the ^ is needed.
+  function raisedText(s, stored) {
+    var hat = stored ? "\u2063" : "^";
+    return s.replace(/\*\*/g, "^").replace(/\^\s*\((\d*[+−-])\)/g, hat + "$1")
+      .replace(/(^|[^A-Za-z])(min|mol|[cdkm]?m|kg|m?s|k?J|K|L|N|V|C)\^\(([−-]?\d)\)/g, function (x, a, unit, n) {
+        // m^2 alone can be a variable: "(m^2 + 4)".
+        return a + unit + (stored && (/[−-]/.test(n) || /^(?:cm|dm|km|mm)$/.test(unit) || (unit === "m" && /\s/.test(a))) ? hat : "^") + n;
+      }).replace(/((?:\d|kg|[^A-Za-z][cdkm]) ?m)\^([23])(?![\d.])/g, "$1" + hat + "$2")
+      .replace(/(\d)\s*(?:us|mus|microseconds?)\b/g, "$1 μs");
+  }
+
   function partTokens(raw, stored) {
-    var s = String(raw || "").replace(/<\/?[a-z][a-z0-9]*(?:\s[^<>]*)?>/gi, " ")
+    var s = raisedToCaret(String(raw || "").replace(/<\/?[a-z][a-z0-9]*(?:\s[^<>]*)?>/gi, " "))
       .replace(/(\uD835[\uDC00-\uDFFF])(?=\uD835|[A-Za-z])/g, "$1 ")
       .replace(/([A-Za-z])(?=\uD835[\uDC00-\uDFFF])/g, "$1 ").normalize("NFKC");
+    // ^108_48Cd, ¹⁰⁸₄₈Cd: both numbers of a nuclide.
+    s = s.replace(/\^\(?(\d{1,3})\)?_?\(?(\d{1,3})\)?(?=[A-Z])/g, "^($1) $2 ");
+    s = raisedText(unglue(s), stored);
     if (stored) s = s.replace(/([A-Za-z)\]])(?=\d|−[\dA-Za-z(])|(×\s?10)(?=−\d)/g, "$1$2\u2063");
     // Typed with or without the apostrophe: can't and cant, isn't and isnt.
     s = s.replace(/\b(ca|wo|sha)n['’]?t\b/gi, function (x, w) {
@@ -172,6 +401,11 @@
         push({ m: m[4].toLowerCase() }, OPENS.test(m[4]));
       }
     }
+    // 3 * x is 3x: a times sign only counts between two numbers or two letters.
+    out = out.filter(function (t, i) {
+      var a = out[i - 1], b = out[i + 1];
+      return t.m !== "×" || !a || !b || (a.n !== undefined) === (b.n !== undefined) && a.m !== ")" && b.m !== "(";
+    });
     // √(3) is √3 and e^(−x) is e^−x.
     for (var i = 0; i < out.length; i++) {
       if ((out[i].m === "√" || out[i].m === "^") && out[i + 1] && out[i + 1].m === "(") {
@@ -202,6 +436,12 @@
   }
 
   function partsMatch(given, text) {
+    // In an answer of one to three pieces every word is the answer: only a
+    // plural s is forgiven ("reducing" is not "reduced").
+    var brief = text.trim().split(/\s+/).length < 4;
+    function same(x, y) {
+      return sameToken(x, y) && !(brief && x.raw && y.raw && x.raw.replace(/s$/, "") !== y.raw.replace(/s$/, ""));
+    }
     var said = Object.create(null), need = partTokens(text, true);
     need.forEach(function (t) { if (t.w) said[t.w] = true; });
     if (!need.length) return false;
@@ -209,7 +449,7 @@
     for (var j = 0; j < mine.length; j++) {
       var t = mine[j];
       if (i < need.length && need[i].opt) { i++; if (t.m === "^") continue; }
-      if (i < need.length && sameToken(need[i], t)) { i++; continue; }
+      if (i < need.length && same(need[i], t)) { i++; continue; }
       // Maths, "not" and "or": nothing extra and nothing out of place.
       if (t.w === undefined) return false;
       // A new word ("local and global", "the other choice", "lacks") or a
@@ -223,32 +463,410 @@
     return i === need.length;
   }
 
-  function shortMatch(given, a) {
-    var g = normalizeShort(given);
+  function plainText(raw) { return String(raw === undefined || raw === null ? "" : raw).replace(/<\/?[a-z][^>]*>/gi, " "); }
+
+  // One full stop at the end belongs to the sentence, not to the answer.
+  function noStop(s) { return s.replace(/([^.\s])\s*\.\s*$/, "$1"); }
+
+  // calc() on a typed text, with the words and signs of ranges and lists.
+  function mathsText(raw) {
+    return noStop(tidyMaths(plainText(raw).replace(/\+\/?[-−]/g, "±")))
+      .replace(/<=|⩽/g, "≤").replace(/>=|⩾/g, "≥").replace(/!=|=\/=/g, "≠").replace(/\\/g, "∖")
+      .replace(/(^|[^A-Za-z])(?:infinity|infty|inf)(?![A-Za-z])/gi, "$1∞").replace(/['’]/g, "′");
+  }
+
+  // f(x), f′(2), dy/dx, x, T: what an "=" can name.
+  var NAME = "(?:d[a-z]/d[a-z]|[A-Za-zα-ορ-ωΔ]′*(?: ?\\([A-Za-z0-9.]+\\))?)";
+  var NAMED = new RegExp("^(" + NAME + ") ?= ?([^=]+)$");
+  var UNIT = /^(?:(?:square units?|units?|°C|[°%Ω]|[cdkmnpμ]?m|[mnpμ]?s|min|h|[kmμ]?g|[kMm]?J|[kMm]?N|[kMGm]?W|[kMm]?V|[kM]?eV|[mμ]?A|K|[kM]?Pa|[km]?mol|m?L|rad(?:ians?)?|C|[kMG]?Hz|T|Wb)(?: ?\^? ?\(?-?\d\)?)?(?: ?[\/*] ?| |$))+$/;
+
+  function inPrompt(name, prompt) {
+    var p = tidyMaths(plainText(prompt)), n = name.charAt(0);
+    if (/^d/.test(name) && name.length > 1) return /y|f/.test(p);
+    return new RegExp("(^|[^A-Za-z])" + n + "(?![A-Za-z])").test(p.replace(/(\d)(?=[A-Za-z])/g, "$1 "));
+  }
+
+  // An exact value with an optional unit: { v: [real, imaginary], unit } or null.
+  function exactValue(t, typed, k) {
+    t = t.trim();
+    var r = calc(t, { typed: typed, i: true, k: k });
+    if (!r || (r.rest && !UNIT.test(r.rest.replace(/[∘º]/g, "°")))) return null;
+    if (typed && Math.abs(r.v[1]) > 1e-12) {
+      // One term or a + bi, not a sum that still has to be worked out.
+      if (/\) ?[\^*\/(]? ?\(|\) ?\^|\/[^-+]*\([^)]*i|\/ ?i/.test(t.replace(/e ?\^ ?\((?:[^()]|\([^()]*\))*\)/g, "e")) ||
+          t.replace(/pi|sin/g, "").split("i").length > 2) return null;
+    }
+    return { v: r.v, unit: r.rest.replace(/[\s^()*]/g, ""), polar: /e ?\^/.test(t) };
+  }
+
+  function sameExact(a, b) {
+    var dx = a[0] - b[0], dy = a[1] - b[1];
+    return Math.sqrt(dx * dx + dy * dy) <= 1e-9 * Math.sqrt(b[0] * b[0] + b[1] * b[1]) + (b[0] || b[1] ? 0 : 1e-12);
+  }
+
+  // 4.30 for √13/2 + 5/2: a rounded number counts, as it does in a number box,
+  // unless the question asks for the exact value or for a certain form.
+  function roundedMatch(g, need, prompt, a, b) {
+    return /[√∛πℯ]|(?:^|[^A-Za-z])(?:sqrt|pi|e|ln|log|arc[a-z]+)(?![a-z])/.test(need) && Math.abs(b[1]) <= 1e-12 &&
+      /^[-+]? ?(?:\d*\.\d+|\d{3,})(?![\d.]| ?[\/*^(√π])/.test(g) &&
+      !/exact(?!ly (?:one|two|three)\b)|simplif|in terms of|in the form|surd|express/i.test(plainText(prompt)) &&
+      Math.abs(a[1]) <= 1e-12 && Math.abs(a[0] - b[0]) <= 0.005 * Math.abs(b[0]);
+  }
+
+  // rad/s for a stored rad s⁻¹, m/s^2 for m s⁻².
+  function unslash(s) {
+    return String(s).replace(/([A-Za-z]\^?\(?[23]?\)?|[²³]) ?\/ ?(s|min|h|k?g|K|V|C|[cdkmnμ]?m|mol)(?:\^?\(?([2-4])\)?|([²³]))?(?![A-Za-z(\d])/g,
+      function (all, before, unit, n, high) { return before + " " + unit + "^-" + (n || (high ? "²³".indexOf(high) + 2 : 1)); });
+  }
+
+  function valueMatch(g, need, prompt) {
+    var b = exactValue(need, false), a = b && exactValue(g, true);
+    if (!a) return false;
+    // "π/3 rad" where the question says "in radians" and the key has the number only.
+    if (a.unit && a.unit !== b.unit && !(!b.unit && /^rad(?:ians?)?$/.test(a.unit) && /radian/i.test(plainText(prompt)))) return false;
+    // a + bi and r e^(iθ) are two different things to ask for.
+    if (Math.abs(b.v[1]) > 1e-12 && a.polar !== b.polar) return false;
+    if (roundedMatch(g, need, prompt, a.v, b.v)) return true;
+    return sameExact(a.v, b.v) && (!isEcho(g, prompt) || isEcho(need, prompt));
+  }
+
+  // Solutions of one unknown: { name, values, units, braces } or null.
+  // "x = 2 or x = -4", "-4, 2", "{2, -4}", "x = ±√2".
+  function solutions(t, typed) {
+    var m = /^(?:([A-Za-zα-ω]) ?(?:=|∈|in) ?)?\{([^{}]*)\}$/.exec(t);
+    var out = { name: m && m[1] || "", values: [], texts: [], units: [], braces: !!m };
+    var parts = (m ? m[2] : t).split(/ ?[,;] ?(?:(?:or|and) )?| (?:or|and) /i);
+    for (var i = 0; i < parts.length; i++) {
+      var p = NAMED.exec(parts[i].trim());
+      if (p) {
+        if (p[1].length > 1 || (out.name && out.name !== p[1])) return null;
+        out.name = p[1];
+      }
+      var all = [p ? p[2] : parts[i].trim()];
+      while (all[0].indexOf("±") >= 0 && all.length < 9) {
+        all = all.map(function (x) { return x.replace("±", "+"); }).concat(all.map(function (x) { return x.replace("±", "-"); }));
+      }
+      for (var j = 0; j < all.length; j++) {
+        var v = exactValue(all[j], typed);
+        if (!v) return null;
+        if (v.unit) out.units.push(v.unit);
+        out.values.push(v.v);
+        out.texts.push(all[j].trim());
+      }
+    }
+    return out;
+  }
+
+  // "z = 2e^(i(π+2πk)/4), k = 0, ... , 3": the roots themselves.
+  function rootsOf(t) {
+    var m = /^([a-z]) ?= ?(.+?) ?,? ?(?:for )?k ?= ?0 ?,[\d ,.]*?(\d+)$/.exec(t);
+    if (!m || +m[3] > 12) return null;
+    var out = { name: m[1], values: [], units: [], braces: true };
+    for (var k = 0; k <= +m[3]; k++) {
+      var v = exactValue(m[2], false, k);
+      if (!v) return null;
+      out.values.push(v.v);
+    }
+    return out;
+  }
+
+  // The same values, each exact or rounded as a single value may be.
+  function sameSet(a, b, prompt) {
+    function same(i, j) {
+      return sameExact(a.values[i], b.values[j]) ||
+        !!(a.texts && b.texts) && roundedMatch(a.texts[i], b.texts[j], prompt, a.values[i], b.values[j]);
+    }
+    return a.values.length === b.values.length &&
+      a.values.every(function (v, i) { return b.values.some(function (w, j) { return same(i, j); }); }) &&
+      b.values.every(function (w, j) { return a.values.some(function (v, i) { return same(i, j); }); });
+  }
+
+  function solutionsMatch(g, need, prompt) {
+    // x cannot be both: "x = 2 and x = 6" is not "x = 2 or x = 6".
+    if (/ or /i.test(need) && /=.* and .*=/i.test(g)) return false;
+    var b = rootsOf(need) || solutions(need, false);
+    if (!b || !(b.braces || (b.name && b.values.length > 1))) return false;
+    var a = rootsOf(g) || solutions(g, true);
+    if (!a || !sameSet(a, b, prompt)) return false;
+    if (a.units.some(function (u) { return b.units.indexOf(u) < 0; })) return false;
+    if (!a.name) return !(b.name && /asymptote|equation/i.test(prompt));
+    return b.name ? a.name === b.name : inPrompt(a.name, prompt);
+  }
+
+  // "(4.24, 2.36)" for (3√2, 3π/4): the same pair, each value exact or rounded.
+  function pairMatch(g, need, prompt) {
+    var pair = /^\(([^(),]+(?:\([^()]*\)[^(),]*)?), ?([^(),]+(?:\([^()]*\)[^(),]*)?)\)$/;
+    var a = pair.exec(g), b = pair.exec(need);
+    return !!a && !!b && [1, 2].every(function (i) {
+      var x = a[i].trim(), y = b[i].trim(), v = exactValue(x, true), w = exactValue(y, false);
+      return !!v && !!w && v.unit === w.unit && (sameExact(v.v, w.v) || roundedMatch(x, y, prompt, v.v, w.v));
+    });
+  }
+
+  // Ranges of one unknown, as an interval or as an inequality: "[-2, 3]",
+  // "-2 <= x <= 3", "x < 1 or x > 3", "]1, 5]", "R \ {1}", "k ≠ 1, 2".
+  // A range is a sorted list of [start, end]; each end is [value, side], side
+  // -1 just before the value and 1 just after it, so open and closed differ.
+  function cmpEnd(p, q) {
+    if (p[0] === q[0] || isFinite(p[0]) && isFinite(q[0]) && Math.abs(p[0] - q[0]) <= 1e-9 * Math.max(1, Math.abs(p[0]))) return p[1] - q[1];
+    return p[0] - q[0];
+  }
+  function union(list) {
+    var out = [];
+    list.slice().sort(function (a, b) { return cmpEnd(a[0], b[0]); }).forEach(function (r) {
+      var last = out[out.length - 1];
+      if (last && cmpEnd(r[0], last[1]) <= 0) { if (cmpEnd(r[1], last[1]) > 0) last[1] = r[1]; }
+      else out.push([r[0], r[1]]);
+    });
+    return out;
+  }
+  function common(a, b) {
+    var out = [];
+    a.forEach(function (x) {
+      b.forEach(function (y) {
+        var lo = cmpEnd(x[0], y[0]) > 0 ? x[0] : y[0], hi = cmpEnd(x[1], y[1]) < 0 ? x[1] : y[1];
+        if (cmpEnd(lo, hi) < 0) out.push([lo, hi]);
+      });
+    });
+    return union(out);
+  }
+  function equal(a, b) {
+    return a.length === b.length && a.every(function (r, i) { return cmpEnd(r[0], b[i][0]) === 0 && cmpEnd(r[1], b[i][1]) === 0; });
+  }
+  var LOW = [-Infinity, 1], HIGH = [Infinity, -1];
+  function allReals(r) { return equal(r, [[LOW, HIGH]]); }
+  function without(v) { return [[LOW, [v, -1]], [[v, 1], HIGH]]; }
+
+  function ranges(t, typed) {
+    var iv = [], sets = [], ends = [], name = "", unit = "", ineq = false, broken = false;
+    function end(x) {
+      var m = /^([-+]?) ?∞$/.exec(x.trim());
+      if (m) return m[1] === "-" ? -Infinity : Infinity;
+      var v = exactValue(x, typed);
+      if (!v || v.v[1]) { broken = true; return NaN; }
+      if (v.unit) unit = v.unit;
+      ends.push({ text: x.trim(), v: v.v });
+      return v.v[0];
+    }
+    function named(x) {
+      if (x === "e" || !new RegExp("^" + NAME + "$").test(x)) return false;
+      if (name && name !== x) broken = true;
+      name = x;
+      return true;
+    }
+    t = t.replace(new RegExp("^(" + NAME + ") ?(?:∈|in) ?(?=[(\\[\\]R])"), function (x, n) { name = n; return ""; });
+    var inner = "((?:[^()\\[\\],;]|\\([^()]*\\))*)";
+    t = t.replace(new RegExp("([(\\[\\]])" + inner + "," + inner + "([)\\]\\[])", "g"), function (x, a, lo, hi, b) {
+      var l = end(lo), h = end(hi);
+      if ((l === -Infinity && a === "[") || (h === Infinity && b === "]") || !(l < h)) broken = true;
+      iv.push([[[l, a === "[" ? -1 : 1], [h, b === "]" ? 1 : -1]]]);
+      return " @" + (iv.length - 1) + " ";
+    }).replace(/\{([^{}]*)\}/g, function (x, body) { sets.push(body); return "#" + (sets.length - 1); })
+      .replace(/\s+/g, " ").replace(/(@\d+) ?[Uu] ?(?=@)/g, "$1 ∪ ").trim();
+    if (!iv.length && !sets.length && !/[<>≤≥≠]|except/.test(t)) return null;
+
+    // One piece: { r: range, ne: "x ≠ 1", iv: written as an interval }.
+    function piece(p) {
+      p = p.trim();
+      var m;
+      if ((m = /^(.+?) ?(?:∖|-(?= ?#)|except(?: for| when)?|excluding|but not) ?(.+)$/.exec(p))) {
+        var base = piece(m[1]), out = m[2].replace(/^#(\d+)$/, function (x, n) { return sets[n]; });
+        if (!base) return null;
+        out.split(/ ?, ?(?:and )?| (?:and|or) /).forEach(function (x) {
+          var n = NAMED.exec(x.trim());
+          if (n) named(n[1]);
+          base.r = common(base.r, without(end(n ? n[2] : x)));
+        });
+        return { r: base.r, ne: m[2].charAt(0) !== "#" };
+      }
+      if ((m = /^@(\d+)$/.exec(p))) return { r: iv[m[1]], iv: true };
+      if (/^(?:x ?∈ ?)?(?:R|reals|(?:all )?real numbers|all reals?(?: values)?(?: of)?(?: [a-z])?)$/.test(p)) return { r: [[LOW, HIGH]] };
+      if (!(m = /^([^<>≤≥≠]+)([<>≤≥≠])([^<>≤≥≠]+)(?:([<>≤≥])([^<>≤≥≠]+))?$/.exec(p))) return null;
+      ineq = true;
+      var a = m[1].trim(), op = m[2], b = m[3].trim(), up = /[<≤]/;
+      if (m[4]) {
+        // 1 < x ≤ 5 or 5 ≥ x > 1
+        if (op === "≠" || up.test(op) !== up.test(m[4]) || !named(b)) return null;
+        var one = piece2(b, up.test(op) ? (op === "<" ? ">" : "≥") : (op === ">" ? "<" : "≤"), end(a)), two = piece2(b, m[4], end(m[5]));
+        return { r: common(one, two) };
+      }
+      if (named(a)) return { r: piece2(a, op, end(b)), ne: op === "≠" };
+      if (named(b)) return { r: piece2(b, { "<": ">", ">": "<", "≤": "≥", "≥": "≤", "≠": "≠" }[op], end(a)), ne: op === "≠" };
+      return null;
+    }
+    function piece2(n, op, v) {
+      if (op === "≠") return without(v);
+      if (/[<≤]/.test(op)) return [[LOW, [v, op === "≤" ? 1 : -1]]];
+      return [[[v, op === "≥" ? -1 : 1], HIGH]];
+    }
+
+    // "[0, 6] or [1, 6]" is two answers, not one range: parts may not overlap.
+    function join(a, b) {
+      if (common(a, b).length) broken = true;
+      return union(a.concat(b));
+    }
+
+    var whole = [], groups = t.split(/ ?∪ ?|,? or /i);
+    for (var i = 0; i < groups.length; i++) {
+      var bits = groups[i].split(/ ?(?:,|;|∩| and |&) ?(?:and )?/), now = null, ne = false, all = null;
+      for (var j = 0; j < bits.length; j++) {
+        if (!bits[j].trim()) return null;
+        var x = piece(bits[j]);
+        if (!x) {
+          // "k ≠ 1, 2": the 2 belongs to the ≠ before it.
+          if (!ne) return null;
+          x = { r: without(end(bits[j])), ne: true };
+        }
+        ne = x.ne;
+        // Two intervals side by side are both meant; conditions narrow down,
+        // unless that leaves nothing ("x < 1, x > 3").
+        if (!now) now = x.r;
+        else if (x.iv && all.iv && !/∩/.test(groups[i])) now = join(now, x.r);
+        else {
+          var both = common(now, x.r);
+          // "k < 0, k < 1": a condition that changes nothing is a second answer.
+          if (typed && !allReals(now) && !allReals(x.r) && (equal(both, now) || equal(both, x.r))) broken = true;
+          now = both.length || !/,/.test(groups[i]) ? both : join(now, x.r);
+        }
+        all = x;
+      }
+      whole = join(whole, now);
+    }
+    if (broken || !whole.length) return null;
+    return { r: union(whole), name: name, unit: unit, ineq: ineq, ends: ends };
+  }
+
+  // Is "(1, 5)" in this question a range, and not a point or a pair?
+  function asksRange(prompt) {
+    var p = tidyMaths(plainText(prompt));
+    if (/\b(?:find|give) ?(?:all )?\(|ordered pair|\bpoints?\b|coordinates|vertex|intersection|\bas \(|tuple|in that order/i.test(p)) return false;
+    return /interval|domain|range|\bwhere\b|solve .*[<>≤≥]|\ball (?:real )?[a-z]\b|\bset (?:of|on)\b|both hold|exactly/i.test(p);
+  }
+
+  function rangesMatch(g, need, prompt) {
+    var b = ranges(need, false);
+    if (!b || !(b.ineq || /[\[\]∪∖∞]/.test(need) || asksRange(prompt))) return false;
+    var a = ranges(g, true);
+    if (!a) return false;
+    // An end typed as a rounded number counts as the stored end.
+    var mine = a.r.map(function (r) {
+      return r.map(function (e) {
+        var hit = b.ends.filter(function (y) {
+          return a.ends.some(function (x) { return x.v[0] === e[0] && roundedMatch(x.text, y.text, prompt, x.v, y.v); });
+        })[0];
+        return hit ? [hit.v[0], e[1]] : e;
+      });
+    });
+    if (!equal(mine, b.r) || (a.unit && a.unit !== b.unit)) return false;
+    if (a.name && b.name ? a.name !== b.name : a.name && !/^(?:y|[a-z]\(x\))$/.test(a.name) && !inPrompt(a.name, prompt)) return false;
+    return true;
+  }
+
+  // Ions, isotopes and radicals: NH4+ or NH4^+ for NH4^(+), HPO4 2- for
+  // HPO4^(2−), Mg+2 for Mg^(2+), CH3. for CH3•.
+  function ionMatch(given, text) {
+    var need = raisedToCaret(text).normalize("NFKC").replace(/[−–]/g, "-").trim();
+    if (!/^(?:\^\(\d+\)_?\(?\d+\)?)?\[?[A-Z][A-Za-z0-9()]*\]?(?:\^\(\d*[-+]\)|•)?$/.test(need) || !/[\^•]/.test(need)) return false;
+    function flat(s) {
+      return s.replace(/[\s_{}]/g, "").replace(/\^?\((\d*[-+]?|[-+]\d)\)/g, "$1").replace(/\^/g, "")
+        .replace(/([-+])(\d)$/, "$2$1").replace(/[•.·*∙]$/, "•").toLowerCase();
+    }
+    return flat(raisedToCaret(given).normalize("NFKC").replace(/[−–]/g, "-")) === flat(need);
+  }
+
+  // Electron configurations: 3d^10 4s^1, 3d10 4s1 and 3d104s1 are the same.
+  // Only for a stored configuration: in maths 3p2 is not 3p^2.
+  function isShells(text) {
+    return /\[(?:He|Ne|Ar|Kr|Xe|Rn)\]|(?:^|[^\d])1s\^?\(?[12]/.test(raisedToCaret(text).normalize("NFKC"));
+  }
+  function shells(s) {
+    return raisedToCaret(s).normalize("NFKC").replace(/([1-7][spdf])\s*\^\s*(?:\((\d{1,2})\)|(?=\d))/g, "$1$2")
+      .replace(/([1-7](?:s[12]|p[1-6]|d(?:10|[1-9])|f(?:1[0-4]|[1-9])))(?=[1-7][spdf])/g, "$1 ");
+  }
+
+  // Everything a typed answer is compared by. prompt: the question, needed to
+  // tell a range from a point and a unknown from a wrong name. tol: the room
+  // for a rounded number (0.005 is 0.5 %).
+  function shortMatch(given, a, prompt, tol) {
+    var g = noStop(normalizeShort(given)), i;
+    prompt = String(prompt || "");
+    if (a.tol !== undefined) tol = a.tol;
     if (!g) return false;
-    var opts = [a.text].concat(a.accept || []);
-    for (var i = 0; i < opts.length; i++) {
-      if (normalizeShort(opts[i]) === g) return true;
+    if (/[A-Za-z](?:⁻[¹²³]|\^?\(?[-−][1-3])/.test(String(a.text || ""))) {
+      var flatUnit = unslash(given);
+      if (flatUnit !== String(given) && shortMatch(flatUnit, a, prompt, tol)) return true;
     }
     // Typed answers to the imported A–D questions are stored as "A: <option>".
-    // The letter on its own, or the option itself, is the same answer.
+    // The letter on its own, or the option itself, is the same answer. A key
+    // with a second label ("A: 8.00 g; B: 0 g") is a list of results, not an option.
     var text = String(a.text || "");
     var pick = text.match(/^\s*([A-D]):\s+(.+)$/);
+    if (pick && /[;,]\s*[A-D]:/.test(pick[2])) pick = null;
     if (pick) {
       var l = pick[1].toLowerCase();
-      if ([l, "(" + l + ")", l + ".", l + ")", l + ":"].indexOf(g) >= 0) return true;
-      if (normalizeShort(pick[2]) === g) return true;
+      if ([l, "(" + l + ")", l + ")", l + ":"].indexOf(g) >= 0) return true;
       text = pick[2];
+      var own = String(given).match(/^\s*\(?([A-D])\s*[.:)]\s*(\S.*)$/i);
+      if (own && own[1].toLowerCase() === l) { given = own[2]; g = noStop(normalizeShort(given)); }
     }
+    var opts = [a.text, text].concat(a.accept || []);
+    for (i = 0; i < opts.length; i++) {
+      if (noStop(normalizeShort(opts[i])) === g) return true;
+    }
+    if (oneMatch(given, text, prompt, tol)) return true;
+    for (i = 2; i < opts.length; i++) {
+      if (!pick && partsMatch(given, String(opts[i]))) return true;
+    }
+    return false;
+  }
+
+  function oneMatch(given, text, prompt, tol) {
+    text = noStop(plainText(text).trim());
     // A number is checked as a number, so 6 × 10^-3, 6e-3 and 0.006 all match.
     var v = answerNumber(text);
-    if (isNaN(v)) return !pick && text.trim().split(/\s+/).length >= 4 && partsMatch(given, text);
-    return sameNumber(parseNumber(String(given).normalize("NFKC").replace(/⁄/g, "/")), v);
+    if (!isNaN(v)) return readNumbers(noName(given, prompt)).some(function (x) { return sameNumber(x, v, tol); });
+    if (isShells(text) ? partsMatch(shells(given), shells(text)) : partsMatch(given, text) || ionMatch(given, text)) return true;
+    var need = mathsText(text), g = mathsText(given);
+    // "f′(3) ≈ 3": an estimate may be given with = or alone.
+    if (/^[^=≈]*≈[^=≈]*$/.test(need)) { need = need.replace("≈", "="); g = g.replace("≈", "="); }
+    if (rangesMatch(g, need, prompt) || solutionsMatch(g, need, prompt) || pairMatch(g, need, prompt)) return true;
+    // "x = 6": the value alone is enough when one value is asked for, but not
+    // when the question wants an equation.
+    var n = NAMED.exec(need), mine = NAMED.exec(g);
+    if (n && !mine && !/[=<>≤≥≠±]/.test(g) && !(n[1] === "y" ? /equation|asymptote|tangent|normal|\bline\b/i : /equation|asymptote|axis of/i).test(prompt)) {
+      return oneMatch(given, text.replace(/^[^=≈]*[=≈]\s*/, ""), prompt, tol);
+    }
+    if (n && mine) return n[1].replace(/ /g, "") === mine[1].replace(/ /g, "") && !/[±]/.test(g + need) && valueMatch(mine[2], n[2], prompt);
+    if (!n && mine) {
+      var bare = noName(given, prompt);
+      return bare !== given && oneMatch(bare, text, prompt, tol);
+    }
+    return !/±/.test(g + need) && valueMatch(g, need, prompt);
+  }
+
+  // Does the question name an unknown at all? "a line", "I", e and i are none.
+  function namesLetter(prompt) {
+    var p = tidyMaths(plainText(prompt)).replace(/(\d)(?=[A-Za-z])/g, "$1 ").replace(/(^|[^A-Za-z])(?:[Aa](?= [A-Za-z]{2})|[Iei](?![A-Za-z]))/g, "$1");
+    return /(^|[^A-Za-z])[A-Za-zα-ορ-ωΔ](?![A-Za-z])/.test(p);
+  }
+
+  // "x = 6" where 6 is asked: the name must be one the question uses, or any
+  // letter in front of the value when the question names none.
+  function noName(given, prompt) {
+    var m = NAMED.exec(mathsText(given));
+    return m && (inPrompt(m[1], prompt) || (/^[A-Za-z]$/.test(m[1]) && !/[ei]/.test(m[1]) && !namesLetter(prompt) && exactValue(m[2], true))) ? String(given).replace(/^[^=]*=\s*/, "") : given;
+  }
+
+  // "x = 3" in a number box is the number 3 when the question ends by asking for x.
+  function askedNumber(given, prompt) {
+    var ask = /(?:find|value of|for real|integer|what is) ([A-Za-z])[.?]?\s*$/i.exec(tidyMaths(plainText(prompt)));
+    var named = /^\s*([A-Za-z])\s*=\s*(.*)$/.exec(tidyMaths(given));
+    return ask && named && ask[1] === named[1] ? named[2] : given;
   }
 
   // A wrong number usually has a recognizable shape. Saying which one is far
   // more useful than "incorrect".
-  function numericNudge(x, a) {
+  function numericNudge(x, a, prompt) {
     var v = a.value;
     if (v !== 0 && within(-x, a)) return "Right size, wrong sign. Check the direction or the order of subtraction.";
     if (v !== 0 && x !== 0) {
@@ -258,10 +876,16 @@
           ". Check powers of ten and unit conversions (cm/m, kJ/J, minutes/seconds).";
       if (Math.abs(r - 2) < 0.03 || Math.abs(r - 0.5) < 0.03)
         return "Out by a factor of 2. Check for a missing ½ or a doubled term.";
+      // Counting questions: there is nothing to round in "18 electrons".
+      if (Math.abs(r - 1) < 0.1 && x === Math.round(x) && v === Math.round(v) && !a.units &&
+          !/round|nearest|decimal place|significant|approximat|estimate/i.test(prompt || ""))
+        return "Close, but not it. Check for one too many or too few, or a slip in the arithmetic.";
       if (Math.abs(r - 1) < 0.1) return "Close. Check your rounding, or carry more significant figures through the working.";
     }
     return "Not quite. Try a hint, or compare your working with the solution.";
   }
+
+  var NOT_A_NUMBER = "That doesn't look like a number. Try something like 0.25, 1/4 or 2.5e-1.";
 
   function genericWhy(why) {
     return !why || /not the best match for the stem/i.test(why);
@@ -311,8 +935,7 @@
 
   function partRight(p, raw) {
     if (p.choices) return raw === p.correct;
-    var x = parseNumber(String(raw).normalize("NFKC"));
-    return !isNaN(x) && within(x, p);
+    return readNumbers(raw).some(function (x) { return within(x, p); });
   }
 
   function shuffle(a) {
@@ -342,7 +965,7 @@
     opts = opts || {};
     var id = "q" + (++uid);
     var started = Date.now();
-    var hintsUsed = 0, recorded = false, solved = false, revealed = false, guideShown = false;
+    var hintsUsed = 0, recorded = false, solved = false, revealed = false, guideShown = false, guideAt = 0;
     var hintBank = (opts.assist
       ? ["Name what the question is asking before you reach for a formula. The marking guide says what this check scores."]
       : []).concat(q.hints || []);
@@ -369,7 +992,7 @@
           el = h("select.num-input", { id: pid },
             [h("option", { value: "" }, "Choose…")].concat(p.choices.map(function (c) { return h("option", { value: c }, c); })));
         } else {
-          el = h("input.num-input", { type: "text", inputmode: "decimal", autocomplete: "off", id: pid, "aria-describedby": id + "-fmt" });
+          el = h("input.num-input", { type: "text", autocomplete: "off", autocapitalize: "off", autocorrect: "off", spellcheck: "false", id: pid, "aria-describedby": id + "-fmt" });
         }
         partInputs.push(el);
         partBox.appendChild(h("div.num-row.part-row",
@@ -381,7 +1004,7 @@
         "One value per box, in the unit shown. Decimals and powers of ten (2.1e-3) work; small rounding differences are fine."));
     } else if (q.format === "short") {
       input = h("input.num-input", {
-        type: "text", autocomplete: "off", id: id + "-in",
+        type: "text", autocomplete: "off", autocapitalize: "off", autocorrect: "off", spellcheck: "false", id: id + "-in",
         "aria-describedby": id + "-fmt"
       });
       form.appendChild(h("div.num-row",
@@ -389,10 +1012,10 @@
         input
       ));
       form.appendChild(h("p.num-help", { id: id + "-fmt" },
-        "Type the short answer exactly (spelling and units matter; case does not)."));
+        "Spelling and units matter; spaces and capitals do not. You can type pi, inf, sqrt, <=, mu, and ^ for a power."));
     } else {
       input = h("input.num-input", {
-        type: "text", inputmode: "decimal", autocomplete: "off", id: id + "-in",
+        type: "text", autocomplete: "off", autocapitalize: "off", autocorrect: "off", spellcheck: "false", id: id + "-in",
         "aria-describedby": id + "-fmt"
       });
       form.appendChild(h("div.num-row",
@@ -400,7 +1023,7 @@
         input,
         q.answer && q.answer.units ? h("span.num-units", q.answer.units) : null
       ));
-      form.appendChild(h("p.num-help", { id: id + "-fmt" }, "Decimals, fractions (3/4) and powers of ten (2.1e-3 or 2.1×10^-3) all work."));
+      form.appendChild(h("p.num-help", { id: id + "-fmt" }, "Decimals, fractions (3/4), powers of ten (2.1e-3 or 2.1×10^-3) and exact values (2sqrt(3), pi/6) all work."));
     }
 
     var checkBtn = h("button.btn.primary", { type: "submit" }, "Check");
@@ -409,6 +1032,20 @@
     var solBtn = h("button.btn.ghost", { type: "button" }, "How this is marked");
     form.appendChild(h("div.quiz-actions", checkBtn, hintBtn, retryBtn, solBtn));
     root.appendChild(form);
+
+    // A half-typed answer comes back after a reload or another page. Once it is
+    // checked it is gone, so it cannot be counted a second time.
+    var boxes = partInputs.length ? partInputs : input ? [input] : [];
+    function draft(value) {
+      return Slime.practice && Slime.practice.draft ? Slime.practice.draft("answer:" + q.id, value) : null;
+    }
+    var half = draft();
+    if (half && half.length === boxes.length) boxes.forEach(function (el, i) { el.value = half[i]; });
+    form.addEventListener("input", function () {
+      if (recorded || !boxes.length) return;
+      var typed = boxes.map(function (el) { return el.value; });
+      draft(typed.some(Boolean) ? typed : null);
+    });
 
     var hintList = h("ol.quiz-hints", { "aria-live": "polite" });
     var feedback = h("div.quiz-feedback", { role: "status", "aria-live": "polite" });
@@ -455,6 +1092,7 @@
       // explanation, is not: the first miss already counts.
       if (recorded && !(correct && !revealed)) return null;
       recorded = true;
+      draft(null);
       var out = { q: q, correct: correct && !revealed, hints: hintsUsed, revealed: revealed, card: null };
       if (!opts.ephemeral) {
         var res = S.recordAttempt({
@@ -470,9 +1108,10 @@
     function showGuide() {
       if (guideShown) return;
       guideShown = true;
+      guideAt = Date.now();
       guide.hidden = false;
       guide.append(
-        h("h4", "How this is marked"),
+        h("h3", "How this is marked"),
         h("ol.mark-points", markingPoints(q).map(function (p) { return h("li", p); }))
       );
       solBtn.textContent = "Show the explanation";
@@ -484,7 +1123,10 @@
       var yours = g === null || g === undefined || g === "" ? "" : givenText(g);
       if (yours) bits.push(h("p.why-you", "You answered: ", h("b", yours)));
       if (!genericWhy(why)) {
-        bits.push(h("p.why-because", h("b", "Why that's wrong. "), h("span", { html: why })));
+        // "Not quite" is no reason, and the heading above already says it.
+        var noReason = /^Not quite\. /.test(why);
+        bits.push(h("p.why-because", noReason ? null : h("b", "Why that's wrong. "),
+          h("span", { html: noReason ? why.slice(11) : why })));
       } else if (q.format === "mcq") {
         bits.push(h("p.why-because", "That option is about the same topic, but it does not answer this stem. Use the marking guide, then retry before you open the explanation."));
       } else if (q.format === "short" && hasParts(q)) {
@@ -524,22 +1166,24 @@
       if (input) input.readOnly = true;
       partInputs.forEach(function (el) { el.disabled = true; });
       checkBtn.disabled = true;
+      retryBtn.hidden = true;
       paintHintBtn();
     }
 
     function showSolution() {
       solution.innerHTML = "";
-      solution.appendChild(h("h4", "Worked solution"));
+      solution.appendChild(h("h3", "Worked solution"));
       solution.appendChild(h("ol.steps", q.solution.map(function (s) { return h("li", { html: s }); })));
       if (q.format === "numeric") {
         solution.appendChild(h("p.sol-answer", "Answer: ",
-          h("b", String(q.answer.value).replace("-", "−") + (q.answer.units ? " " + q.answer.units : ""))));
+          // An exact answer (3/8, 10√3 cm²) is shown as written; the number behind it marks.
+          h("b", { html: q.answer.text || String(q.answer.value).replace("-", "−") + (q.answer.units ? " " + q.answer.units : "") })));
       }
       if (q.format === "short") {
         solution.appendChild(h("p.sol-answer", "Answer: ", h("b", { html: q.answer.text })));
       }
       if (q.misconceptions && q.misconceptions.length) {
-        solution.appendChild(h("h4", "Common misconceptions"));
+        solution.appendChild(h("h3", "Common misconceptions"));
         solution.appendChild(h("ul", q.misconceptions.map(function (s) { return h("li", { html: s }); })));
       }
       solution.hidden = false;
@@ -585,6 +1229,19 @@
         root.querySelectorAll(".choice").forEach(function (l) { l.classList.remove("is-wrong"); });
         if (!correct) radios.filter(function (r) { return r.checked; })[0].parentNode.classList.add("is-wrong");
       } else if (q.format === "short" && hasParts(q)) {
+        // Text that is no number gets the same note as a single box, and
+        // nothing is saved.
+        var odd = q.answer.parts.map(function (p, i) { return !p.choices && !readNumbers(g[i]).length; });
+        if (odd.indexOf(true) >= 0) {
+          partInputs.forEach(function (el, i) {
+            el.parentNode.classList.remove("is-right");
+            el.parentNode.classList.toggle("is-wrong", odd[i]);
+          });
+          feedback.className = "quiz-feedback is-info";
+          feedback.textContent = NOT_A_NUMBER;
+          partInputs[odd.indexOf(true)].focus();
+          return;
+        }
         var bad = 0;
         q.answer.parts.forEach(function (p, i) {
           var ok = partRight(p, g[i]);
@@ -595,17 +1252,19 @@
         correct = !bad;
         if (!correct) why = bad + " of " + q.answer.parts.length + " boxes " + (bad === 1 ? "is" : "are") + " not right yet (marked). Check the sign, the unit and your rounding.";
       } else if (q.format === "short") {
-        correct = shortMatch(g, q.answer);
+        // Physics and chemistry answers are rounded: the same 0.5 % as in the number boxes.
+        correct = shortMatch(g, q.answer, q.prompt, /^[pc]-/.test(q.id) ? 0.005 : 0);
         if (!correct) why = "Check spelling, notation and units, then try again.";
       } else {
-        var x = parseNumber(g);
-        if (isNaN(x)) {
+        g = askedNumber(g, q.prompt);
+        var xs = readNumbers(g), echo = isEcho(g, q.prompt);
+        if (!xs.length || echo) {
           feedback.className = "quiz-feedback is-info";
-          feedback.textContent = "That doesn't look like a number. Try something like 0.25, 1/4 or 2.5e-1.";
+          feedback.textContent = echo ? "That is still the question. Work out its value first." : NOT_A_NUMBER;
           return;
         }
-        correct = within(x, q.answer);
-        if (!correct) why = numericNudge(x, q.answer);
+        correct = xs.some(function (x) { return within(x, q.answer); });
+        if (!correct) why = numericNudge(xs[0], q.answer, q.prompt);
       }
 
       var firstTime = !recorded;
@@ -624,9 +1283,9 @@
           " Unaided, too.";
         feedback.append(h("b", "✓ Correct."), note);
         if (res && res.card && !revealed) {
-          feedback.append(" ", h("span.muted", "Next review " + Slime.ui.relTime(res.card.due) + "."));
+          feedback.append(" ", h("span.muted", "Next review " + Slime.ui.relTime(S.dueDay(res.card)) + "."));
         }
-        mistakeBox.hidden = !(S.get().mistakes[q.id] && !S.get().mistakes[q.id].resolved);
+        mistakeBox.hidden = !(mistakeBox.firstChild && S.get().mistakes[q.id] && !S.get().mistakes[q.id].resolved);
       } else {
         feedback.className = "quiz-feedback is-wrong";
         feedback.innerHTML = "";
@@ -638,6 +1297,9 @@
     });
 
     solBtn.addEventListener("click", function () {
+      // The button has just changed from "How this is marked" to "Show the
+      // explanation": the second tap of a double tap must not open it.
+      if (guideShown && Date.now() - guideAt < 600) return;
       if (!guideShown) {
         showGuide();
         return;
@@ -653,15 +1315,15 @@
       solution.focus();
     });
 
-    root.focusFirst = function () {
+    root.focusFirst = function (how) {
       var el = partInputs[0] || input || radios[0];
-      if (el) el.focus();
+      if (el) el.focus(how);
     };
     return root;
   }
 
   Slime.quiz = {
     render: render, parseNumber: parseNumber, normalizeShort: normalizeShort,
-    answerNumber: answerNumber, shortMatch: shortMatch, SKILL_LABEL: SKILL_LABEL
+    readNumbers: readNumbers, answerNumber: answerNumber, shortMatch: shortMatch, SKILL_LABEL: SKILL_LABEL
   };
 })();

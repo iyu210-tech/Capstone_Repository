@@ -5,6 +5,49 @@
   var Slime = window.Slime = window.Slime || {};
   var SVGNS = "http://www.w3.org/2000/svg";
 
+  /* Content writes a power as x^2 or 10^(-3) and an index as u_n or I_(n-1); an
+     integral or a sum has ∫_{0}^{2}. Shown raised and lowered here, so the text
+     can be typed, searched and marked as it is. Tags and code are left alone. */
+  function maths(html) {
+    html = String(html);
+    if (!/[\^_]/.test(html)) return html;
+    return html.split(/(<code[\s\S]*?<\/code>|<\/?[a-z][^>]*>)/i).map(function (part, i) {
+      return i % 2 ? part : raise(part);
+    }).join("");
+  }
+
+  function raise(s) {
+    var out = "", i = 0;
+    while (i < s.length) {
+      var c = s[i], tag = c === "^" ? "sup" : c === "_" ? "sub" : null;
+      var inner = tag && scriptAt(s, i + 1);
+      if (!inner) { out += c; i++; continue; }
+      out += "<" + tag + ">" + raise(inner.text) + "</" + tag + ">";
+      i = inner.end;
+    }
+    return out;
+  }
+
+  // What stands behind ^ or _: a whole bracket, a number, or one letter or sign.
+  function scriptAt(s, from) {
+    var open = s[from], close = open === "(" ? ")" : open === "{" ? "}" : null;
+    if (close) {
+      for (var j = from, depth = 0; j < s.length; j++) {
+        if (s[j] === open) depth++;
+        else if (s[j] === close && --depth === 0) {
+          var inner = s.slice(from + 1, j);
+          // f^(5)(0) is the fifth derivative: it keeps its bracket.
+          if (/^\d+$/.test(inner) && s[j + 1] === "(") inner = "(" + inner + ")";
+          return { text: inner, end: j + 1 };
+        }
+      }
+      return null;
+    }
+    // A maths letter such as 𝑥 is two units long in JavaScript.
+    var m = /^(?:[-−]?\d+|max|min|[A-Za-zα-ωΑ-Ω∞ℎ]|[\ud800-\udbff][\udc00-\udfff]|[-−+])/.exec(s.slice(from));
+    return m ? { text: m[0], end: from + m[0].length } : null;
+  }
+
   // h("div.card", { onclick: fn, "aria-label": "x" }, child, "text", [more])
   function h(sel, props) {
     var m = sel.split(/(?=[.#])/);
@@ -19,7 +62,7 @@
       Object.keys(props).forEach(function (k) {
         var v = props[k];
         if (v === undefined || v === null || v === false) return;
-        if (k === "html") el.innerHTML = v;
+        if (k === "html") el.innerHTML = m[0] === "code" ? v : maths(v);
         else if (k === "text") el.textContent = v;
         else if (k.slice(0, 2) === "on") el.addEventListener(k.slice(2), v);
         else if (k === "class") el.className += " " + v;
@@ -113,7 +156,11 @@
   function plural(n, one, many) { return n + " " + (n === 1 ? one : (many || one + "s")); }
 
   function relTime(t) {
-    var d = Math.round((Slime.store.DAY && (t - Date.now()) / Slime.store.DAY) || 0);
+    // Whole calendar days. A due time is a midnight; reading it from the middle
+    // of that day keeps a clock change from moving it to the day before.
+    var due = new Date(t + 43200000), now = new Date();
+    due.setHours(0, 0, 0, 0); now.setHours(0, 0, 0, 0);
+    var d = Math.round((due - now) / 86400000);
     if (d <= 0) return "today";
     if (d === 1) return "tomorrow";
     return "in " + d + " days";
@@ -171,6 +218,14 @@
     else if (media.addListener) media.addListener(onChange);
   }
 
+  // Dark colors are unreadable on paper: print in the light theme, then go back.
+  window.addEventListener("beforeprint", function () {
+    if (document.documentElement.dataset.theme !== "dark") return;
+    document.documentElement.dataset.theme = "light";
+    window.dispatchEvent(new CustomEvent("slime:theme"));
+  });
+  window.addEventListener("afterprint", applyTheme);
+
   function reportLink(what) {
     var title = "Content issue: " + what;
     var body = "Page: " + location.href + "\n\nWhat is wrong or unclear?\n\n";
@@ -179,7 +234,7 @@
   }
 
   Slime.ui = {
-    h: h, svg: svg, append: append, shapePath: shapePath, difficultySides: difficultySides, glyph: glyph,
+    h: h, maths: maths, svg: svg, append: append, shapePath: shapePath, difficultySides: difficultySides, glyph: glyph,
     subjectPill: subjectPill, stageMeter: stageMeter, diffDots: diffDots,
     specBadge: specBadge, levelBadge: levelBadge, plural: plural, relTime: relTime,
     toast: toast, applyTheme: applyTheme, cycleTheme: cycleTheme, reportLink: reportLink

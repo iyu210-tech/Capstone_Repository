@@ -23,7 +23,7 @@
       "why more terms help"
     ],
     "hard_bit": "You can compute the coefficients, but it is not obvious why adding terms helps, or why the approximation collapses far from the center.",
-    "shows": "The polynomial is built up one term at a time against sin(x). Each new term grips the curve over a wider interval, and outside that interval it shoots off to infinity, which is what radius of convergence means, visually."
+    "shows": "The polynomial is built up one term at a time against sin(x). Each new term grips the curve over a wider interval. For sin(x) more terms always reach further; ln(1+x) in the Python file has a limit, its radius of convergence."
   },
   {
     "id": "projectile-drag",

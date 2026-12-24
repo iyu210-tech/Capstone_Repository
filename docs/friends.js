@@ -42,12 +42,24 @@
       return {};
     }
 
-    var msg = h("p.auth-msg", { role: "status" });
+    var msg = h("p.auth-msg", { role: "status", hidden: true });
     var results = h("ul.friend-results");
     var lists = h("div.friend-lists");
     var q = h("input.big-search", { type: "search", placeholder: "Their display name", "aria-label": "Search for a friend" });
 
-    function say(text) { msg.textContent = text || ""; }
+    function say(text) { msg.textContent = text || ""; msg.hidden = !text; }
+
+    // One press counts: the button rests while the site waits for the answer.
+    function action(label, cls, work, done) {
+      var b = h("button.btn" + cls, { type: "button" }, label);
+      b.addEventListener("click", function () {
+        if (b.disabled) return;
+        b.disabled = true;
+        work().then(function (res) { done(b, res); paint(); }, function (err) { b.disabled = false; say(err.message); paint(); });
+      });
+      return b;
+    }
+    function compare(id) { return h("a.btn", { href: "#/friend/" + id }, "Compare"); }
 
     function paintPerson(person, action) {
       var name = person.display_name || "Unnamed slime";
@@ -57,9 +69,13 @@
         action);
     }
 
+    // Two calls can overlap: only the newest answer fills the page.
+    var paintNo = 0, searchNo = 0;
     function paint() {
-      lists.innerHTML = "";
+      var no = ++paintNo;
       Slime.account.listFriends().then(function (pack) {
+        if (no !== paintNo) return;
+        lists.innerHTML = "";
         var incoming = [], outgoing = [], accepted = [];
         pack.rows.forEach(function (row) {
           var id = otherId(row, user.id);
@@ -79,27 +95,29 @@
         lists.append(
           section("Requests", incoming, "No requests waiting.", function (p) {
             return h("span.friend-actions",
-              h("button.btn.primary", { type: "button", onclick: function () {
-                Slime.account.acceptFriend(p.user_id).then(function () { say("Connected."); paint(); }, function (err) { say(err.message); });
-              } }, "Accept"),
-              h("button.btn.ghost", { type: "button", onclick: function () {
-                Slime.account.endFriend(p.user_id).then(function () { say("Request declined."); paint(); }, function (err) { say(err.message); });
-              } }, "Decline"));
+              action("Accept", ".primary", function () { return Slime.account.acceptFriend(p.user_id); },
+                function () { say("Connected."); }),
+              action("Decline", ".ghost", function () { return Slime.account.endFriend(p.user_id); },
+                function () { say("Request declined."); }));
           }),
           section("Waiting on them", outgoing, "You have not sent a request.", function (p) {
-            return h("button.btn.ghost", { type: "button", onclick: function () {
-              Slime.account.endFriend(p.user_id).then(function () { say("Request cancelled."); paint(); }, function (err) { say(err.message); });
-            } }, "Cancel");
+            return action("Cancel", ".ghost", function () { return Slime.account.endFriend(p.user_id); },
+              function () { say("Request cancelled."); });
           }),
           section("Connected", accepted, "Search for a name to send the first request.", function (p) {
-            return h("a.btn", { href: "#/friend/" + p.user_id }, "Compare");
+            var name = p.display_name || "Unnamed slime";
+            return h("span.friend-actions", compare(p.user_id),
+              action("Remove", ".ghost", function () {
+                if (!confirm("Remove " + name + " from your friends?")) return Promise.resolve(false);
+                return Slime.account.endFriend(p.user_id).then(function () { say("Removed."); });
+              }, function () {}));
           }));
-      }, function (err) { say(err.message); });
+      }, function (err) { if (no === paintNo) say(err.message); });
     }
 
     var form = h("form.friend-search", { onsubmit: function (e) {
       e.preventDefault();
-      var term = q.value.trim();
+      var term = q.value.trim(), no = ++searchNo;
       results.innerHTML = "";
       if (term.length < 2) { say("Type at least two letters of their name."); return; }
       say("Searching…");
@@ -107,30 +125,31 @@
         var linked = {};
         pack.rows.forEach(function (row) { linked[otherId(row, user.id)] = row; });
         return Slime.account.searchPeople(term).then(function (people) {
-          say(people.length ? "" : "No lanyard uses that name.");
+          if (no !== searchNo) return;
+          results.innerHTML = "";
+          // The database sends at most 12 names.
+          say(!people.length ? "No lanyard uses that name." : people.length >= 12
+            ? "Only the first 12 names are shown. Type more of the name to narrow it down." : "");
           people.forEach(function (p) {
             var row = linked[p.user_id];
-            var action;
+            var side;
             if (row && row.status === "accepted") {
-              action = h("a.btn", { href: "#/friend/" + p.user_id }, "Compare");
+              side = compare(p.user_id);
             } else if (row && row.addressee === user.id) {
-              action = h("button.btn.primary", { type: "button", onclick: function () {
-                Slime.account.acceptFriend(p.user_id).then(function () { say("Connected."); paint(); }, function (err) { say(err.message); });
-              } }, "Accept");
+              side = action("Accept", ".primary", function () { return Slime.account.acceptFriend(p.user_id); },
+                function (b) { say("Connected."); b.replaceWith(compare(p.user_id)); });
             } else if (row) {
-              action = h("span.muted", "Request sent");
+              side = h("span.muted", "Request sent");
             } else {
-              action = h("button.btn", { type: "button", onclick: function () {
-                Slime.account.requestFriend(p.user_id).then(function () {
-                  say("Request sent. They choose whether you can see their chart.");
-                  paint();
-                }, function (err) { say(err.message); });
-              } }, "Add");
+              side = action("Add", "", function () { return Slime.account.requestFriend(p.user_id); }, function (b, connected) {
+                say(connected ? "Connected." : "Request sent. They choose whether you can see their chart.");
+                b.replaceWith(connected ? compare(p.user_id) : h("span.muted", "Request sent"));
+              });
             }
-            results.appendChild(paintPerson(p, action));
+            results.appendChild(paintPerson(p, side));
           });
         });
-      }, function (err) { say(err.message); });
+      }).catch(function (err) { if (no === searchNo) say(err.message); });
     } }, q, h("button.btn.primary", { type: "submit" }, "Search"));
 
     view.append(form, msg, results, lists);
@@ -154,20 +173,22 @@
     }
     Slime.account.openFriend(id).then(function (info) {
       host.innerHTML = "";
-      if (!info.profile || !info.status) {
+      if (!info.status) {
         host.appendChild(h("section.panel",
           h("h2", "No access yet"),
           h("p", "You can open a chart after the request is accepted."),
           h("a.btn", { href: "#/friends" }, "Back to friends")));
         return;
       }
-      var name = info.profile.display_name || "Unnamed slime";
-      var subjects = (info.profile.subjects || []).join(", ");
+      // Somebody without a lanyard has no profile; the friendship still counts.
+      var profile = info.profile || { display_name: "A slime", sprite: "" };
+      var name = profile.display_name || "Unnamed slime";
+      var subjects = (profile.subjects || []).join(", ");
       host.appendChild(h("section.panel.friend-card",
-        sprite(info.profile.sprite),
+        sprite(profile.sprite),
         h("div",
           h("h2", name),
-          info.profile.note ? h("p", info.profile.note) : null,
+          profile.note ? h("p", profile.note) : null,
           subjects ? h("p.muted", subjects) : null)));
       if (info.status !== "accepted") {
         host.appendChild(h("section.panel",
@@ -182,7 +203,9 @@
       host.appendChild(h("section.panel.radar-panel",
         h("h2", "Overlaid"),
         info.share
-          ? Slime.charts.radar({ name: name, share: info.share })
+          ? [Slime.charts.radar({ name: name, share: info.share }),
+            info.sharedAt ? h("p.muted.small", "Last saved on " +
+              new Date(info.sharedAt).toLocaleDateString("en-GB", { day: "numeric", month: "long" }) + ".") : null]
           : h("p", "Their chart has not been saved yet. Yours is on your lanyard. Theirs appears after they next practice while signed in."),
         info.share ? null : Slime.charts.radar(),
         h("button.btn.ghost", { type: "button", onclick: function () {

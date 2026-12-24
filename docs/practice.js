@@ -49,7 +49,15 @@
     S.due().forEach(function (id) { if (minutes < TARGET_MIN) take(D.question(id), "review"); });
 
     // New questions from covered topics, round-robin by topic, easiest first.
-    var byNode = S.covered().map(function (nid) {
+    // The topic that has gone longest without a new question starts, so every
+    // topic already met gets its turn.
+    var known = {}, lastNew = {};
+    S.get().attempts.forEach(function (a) {
+      if (!known[a.q]) { known[a.q] = true; lastNew[a.node] = a.t; }
+    });
+    var byNode = S.covered().sort(function (a, b) {
+      return (lastNew[a] || 0) - (lastNew[b] || 0);
+    }).map(function (nid) {
       return D.questionsFor(nid).filter(function (q) { return !S.card(q.id); });
     }).filter(function (l) { return l.length; });
     var round = 0;
@@ -95,22 +103,40 @@
     opts = opts || {};
     // Under the home page's own "Daily Practice" heading these are h3s.
     var hx = opts.nested ? "h3" : "h2";
+    // A set belongs to its day; yesterday's is not offered again.
+    var place = "daily:" + S.dayKey(Date.now());
+    var offer = resumeOffer(place, function (qs, d) {
+      run(qs.map(function (q, i) { return { q: q, kind: (d.kinds || [])[i] }; }), d);
+    }, "set");
+    function doneToday() {
+      var today = S.dayKey(Date.now());
+      return S.setting("dailyDone") === today && !!S.get().daily[today];
+    }
+    function dueLeft() {
+      var left = S.due().length;
+      return left ? U.plural(left, "more review") + (left === 1 ? " is" : " are") + " due." : "";
+    }
     function intro(extra) {
       host.innerHTML = "";
       var s = buildSession(extra);
       var due = s.items.filter(function (i) { return i.kind === "review"; }).length;
       var fresh = s.items.filter(function (i) { return i.kind === "new"; }).length;
+      var allDue = S.due().length;
       var card = h("section.panel.daily-intro");
-      if (!s.items.length) {
+      if (!extra && s.items.length && doneToday()) {
+        card.append(h(hx, "Done for today"),
+          h("p", "You finished today's set. " + dueLeft()),
+          h("div.actions", buttonTo("Another set", function () { intro(true); })));
+      } else if (!s.items.length) {
         var covered = S.covered().length;
         if (!covered) {
           card.append(h(hx, "Nothing to review yet"),
             h("p", "You haven't answered any questions yet! Start with a lesson:"),
             recList(), h("a.btn", { href: "#/map/all" }, "Explore the maps"));
         } else {
-          var next = S.upcoming(30).findIndex(function (n) { return n > 0; });
+          var next = S.nextDue();
           card.append(h(hx, "You're all caught up"),
-            h("p", next > 0 ? "Your next reviews are due " + (next === 1 ? "tomorrow" : "in " + next + " days") + "." :
+            h("p", next ? "Your next reviews are due " + U.relTime(next) + "." :
               "Nothing is scheduled yet."),
             h("div.actions",
               buttonTo("Practice anyway", function () { intro(true); }),
@@ -121,25 +147,33 @@
           h(hx, extra ? "Extra practice" : "Today's set"),
           h("p.daily-sum", h("b", U.plural(s.items.length, "question")), " · about ", h("b", s.minutes + " minutes")),
           h("ul.daily-mix",
-            due ? h("li", U.plural(due, "review") + " due") : null,
+            due ? h("li", (allDue > due ? due + " of " : "") + U.plural(allDue > due ? allDue : due, "review") + " due") : null,
             fresh ? h("li", fresh + " new from topics you've covered") : null,
             s.items.length - due - fresh ? h("li", (s.items.length - due - fresh) + " brought forward early") : null,
             h("li", "Mixed across " + U.plural(new Set(s.items.map(function (i) { return i.q.node; })).size, "topic"))),
           buttonTo("Start", function () { run(s.items); }, "primary big"));
       }
+      offer.paint();
+      card.insertBefore(offer.el, card.firstChild);
       host.append(card, h("section.panel", h(hx, "This week"), weekStrip()));
     }
 
-    function run(items) {
+    function run(items, from) {
       runSession(host, items, {
         againLabel: "Another set",
         onAgain: function () { intro(true); },
         homeHref: opts.homeHref || "#/",
         nested: opts.nested,
-        homeLabel: opts.homeLabel || "Back to today"
-      });
+        homeLabel: opts.homeLabel || "Back to today",
+        onFinish: function (results) {
+          if (results.length) S.setting("dailyDone", S.dayKey(Date.now()));
+        },
+        after: dueLeft,
+        draft: place
+      }, from);
     }
     intro(false);
+    return offer;
   }
 
   views.practice = function (view) {
@@ -149,11 +183,73 @@
       h("p.lede", "A short set from topics you've already met.")));
     var stage = h("div.daily");
     view.appendChild(stage);
-    mountDaily(stage);
-    return {};
+    return { destroy: mountDaily(stage).destroy };
   };
 
-  Slime.practice = { mountDaily: mountDaily };
+  // The second tap of a double tap lands on whatever was just drawn under the
+  // finger. Taps inside the redrawn block count again after a moment; keyboard
+  // presses (detail 0) always count.
+  function ignoreDoubleTap(host) {
+    function stop(e) {
+      if (!e.detail) return;
+      e.preventDefault();
+      e.stopPropagation();
+    }
+    host.addEventListener("click", stop, true);
+    setTimeout(function () { host.removeEventListener("click", stop, true); }, 400);
+  }
+
+  Slime.practice = { mountDaily: mountDaily, ignoreDoubleTap: ignoreDoubleTap, draft: draft };
+
+  // What was left open (a running test, pasted or half-typed text, ticked
+  // topics) is kept in this tab, for the account it belongs to. draft(place) reads, null as the value clears.
+  function draft(place, value) {
+    var u = Slime.account && Slime.account.user && Slime.account.user();
+    // Before the sign-in library has answered, the open copy already says who is here.
+    var key = "slimeib:open:" + (u ? u.id : S.ledgerUser() || "guest") + ":" + place;
+    try {
+      if (value === undefined) return JSON.parse(sessionStorage.getItem(key) || "null");
+      if (value) sessionStorage.setItem(key, JSON.stringify(value));
+      else sessionStorage.removeItem(key);
+    } catch (e) { /* private mode */ }
+    return null;
+  }
+
+  // Signing out takes what that account left open with it.
+  var lastUser = null;
+  document.addEventListener("auth:change", function (e) {
+    var id = (e.detail && e.detail.user && e.detail.user.id) || null;
+    if (lastUser && id !== lastUser) {
+      try {
+        Object.keys(sessionStorage).forEach(function (k) {
+          if (k.indexOf("slimeib:open:" + lastUser + ":") === 0) sessionStorage.removeItem(k);
+        });
+      } catch (err) { /* private mode */ }
+    }
+    lastUser = id;
+  });
+
+  // "Go on with your test", repainted when the sign-in arrives after a reload.
+  function resumeOffer(place, go, noun) {
+    noun = noun || "test";
+    var box = h("div.resume-offer");
+    function paint() {
+      box.innerHTML = "";
+      var d = draft(place);
+      var qs = d && Array.isArray(d.ids) ? d.ids.map(function (id) { return D.question(id); }) : [];
+      if (!qs.length || !qs.every(Boolean)) return;
+      box.appendChild(h("p", "You left a " + noun + " at question " + (d.i + 1) + " of " + d.n + "."));
+      box.appendChild(buttonTo("Go on with your " + noun, function () {
+        d.results = d.results.filter(function (r) { return D.question(r.q); }).map(function (r) {
+          return { q: D.question(r.q), correct: r.correct, hints: r.hints };
+        });
+        go(qs, d);
+      }));
+    }
+    paint();
+    document.addEventListener("auth:change", paint);
+    return { el: box, paint: paint, destroy: function () { document.removeEventListener("auth:change", paint); } };
+  }
 
   function kindLabel(kind) {
     return kind === "review" ? "Review" : kind === "new" ? "New" : kind === "early" ? "Early review" : "Practice";
@@ -166,62 +262,110 @@
     results.push(r);
   }
 
-  function finishSession(host, results, opts) {
+  function finishSession(host, results, opts, skipped) {
     opts = opts || {};
+    if (opts.onFinish) opts.onFinish(results);
     var right = results.filter(function (r) { return r.correct && !r.hints; }).length;
     var helped = results.filter(function (r) { return r.correct && r.hints; }).length;
     var missed = results.length - right - helped;
+    var after = opts.after ? opts.after() : "";
+    var home = h("a.btn.primary", { href: opts.homeHref || "#/questions" }, opts.homeLabel || "Back");
+    // On the page it links to, the address does not change, so redraw it here.
+    home.addEventListener("click", function (e) {
+      if (location.hash !== home.getAttribute("href")) return;
+      e.preventDefault();
+      Slime.route();
+    });
     host.append(h("section.panel.daily-done",
       h(opts.nested ? "h3" : "h2", { tabindex: "-1" }, results.length ? "Session complete" : "Session skipped"),
       h("ul.tally",
         h("li", h("b", String(right)), " correct unaided"),
         h("li", h("b", String(helped)), " correct with hints"),
-        h("li", h("b", String(missed)), " to revisit")),
-      missed ? h("p", "Missed ones are in ", h("a", { href: "#/mistakes" }, "Mistakes"), ".") :
-        results.length ? h("p", "Nice work.") : null,
+        h("li", h("b", String(missed)), " to revisit"),
+        skipped ? h("li", h("b", String(skipped)), " skipped") : null),
+      missed ? (opts.listBelow ? h("p", "Missed ones are in the list below.") :
+        h("p", "Missed ones are in ", h("a", { href: "#/mistakes" }, "Mistakes"), ".")) :
+        results.length && !skipped ? h("p", "Nice work.") : null,
+      after ? h("p", after) : null,
       h("div.actions",
-        h("a.btn.primary", { href: opts.homeHref || "#/questions" }, opts.homeLabel || "Back"),
+        home,
         opts.onAgain ? buttonTo(opts.againLabel || "Another set", opts.onAgain) : null)));
+    // Home shows this line itself.
+    if (!opts.nested && Slime.keepNote) host.append(Slime.keepNote() || "");
     host.querySelector("h2, h3").focus();
   }
 
-  function runSession(host, items, opts) {
-    opts = opts || {};
-    var i = 0, results = [];
+  // Shows n questions one after the other. nextItem(results, done) gives the next
+  // { q, label, quiz } or null; from is a kept draft to go on with.
+  function runSet(host, n, opts, nextItem, from) {
+    from = from || {};
+    var i = from.i || 0, skipped = from.skipped || 0;
+    var results = from.results || [], done = from.done || [];
+    function keep(at) {
+      if (!opts.draft) return;
+      draft(opts.draft, at >= n ? null : {
+        ids: opts.ids, kinds: opts.kinds, n: n, i: at, skipped: skipped, done: done, topics: opts.topics,
+        results: results.map(function (r) { return { q: r.q.id, correct: r.correct, hints: r.hints }; })
+      });
+    }
     function show() {
       host.innerHTML = "";
-      if (i >= items.length) return finishSession(host, results, opts);
-      var item = items[i];
-      var bar = h("div.progress-bar", { role: "progressbar", "aria-valuemin": 0, "aria-valuemax": items.length, "aria-valuenow": i },
-        h("span", { style: "width:" + (100 * i / items.length) + "%" }));
-      var next = h("button.btn.primary", { type: "button", hidden: true }, i + 1 < items.length ? "Next question →" : "Finish");
+      var item = i < n ? nextItem(results, done, i) : null;
+      if (!item) { keep(n); return finishSession(host, results, opts, skipped); }
+      keep(i);
+      var where = "Question " + (i + 1) + " of " + n;
+      var bar = h("div.progress-bar", { role: "progressbar", "aria-label": where, "aria-valuemin": 0, "aria-valuemax": n, "aria-valuenow": i },
+        h("span", { style: "width:" + (100 * i / n) + "%" }));
+      var next = h("button.btn.primary", { type: "button", hidden: true }, i + 1 < n ? "Next question →" : "Finish");
       var skip = h("button.btn.ghost", { type: "button" }, "Skip");
-      var quiz = Slime.quiz.render(item.q, {
+      var quiz = Slime.quiz.render(item.q, Object.assign({
         showNode: true,
-        onAttempt: function (r) { noteResult(results, r); next.hidden = false; skip.hidden = true; }
+        onAttempt: function (r) {
+          noteResult(results, r);
+          if (done.indexOf(item.q.id) === -1) done.push(item.q.id);
+          keep(i + 1);
+          next.hidden = false; skip.hidden = true;
+        }
+      }, item.quiz));
+      next.addEventListener("click", function () { i++; show(); ignoreDoubleTap(host); });
+      skip.addEventListener("click", function () {
+        i++; skipped++; done.push(item.q.id);
+        draft("answer:" + item.q.id, null);
+        show(); ignoreDoubleTap(host);
       });
-      next.addEventListener("click", function () { i++; show(); });
-      skip.addEventListener("click", function () { i++; show(); });
-      host.append(
-        h("div.session-head", h("span", "Question " + (i + 1) + " of " + items.length),
-          h("span.muted", kindLabel(item.kind))),
-        bar, h("section.panel", quiz), h("div.actions.session-actions", skip, next));
-      quiz.focusFirst();
+      var head = h("div.session-head", h("span", where), h("span.muted", item.label));
+      host.append(head);
+      if (i === 0 && opts.note) host.append(h("p.muted.small", opts.note));
+      host.append(bar, h("section.panel", quiz), h("div.actions.session-actions", skip, next));
+      // Read the question first: the focus must not pull the page to the answers.
+      quiz.focusFirst({ preventScroll: true });
+      head.scrollIntoView({ block: "start" });
     }
     show();
   }
 
+  function runSession(host, items, opts, from) {
+    opts = opts || {};
+    opts.ids = items.map(function (it) { return it.q.id; });
+    opts.kinds = items.map(function (it) { return it.kind; });
+    runSet(host, items.length, opts, function (results, done, i) {
+      return { q: items[i].q, label: kindLabel(items[i].kind) };
+    }, from);
+  }
+
   // Five (or fewer) questions from a pool. A miss pulls the next one toward
   // the same topic and skill; a clean answer moves to a different topic.
-  function runAdaptive(host, pool, opts) {
+  // opts.spread: every topic of the pool gets a question before any gets two.
+  function runAdaptive(host, pool, opts, from) {
     opts = opts || {};
-    var n = Math.min(opts.count || 5, pool.length);
-    var asked = {}, results = [], last = null, i = 0;
-    function rank(q) {
+    opts.ids = pool.map(function (q) { return q.id; });
+    var n = from ? from.n : Math.min(opts.count || 5, pool.length);
+    function rank(q, last, met) {
       var m = S.get().mistakes[q.id];
       var s = m && !m.resolved ? (m.count || 1) * 3 : 1;
       var card = S.card(q.id);
-      if (card && card.due <= Date.now()) s += 2;
+      if (card && S.isDue(card)) s += 2;
+      if (opts.spread && !met[q.node]) s += 10000;
       if (!last) return s;
       if (!last.correct) {
         if (q.node === last.q.node) s += 6;
@@ -233,39 +377,16 @@
       } else if (q.node !== last.q.node) s += 2;
       return s;
     }
-    function pick() {
-      var best = null, bestS = -1;
+    runSet(host, n, opts, function (results, done) {
+      var best = null, bestS = -1, met = {};
+      done.forEach(function (id) { if (D.question(id)) met[D.question(id).node] = true; });
       pool.forEach(function (q) {
-        if (asked[q.id]) return;
-        var s = rank(q);
+        if (done.indexOf(q.id) !== -1) return;
+        var s = rank(q, results[results.length - 1], met);
         if (s > bestS) { bestS = s; best = q; }
       });
-      return best;
-    }
-    function show() {
-      host.innerHTML = "";
-      if (i >= n) return finishSession(host, results, opts);
-      var q = pick();
-      if (!q) return finishSession(host, results, opts);
-      asked[q.id] = true;
-      var bar = h("div.progress-bar", { role: "progressbar", "aria-valuemin": 0, "aria-valuemax": n, "aria-valuenow": i },
-        h("span", { style: "width:" + (100 * i / n) + "%" }));
-      var next = h("button.btn.primary", { type: "button", hidden: true }, i + 1 < n ? "Next question →" : "Finish");
-      var skip = h("button.btn.ghost", { type: "button" }, "Skip");
-      var quiz = Slime.quiz.render(q, {
-        showNode: true,
-        assist: true,
-        onAttempt: function (r) { noteResult(results, r); last = r; next.hidden = false; skip.hidden = true; }
-      });
-      next.addEventListener("click", function () { i++; show(); });
-      skip.addEventListener("click", function () { i++; show(); });
-      host.append(
-        h("div.session-head", h("span", "Question " + (i + 1) + " of " + n),
-          h("span.muted", opts.kindLabel || "From your mistakes")),
-        bar, h("section.panel", quiz), h("div.actions.session-actions", skip, next));
-      quiz.focusFirst();
-    }
-    show();
+      return best && { q: best, label: opts.kindLabel || "From your mistakes", quiz: { assist: true } };
+    }, from);
   }
 
   function buttonTo(label, fn, cls) {
@@ -296,20 +417,29 @@
 
   function questionRow(q, opts) {
     opts = opts || {};
-    var n = D.node(q.node), st = status(q);
+    var n = D.node(q.node), mark = h("span");
+    function paintMark() {
+      var st = status(q);
+      mark.className = "qstatus qs-" + st.key;
+      mark.textContent = st.label;
+    }
+    paintMark();
     var body = h("div.qrow-body", { hidden: true });
     var toggle = h("button.qrow-head", { type: "button", "aria-expanded": "false" },
-      h("span.qrow-prompt", D.textOf(q.prompt)),
+      h("span.qrow-prompt", { html: D.textOf(q.prompt) }),
       h("span.qrow-meta",
         U.subjectPill(n.subject, n.title), U.diffDots(q.difficulty),
         h("span", Slime.quiz.SKILL_LABEL[q.skill]), h("span", "~" + q.minutes + " min"),
-        h("span", q.syllabus), h("span.qstatus.qs-" + st.key, st.label)));
+        h("span", q.syllabus), mark));
     toggle.addEventListener("click", function () {
       var open = body.hidden;
       body.hidden = !open;
       toggle.setAttribute("aria-expanded", String(open));
       if (open && !body.firstChild) {
-        var quiz = Slime.quiz.render(q, { showMeta: false, onAttempt: opts.onAttempt });
+        var quiz = Slime.quiz.render(q, { showMeta: false, onAttempt: function (r) {
+          paintMark();
+          if (opts.onAttempt) opts.onAttempt(r);
+        } });
         body.appendChild(quiz);
         quiz.focusFirst();
       }
@@ -342,8 +472,22 @@
     document.title = "Question Bank · SlimeIB";
     var selected = {};
     var filter = { q: "", subject: "" };
-    if (params.node && D.node(params.node)) selected[params.node] = true;
-    if (params.subject && D.subject(params.subject)) filter.subject = params.subject;
+    var countVal = 5;
+    // A reload or Back brings the ticks back; a new link to a topic starts afresh.
+    var kept = (!params.node && !params.subject || (history.state && history.state.spot)) && draft("questions-picks");
+    if (kept) {
+      kept.ids.forEach(function (id) { if (D.node(id)) selected[id] = true; });
+      filter = { q: kept.q, subject: kept.subject };
+      countVal = kept.n;
+    } else {
+      if (params.node && D.node(params.node)) selected[params.node] = true;
+      if (params.subject && D.subject(params.subject)) filter.subject = params.subject;
+    }
+    function keepPicks() {
+      var ids = selectedIds();
+      draft("questions-picks", ids.length || filter.q || filter.subject || params.node || params.subject ?
+        { ids: ids, q: filter.q, subject: filter.subject, n: countVal } : null);
+    }
 
     view.appendChild(h("header.page-head",
       h("h1", { tabindex: "-1" }, "Question Bank"),
@@ -351,14 +495,26 @@
 
     var stage = h("div.bank-stage");
     view.appendChild(stage);
-    showBuilder();
+    var testOpts = {
+      againLabel: "Build another",
+      onAgain: function () { showBuilder(); },
+      homeHref: "#/questions",
+      homeLabel: "Back to builder",
+      onFinish: function () { draft("questions-picks", null); },
+      draft: "questions"
+    };
+    var offer = resumeOffer("questions", function (qs, d) {
+      runSession(stage, qs.map(function (q) { return { q: q, kind: "bank" }; }), testOpts, d);
+    });
+    showBuilder(true);
 
     function selectedIds() {
       return Object.keys(selected).filter(function (id) { return selected[id] && D.questionsFor(id).length; });
     }
 
-    function showBuilder() {
+    function showBuilder(first) {
       stage.innerHTML = "";
+      if (first) stage.appendChild(offer.el);
       var search = h("input.bank-search", {
         type: "search", placeholder: "Search topics…", value: filter.q,
         "aria-label": "Search topics"
@@ -372,6 +528,7 @@
           filter.subject = filter.subject === id ? "" : id;
           paintTopics();
           paintChips();
+          keepPicks();
         });
         return b;
       }
@@ -414,6 +571,7 @@
             });
             box.addEventListener("change", function () {
               selected[n.id] = box.checked;
+              paintChosen();
               updateMeta();
             });
             group.appendChild(h("label.topic-check" + (ready ? "" : ".is-soon"),
@@ -425,11 +583,29 @@
         emptyNote.hidden = shown > 0;
       }
 
-      var countVal = 5;
+      // The chosen topics stay named here, also when their tick is out of sight.
+      var chosen = h("div.chips.bank-chosen", { role: "group", "aria-label": "Chosen topics" });
+      function paintChosen() {
+        chosen.innerHTML = "";
+        selectedIds().forEach(function (id) {
+          var name = D.node(id).title;
+          var b = h("button.chip", { type: "button", "aria-label": "Remove " + name }, name + " ×");
+          b.addEventListener("click", function () {
+            selected[id] = false;
+            var box = document.getElementById("tq-" + id);
+            if (box) box.checked = false;
+            paintChosen();
+            updateMeta();
+            (chosen.querySelector("button") || search).focus();
+          });
+          chosen.appendChild(b);
+        });
+      }
+
       var countReadout = h("span.stepper-val", { id: "bank-n", "aria-live": "polite" }, String(countVal));
       var dec = h("button.stepper-btn", { type: "button", "aria-label": "Fewer questions" }, "−");
       var inc = h("button.stepper-btn", { type: "button", "aria-label": "More questions" }, "+");
-      var stepper = h("div.num-stepper", countReadout, h("div.stepper-btns", inc, dec));
+      var stepper = h("div.num-stepper", countReadout, h("div.stepper-btns", dec, inc));
       var avail = h("p.bank-avail", { role: "status", "aria-live": "polite" });
       var start = h("button.btn.primary.big", { type: "button" }, "Start test");
       var err = h("p.bank-err", { role: "alert", hidden: true });
@@ -450,6 +626,7 @@
         dec.disabled = countVal <= 1;
         inc.disabled = !max || countVal >= max;
         err.hidden = true;
+        keepPicks();
       }
 
       dec.addEventListener("click", function () { countVal--; updateMeta(); });
@@ -457,6 +634,7 @@
       search.addEventListener("input", function () {
         filter.q = search.value;
         paintTopics();
+        keepPicks();
       });
       start.addEventListener("click", function () {
         var pool = poolForTopics(selectedIds());
@@ -469,12 +647,7 @@
         var items = interleave(pickEven(selectedIds(), n)).map(function (q) {
           return { q: q, kind: "bank" };
         });
-        runSession(stage, items, {
-          againLabel: "Build another",
-          onAgain: showBuilder,
-          homeHref: "#/questions",
-          homeLabel: "Back to builder"
-        });
+        runSession(stage, items, testOpts);
       });
 
       stage.appendChild(h("section.panel.bank-builder",
@@ -485,21 +658,25 @@
         h("div.bank-count",
           h("span", "Questions"),
           stepper),
+        chosen,
         avail,
         err,
         h("div.actions", start)));
       paintTopics();
+      paintChosen();
       updateMeta();
+      // Coming from a topic on the map: bring its tick into the list box.
+      var tick = first && params.node && document.getElementById("tq-" + params.node);
+      if (tick) topics.scrollTop += tick.getBoundingClientRect().top - topics.getBoundingClientRect().top - 40;
     }
-    return {};
+    return { destroy: offer.destroy };
   };
 
   /* ------------------------------------------------------- mistakes */
   function adaptiveOpts() {
     return {
       count: 5,
-      againLabel: "Back to the notebook",
-      onAgain: function () { Slime.route(); },
+      listBelow: true,
       homeHref: "#/mistakes",
       homeLabel: "Back to the notebook"
     };
@@ -513,6 +690,32 @@
 
     var repairHost = h("div.repair-mount");
     var assessHost = h("div.assess-mount");
+    function mistakeOpts(host) {
+      var opts = adaptiveOpts();
+      // The set just finished stays on the screen; everything else catches up.
+      opts.onFinish = function () {
+        if (host !== repairHost) paintRepair();
+        paint();
+      };
+      return opts;
+    }
+    // "Mistakes" links in a question point to this page: go to the list instead.
+    [repairHost, assessHost].forEach(function (host) {
+      host.addEventListener("click", function (e) {
+        var a = e.target.closest && e.target.closest("a[href='#/mistakes']");
+        if (!a || e.defaultPrevented) return;
+        e.preventDefault();
+        paint();
+        summaryHost.scrollIntoView({ block: "start" });
+      });
+    });
+    function startRepair(pool, from) {
+      var opts = mistakeOpts(repairHost);
+      opts.draft = repairPlace;
+      runAdaptive(repairHost, pool, opts, from);
+    }
+    var repairPlace = "repair:" + S.dayKey(Date.now());
+    var repairOffer = resumeOffer(repairPlace, startRepair, "set");
     function paintRepair() {
       repairHost.innerHTML = "";
       var open = S.mistakes().filter(function (m) { return !m.resolved; });
@@ -521,30 +724,50 @@
       if (!open.length || !pool.length) {
         card.append(
           h("h2", "Today's five"),
-          h("p", "Nothing yet."));
+          h("p", S.repairDone() ? "Done for today." : "Nothing yet."));
       } else {
         var n = Math.min(5, pool.length);
         card.append(
           h("h2", "Today's five"),
           h("p.daily-sum", h("b", U.plural(n, "question"))),
           buttonTo("Start", function () {
-            runAdaptive(repairHost, pool, adaptiveOpts());
+            startRepair(pool);
           }, "primary big"));
       }
+      repairOffer.paint();
+      card.insertBefore(repairOffer.el, card.firstChild);
       repairHost.appendChild(card);
     }
-    function startTargeted(host, questions) {
+    // topics: the ids found in the test. Each gets a question, up to six a set.
+    function startTargeted(host, questions, topics, from) {
       if (!questions.length) return;
-      var opts = adaptiveOpts();
+      var opts = mistakeOpts(host);
       opts.kindLabel = "From your assessment";
-      runAdaptive(host, questions, opts);
+      opts.spread = true;
+      opts.draft = "assessment";
+      opts.topics = topics;
+      opts.count = Math.max(5, Math.min(6, topics.length));
+      var names = topics.map(function (id) { return D.node(id) && D.node(id).title; }).filter(Boolean);
+      opts.note = "Topics found: " + names.join(", ") + "." +
+        (names.length > 6 ? " This set asks about six of them. Start it again from the list for the others." : "");
+      runAdaptive(host, questions, opts, from);
     }
+    var offer = resumeOffer("assessment", function (qs, d) {
+      startTargeted(assessHost, qs, d.topics || [], d);
+    });
     function paintAssess() {
       assessHost.innerHTML = "";
       var title = h("input.assess-title", { type: "text", maxlength: "80", placeholder: "Name", "aria-label": "Assessment name" });
       var box = h("textarea.assess-text", { rows: "6", placeholder: "Paste the questions.", "aria-label": "Assessment text" });
       var file = h("input", { type: "file", accept: ".txt,.md,.csv,text/plain", hidden: true });
       var err = h("p.bank-err", { role: "alert", hidden: true });
+      var typed = draft("assessment-text");
+      if (typed) { title.value = typed.title || ""; box.value = typed.text || ""; }
+      function keepTyped() {
+        draft("assessment-text", title.value || box.value ? { title: title.value, text: box.value.slice(0, 20000) } : null);
+      }
+      title.addEventListener("input", keepTyped);
+      box.addEventListener("input", keepTyped);
       function go(text, name) {
         err.hidden = true;
         var pack = S.saveAssessment(text, name || title.value);
@@ -553,7 +776,8 @@
           err.textContent = "Nothing matched. Include a syllabus code or a topic name.";
           return;
         }
-        startTargeted(assessHost, pack.questions);
+        draft("assessment-text", null);
+        startTargeted(assessHost, pack.questions, pack.assessment.nodes);
       }
       file.addEventListener("change", function () {
         var f = file.files && file.files[0];
@@ -577,6 +801,7 @@
       var past = (S.get().assessments || []).slice(0, 5);
       assessHost.appendChild(h("section.panel",
         h("h2", "Assessment"),
+        offer.el,
         h("p", "Paste questions or upload a text file."),
         title,
         box,
@@ -588,7 +813,7 @@
         past.length ? h("ul.assess-past", past.map(function (a) {
           return h("li",
             h("button.linkish", { type: "button", onclick: function () {
-              startTargeted(assessHost, S.assessmentQuestions(a));
+              startTargeted(assessHost, S.assessmentQuestions(a), a.nodes || []);
             } }, a.title),
             h("span.muted.small", " · " + new Date(a.at).toLocaleDateString()));
         })) : null));
@@ -611,15 +836,27 @@
     view.append(summaryHost, h("div.filter-bar", catSel, subjSel,
       h("label.check", resolvedBox, " Show resolved")), list);
 
-    function similar(m) {
-      var q = D.question(m.q);
-      var pool = D.questionsFor(m.node).filter(function (x) { return x.id !== m.q; });
-      pool.sort(function (a, b) {
-        var sa = (a.skill === q.skill ? 0 : 2) + (S.get().mistakes[a.id] && !S.get().mistakes[a.id].resolved ? 1 : 0) + Math.abs(a.difficulty - q.difficulty);
-        var sb = (b.skill === q.skill ? 0 : 2) + (S.get().mistakes[b.id] && !S.get().mistakes[b.id].resolved ? 1 : 0) + Math.abs(b.difficulty - q.difficulty);
-        return sa - sb;
+    // Notes still to be saved: a moment after the last key, at once on leaving
+    // the box, the page or the site.
+    var unsaved = {}, unsavedIn = null, noteTimer = null;
+    function saveNotes() {
+      clearTimeout(noteTimer);
+      if (S.get() === unsavedIn) {
+        Object.keys(unsaved).forEach(function (id) { S.setMistake(id, { note: unsaved[id] }); });
+      }
+      unsaved = {};
+    }
+    window.addEventListener("pagehide", saveNotes);
+
+    // The entries on the page, by question id, so an answer can update one of
+    // them without closing the question that is open in it.
+    var entries = {};
+    function answered() {
+      paintSummary();
+      Object.keys(entries).forEach(function (id) { entries[id].paintHead(); });
+      S.mistakes().filter(matches).forEach(function (m) {
+        if (!entries[m.q]) list.appendChild(entry(m));
       });
-      return pool[0] || null;
     }
 
     function entry(m) {
@@ -630,30 +867,47 @@
       cat.addEventListener("change", function () { S.setMistake(m.q, { category: cat.value || null }); paintSummary(); });
       var note = h("textarea", { rows: 2, placeholder: "Note", "aria-label": "Note" });
       note.value = m.note || "";
-      note.addEventListener("change", function () { S.setMistake(m.q, { note: note.value }); });
+      note.addEventListener("input", function () {
+        unsaved[m.q] = note.value; unsavedIn = S.get();
+        clearTimeout(noteTimer);
+        noteTimer = setTimeout(saveNotes, 400);
+      });
+      note.addEventListener("change", saveNotes);
 
       var retry = buttonTo("Retry", function () {
         slot.innerHTML = "";
-        var quiz = Slime.quiz.render(q, { showMeta: false, onAttempt: function () { paintSummary(); } });
+        var quiz = Slime.quiz.render(q, { showMeta: false, onAttempt: answered });
         slot.appendChild(quiz); quiz.focusFirst();
       }, "primary");
-      var sim = similar(m);
-      var simBtn = sim ? buttonTo("Similar question", function () {
+      // Chosen at the press, so each press brings another question.
+      var simBtn = S.similarQuestion(q) ? buttonTo("Similar question", function () {
         slot.innerHTML = "";
-        var quiz = Slime.quiz.render(sim, { onAttempt: function () { paintSummary(); } });
+        var quiz = Slime.quiz.render(S.similarQuestion(q), { onAttempt: answered });
         slot.append(h("p.muted.small", "Same topic."), quiz);
         quiz.focusFirst();
       }) : null;
 
-      return h("article.panel.mistake" + (m.resolved ? ".is-resolved" : ""),
-        h("div.m-head", U.subjectPill(n.subject, n.title), U.diffDots(q.difficulty),
-          m.resolved ? h("span.badge.badge-ok", "✓ Resolved") : h("span.muted.small",
-            "Missed " + U.plural(m.count, "time") + " · last " + new Date(m.t).toLocaleDateString())),
+      var state = h("span"), given = h("p.m-given");
+      var el = h("article.panel.mistake",
+        h("div.m-head", U.subjectPill(n.subject, n.title), U.diffDots(q.difficulty), state),
         h("div.quiz-prompt", { html: q.prompt }),
-        m.given ? h("p.m-given", "Your answer: ", h("b", m.given)) : h("p.m-given", "You revealed the solution."),
+        given,
         h("div.m-tools", cat, note),
         h("div.actions", retry, simBtn, D.lesson(n.id) ? h("a.btn.ghost", { href: "#/topic/" + n.id }, "Open lesson") : null),
         slot);
+      function paintHead() {
+        var now = S.get().mistakes[m.q] || m;
+        el.classList.toggle("is-resolved", !!now.resolved);
+        state.className = now.resolved ? "badge badge-ok" : "muted small";
+        state.textContent = now.resolved ? "✓ Resolved" :
+          "Missed " + U.plural(now.count, "time") + " · last " + new Date(now.t).toLocaleDateString();
+        given.innerHTML = "";
+        if (now.given) given.append("Your answer: ", h("b", now.given));
+        else given.append("You revealed the solution.");
+      }
+      paintHead();
+      entries[m.q] = { paintHead: paintHead };
+      return el;
     }
 
     function paintSummary() {
@@ -672,17 +926,21 @@
           })) : h("p", "Everything is resolved. 🎉")));
     }
 
+    function matches(m) {
+      if (!f.resolved && m.resolved) return false;
+      if (f.subject && D.node(m.node).subject !== f.subject) return false;
+      if (f.category === "none" && m.category) return false;
+      if (f.category && f.category !== "none" && m.category !== f.category) return false;
+      return true;
+    }
+
     function paint() {
+      saveNotes();
       paintSummary();
       list.innerHTML = "";
+      entries = {};
       var all = S.mistakes();
-      var ms = all.filter(function (m) {
-        if (!f.resolved && m.resolved) return false;
-        if (f.subject && D.node(m.node).subject !== f.subject) return false;
-        if (f.category === "none" && m.category) return false;
-        if (f.category && f.category !== "none" && m.category !== f.category) return false;
-        return true;
-      });
+      var ms = all.filter(matches);
       if (!all.length) {
         list.appendChild(h("section.panel.empty-state", h("h2", "No mistakes yet"),
           h("p", "Wow. Real impressive."),
@@ -693,6 +951,11 @@
       ms.forEach(function (m) { list.appendChild(entry(m)); });
     }
     paint();
-    return {};
+    return { destroy: function () {
+      saveNotes();
+      window.removeEventListener("pagehide", saveNotes);
+      offer.destroy();
+      repairOffer.destroy();
+    } };
   };
 })();

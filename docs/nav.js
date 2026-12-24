@@ -45,7 +45,18 @@
       closeMore();
     });
     document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape") closeMore();
+      if (e.key !== "Escape" || moreMenu.hidden) return;
+      var inside = moreMenu.contains(document.activeElement);
+      closeMore();
+      if (inside) moreBtn.focus();
+    });
+    // Tabbing past the last entry leaves the menu, so it closes. A press on
+    // something without a focus has no relatedTarget; the click above covers it.
+    [moreBtn, moreMenu].forEach(function (el) {
+      el.addEventListener("focusout", function (e) {
+        var to = e.relatedTarget;
+        if (to && !moreMenu.contains(to) && !moreBtn.contains(to)) closeMore();
+      });
     });
     window.addEventListener("hashchange", closeMore);
   }

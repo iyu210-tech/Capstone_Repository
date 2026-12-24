@@ -11,8 +11,9 @@ powers an interactive simulation in the app.
 ## What the app does
 
 - **Three subject maps** plus an all-subjects view. Topics are nodes grouped by
-  syllabus theme; connections are typed: *prerequisite* (solid arrow),
-  *application* (dashed arrow) and *similar idea* (dotted), and every
+  syllabus theme; connections are typed: *prerequisite*, *application* and
+  *similar idea*. Choosing a topic draws its links as solid arrows, whose
+  direction shows what it builds on and what it leads to, and every
   cross-subject link carries a note saying why it exists. Pan, zoom, keyboard
   navigation, filters, and a list view for small screens.
 - **Lessons in one standard format**: objectives, explanation, interactive

@@ -42,7 +42,18 @@ def test_topic_page_is_served(base):
     r, body = get(base, f"/t/{tid}/")
     assert r.status == 200
     assert r.getheader("Cache-Control") == "no-cache"
-    assert f'/t/{tid}/">' in body.decode("utf-8")   # its own canonical
+    assert b"http-equiv" in body
+
+
+@pytest.mark.parametrize("tid,node", [
+    ("taylor-series", "m-5-19"), ("projectile-drag", "p-a-1"),
+    ("maxwell-boltzmann", "c-r2-2"), ("electron-orbitals", "c-s1-3"),
+])
+def test_old_lesson_address_leads_to_the_new_lesson(base, tid, node):
+    text = get(base, f"/t/{tid}/")[1].decode("utf-8")
+    assert f'content="0; url=../../#/topic/{node}"' in text
+    assert f'<a href="../../#/topic/{node}">' in text
+    assert "<script" not in text   # the CSP would block it
 
 
 def test_bare_topic_path_redirects_to_the_slash(base):

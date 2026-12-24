@@ -14,7 +14,7 @@
 <meta property="og:title" content="SlimeIB: IB HL science, connected">
 <meta property="og:description" content="Math AA HL, Physics HL and Chemistry HL as linked maps, with interactive lessons, practice with hints and spaced daily review.">
 <meta property="og:url" content="https://capstone-repository-tau.vercel.app/">
-<meta property="og:image" content="https://capstone-repository-tau.vercel.app/og/home.png">
+<meta property="og:image" content="https://capstone-repository-tau.vercel.app/og/slimeib.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary">
@@ -26,7 +26,8 @@
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- boot.js adds the fonts: a stylesheet linked here keeps the page white until it arrives. -->
+<noscript><link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="style.css">
 <!-- Set the theme before first paint, so a dark-mode reader never sees a white flash. -->
 <script>
@@ -88,6 +89,9 @@
     </div>
   </div>
 </header>
+
+<!-- One line about saving or signing in, filled by app.js (Slime.note). -->
+<div id="note" class="site-note" role="status" hidden></div>
 
 <main id="view" tabindex="-1">
   <!-- Replaced by the first route, so a cold load shows structure rather than a white page. -->
@@ -183,10 +187,10 @@
   <div class="auth-or" id="auth-or"><span>or</span></div>
 
   <form id="auth-form" class="auth-form" novalidate>
-    <label for="auth-email">Email</label>
+    <label for="auth-email" id="auth-email-label">Email</label>
     <input id="auth-email" type="email" autocomplete="email" required>
 
-    <label for="auth-password">Password</label>
+    <label for="auth-password" id="auth-password-label">Password</label>
     <input id="auth-password" type="password" autocomplete="current-password" required minlength="6">
 
     <button type="submit" id="auth-submit" class="btn primary auth-submit">Sign in</button>
@@ -202,7 +206,11 @@
 </dialog>
 
 <!-- Order matters: data before store, store before ui, the kit in demos.js
-     before sims.js, and every view before the router in app.js. -->
+     before sims.js, and every view before the router in app.js. boot.js comes
+     first, to notice a script that does not arrive; auth-config.js before
+     store.js, which opens the signed-in student's copy at once. -->
+<script src="boot.js"></script>
+<script src="auth-config.js"></script>
 <script src="topics.js"></script>
 <script src="content.js"></script>
 <script src="data.js"></script>
@@ -221,7 +229,6 @@
 <script src="prompt.js"></script>
 <script src="app.js"></script>
 <script src="nav.js"></script>
-<script src="auth-config.js"></script>
 <script type="module" src="auth.js"></script>
 </body>
 </html>

@@ -51,6 +51,22 @@
       shift);
   }
 
+  // Until the account's progress is here, "0% done" would not be true.
+  function waitingPanel() {
+    return h("section.panel.slime-progress",
+      h("h2", "All subjects"),
+      h("p", Slime.account && Slime.account.failed() ? "Your progress could not be loaded yet." : "Loading your progress…"));
+  }
+
+  // For visitors: where their work is kept, and how to keep it longer.
+  Slime.keepNote = function () {
+    if (S.ledger() !== "browser" || !S.hasWork()) return null;
+    return h("p.keep-note", "Saved only in this browser. Safari deletes it after 7 days without a visit. ",
+      h("button.linkish", { type: "button", onclick: function () { if (Slime.signIn) Slime.signIn(); } }, "Sign in"),
+      " and press Pour this browser in on your lanyard, or ",
+      h("a", { href: "#/progress" }, "export your progress"), ".");
+  };
+
   function streakPanel() {
     var st = S.streak();
     var sub = st.current
@@ -72,14 +88,29 @@
           h("span.home-slime", "Slime"), "IB"),
         h("p.lede.home-lede", "Interactive lessons, practice and spaced review for IB Math AA HL, Physics HL and Chemistry HL."))));
 
-    view.append(slimeProgressPanel(), streakPanel());
+    // The first part of the page. An answer changes it; the running set below
+    // is left alone.
+    function topPart() {
+      var parts = S.held() && !S.hasWork() ? [waitingPanel()] : [slimeProgressPanel(), streakPanel()];
+      var keep = Slime.keepNote();
+      return keep ? parts.concat(keep) : parts;
+    }
+    var top = topPart();
+    top.forEach(function (el) { view.appendChild(el); });
+    function repaint() {
+      var next = topPart();
+      next.forEach(function (el) { view.insertBefore(el, top[0]); });
+      top.forEach(function (el) { el.remove(); });
+      top = next;
+    }
+    window.addEventListener("slime:progress", repaint);
 
     var dailyHost = h("div.daily.home-daily");
     view.appendChild(h("section.home-daily-wrap",
       h("h2.section-title", "Daily Practice"),
       dailyHost));
-    if (Slime.practice && Slime.practice.mountDaily) Slime.practice.mountDaily(dailyHost, { homeHref: "#/", nested: true });
-    return {};
+    var daily = Slime.practice && Slime.practice.mountDaily ? Slime.practice.mountDaily(dailyHost, { homeHref: "#/", nested: true }) : null;
+    return { destroy: function () { window.removeEventListener("slime:progress", repaint); if (daily) daily.destroy(); } };
   };
 
   /* ------------------------------------------------------------ map */
@@ -107,7 +138,7 @@
   /* ---------------------------------------------------------- search */
   views.search = function (view, params) {
     document.title = "Search · SlimeIB";
-    var f = { q: params.q || "", subject: params.subject || "", cluster: "", difficulty: "", syllabus: "", spec: "" };
+    var f = { q: params.q || "", subject: D.subject(params.subject) ? params.subject : "", cluster: "", difficulty: "", syllabus: "", spec: "" };
     var input = h("input.big-search", { type: "search", value: f.q, placeholder: "Search topics, lessons and questions. Try “half-life” or “why does heating speed up a reaction”", "aria-label": "Search" });
     view.appendChild(h("header.page-head", h("h1", { tabindex: "-1" }, "Search"), input));
 
@@ -125,10 +156,19 @@
     var diffSel = h("select", { "aria-label": "Difficulty" }, h("option", { value: "" }, "Any difficulty"),
       h("option", { value: "1" }, "Foundation"), h("option", { value: "2" }, "Standard"),
       h("option", { value: "3" }, "Demanding"), h("option", { value: "4" }, "Hardest"));
+    // Only worth showing once some topic is outside the current syllabus.
+    var hasSpecs = D.nodes.some(function (n) { return n.spec && n.spec !== "current"; });
     var specSel = h("select", { "aria-label": "Syllabus version" }, h("option", { value: "" }, "All content"),
       h("option", { value: "current" }, "Current syllabus"), h("option", { value: "extension" }, "Extension"));
     var syl = h("input", { type: "search", placeholder: "Syllabus ref, e.g. R2.2", "aria-label": "Syllabus reference" });
-    view.appendChild(h("div.filter-bar", subjSel, clusterSel, diffSel, specSel, syl));
+    view.appendChild(h("div.filter-bar", subjSel, clusterSel, diffSel, hasSpecs ? specSel : null, syl));
+    // The filters are in the address, so Back brings them back. An unknown
+    // value falls back to the first choice.
+    [[clusterSel, params.theme], [diffSel, params.difficulty], [specSel, hasSpecs && params.version]].forEach(function (p) {
+      p[0].value = p[1] || "";
+      if (p[0].selectedIndex < 0) p[0].value = "";
+    });
+    syl.value = params.ref || "";
 
     var results = h("div.search-results", { "aria-live": "polite" });
     view.appendChild(results);
@@ -162,7 +202,7 @@
       var filt = { q: D.usableQuery(f.q) ? f.q : "", subject: f.subject || (cl[0] || ""), cluster: cl[1] || "", difficulty: diffSel.value, syllabus: syl.value.trim(), spec: specSel.value };
       var any = filt.q || filt.subject || filt.cluster || filt.difficulty || filt.syllabus || filt.spec;
       results.innerHTML = "";
-      if (!any) { results.appendChild(h("p.muted", "Type a word or a question, or pick a filter.")); return; }
+      if (!any) { saveAddress(); results.appendChild(h("p.muted", "Type a word or a question, or pick a filter.")); return; }
       var nodes = D.searchNodes(filt), qs = D.searchQuestions(filt);
       results.appendChild(h("h2.section-title", U.plural(nodes.length, "topic")));
       var ul = h("ul.topic-results");
@@ -177,16 +217,25 @@
       results.appendChild(h("h2.section-title", U.plural(qs.length, "question")));
       var ql = h("ul.qlist");
       var moreQuestions = paged(ql, qs, function (q) { return views.questionRow(q); });
-      if (!qs.length) ql.appendChild(h("li.empty", "No questions match."));
+      if (!qs.length) ql.appendChild(h("li.empty",
+        filt.difficulty === "4" && nodes.length && !D.questions.some(function (q) { return q.difficulty === 4; })
+          ? "Practice questions go up to Demanding. Open a topic above to practice it." : "No questions match."));
       results.append(ql, moreQuestions);
-      history.replaceState(null, "", "#/search" + (f.q ? "?q=" + encodeURIComponent(f.q) : ""));
+      saveAddress();
+    }
+    function saveAddress() {
+      var bits = [["q", f.q], ["subject", f.subject], ["theme", clusterSel.value], ["difficulty", diffSel.value],
+        ["version", hasSpecs ? specSel.value : ""], ["ref", syl.value.trim()]].filter(function (p) { return p[1]; })
+        .map(function (p) { return p[0] + "=" + encodeURIComponent(p[1]); });
+      history.replaceState(history.state, "", "#/search" + (bits.length ? "?" + bits.join("&") : ""));
     }
     input.addEventListener("input", function () { f.q = input.value.trim(); paint(); });
     subjSel.addEventListener("change", function () { f.subject = subjSel.value; paintClusters(); paint(); });
     [clusterSel, diffSel, specSel].forEach(function (s) { s.addEventListener("change", paint); });
     syl.addEventListener("input", paint);
     paint();
-    setTimeout(function () { input.focus(); }, 0);
+    // Without scrolling: Back has just put the list where it was.
+    setTimeout(function () { input.focus({ preventScroll: true }); }, 0);
     return {};
   };
 
@@ -208,11 +257,12 @@
       var d = new Date(); d.setDate(d.getDate() + i);
       days.push(d.toLocaleDateString(undefined, { weekday: "short" }));
     }
+    var later = S.nextDue();
     view.appendChild(h("section.panel",
       h("h2", "Upcoming reviews"),
       up.some(Boolean) ? h("ul.bars.bars-v", up.map(function (n, i) {
         return h("li", h("span.bar", h("span", { style: "height:" + (100 * n / max) + "%" })), h("b", String(n)), h("span.bar-label", days[i]));
-      })) : h("p.muted", "No reviews scheduled yet.")));
+      })) : h("p.muted", later ? "Nothing in the next 7 days. Next review " + U.relTime(later) + "." : "No reviews scheduled yet.")));
 
     var file = h("input", { type: "file", accept: "application/json,.json", hidden: true });
     var exp = h("button.btn", { type: "button" }, "Export progress");
@@ -228,13 +278,28 @@
     file.addEventListener("change", function () {
       var f = file.files[0];
       if (!f) return;
-      f.text().then(function (t) {
-        try { S.importJSON(t); U.toast("Progress imported."); Slime.route(); }
-        catch (e) { U.toast(e.message || "Could not read that file."); }
-      });
+      file.value = "";   // so the same file can be chosen again
+      var reader = new FileReader();
+      reader.onerror = function () { U.toast("Could not read that file."); };
+      reader.onload = function () {
+        try {
+          var next = S.readExport(reader.result), here = S.get().attempts.length;
+          if (notLoaded()) return;
+          if (S.hasWork() && !confirm("Replace the " + U.plural(here, "answer") + " " + (onAccount ? "on this account" : "in this browser") +
+              " by the " + next.attempts.length + " in this file? This cannot be undone.")) return;
+          S.importJSON(reader.result); U.toast("Progress imported."); Slime.route();
+        } catch (e) { U.toast(e.message || "Could not read that file."); }
+      };
+      reader.readAsText(f);
     });
     var onAccount = S.ledger() === "account";
+    // Replacing progress nobody has seen yet is no choice.
+    function notLoaded() {
+      if (S.held()) U.toast("Your account's progress has not loaded yet. Try again in a moment.");
+      return S.held();
+    }
     reset.addEventListener("click", function () {
+      if (notLoaded()) return;
       var where = onAccount ? "this account" : "this browser";
       if (confirm("Delete all progress on " + where + "? This cannot be undone.")) {
         S.reset(); U.toast("Progress reset."); Slime.route();
@@ -243,7 +308,8 @@
     view.appendChild(h("section.panel",
       h("h2", "Backup"),
       h("div.actions", exp, imp, reset, file,
-        onAccount ? h("a.btn", { href: "#/profile" }, "Lanyard") : null)));
+        onAccount ? h("a.btn", { href: "#/profile" }, "Lanyard") : null),
+      Slime.keepNote()));
     return {};
   };
 
@@ -305,13 +371,15 @@
         Number(overlay.share.physics) || 0,
         Number(overlay.share.chemistry) || 0,
         Number(overlay.share.grit) || 0
-      ];
+      ].map(function (n) { return Math.max(0, Math.min(1, n)); });
       var fpts = friendScores.map(function (sc, i) {
         return at(i, Math.max(0.04, Math.min(1, sc))).map(function (n) { return n.toFixed(1); }).join(",");
       }).join(" ");
       svg.appendChild(U.svg("polygon", { points: fpts, class: "radar-fill-friend" }));
       svg.setAttribute("aria-label", svg.getAttribute("aria-label") +
-        " Dashed outline: " + (overlay.name || "a friend") + ".");
+        " Dashed outline: " + (overlay.name || "a friend") + ", " + axes.map(function (a, i) {
+          return a.label + " " + Math.round(friendScores[i] * 100) + "%";
+        }).join(", ") + ".");
     }
     axes.forEach(function (ax, i) {
       var p = at(i, Math.max(0.04, ax.score));
@@ -319,18 +387,24 @@
         cx: p[0].toFixed(1), cy: p[1].toFixed(1), r: "4.5", class: "radar-dot radar-dot-" + ax.id
       }));
     });
-    function pct(i) { return Math.round(axes[i].score * 100) + "%"; }
+    // With a friend drawn over it, both numbers are written, each with its owner.
+    function label(i) {
+      var mine = Math.round(axes[i].score * 100) + "%";
+      if (!friendScores) return axes[i].label + " " + mine;
+      return [axes[i].label + ": you " + mine + ", ", h("span.rl-name", overlay.name || "friend"),
+        " " + Math.round(friendScores[i] * 100) + "%"];
+    }
     return h("figure.radar-fig",
       h("div.radar-wrap",
-        h("span.rl.rl-math", "Math " + pct(0)),
+        h("span.rl.rl-math", label(0)),
         h("span.rl.rl-grit", "Perseverance"),
         svg,
-        h("span.rl.rl-physics", "Physics " + pct(1)),
-        h("span.rl.rl-chem", "Chemistry " + pct(2))),
+        h("span.rl.rl-physics", label(1)),
+        h("span.rl.rl-chem", label(2))),
       h("figcaption",
         (overlay && overlay.name ? "Filled shape: you. Dashed outline: " + overlay.name + ". " : "") +
         (streak.current
-          ? "Perseverance is your " + U.plural(streak.current, "day") + " streak. The point fills at 14 days."
+          ? "Perseverance is your " + streak.current + "-day streak. The point fills at 14 days."
           : "Perseverance is your streak. Practice today and the left point starts to grow.")));
   }
 
@@ -390,26 +464,34 @@
     }
     renderSprite();
 
-    var painting = false;
+    var painting = false, last = null;
+    // A fast stroke only reports a few points, so the squares between the last
+    // one and this one are filled too.
     function paintAt(ev) {
       var r = editor.getBoundingClientRect();
       var x = Math.floor((ev.clientX - r.left) / r.width * 32);
       var y = Math.floor((ev.clientY - r.top) / r.height * 32);
-      if (x < 0 || y < 0 || x > 31 || y > 31) return;
-      var next = color;
-      if (grid[y * 32 + x] === next) return;
-      grid[y * 32 + x] = next;
+      var from = last || { x: x, y: y };
+      var steps = Math.max(Math.abs(x - from.x), Math.abs(y - from.y), 1);
+      for (var i = 0; i <= steps; i++) {
+        var px1 = Math.round(from.x + (x - from.x) * i / steps);
+        var py1 = Math.round(from.y + (y - from.y) * i / steps);
+        if (px1 >= 0 && py1 >= 0 && px1 < 32 && py1 < 32) grid[py1 * 32 + px1] = color;
+      }
+      last = { x: x, y: y };
       renderSprite();
     }
     editor.addEventListener("pointerdown", function (ev) {
+      if (!loaded) return;
       painting = true;
+      last = null;
       editor.setPointerCapture(ev.pointerId);
       paintAt(ev);
     });
     editor.addEventListener("pointermove", function (ev) {
       if (painting) paintAt(ev);
     });
-    function stopPaint() { painting = false; }
+    function stopPaint() { painting = false; last = null; }
     editor.addEventListener("pointerup", stopPaint);
     editor.addEventListener("pointercancel", stopPaint);
 
@@ -444,9 +526,20 @@
       sitting.appendChild(b);
     });
 
-    var msg = h("p.dish-msg", { role: "status" });
+    // Each part of the page answers right under its own buttons.
+    function answerLine() {
+      var el = h("p.dish-msg", { role: "status" });
+      el.say = function (text) {
+        el.textContent = text || "";
+        if (text) el.scrollIntoView({ block: "nearest" });
+      };
+      return el;
+    }
+    var msg = answerLine();
     var emailId = (user.identities || []).some(function (i) { return i.provider === "email"; });
-    function say(text) { msg.textContent = text || ""; }
+    var say = msg.say;
+    var badgeSession = h("p.badge-session");
+    function syncSession() { badgeSession.textContent = sessionInput.value.trim(); }
     var loaded = false;
 
     function paint(profile) {
@@ -457,6 +550,7 @@
       grid = px.gridFrom(profile.sprite || "");
       renderSprite();
       syncBadge();
+      syncSession();
       picked = {};
       (profile.subjects || []).forEach(function (id) { picked[id] = true; });
       sitting.querySelectorAll(".sit").forEach(function (b) {
@@ -485,7 +579,7 @@
           badgeCanvas,
           badgeName,
           badgeGoals,
-          h("p.badge-session"))),
+          badgeSession)),
       h("div.studio",
         h("p.catalog", user.email || "No email on this login"),
         h("p.studio-lead", "Each square is one pixel. Drag across the grid."),
@@ -501,7 +595,9 @@
             renderSprite();
           } }, "Start from the blob")),
         h("label.field", h("span", "Name"), nameInput),
+        h("p.field-note", "Other signed-in students can find this name."),
         h("label.field", h("span", "Goals"), goalsInput),
+        h("p.field-note", "Friends see your goal, subjects and chart."),
         h("label.field", h("span", "Exam session"), sessionInput),
         h("p.field-label", "Sitting"),
         sitting,
@@ -514,32 +610,46 @@
               paint({});
               say("Lanyard cleared. You are still signed in.");
             }, function (err) { say(err.message); });
-          } }, "Clear the lanyard"))));
+          } }, "Clear the lanyard")),
+        msg));
 
-    sessionInput.addEventListener("input", function () {
-      form.querySelector(".badge-session").textContent = sessionInput.value.trim();
-    });
+    sessionInput.addEventListener("input", syncSession);
+
+    // What is typed or drawn before the saved lanyard arrives would be thrown
+    // away, so the form waits for it.
+    function setReady(on) {
+      loaded = on;
+      form.querySelectorAll("input, button").forEach(function (el) { el.disabled = !on; });
+    }
 
     view.appendChild(form);
     view.appendChild(h("section.panel.radar-panel",
       h("h2", "How it's going"),
       radarChart(),
       h("p", h("a", { href: "#/friends" }, "Compare with a friend"))));
-    view.appendChild(msg);
 
     if (Slime.store.guestHasWork()) {
+      var pourMsg = answerLine();
       view.appendChild(h("section.panel.pour",
         h("h2", "Browser slime"),
         h("p", "Practice saved on this browser is separate from the account. Pouring it in replaces the account's progress with this browser's. Signing out still shows the browser bar afterwards."),
         h("button.btn", { type: "button", onclick: function () {
           if (!confirm("Replace the account's progress with the slime on this browser?")) return;
-          say("Pouring…");
-          Slime.account.pourGuest().then(function () { say("Poured. The account bar matches this browser."); },
-            function (err) { say(err.message || "Could not pour."); });
-        } }, "Pour this browser in")));
+          pourMsg.say("Pouring…");
+          // Pouring can redraw the page, and this line with it.
+          Slime.account.pourGuest().then(function () {
+            pourMsg.say("");
+            U.toast("Poured. The account bar matches this browser.");
+          }, function (err) {
+            var text = err.message || "Could not pour.";
+            if (document.body.contains(pourMsg)) pourMsg.say(text); else U.toast(text);
+          });
+        } }, "Pour this browser in"),
+        pourMsg));
     }
 
     if (emailId) {
+      var pwMsg = answerLine();
       var pw = h("input", { type: "password", autocomplete: "new-password", minlength: "6", "aria-label": "New password" });
       view.appendChild(h("section.panel",
         h("h2", "Password"),
@@ -547,19 +657,27 @@
         h("div.actions",
           pw,
           h("button.btn", { type: "button", onclick: function () {
-            if (pw.value.length < 6) { say("Passwords need at least 6 characters."); return; }
-            say("Updating the password…");
+            if (pw.value.length < 6) { pwMsg.say("Passwords need at least 6 characters."); return; }
+            pwMsg.say("Updating the password…");
             Slime.account.setPassword(pw.value).then(function () {
               pw.value = "";
-              say("Password updated.");
-            }, function (err) { say(err.message); });
-          } }, "Update password"))));
+              pwMsg.say("Password updated.");
+            }, function (err) { pwMsg.say(err.message); });
+          } }, "Update password")),
+        pwMsg));
     }
+
+    // The header has no room for this button on a phone.
+    view.appendChild(h("section.panel",
+      h("h2", "Sign out"),
+      h("p", "Your progress is saved first. This device then shows its own slime again."),
+      h("button.btn", { type: "button", onclick: function () { if (Slime.signOut) Slime.signOut(); } }, "Sign out")));
 
     var confirmWord = h("input.dissolve-input", {
       type: "text", autocomplete: "off", spellcheck: "false",
       "aria-label": "Type SLIME to confirm"
     });
+    var goneMsg = answerLine();
     view.appendChild(h("section.dissolve",
       h("h2", "Dissolve the account"),
       h("p", "Deletes the login, the lanyard, and the account's progress. Practice saved only in this browser stays. This cannot be undone."),
@@ -567,16 +685,19 @@
         h("span", "Type SLIME to confirm"),
         confirmWord),
       h("button.btn.dissolve-btn", { type: "button", onclick: function () {
-        if (confirmWord.value.trim() !== "SLIME") { say("Type SLIME, in capitals, to dissolve the account."); return; }
-        say("Dissolving…");
-        Slime.account.deleteAccount().then(function () { say(""); }, function (err) { say(err.message); });
-      } }, "Dissolve")));
+        if (confirmWord.value.trim() !== "SLIME") { goneMsg.say("Type SLIME, in capitals, to dissolve the account."); return; }
+        goneMsg.say("Dissolving…");
+        Slime.account.deleteAccount().then(function () { goneMsg.say(""); }, function (err) { goneMsg.say(err.message); });
+      } }, "Dissolve"),
+      goneMsg));
 
+    setReady(false);
+    msg.textContent = "Loading your lanyard…";
     Slime.account.loadProfile().then(function (profile) {
       paint(profile);
-      loaded = true;
-      form.querySelector(".badge-session").textContent = sessionInput.value.trim();
-    }, function (err) { say(err.message); });
+      setReady(true);
+      msg.textContent = "";
+    }, function (err) { msg.textContent = "Your lanyard didn't load. " + err.message + " Reload the page to try again."; });
     return {};
   };
 

@@ -63,6 +63,17 @@
     var count = 10;
     var diffId = "mixed";
     var filter = "";
+    // What was chosen here before a reload or another page. "Reset" forgets it.
+    var draft = Slime.practice.draft, kept = draft("prompt");
+    if (kept) {
+      picked = {};
+      kept.ids.forEach(function (id) { picked[id] = true; });
+      count = kept.n;
+      diffId = kept.diff;
+    }
+    function keep() {
+      draft("prompt", { ids: Object.keys(picked).filter(function (id) { return picked[id]; }), n: count, diff: diffId });
+    }
 
     view.appendChild(h("header.page-head",
       h("h1", { tabindex: "-1" }, "Prompting"),
@@ -72,7 +83,7 @@
       type: "search", placeholder: "Filter topics…", "aria-label": "Filter topics"
     });
     var topics = h("div.topic-picks.prompt-topics");
-    var countRead = h("span.stepper-val", { "aria-live": "polite" }, "10");
+    var countRead = h("span.stepper-val", { "aria-live": "polite" }, String(count));
     var diffBar = h("div.prompt-diffs", { role: "group", "aria-label": "Difficulty" });
     var out = h("textarea.prompt-out", { readonly: true, rows: "16", "aria-label": "Prompt to copy" });
     var status = h("p.prompt-status", { role: "status" });
@@ -87,7 +98,7 @@
         var b = h("button.bank-subj" + (diffId === d.id ? ".is-on" : ""), {
           type: "button", "aria-pressed": diffId === d.id ? "true" : "false"
         }, d.label);
-        b.addEventListener("click", function () { diffId = d.id; paintDiffs(); paintPrompt(); });
+        b.addEventListener("click", function () { diffId = d.id; keep(); paintDiffs(); paintPrompt(); });
         diffBar.appendChild(b);
       });
     }
@@ -109,6 +120,7 @@
           var box = h("input", { type: "checkbox", checked: picked[n.id] ? true : null });
           box.addEventListener("change", function () {
             picked[n.id] = box.checked;
+            keep();
             paintPrompt();
           });
           group.appendChild(h("label.topic-check",
@@ -118,6 +130,7 @@
         });
         topics.appendChild(group);
       });
+      if (!topics.firstChild) topics.appendChild(h("p.muted", "No topic matches."));
     }
 
     function paintPrompt() {
@@ -135,6 +148,7 @@
     function setCount(n) {
       count = Math.max(5, Math.min(40, n));
       countRead.textContent = String(count);
+      keep();
       paintPrompt();
     }
 
@@ -159,6 +173,7 @@
     var useIssues = h("button.btn", { type: "button" }, "Reset to topics I'm missing");
     useIssues.addEventListener("click", function () {
       picked = issueIds();
+      keep();
       paintTopics();
       paintPrompt();
     });
@@ -167,7 +182,7 @@
     paintTopics();
     paintPrompt();
 
-    var flagged = Object.keys(picked).length;
+    var flagged = Object.keys(issueIds()).length;
     view.append(
       h("section.panel",
         h("h2", "Topics"),
@@ -179,7 +194,7 @@
         topics),
       h("section.panel",
         h("h2", "What to ask for"),
-        h("div.bank-count", h("span", "Questions"), h("div.num-stepper", countRead, h("div.stepper-btns", inc, dec))),
+        h("div.bank-count", h("span", "Questions"), h("div.num-stepper", countRead, h("div.stepper-btns", dec, inc))),
         h("p.muted.small", "Between 5 and 40."),
         diffBar,
         status,

@@ -5,7 +5,7 @@
   "objectives": [
     "Interpret the derivative as the gradient of a tangent and as an instantaneous rate of change.",
     "Write the gradient of a secant line in terms of h.",
-    "Differentiate simple polynomials from first principles.",
+    "HL only: differentiate simple polynomials from first principles.",
     "Explain why h cannot simply be set to zero."
   ],
   "explanation": [
@@ -44,7 +44,7 @@
   },
   "examples": [
     {
-      "title": "First principles for x²",
+      "title": "HL only: first principles for x²",
       "problem": "Use first principles to show that the derivative of f(x) = x² is 2x.",
       "steps": [
         {
@@ -67,7 +67,7 @@
       "answer": "f′(x) = 2x"
     },
     {
-      "title": "First principles for x³",
+      "title": "HL only: first principles for x³",
       "problem": "Differentiate f(x) = x³ from first principles.",
       "steps": [
         {
@@ -111,7 +111,7 @@
   ],
   "takeaways": [
     "A secant gradient is an average rate of change; the derivative is its limit as h → 0.",
-    "In first principles, the f(x) terms always cancel and every remaining term has a factor of h.",
+    "HL only: in first principles, the f(x) terms always cancel and every remaining term has a factor of h.",
     "Cancel h before taking the limit. Substituting h = 0 directly gives 0/0."
   ]
 }

@@ -4,16 +4,21 @@
   "minutes": 25,
   "objectives": [
     "Explain why decay is random for one nucleus but predictable for a large sample.",
-    "Define half-life, activity and the decay constant, and use λ = ln 2 / T½.",
-    "Use N = N₀(½)<sup>t/T½</sup> and N = N₀e<sup>−λt</sup>.",
-    "Read half-life from a decay curve and decay constant from a graph of ln N."
+    "Define half-life and activity.",
+    "HL only: define the decay constant and use λ = ln 2 / T½.",
+    "Use N = N₀(½)<sup>t/T½</sup>.",
+    "HL only: use N = N₀e<sup>−λt</sup>.",
+    "Read half-life from a decay curve.",
+    "HL only: read the decay constant from a graph of ln N."
   ],
   "explanation": [
     {
       "heading": "Random, but predictable in bulk",
       "body": [
-        "Every unstable nucleus of a given isotope has the same fixed probability of decaying per second, called the <b>decay constant</b> λ. Nothing (not temperature, pressure or chemistry) changes it, and there is no way to say when a particular nucleus will go.",
-        "With millions of nuclei, though, the randomness averages out. The number decaying per second, the <b>activity</b>, is proportional to the number left: A = λN."
+        "In any short time Δt, every unstable nucleus of a given isotope has the same probability of decaying. Nothing (not temperature, pressure or chemistry) changes it, and there is no way to say when a particular nucleus will go.",
+        "HL only: for a short time Δt this probability is λΔt, and λ is called the <b>decay constant</b>.",
+        "With millions of nuclei, though, the randomness averages out. The number decaying per second, the <b>activity</b>, is proportional to the number left.",
+        "HL only: written with the decay constant, A = λN."
       ]
     },
     {
@@ -27,9 +32,10 @@
     {
       "heading": "The exponential law",
       "body": [
-        "Because the rate of decay is proportional to N, dN/dt = −λN. The solution of that differential equation is",
-        "<p class='eq'>N = N₀ e<sup>−λt</sup>        T½ = ln 2 / λ</p>",
-        "Taking natural logs gives ln N = ln N₀ − λt, a straight line with gradient −λ. That is how λ is measured from data."
+        "HL only: because the rate of decay is proportional to N, dN/dt = −λN. The solution of that differential equation is",
+        "<p class='eq'>N = N₀ e<sup>−λt</sup></p>",
+        "<p class='eq'>T½ = ln 2 / λ</p>",
+        "HL only: taking natural logs gives ln N = ln N₀ − λt, a straight line with gradient −λ. That is how λ is measured from data."
       ]
     }
   ],
@@ -37,9 +43,9 @@
     "id": "decay",
     "intro": "Each dot is a nucleus that decays at random. The plot compares what happens with the smooth exponential prediction.",
     "notice": [
-      "With a small sample the data is noticeably jagged; restart a few times and compare.",
-      "Each half-life, roughly half the remaining dots disappear, however many there were.",
-      "Switch to ln N: the prediction becomes a straight line of gradient −λ."
+      "With a small sample the solid line is noticeably jagged; restart a few times and compare.",
+      "Each half-life, roughly half of the remaining dots turn hollow, however many there were.",
+      "HL only: switch to ln N: the prediction becomes a straight line of gradient −λ."
     ]
   },
   "examples": [
@@ -59,7 +65,7 @@
       "answer": "1.0 × 10⁶ nuclei"
     },
     {
-      "title": "Using the decay constant",
+      "title": "HL only: using the decay constant",
       "problem": "Carbon-14 has a half-life of 5730 years. What fraction of the original carbon-14 remains after 10 000 years?",
       "steps": [
         {
@@ -100,6 +106,6 @@
   "takeaways": [
     "Decay is random and spontaneous, but N falls exponentially for a large sample.",
     "Half-life is constant: it does not depend on how much you start with.",
-    "λ = ln 2 / T½, and ln N against t is a straight line of gradient −λ."
+    "HL only: λ = ln 2 / T½, and ln N against t is a straight line of gradient −λ."
   ]
 }

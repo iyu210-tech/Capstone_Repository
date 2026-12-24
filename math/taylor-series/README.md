@@ -7,9 +7,9 @@ adding terms helps, or why the approximation eventually breaks down far from
 the center.
 
 **What this shows:** the polynomial is animated term by term against `sin(x)`.
-Each new term "grips" the curve over a wider interval around x = 0, and outside
-that interval the polynomial shoots off to infinity, which is exactly what the
-radius-of-convergence idea means visually.
+Each new term "grips" the curve over a wider interval around x = 0. For `sin(x)`
+more terms always reach further. Only `ln(1+x)` has a limit, its radius of
+convergence: past x = 1, more terms make the polynomial worse.
 
 ## Run it
 
@@ -28,5 +28,5 @@ The notebook also opens in VS Code, or in Google Colab with nothing installed.
 
 ## Try changing
 - `MAX_TERMS`: how many non-zero terms to build up to.
-- Swap `taylor_sin` for cos(x), e^x, or ln(1+x) (that last one has a finite
-  radius of convergence. The animation makes it obvious).
+- `FUNCTION`: set it to `"cos(x)"`, `"e^x"` or `"ln(1+x)"` (that last one has a
+  finite radius of convergence. The animation makes it obvious).

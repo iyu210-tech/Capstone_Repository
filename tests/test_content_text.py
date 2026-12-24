@@ -40,11 +40,14 @@ def test_only_ligatures_are_folded_not_superscripts(clean):
 def test_certain_broken_words_are_repaired(clean):
     assert clean("F unction language") == "Function language"
     assert clean("distinguish equality from iden- tity") == "distinguish equality from identity"
+    assert clean("a wave- length") == "a wavelength"
+    assert clean("Expla in the be- haviour") == "Explain the behaviour"
+    assert clean("deposits 200 MeVof heat") == "deposits 200 MeV of heat"
     assert clean("unction") == "function"  # the orphan tag left by "F unction"
 
 
 def test_ordinary_text_and_unsure_cases_are_left_alone(clean):
-    for text in ("A function maps", "A particle moves", "g mol", "a wave- length", "be- haviour", "co- ordinate"):
+    for text in ("A function maps", "A particle moves", "g mol", "8.00 m in B", "both potential- and kinetic-energy", "Cl- because"):
         assert clean(text) == text
 
 

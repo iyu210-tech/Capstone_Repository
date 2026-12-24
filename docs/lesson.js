@@ -56,8 +56,9 @@
     });
     return h("details.panel.python",
       h("summary", h("span.panel-kicker", "Extension"), " Run it yourself in Python"),
-      h("p.hint", "The real file from the repository. Run it with ", h("code", "pip install -r requirements.txt"),
-        " and you get the same figures as the simulation above."),
+      h("p.hint", "The real file from the repository. Install the two packages with ", h("code", "pip install numpy matplotlib"),
+        ", then run ", h("code", "python " + t.script),
+        ". It is based on the same science as the simulation above, and its figures can look different."),
       h("div.actions", copy, dl),
       h("pre.code", { tabindex: "0" }, code),
       h("p.hint", "Prefer a notebook? ", h("a", { href: t.notebook_url, target: "_blank", rel: "noopener" }, "View on GitHub"),
@@ -88,6 +89,7 @@
       group.appendChild(b);
     }
     paint();
+    group.repaint = paint;
     return h("div.conf",
       h("span.conf-q", "How confident do you feel?"),
       h("div.conf-row", h("span.conf-end", "Not at all"), group, h("span.conf-end", "Very")),
@@ -211,7 +213,7 @@
         id: "sim-orb-order", node: "c-s1-3", difficulty: 2, minutes: 1, skill: "concept", syllabus: "S1.3",
         format: "mcq",
         prompt: "The fill order on the simulation is diagonal. Which sub-level is filled first?",
-        hints: ["Read across the diagonal that starts at 4s, not down the third shell."],
+        hints: ["Read the diagonal 3p, 4s first, then 3d, 4p, 5s."],
         solution: ["The Aufbau diagonal places 4s before 3d.", "The 3d block starts only after 4s has two electrons, for a neutral atom."],
         choices: [
           { text: "4s is filled before 3d.", correct: true },
@@ -244,7 +246,7 @@
         choices: [
           { text: "The derivative at P, which is the tangent's gradient.", correct: true },
           { text: "The value of the function at P.", why: "f(P) is the height. The secant is about the slope, not the height." },
-          { text: "Zero, for every function.", why: "The limit is f′(P). That is zero only at a turning point." },
+          { text: "Zero, for every function.", why: "The limit is f′(P). That is zero only where the tangent is horizontal." },
           { text: "The gradient of the chord from the origin to P.", why: "Q is a step h from P, not the origin. The chord in question is PQ." }
         ]
       },
@@ -257,7 +259,7 @@
         choices: [
           { text: "Nothing about the tangent: you approach the same one from the other side.", correct: true },
           { text: "The derivative changes sign.", why: "The two one-sided limits agree wherever the derivative exists. The sign of h is not the sign of f′." },
-          { text: "The tangent becomes horizontal.", why: "A horizontal tangent is a turning point. It is not what a negative step does by itself." },
+          { text: "The tangent becomes horizontal.", why: "A tangent is horizontal only at a stationary point. A negative step does not make it so." },
           { text: "The secant stops existing, because a step cannot be negative.", why: "A negative step is just Q on the left. The gradient (f(P+h) − f(P)) / h is still defined." }
         ]
       }
@@ -268,9 +270,9 @@
         format: "mcq",
         prompt: "Double the amplitude slider and leave the mass and the spring alone. What happens to the period?",
         hints: ["T = 2π √(m/k). Amplitude is not in that formula."],
-        solution: ["The period depends on m and k only.", "Doubling the amplitude scales the curves and leaves the period unchanged."],
+        solution: ["The period depends on m and k only.", "Doubling the amplitude doubles the maximum speed and the maximum acceleration. The curves look the same because they show fractions of the maximum."],
         choices: [
-          { text: "The period stays the same. The curves just get taller.", correct: true },
+          { text: "The period stays the same. Only the maximum speed and acceleration double.", correct: true },
           { text: "The period doubles, because the mass travels twice as far.", why: "It also moves faster, in proportion. The extra distance and the extra speed cancel." },
           { text: "The period halves.", why: "Nothing in T = 2π √(m/k) got smaller. Amplitude is absent from the formula." },
           { text: "The motion stops being simple harmonic.", why: "A larger amplitude is still the same oscillator, as long as the spring stays ideal." }
@@ -294,12 +296,12 @@
       {
         id: "sim-decay-n", node: "p-e-3", difficulty: 2, minutes: 1, skill: "interpretation", syllabus: "E.3",
         format: "mcq",
-        prompt: "The simulation draws each nucleus as a dot, and a smooth curve beside them. What does a small sample look like?",
+        prompt: "The solid line counts the nuclei that are left, and the smooth dashed curve is the prediction. What does a small sample look like?",
         hints: ["Restart a small sample a couple of times and compare the jaggedness."],
         solution: ["Decay is random for each nucleus.", "A small sample wanders visibly around the smooth exponential. A large one hugs it."],
         choices: [
-          { text: "The dots are jagged around the smooth exponential.", correct: true },
-          { text: "The dots sit exactly on the curve, at every sample size.", why: "The curve is the expected number. A short run of random decays does not hit it exactly." },
+          { text: "The solid line is jagged and wanders around the smooth curve.", correct: true },
+          { text: "The solid line lies exactly on the curve, at every sample size.", why: "The curve is the expected number. A short run of random decays does not hit it exactly." },
           { text: "A small sample decays with a shorter half-life.", why: "Half-life is a property of the nuclide. A small sample is noisier, not faster." },
           { text: "The smooth curve only exists for a large sample.", why: "The prediction is drawn either way. The data is what gets noisy when N is small." }
         ]
@@ -355,7 +357,14 @@
       h("span", " / " + D.cluster(node.subject, node.cluster).name)));
 
     var stageSlot = h("span");
-    function paintStage() { stageSlot.innerHTML = ""; stageSlot.appendChild(U.stageMeter(S.stage(id))); }
+    var doneSlot = h("span");
+    var conf = confidence(node);
+    function paintStage() {
+      stageSlot.innerHTML = ""; stageSlot.appendChild(U.stageMeter(S.stage(id)));
+      doneSlot.innerHTML = "";
+      if (S.node(id).lessonDone) doneSlot.appendChild(h("span.done-badge", "✓ Lesson complete"));
+      conf.querySelector(".conf-scale").repaint();
+    }
     paintStage();
 
     view.appendChild(h("header.topic-head",
@@ -363,8 +372,8 @@
       h("h1", { tabindex: "-1" }, node.title),
       lesson && lesson.title !== node.title ? h("p.lesson-focus", "Lesson focus: " + lesson.title) : null,
       h("p.syllabus", syllabusLine(node, subj, lesson)),
-      h("div.topic-status", stageSlot, S.node(id).lessonDone ? h("span.done-badge", "✓ Lesson complete") : null),
-      confidence(node)
+      h("div.topic-status", stageSlot, doneSlot),
+      conf
     ));
 
     if (!lesson) {
@@ -441,7 +450,10 @@
     paintTried();
     var plist = h("div.practice-list");
     qs2.forEach(function (q) {
-      plist.appendChild(Slime.quiz.render(q, { onAttempt: function () { paintTried(); paintStage(); } }));
+      plist.appendChild(Slime.quiz.render(q, { onAttempt: function () {
+        paintTried(); paintStage();
+        if (!S.node(id).lessonDone) paintFinish();
+      } }));
     });
     parts.push(section("practice", "Independent practice",
       h("p", "Questions get harder as you go down. Use hints when you're stuck. Each one you don't need is stronger evidence that you've got it."),
@@ -477,6 +489,7 @@
         btn.addEventListener("click", function () {
           S.completeLesson(id);
           paintFinish(); paintStage();
+          Slime.practice.ignoreDoubleTap(finish);
           finish.querySelector("h2").focus();
         });
         finish.append(h("h2", { tabindex: "-1" }, "Finished?"),
@@ -485,7 +498,9 @@
           btn);
       } else {
         var nexts = S.nextUp().filter(function (n) {
-          return D.links(id).some(function (l) { return l.other === n; });
+          return D.links(id).some(function (l) {
+            return l.other === n && (l.dir === "out" || l.type === "similarity");
+          });
         });
         finish.append(h("h2", { tabindex: "-1" }, "✓ Lesson complete"),
           h("p", "These questions will now come back in daily practice, spaced out further each time you get them right."),
@@ -508,13 +523,13 @@
     /* feedback */
     var rated = S.get().ratings[id];
     var stars = h("div.rating", { role: "radiogroup", "aria-label": "How clear was this lesson?" });
-    var thanks = h("span.muted", { "aria-live": "polite" }, rated ? "Thanks for rating." : "");
+    var thanks = h("span.muted", { "aria-live": "polite" }, rated ? "You rated this lesson." : "");
     ["Very unclear", "Unclear", "OK", "Clear", "Very clear"].forEach(function (label, i) {
       var b = h("button.chip", { type: "button", role: "radio", "aria-checked": String(rated === i + 1) }, label);
       b.addEventListener("click", function () {
         S.rateLesson(id, i + 1);
         stars.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-checked", String(x === b)); });
-        thanks.textContent = "Thanks. That helps decide which lessons to rewrite first.";
+        thanks.textContent = "Saved with your progress. To suggest a change, use the report link below.";
       });
       stars.appendChild(b);
     });

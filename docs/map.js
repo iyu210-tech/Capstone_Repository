@@ -77,10 +77,11 @@
     return cache.all;
   }
 
+  // 22 letters a line: with fewer, the longest names need a fourth line and lose it.
   function wrapLabel(text) {
     var ws = text.split(" "), lines = [], cur = "";
     ws.forEach(function (w) {
-      if ((cur + " " + w).trim().length > 17 && cur) { lines.push(cur); cur = w; }
+      if ((cur + " " + w).trim().length > 22 && cur) { lines.push(cur); cur = w; }
       else cur = (cur + " " + w).trim();
     });
     if (cur) lines.push(cur);
@@ -103,10 +104,6 @@
       h("h2.np-title", { tabindex: "-1" }, node.title),
       h("p.np-syl", node.syllabus + " · " + D.cluster(node.subject, node.cluster).name),
       h("p.np-sum", node.summary));
-    if (opts.reading !== false) {
-      var reading = furtherReading(node, 4);
-      if (reading) wrap.appendChild(reading);
-    }
     wrap.append(
       h("div.np-progress",
         U.stageMeter(st),
@@ -146,6 +143,11 @@
     });
     if (!Object.keys(groups).length) conn.appendChild(h("p.muted", "No connections yet."));
     wrap.appendChild(conn);
+    // Last, so that links to other sites do not push the lesson button off the screen.
+    if (opts.reading !== false) {
+      var reading = furtherReading(node, 4);
+      if (reading) wrap.appendChild(reading);
+    }
     return wrap;
   }
 
@@ -177,10 +179,22 @@
   }
 
   /* ------------------------------------------------------------- map */
+  // Map or list is a choice for this screen, so it stays in this browser and is
+  // not synced with the account (a phone would turn the laptop's maps into lists).
+  var VIEW_KEY = "slimeib:mapview";
+  function savedMode(v) {
+    try {
+      if (v) localStorage.setItem(VIEW_KEY, v);
+      else v = localStorage.getItem(VIEW_KEY);
+    } catch (err) { /* storage is blocked: the default for this width applies */ }
+    return v === "list" || v === "map" ? v : "";
+  }
+
   function render(host, opts) {
     var sid = opts.subject;
     var laid = sid === "all" ? layoutAll() : layoutSubject(sid);
-    var pos = laid.pos;
+    // A copy: opening a topic moves its neighbours, and the cached places must stay.
+    var pos = Object.assign({}, laid.pos);
     var nodes = (sid === "all" ? D.nodes : D.nodesOf(sid)).slice();
     var inMap = {};
     nodes.forEach(function (n) { inMap[n.id] = true; });
@@ -190,7 +204,7 @@
 
     var filters = { q: "", theme: "" };
     var selected = null, view = { k: 1, x: 0, y: 0 }, cleanup = [];
-    var viewMode = S.setting("mapView") || (window.innerWidth < 640 ? "list" : "map");
+    var viewMode = savedMode() || (window.innerWidth < 640 ? "list" : "map");
 
     /* toolbar */
     var search = h("input.map-search", { type: "search", placeholder: "Find a topic on this map…", "aria-label": "Find a topic on this map" });
@@ -238,8 +252,7 @@
         themeButtons.forEach(function (x) {
           x.setAttribute("aria-pressed", x.dataset.theme === id ? "true" : "false");
         });
-        applyFilters();
-        if (viewMode === "map") fit();
+        refilter();
       });
       themeButtons.push(b);
       themeBar.appendChild(b);
@@ -340,7 +353,8 @@
       });
       g.appendChild(t);
       if (nexts[n.id]) {
-        var nt = svg("text", { class: "next-tag", "text-anchor": "middle", y: -R - 15 });
+        // Beside the ring: above it, the last line of the name in the row above is in the way.
+        var nt = svg("text", { class: "next-tag", "text-anchor": "start", x: R + 14, y: 4 });
         nt.textContent = "NEXT";
         g.appendChild(nt);
       }
@@ -356,6 +370,13 @@
     var home = {};
     nodes.forEach(function (n) { home[n.id] = { x: pos[n.id].x, y: pos[n.id].y }; });
     var mindIds = null, savedView = null;
+    // Names are 13 units high, so at this zoom they are still over 10 px.
+    var MIND_K = 0.8;
+    function stageW() { return svgEl.clientWidth || 800; }
+    // The frame size the picture was last fitted to, so the observer below
+    // refits after a real change (a turned phone) and not after its own panel.
+    var frame = "";
+    function frameSize() { return svgEl.clientWidth + "x" + svgEl.clientHeight; }
 
     function placeNode(id, x, y) {
       pos[id] = { x: x, y: y };
@@ -373,6 +394,11 @@
       else if (side === "left") { anchor = "end"; x = -(R + 10); y = 5 - (n - 1) * 8; }
       label.setAttribute("text-anchor", anchor);
       label.setAttribute("y", y);
+      var tag = el.querySelector(".next-tag");
+      if (tag) {                    // on the side the name leaves free
+        tag.setAttribute("text-anchor", side === "right" ? "end" : "start");
+        tag.setAttribute("x", side === "right" ? -(R + 14) : R + 14);
+      }
       for (var i = 0; i < spans.length; i++) {
         spans[i].setAttribute("x", x);
         spans[i].setAttribute("dy", i ? "1.15em" : "0");
@@ -392,7 +418,6 @@
       var seen = {};
       D.links(id).forEach(function (l) {
         if (!inMap[l.other] || !nodeEls[l.other]) return;
-        if (nodeEls[l.other].classList.contains("filtered")) return;
         if (!seen[l.other] || l.dir === "in") seen[l.other] = l.dir === "in" ? "in" : "out";
       });
       mindDir = seen;
@@ -411,8 +436,10 @@
       below.sort(byHome);
       function placeBand(arr, which) {
         if (!arr.length) return;
-        var cols = arr.length <= 5 ? arr.length : 4;
-        var colW = 150, hubGap = 124;
+        // As many columns as fit beside each other at the smallest zoom, two on a phone.
+        var colW = 172, hubGap = 124;
+        var most = Math.max(2, Math.min(5, Math.floor(stageW() / MIND_K / colW)));
+        var cols = arr.length <= most ? arr.length : Math.min(4, most);
         var rows = [];
         for (var i = 0; i < arr.length; i += cols) rows.push(arr.slice(i, i + cols));
         var y = which === "above" ? hy - hubGap : hy + hubGap;
@@ -464,9 +491,10 @@
       if (!b) return;
       var w = svgEl.clientWidth || 800, hgt = svgEl.clientHeight || 600, margin = 28;
       view.k = Math.min((w - margin * 2) / (b.x1 - b.x0), (hgt - margin * 2) / (b.y1 - b.y0));
-      view.k = Math.max(0.45, Math.min(1.35, view.k));
-      view.x = w / 2 - view.k * (b.x0 + b.x1) / 2;
-      view.y = hgt / 2 - view.k * (b.y0 + b.y1) / 2;
+      view.k = Math.max(MIND_K, Math.min(1.35, view.k));
+      // Start from the open topic; apply() centres the drawing if all of it fits.
+      view.x = w / 2 - view.k * pos[selected].x;
+      view.y = hgt / 2 - view.k * pos[selected].y;
       apply();
     }
 
@@ -476,14 +504,21 @@
       return sid === "all" ? n.subject === filters.theme : n.cluster === filters.theme;
     }
 
-    function matches(n) {
-      if (!themeOk(n)) return false;
-      if (filters.q) return D.searchNodes({ q: filters.q, subject: n.subject }).indexOf(n) !== -1;
-      return true;
+    // The topics on this map that pass the search and the theme, best match first.
+    var found = nodes;
+    function matches(n) { return found.indexOf(n) !== -1; }
+
+    // A search or a theme button starts from the whole map: an open topic would
+    // hide what was found. The cursor stays in the search box.
+    function refilter() {
+      if (selected) deselect({ fromTrail: true });
+      applyFilters();
+      if (viewMode === "map") fit();
     }
 
     function applyFilters() {
       var shown = 0;
+      found = (filters.q ? D.searchNodes({ q: filters.q }) : nodes).filter(function (n) { return inMap[n.id] && themeOk(n); });
       nodes.forEach(function (n) {
         var ok = matches(n);
         nodeEls[n.id].classList.toggle("filtered", !ok);
@@ -498,7 +533,6 @@
       countEl.textContent = (filters.q || filters.theme)
         ? shown + " of " + nodes.length + " topics"
         : U.plural(nodes.length, "topic");
-      if (selected) layoutMind(selected);
       paintEdges();
       if (viewMode === "list") paintList();
     }
@@ -509,10 +543,7 @@
     function paintEdges() {
       var visible = [];
       edgeEls.forEach(function (p) {
-        var on = !!selected && (p.__e.from === selected || p.__e.to === selected);
-        var filtered = nodeEls[p.__e.from].classList.contains("filtered") ||
-          nodeEls[p.__e.to].classList.contains("filtered");
-        var show = on && !filtered;
+        var show = !!selected && (p.__e.from === selected || p.__e.to === selected);
         p.classList.toggle("shown", show);
         p.classList.toggle("hot", show);
         if (show) p.setAttribute("marker-end", "url(#arrow-hot-" + sid + ")");
@@ -592,6 +623,8 @@
       backBtn.disabled = !trailOpen;
       fwdBtn.disabled = trailOpen ? trailAt >= trail.length - 1 : !trail.length;
     }
+    // Up to 900 px the details stand below the drawing (style.css), out of sight.
+    function stacked() { return window.innerWidth <= 900; }
     function select(id, o) {
       o = o || {};
       if (!inMap[id]) {
@@ -606,17 +639,21 @@
         }
       }
       trailOpen = true;
-      if (!savedView) savedView = { x: view.x, y: view.y, k: view.k };
+      clearFlow();
+      if (!savedView) savedView = { x: view.x, y: view.y, k: view.k, frame: frameSize() };
       selected = id;
-      layoutMind(id);
-      paintFocus();
       side.innerHTML = "";
       side.append(closeBtn, panel(D.node(id), function (other) { select(other, { focusPanel: true }); }));
       side.hidden = false;
       body.classList.add("has-panel");
+      // After the panel: how many columns fit depends on the room it leaves.
+      layoutMind(id);
+      paintFocus();
+      frame = frameSize();
       if (o.center !== false) fitMind();
-      if (o.focusPanel) side.querySelector(".np-title").focus();
-      history.replaceState(null, "", "#/map/" + sid + "?node=" + id);
+      if (o.focusPanel) side.querySelector(".np-title").focus({ preventScroll: stacked() });
+      if (o.reveal !== false && stacked()) side.scrollIntoView({ block: "start" });
+      history.replaceState(history.state, "", "#/map/" + sid + "?node=" + id);
       paintNav();
     }
 
@@ -625,18 +662,25 @@
       var was = selected;
       selected = null;
       trailOpen = false;
+      clearFlow();
       restoreHome();
       paintFocus();
       side.hidden = true;
       body.classList.remove("has-panel");
-      history.replaceState(null, "", "#/map/" + sid);
+      history.replaceState(history.state, "", "#/map/" + sid);
       if (savedView) {
-        view.x = savedView.x; view.y = savedView.y; view.k = savedView.k;
+        var before = savedView;
         savedView = null;
-        apply();
+        frame = frameSize();
+        // Turned meanwhile: the old view belongs to another frame, so show the whole map.
+        if (before.frame !== frame) fit();
+        else { view.x = before.x; view.y = before.y; view.k = before.k; apply(); }
       }
       paintNav();
-      if (!o.fromTrail && was && nodeEls[was]) nodeEls[was].focus({ preventScroll: true });
+      if (!o.fromTrail && was && nodeEls[was]) {
+        nodeEls[was].focus({ preventScroll: true });
+        if (stacked()) stageEl.scrollIntoView({ block: "nearest" });
+      }
     }
     function goBack() {
       if (!trailOpen) return;
@@ -695,8 +739,46 @@
       else view.y = Math.max(hgt - b.y1 * view.k, Math.min(-b.y0 * view.k, view.y));
     }
 
+    // With no topic open, at least one topic stays in the frame, so a wheel turn or a
+    // drag cannot end in an empty box. Zoomed in, the columns are far apart: then the
+    // topic may lie outside by as much as moving past a short column needs.
+    function clampMap() {
+      var w = svgEl.clientWidth || 800, hgt = svgEl.clientHeight || 600;
+      var mx = Math.min(80, w / 4, (w - 500 * view.k) / 2), my = Math.min(80, hgt / 4, (hgt - 250 * view.k) / 2);
+      var best = null;
+      (found.length ? found : nodes).forEach(function (n) {
+        var sx = view.x + pos[n.id].x * view.k, sy = view.y + pos[n.id].y * view.k;
+        var dx = Math.max(mx, Math.min(w - mx, sx)) - sx, dy = Math.max(my, Math.min(hgt - my, sy)) - sy;
+        var d = Math.abs(dx) + Math.abs(dy);
+        if (!best || d < best.d) best = { d: d, dx: dx, dy: dy };
+      });
+      if (best) { view.x += best.dx; view.y += best.dy; }
+    }
+
+    // After a search or a theme button, zooming and moving could end between two
+    // of the topics it found, with nothing in the frame. Then the nearest one
+    // comes in; after a move (by dx, dy) the nearest in that direction first.
+    function showFound(dx, dy) {
+      if ((!filters.q && !filters.theme) || !found.length || selected) return;
+      var w = svgEl.clientWidth || 800, hgt = svgEl.clientHeight || 600;
+      var mx = Math.min(80, w / 4), my = Math.min(80, hgt / 4), best = null;
+      // Its name stands below the circle, grows with the zoom and has to be readable too.
+      var low = Math.min(hgt / 2, Math.max(48, (R + 28) * view.k));
+      found.forEach(function (n) {
+        var x = view.x + pos[n.id].x * view.k, y = view.y + pos[n.id].y * view.k;
+        var cx = x - w / 2, cy = y - hgt / 2;
+        var d = x >= 24 && y >= 24 && x <= w - 24 && y <= hgt - low ? 0 : Math.abs(cx) + Math.abs(cy) + (cx * dx + cy * dy > 0 ? 1e6 : 0);
+        if (!best || d < best.d) best = { d: d, x: x, y: y };
+      });
+      if (!best.d) return;
+      view.x += Math.max(mx, Math.min(w - mx, best.x)) - best.x;
+      view.y += Math.max(my, Math.min(hgt - Math.max(my, low), best.y)) - best.y;
+      apply();
+    }
+
     function apply() {
       if (selected && mindIds) clampMind();
+      else clampMap();
       vp.setAttribute("transform", "translate(" + view.x.toFixed(1) + "," + view.y.toFixed(1) + ") scale(" + view.k.toFixed(4) + ")");
       if (!kTimer) {
         if (Date.now() - kAt > 150) setK();
@@ -705,30 +787,38 @@
       svgEl.classList.toggle("far", view.k < 0.8);
     }
 
+    // The zoom that shows the whole map, or all found topics. One found topic
+    // alone would fill the screen, so it stops where an open topic does.
+    function wholeK() {
+      var b = bounds(), w = svgEl.clientWidth || 800, hgt = svgEl.clientHeight || 600;
+      return Math.min(1.35, w / (b.x1 - b.x0), hgt / (b.y1 - b.y0));
+    }
+
     function fit() {
+      frame = frameSize();
       if (selected && mindIds) { fitMind(); return; }
       var b = bounds(), w = svgEl.clientWidth || 800, hgt = svgEl.clientHeight || 600;
-      view.k = Math.min(w / (b.x1 - b.x0), hgt / (b.y1 - b.y0));
+      view.k = wholeK();
       view.x = w / 2 - view.k * (b.x0 + b.x1) / 2;
       view.y = hgt / 2 - view.k * (b.y0 + b.y1) / 2;
       apply();
     }
 
     function zoomAt(f, cx, cy) {
-      var k = Math.max(0.25, Math.min(3, view.k * f));
-      if (selected && mindIds) {
-        var b = mindBox();
-        if (b) {
-          var w = svgEl.clientWidth || 800, hgt = svgEl.clientHeight || 600;
-          var fitK = Math.min(w / (b.x1 - b.x0), hgt / (b.y1 - b.y0));
-          if (k < fitK) k = fitK;
-        }
-      }
+      // The lower limit never lies above the present zoom, or "minus" would zoom in.
+      var low = Math.min(0.25, view.k);
+      var b = selected && mindIds ? mindBox() : null;
+      if (b) {
+        var w = svgEl.clientWidth || 800, hgt = svgEl.clientHeight || 600;
+        low = Math.min(view.k, w / (b.x1 - b.x0), hgt / (b.y1 - b.y0));
+      } else low = Math.min(low, wholeK());
+      var k = Math.max(low, Math.min(3, view.k * f));
       f = k / view.k;
       view.x = cx - (cx - view.x) * f;
       view.y = cy - (cy - view.y) * f;
       view.k = k;
       apply();
+      showFound(0, 0);
     }
 
     function centerOn(id) {
@@ -750,8 +840,20 @@
       e.preventDefault();
       var r = svgEl.getBoundingClientRect();
       if (e.ctrlKey || e.metaKey) zoomAt(Math.exp(-e.deltaY * 0.01), e.clientX - r.left, e.clientY - r.top);
-      else { view.x -= e.deltaX; view.y -= e.deltaY; apply(); }
+      else {
+        // A wheel has no end: 200 ms without another turn counts as one.
+        if (!wheelFrom) wheelFrom = { x: view.x, y: view.y };
+        view.x -= e.deltaX; view.y -= e.deltaY; apply();
+        clearTimeout(wheelTimer);
+        wheelTimer = setTimeout(function () {
+          var from = wheelFrom;
+          wheelFrom = null;
+          if (!drag) showFound(view.x - from.x, view.y - from.y);
+        }, 200);
+      }
     }, { passive: false });
+    var wheelFrom = null, wheelTimer = null;
+    cleanup.push(function () { clearTimeout(wheelTimer); });
 
     var pointers = {}, drag = null, moved = false;
     // A click on a topic wobbles. Anything shorter than this stays a click.
@@ -774,6 +876,8 @@
       }
     });
     svgEl.addEventListener("pointermove", function (e) {
+      // The mouse button was let go outside the map, where nobody heard it.
+      if (e.pointerType === "mouse" && e.buttons === 0) { up(e); return; }
       if (!pointers[e.pointerId] || !drag) return;
       pointers[e.pointerId] = { x: e.clientX, y: e.clientY };
       var ids = Object.keys(pointers);
@@ -808,7 +912,9 @@
     function up(e) {
       delete pointers[e.pointerId];
       if (!Object.keys(pointers).length) {
+        var from = moved && drag && !drag.pinch ? drag : null;
         drag = null;
+        if (from) showFound(view.x - from.vx, view.y - from.vy);
         svgEl.classList.remove("is-panning");
       }
     }
@@ -826,8 +932,7 @@
     function nearestInDirection(id, dir) {
       var p = pos[id], best = null, bestScore = Infinity;
       nodes.forEach(function (n) {
-        if (n.id === id || nodeEls[n.id].classList.contains("filtered")) return;
-        if (nodeEls[n.id].classList.contains("away")) return;
+        if (n.id === id || nodeEls[n.id].classList.contains(selected ? "away" : "filtered")) return;
         var q = pos[n.id], dx = q.x - p.x, dy = q.y - p.y;
         var along = dir === "ArrowRight" ? dx : dir === "ArrowLeft" ? -dx : dir === "ArrowDown" ? dy : -dy;
         var across = dir === "ArrowRight" || dir === "ArrowLeft" ? Math.abs(dy) : Math.abs(dx);
@@ -842,7 +947,7 @@
       var g = e.target.closest(".mnode");
       if (!g) return;
       var id = g.dataset.id;
-      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); select(id, { focusPanel: false }); }
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); select(id, { focusPanel: true }); }
       else if (/^Arrow/.test(e.key)) {
         e.preventDefault();
         var next = nearestInDirection(id, e.key);
@@ -866,11 +971,13 @@
     side.addEventListener("keydown", function (e) { if (e.key === "Escape") deselect(); });
 
     /* ------------------------------------------------------- toolbar */
-    search.addEventListener("input", function () { filters.q = search.value.trim(); applyFilters(); });
+    search.addEventListener("input", function () { filters.q = search.value.trim(); refilter(); });
     search.addEventListener("keydown", function (e) {
       if (e.key !== "Enter") return;
-      var first = nodes.filter(function (n) { return !nodeEls[n.id].classList.contains("filtered"); })[0];
-      if (first && filters.q) select(first.id);
+      var first = D.usableQuery(filters.q) ? found[0] : null;
+      if (!first) return;
+      if (viewMode === "list") location.hash = "#/topic/" + first.id;
+      else select(first.id, { focusPanel: stacked() });
     });
 
     function paintList() {
@@ -880,7 +987,7 @@
 
     function setMode(m, remember) {
       viewMode = m;
-      if (remember) S.setting("mapView", m);
+      if (remember) savedMode(m);
       body.hidden = m === "list";
       listHost.hidden = m !== "list";
       viewBtn.textContent = m === "list" ? "Show as map" : "Show as list";
@@ -894,15 +1001,33 @@
     applyFilters();
     setMode(viewMode, false);
 
-    var ro = window.ResizeObserver ? new ResizeObserver(function () { if (viewMode === "map" && !selected) fit(); }) : null;
+    var ro = window.ResizeObserver ? new ResizeObserver(function () {
+      if (viewMode !== "map" || frameSize() === frame) return;
+      var turned = parseInt(frame, 10) !== svgEl.clientWidth;
+      if (selected) { layoutMind(selected); paintEdges(); }
+      fit();
+      if (selected && turned && stacked()) side.scrollIntoView({ block: "start" });
+    }) : null;
     if (ro) ro.observe(svgEl);
 
     if (opts.focus && inMap[opts.focus]) {
       requestAnimationFrame(function () {
+        if (viewMode === "list" && !opts.justDone) {
+          // Back from a topic to the list it was opened from: stay in the list, at that topic.
+          var row = listHost.querySelector('a[href="#/topic/' + opts.focus + '"]');
+          if (row) row.scrollIntoView({ block: "center" });
+          return;
+        }
         if (viewMode === "list") setMode("map", false);
-        select(opts.focus);
+        fit();                      // the view to come back to when the topic closes
+        select(opts.focus, { reveal: false });
         if (opts.justDone) celebrate(opts.focus);
       });
+    }
+
+    function clearFlow() {
+      edgeEls.forEach(function (p) { p.classList.remove("flow"); });
+      nodes.forEach(function (n) { nodeEls[n.id].classList.remove("celebrate"); });
     }
 
     // After a lesson: the finished topic and its onward connections pulse, so
@@ -946,17 +1071,17 @@
     return h("details.map-legend", { open: sid === "all" ? true : null },
       h("summary", "How to read the map"),
       h("div.legend-grid",
-        h("div", h("h4", "Connections"), h("ul",
+        h("div", h("h3", "Connections"), h("ul",
           h("li", flowSample(false), " Builds on: above, arrow in"),
           h("li", flowSample(true), " Leads to: below, arrow out"),
           h("li", "Select a topic to see its connections"))),
-        h("div", h("h4", "Difficulty"), h("ul",
+        h("div", h("h3", "Difficulty"), h("ul",
           h("li", h("span.diff-sample", sideSample(0)), " Circle: foundation"),
           h("li", h("span.diff-sample", sideSample(3)), " Triangle: standard"),
           h("li", h("span.diff-sample", sideSample(4)), " Square: demanding"),
           h("li", h("span.diff-sample", sideSample(5)), " Pentagon: hardest"))),
-        h("div", h("h4", "Subjects"), h("ul", colors)),
-        h("div", h("h4", "Your progress"), h("ul",
+        h("div", h("h3", "Subjects"), h("ul", colors)),
+        h("div", h("h3", "Your progress"), h("ul",
           S.STAGES.slice(1).map(function (st, i) {
             return h("li.legend-stage",
               U.stageMeter({ index: i + 1, key: st.key, label: st.label, blurb: st.blurb }, { compact: true }),

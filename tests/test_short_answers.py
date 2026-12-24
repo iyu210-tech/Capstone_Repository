@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 pytestmark = pytest.mark.skipif(shutil.which("node") is None,
                                 reason="node is not installed")
 
-# Loads quiz.js with a stub window and answers [[given, answer, prompt], ...].
+# Loads quiz.js with a stub window and answers [[given, answer, prompt, tol], ...].
 RUNNER = r"""
 const fs = require("fs"), vm = require("vm");
 const box = { window: { Slime: { ui: {}, data: {}, store: {} } } };
@@ -28,7 +28,7 @@ vm.createContext(box);
 vm.runInContext(fs.readFileSync("docs/quiz.js", "utf8"), box);
 const cases = JSON.parse(fs.readFileSync(0, "utf8"));
 const m = box.window.Slime.quiz.shortMatch;
-process.stdout.write(JSON.stringify(cases.map(c => m(c[0], c[1], c[2]))));
+process.stdout.write(JSON.stringify(cases.map(c => m(c[0], c[1], c[2], c[3]))));
 """
 
 
@@ -42,7 +42,18 @@ def marks(cases):
 def question(qid):
     subject = {"m": "math", "p": "physics", "c": "chemistry"}[qid[0]]
     data = json.loads((ROOT / "content" / "questions" / f"{subject}.json").read_text(encoding="utf-8"))
-    return next(q for q in data if q["id"] == qid)
+    q = next(q for q in data if q["id"] == qid)
+    return dict(q, answer={"text": WHOLE[qid], "accept": []}) if qid in WHOLE else q
+
+
+# These were cut or flattened in the import. The tests below are about the
+# marking, so they use the whole answers.
+WHOLE = {
+    "m-5-6-41": "x = arcsin √(2/3) or x = π − arcsin √(2/3)",
+    "m-5-12-39": "First derivative exists for p > 1, with value 0. Second derivative exists for p ≥ 2: "
+                "it is 2 if p = 2, and 0 if p > 2",
+    "p-e-3-15": "(20.0 s⁻¹, 12.0 min)",
+}
 
 
 def test_own_words_for_a_multi_part_answer():
@@ -137,7 +148,7 @@ def test_every_long_stored_answer_rejects_flips():
         data = json.loads((ROOT / "content" / "questions" / f"{subject}.json").read_text(encoding="utf-8"))
         for q in data:
             text = q.get("answer", {}).get("text", "")
-            if q["format"] != "short" or len(text.split()) < 4 or re.match(r"\s*[A-D]:\s", text):
+            if q["format"] != "short" or not text or re.match(r"\s*[A-D]:\s", text):
                 continue
             for m in re.finditer(r"[A-Za-z]+", text):
                 o = swap.get(m.group(0).lower())
@@ -172,7 +183,7 @@ def test_every_long_stored_answer():
         data = json.loads((ROOT / "content" / "questions" / f"{subject}.json").read_text(encoding="utf-8"))
         for q in data:
             text = q.get("answer", {}).get("text", "")
-            if q["format"] != "short" or len(text.split()) < 4 or re.match(r"\s*[A-D]:\s", text):
+            if q["format"] != "short" or not text or re.match(r"\s*[A-D]:\s", text):
                 continue
             retyped.append([SMALL.sub("", text.replace(";", ",")), q["answer"], q["prompt"]])
             if re.search(r"\d", text):
@@ -203,7 +214,8 @@ def test_maths_is_exact():
         ("m-1-7-11", "x != 1, 3", False),                         # = typed as != or ≠
         ("m-1-7-11", "x ≠ 1, 3", False),
         ("m-1-7-11", "x = 1, 3", True),
-        ("m-1-7-11", "x = 1 or 3", False),                        # an extra "or"
+        ("m-1-7-11", "x = 1 or 3", True),                         # the solutions, joined by "or"
+        ("m-1-7-11", "x = 1 or 4", False),
         ("m-2-2-04", "(1, inf) \\ {4}", False),                    # [ typed as (
         ("m-2-2-04", "[1, infinity) \\ {4}", True),
         ("m-5-1-25", "The limit is not 6; it does not equal f(3) = 10.", False),  # extra "not"
@@ -214,8 +226,14 @@ def test_maths_is_exact():
         ("m-5-1-50", "a = -6, b = 4; Y ≈ 13.8", False),           # two values swapped
         ("m-5-1-50", "a = 4, b = -6; Y = 13.8", False),           # = for ≈
         ("m-5-1-50", "a = 4, b = -6, Y ~= 13.8", True),
-        ("m-5-6-41", "x = arcsin sqrt2/3 and x = pi - arcsin sqrt2/3", False),
-        ("m-5-6-41", "x = arcsin sqrt2/3 or x = pi - arcsin sqrt2/3", True),
+        ("m-1-14-10", "3i, -3i", True),                           # the formula, worked out
+        ("m-1-14-10", "z = 3i or z = -3i", True),
+        ("m-1-14-10", "z = 3e^(i(pi+2pi k)/2), k = 0, 1", True),
+        ("m-1-14-10", "3, -3", False),
+        ("m-1-14-10", "3i", False),
+        ("m-5-6-41", "x = arcsin sqrt(2/3) and x = pi - arcsin sqrt(2/3)", False),
+        ("m-5-6-41", "x = arcsin sqrt(2/3) or x = pi - arcsin sqrt(2/3)", True),
+        ("m-5-6-41", "x = arcsin sqrt2/3 or x = pi - arcsin sqrt2/3", False),  # the root covers 2/3
         ("m-5-8-40", "For a <= 0: a minimum at (0, 0). For a > 0: a maximum at (0, 0), "
                      "and minima at (+-sqrt(a), a^2).", False),
         ("m-5-8-40", "For a <= 0: a minimum at (0, 0). For a > 0: a maximum at (0, 0), "
@@ -279,16 +297,41 @@ def long_parts_answers():
         data = json.loads((ROOT / "content" / "questions" / f"{subject}.json").read_text(encoding="utf-8"))
         for q in data:
             text = q.get("answer", {}).get("text", "")
-            if q["format"] != "short" or len(text.split()) < 4 or re.match(r"\s*[A-D]:\s", text):
+            if q["format"] != "short" or not text or re.match(r"\s*[A-D]:\s", text):
                 continue
             s = re.sub(r"\s+", " ", unicodedata.normalize("NFKC", text).replace("−", "-"))
             m = NUMBER.match(re.sub(r"[×⋅·]", "x", s).strip())
             if m and not re.search(r"(?:^| )(?:and|or|to|then|x)\b", m.group(4), re.I):
                 continue
             t = re.sub(f"({MATH_ITALIC})(?={MATH_ITALIC}|[A-Za-z])", r"\1 ", text)
+            # m² is typed m^2: NFKC alone would make it m2.
+            t = re.sub("[⁰¹²³⁴-⁹⁺⁻]+", lambda m: "^(" + unicodedata.normalize("NFKC", m.group(0)) + ")", t)
             t = unicodedata.normalize("NFKC", re.sub(f"([A-Za-z])(?={MATH_ITALIC})", r"\1 ", t))
-            out.append((t, q["answer"], q["prompt"]))
+            # The stored text alone: "Y-Z" may be an extra accepted way to type "Y to Z".
+            out.append((t, dict(q["answer"], accept=[]), q["prompt"]))
     return out
+
+
+def same_solutions(stored, typed):
+    """Is the changed text still the same answer? −0 is 0, and the solutions
+    of one unknown ({2, −4}, x = 1, 3, x = 2 or x = 6) may stand in any order.
+    A formula for complex roots with k = 0, ... is left out: another formula can
+    give the same roots (test_typed_forms.py has the cases)."""
+    if "k = 0, ..." in stored:
+        return True
+    typed = re.sub(r"−(?=0(?!\d|\.\d))", "", typed)
+    if typed == stored:
+        return True
+    names = set(re.findall(r"([A-Za-z]′?)\s*=", stored))
+    if not (re.search(r"\{[^{}]*\}\.?$", stored) or len(names) == 1) or ";" in stored:
+        return False
+    def parts(s):
+        s = re.sub(r"[A-Za-z]\s*=|m s ?(?:−1|\^\(−1\))|\.$", "", s)
+        inside = re.search(r"\{(.*)\}", s)
+        return (s[:inside.start()] if inside else "",
+                sorted(re.sub(r"\s", "", x) for x in re.split(r",|\bor\b|\band\b", inside.group(1) if inside else s)))
+
+    return parts(stored) == parts(typed)
 
 
 def test_every_long_stored_answer_maths_is_exact():
@@ -303,10 +346,13 @@ def test_every_long_stored_answer_maths_is_exact():
         for x, y in ASCII:
             typed = typed.replace(x, y)
         right.append([typed, a, p])
-        right.append([re.sub(r"([A-Za-z)\]])(?=\d|−[\dA-Za-z(])|(×\s?10)(?=−\d)", r"\1\2^", t), a, p])
+        if "^(" not in t and " " in t:                            # C5H12O has no powers
+            right.append([re.sub(r"([A-Za-z)\]])(?=\d|−[\dA-Za-z(])|(×\s?10)(?=−\d)", r"\1\2^", t), a, p])
 
         def at(i, n, r):
-            wrong.append([t[:i] + r + t[i + n:], a, p])
+            s = t[:i] + r + t[i + n:]
+            if not same_solutions(t, s):
+                wrong.append([s, a, p])
         for m in re.finditer(r"−(?=\s?[A-Za-zπ√(])", t):
             at(m.start(), 1, "")                                  # minus before a letter dropped
         for m in re.finditer(r"−\s?(?=\d)", t):
@@ -330,7 +376,9 @@ def test_every_long_stored_answer_maths_is_exact():
         nums = list(re.finditer(r"(?<![\d.])\d+(?:\.\d+)?", t))
         for x, y in zip(nums, nums[1:]):
             if float(x.group(0)) != float(y.group(0)):            # two values swapped
-                wrong.append([t[:x.start()] + y.group(0) + t[x.end():y.start()] + x.group(0) + t[y.end():], a, p])
+                s = t[:x.start()] + y.group(0) + t[x.end():y.start()] + x.group(0) + t[y.end():]
+                if not same_solutions(t, s):
+                    wrong.append([s, a, p])
     assert len(wrong) > 8000
     ok = marks(right)
     assert [c[0] for c, r in zip(right, ok) if not r] == []
@@ -353,13 +401,13 @@ def test_negation_typed_without_an_apostrophe():
         ("m-5-1-31", "k = 3; the limit isnt 5", False),
         ("m-5-1-31", "k = 3; the limit is 5", True),
         ("m-5-12-39", "First derivative doesnt exist for p > 1, with value 0. Second derivative "
-                      "exists for p >= 2: it is 2 if", False),
+                      "exists for p >= 2: it is 2 if p = 2, and 0 if p > 2", False),
         ("m-5-12-39", "First derivative is unable to exist for p > 1, with value 0. Second "
-                      "derivative exists for p >= 2: it is 2 if", False),
+                      "derivative exists for p >= 2: it is 2 if p = 2, and 0 if p > 2", False),
         ("m-5-12-39", "First derivative exists for p > 1, with value 0. Second derivative "
-                      "lacks for p >= 2: it is 2 if", False),
+                      "lacks for p >= 2: it is 2 if p = 2, and 0 if p > 2", False),
         ("m-5-12-39", "First derivative exists for p > 1, with value 0. Second derivative "
-                      "exists for p >= 2: it is 2 if", True),
+                      "exists for p >= 2: it is 2 if p = 2, and 0 if p > 2", True),
         ("m-5-16-29", "Integral 1/3; anti-derivative (ln x)^3/3 + C", True),
         ("m-5-16-29", "Integral 1/3; counter-derivative (ln x)^3/3 + C", False),
     ]:
@@ -387,6 +435,10 @@ def test_contrary_extra_words_and_linking_words():
         ("m-5-8-21", "Local maximum then global maximum (1, 5); local minimum (3, 1)", False),
         ("m-5-8-21", "Local maximum (1, 5), local minimum (3, 1)", True),
         ("m-5-8-21", "Answer: local maximum (1, 5), hence local minimum (3, 1)", True),
+        ("m-5-8-24", "ln(2) - 1, x = 2", True),
+        ("m-5-8-24", "ln 2 - 1, x = 2", True),
+        ("m-5-8-24", "ln(2) - 1, x = 3", False),
+        ("m-5-8-24", "ln(2) + 1, x = 2", False),
         ("m-5-1-49", "Bounds 0.1 and 1, respectively; smaller and greater spacing amplifies "
                      "measurement error.", False),
         ("m-5-1-49", "Bounds 0.1 and 1 respectively, smaller spacing amplifies measurement error", True),
@@ -398,8 +450,9 @@ def test_contrary_extra_words_and_linking_words():
                       "inconsistent.", False),
         ("c-s1-5-27", "A and B; a 50.0% increase from A to C, so the sealed-sample claim is "
                       "inconsistent.", True),
+        ("p-e-3-15", "(20.0 s-1, 12.0 h)", False),
         ("p-e-3-15", "(20.0 s-1, 12.0 m out)", False),
-        ("p-e-3-15", "(20.0 s-1, 12.0 m in)", True),
+        ("p-e-3-15", "(20.0 s-1, 12.0 min)", True),
     ]:
         q = question(qid)
         cases.append([given, q["answer"], q["prompt"], right])

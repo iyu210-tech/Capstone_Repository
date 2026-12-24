@@ -60,7 +60,7 @@
   var timer = null;
   var pullGen = 0;
 
-  function userKey(id) { return "slimeib:user:" + id; }
+  function userKey(id) { return Slime.store.accountKey(id); }
 
   function warn(res) {
     var err = res && res.error;
@@ -80,86 +80,297 @@
     }, function () { return {}; });
   }
 
+  // The database refuses half a character (a text cut inside an emoji or an
+  // italic maths letter) and the character 0, and with them the whole save.
+  function whole(text) {
+    return text.replace(/[\uD800-\uDBFF][\uDC00-\uDFFF]|[\uD800-\uDFFF]|\u0000/g, function (c) {
+      return c.length === 2 ? c : "";
+    });
+  }
+  function payload(json) {
+    return JSON.parse(json, function (k, v) { return typeof v === "string" ? whole(v) : v; });
+  }
+
+  // No request may hang for ever: after a while it counts as failed and is called off.
+  function within(query, ms) {
+    var stop = typeof AbortController === "function" ? new AbortController() : null;
+    if (stop && query.abortSignal) query = query.abortSignal(stop.signal);
+    return new Promise(function (ok, no) {
+      var t = setTimeout(function () { if (stop) stop.abort(); no(new Error("timeout")); }, ms);
+      query.then(function (r) { clearTimeout(t); ok(r); }, function (e) { clearTimeout(t); no(e); });
+    }).then(function (r) { return r || {}; }, function (err) { return { error: err || new Error("failed") }; });
+  }
+
+  /* ---------------------------------------------------------------- sync
+     The rule: nothing is written to the account before the account's own row
+     has been read once (ready). A failed read is never taken for an empty
+     account; it is tried again. Work done before that is kept by the store and
+     repeated on top of what the account has. When two devices both saved, the
+     newer copy wins as a whole. Every write names the stamp it follows, so it
+     can never land on a row that somebody else has written since. */
+  var REQUEST_MS = 15000;
+  var CHOICE_MS = 60000;    // how long an import, a reset or a pour wins over a newer stamp
+  var accountAt = 0;        // time stamp of the row on the account, as last seen or written
+  var accountStamp = "";    // the same as the database spells it, "" without a row
+  var passed = 0;           // the stamp of this copy when the account was found to be newer
+  var unsaved = false;      // the last write failed
+  var failed = false;       // the first read failed
+  var stale = false;        // the page still shows the copy from before
+  var reading = null;
+  var sending = Promise.resolve(true);
+  var retryTimer = null, tries = 0;
+
+  function tell() {
+    if (!Slime.note) return;
+    Slime.note("load", failed && !ready ? "Your progress could not be loaded yet. Trying again." : "");
+    Slime.note("save", unsaved ? "Not saved to your account yet. Trying again." : "");
+  }
+
+  function retryLater() {
+    clearTimeout(retryTimer);
+    retryTimer = setTimeout(retry, Math.min(30000, 2000 * Math.pow(2, tries)));
+    tries++;
+  }
+
+  function retry() {
+    if (!user) return;
+    if (!ready) pull();
+    else if (unsaved) push();
+  }
+  window.addEventListener("online", retry);
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) retry(); });
+
+  // Resolves to true when the account has everything this copy has. One at a
+  // time, so an older copy can never arrive after a newer one.
+  // A long history on a slow line needs longer: 5 KB a second is enough. auth.js does the same.
+  function sendMs(json) { return REQUEST_MS + json.length / 5; }
+
   function push() {
-    if (!sb || !user || Slime.store.ledger() !== "account") return Promise.resolve();
-    var at = new Date(Slime.store.syncedAt() || Date.now()).toISOString();
-    return sb.from("learner_state").upsert({
-      user_id: user.id,
-      payload: JSON.parse(Slime.store.exportJSON()),
-      updated_at: at
-    }, { onConflict: "user_id" }).then(warn, function (err) {
-      console.warn("account:", err && err.message);
+    sending = sending.then(send, send);
+    return sending;
+  }
+
+  function send() {
+    if (!sb || !user || !ready || Slime.store.ledger() !== "account") return false;
+    var at = Slime.store.syncedAt();
+    if (at <= accountAt) return sendDrawn();
+    return at === passed ? false : write(at, 1);
+  }
+
+  // The student has just chosen this copy. Another device's clock may run ahead.
+  function justChosen() { return Date.now() - Slime.store.chosenAt() < CHOICE_MS; }
+
+  function write(at, round) {
+    var gen = pullGen, stamp = new Date(at).toISOString(), table = sb.from("learner_state");
+    var json = Slime.store.exportJSON(), row = { payload: payload(json), updated_at: stamp };
+    if (!accountStamp) row.user_id = user.id;
+    return within((accountStamp
+      ? table.update(row).eq("user_id", user.id).eq("updated_at", accountStamp)
+      : table.insert(row)).select("user_id"), sendMs(json)).then(function (res) {
+      if (gen !== pullGen) return false;
+      var taken = res.error && String(res.error.code) === "23505";   // there is a row by now
+      if (res.error && !taken) return notSaved(res);
+      if (!taken && res.data && res.data.length) return saved(at, stamp);
+      // Nothing was written: the account is not what this copy follows any more.
+      return within(sb.from("learner_state").select("updated_at").maybeSingle(), REQUEST_MS).then(function (seen) {
+        if (gen !== pullGen) return false;
+        if (seen.error || round > 3) return notSaved(seen);
+        var there = seen.data ? Date.parse(seen.data.updated_at) || 1 : 0;
+        accountStamp = seen.data ? seen.data.updated_at : "";
+        // An earlier try did arrive, only its answer was lost.
+        if (there === at) return saved(at, accountStamp);
+        var now = Slime.store.syncedAt();
+        if (there >= now && justChosen()) {
+          Slime.store.restamp(there);
+          now = Slime.store.syncedAt();
+        }
+        if (there < now) return write(now, round + 1);
+        // Another device has saved later. Both copies stay as they are.
+        passed = now;
+        sent();
+        return false;
+      });
     });
   }
 
+  // Nothing is waiting to be sent any more.
+  function sent() {
+    unsaved = false;
+    tries = 0;
+    clearTimeout(retryTimer);
+    tell();
+  }
+
+  function saved(at, stamp) {
+    accountAt = at;
+    accountStamp = stamp;
+    if (Slime.store.syncedAt() === at) {
+      Slime.store.drawn(false);
+      Slime.store.choiceSaved();
+      sent();
+    }
+    pushShare();
+    return true;
+  }
+
+  function notSaved(res) {
+    warn(res);
+    unsaved = true;
+    tell();
+    retryLater();
+    return false;
+  }
+
+  // Opened topics travel along only while the account still is what this copy
+  // stands on, and without a new time stamp. A miss does not matter.
+  function sendDrawn() {
+    if (!accountAt || !Slime.store.drawn()) return true;
+    var id = user.id, json = Slime.store.exportJSON();
+    return Promise.resolve().then(function () {
+      return within(sb.from("learner_state").update({ payload: payload(json) })
+        .eq("user_id", id).eq("updated_at", accountStamp), sendMs(json));
+    }).then(function (res) {
+      if (!res.error) Slime.store.drawn(false);
+      return true;
+    }, function () { return true; });
+  }
+
+  // Reads the account's row. Resolves to true when this copy and the account agree.
   function pull() {
-    if (!sb || !user) return;
-    var gen = ++pullGen;
-    var id = user.id;
-    ready = false;
-    sb.from("learner_state").select("payload,updated_at").maybeSingle().then(function (res) {
-      if (gen !== pullGen || !user || user.id !== id) return;
-      if (res.error) {
-        console.warn("account:", res.error.message);
-        ready = true;
-        return;
-      }
-      var row = res.data;
-      var remoteAt = row ? (Date.parse(row.updated_at) || 0) : 0;
-      if (row && row.payload && row.payload.version === 1 && remoteAt >= Slime.store.syncedAt()) {
-        Slime.store.replace(row.payload, remoteAt);
-        if (Slime.route) Slime.route();
-      } else {
-        push();
-      }
-      ready = true;
-      pushShare();
-    }, function (err) {
-      console.warn("account:", err && err.message);
-      ready = true;
+    if (!sb || !user) return Promise.resolve(false);
+    if (reading) return reading;
+    var gen = pullGen;
+    clearTimeout(retryTimer);
+    reading = within(sb.from("learner_state").select("payload,updated_at").maybeSingle(), REQUEST_MS).then(function (res) {
+      if (gen !== pullGen) return false;
+      reading = null;
+      if (!res.error) return took(res.data || null);
+      warn(res);
+      var first = !ready && !failed;
+      if (!ready) failed = true;
+      tell();
+      retryLater();
+      if (first && stale) redraw();
+      return false;
     });
+    return reading;
+  }
+
+  function took(row) {
+    var S = Slime.store;
+    var has = Boolean(row && row.payload && row.payload.version === 1);
+    var at = has ? Date.parse(row.updated_at) || 1 : 0;
+    var base = S.baseAt(), work = at, newer = at > base;
+    if (has && row.payload.markedAt !== at) {
+      // Saved by the site before 24 December, which stamped visits too: both
+      // copies count from their last real work, and only then from the stamp.
+      work = S.workedAt(row.payload);
+      newer = work > base || (work === base && (S.hasEarly() || at > S.syncedAt()));
+    }
+    // Chosen, and the page was reloaded before the account had it.
+    var chosen = newer && S.choiceWaits() && justChosen();
+    if (chosen) newer = false;
+    if (newer) S.adopt(row.payload, at);
+    else {
+      S.settle();
+      if ((chosen || work < base) && S.syncedAt() <= at) S.restamp(at);
+      else if (S.syncedAt() === at) S.choiceSaved();   // it did arrive, only the answer was lost
+    }
+    accountAt = at;
+    accountStamp = row ? row.updated_at : "";
+    ready = true;
+    failed = false;
+    tries = 0;
+    tell();
+    if (S.syncedAt() <= at) pushShare();   // otherwise it goes with the save
+    var done = push();
+    if (newer || stale) redraw();
+    stale = false;
+    return done;
   }
 
   function refresh() {
-    if (Slime.route) Slime.route();
+    if (Slime.refresh) Slime.refresh();
+    else if (Slime.route) Slime.route();
+  }
+
+  // The data behind the page changed. Somebody in the middle of a question keeps it.
+  function redraw() {
+    if (!Slime.midWork || !Slime.midWork()) refresh();
+  }
+
+  function pause() {
+    pullGen++;
+    clearTimeout(timer);
+    clearTimeout(retryTimer);
+    ready = false; unsaved = false; failed = false; stale = false;
+    reading = null;
+    accountAt = 0;
+    accountStamp = "";
+    passed = 0;
+    tries = 0;
+    tell();
+  }
+
+  // auth.js leaves "<user id>|saved|<time stamp>" here when Sign out was pressed
+  // and all up to that stamp was saved. Every open tab compares with the same
+  // stamp, so none drops work that the account does not have. 0: nothing to drop.
+  function leftAt(id) {
+    try {
+      var left = (localStorage.getItem("slimeib:left") || "").split("|");
+      return left[0] === id && left[1] === "saved" ? Number(left[2]) || 0 : 0;
+    } catch (e) { return 0; }
+  }
+
+  // Does the copy in this browser hold work that is later than that stamp?
+  function ahead(id, at) {
+    var s = Slime.store.readLedger(userKey(id));
+    return at !== Infinity && (Boolean(s.early) || s.syncedAt > at);
   }
 
   document.addEventListener("auth:change", function (e) {
     var next = e.detail.user || null;
-    var nextId = next && next.id;
+    var S = Slime.store;
     sb = e.detail.client || sb;
-    if (nextId && user && user.id === nextId) {
+    if (next && user && user.id === next.id) {
       user = next;
       return;
     }
+    // Nobody was here and nobody is: the page has no reason to change.
+    if (!next && !user && S.ledger() === "browser") return;
+    var was = user;
+    pause();
     user = next;
-    ready = false;
     if (user) {
-      Slime.store.useLedger(userKey(user.id));
-      refresh();
+      try { localStorage.removeItem("slimeib:left"); } catch (err) { /* private mode */ }
+      stale = S.useLedger(userKey(user.id)) || !S.hasWork();
+      // The pages about the account show it at once; the others wait for its progress.
+      if (Slime.needsUser && Slime.needsUser()) refresh();
       pull();
     } else {
-      Slime.store.useLedger(Slime.store.guestKey());
-      ready = false;
+      var at = was ? leftAt(was.id) : 0;
+      S.useLedger(S.guestKey(), { discard: at === Infinity || (S.syncedAt() <= at && !S.hasEarly()) });
+      if (at && !ahead(was.id, at)) {
+        try { localStorage.removeItem(userKey(was.id)); } catch (err) { /* private mode */ }
+      }
       refresh();
     }
   });
 
+  // The numbers for friends, only with a real save: they carry the time of now.
   function pushShare() {
-    if (!sb || !user || Slime.store.ledger() !== "account") return;
-    sb.from("progress_public").upsert({
+    if (!sb || !user || !ready || Slime.store.ledger() !== "account") return;
+    within(sb.from("progress_public").upsert({
       user_id: user.id,
       share: Slime.store.progressShare(),
       updated_at: new Date().toISOString()
-    }, { onConflict: "user_id" }).then(warn, function (err) {
-      console.warn("account:", err && err.message);
-    });
+    }, { onConflict: "user_id" }), REQUEST_MS).then(warn);
   }
 
   window.addEventListener("slime:progress", function () {
     if (!ready || !user || Slime.store.ledger() !== "account") return;
     clearTimeout(timer);
-    timer = setTimeout(function () { push(); pushShare(); }, 700);
+    timer = setTimeout(push, 700);
   });
 
   function need() {
@@ -167,12 +378,52 @@
     return Promise.resolve();
   }
 
-  function friendly(error) {
-    var m = (error && error.message) || "Something went wrong.";
-    if (/learner_state|profiles|friendships|progress_public|search_profiles|schema cache|does not exist|delete_own_account/i.test(m)) {
-      return "That part of the database is not there yet. Run the SQL files in supabase/migrations/ in the Supabase SQL editor, then try again.";
+  var NOT_CLIPPED = "Your lanyard is not saved yet. Stay on this page and try again.";
+
+  // The words of a server are for developers: they go to the console, and the
+  // student reads whether to wait or to try again.
+  // down: the sentence for a service that does not answer, where the page keeps nothing.
+  function friendly(error, down) {
+    var m = (error && error.message) || "";
+    var code = String((error && error.code) || ""), status = error && error.status;
+    if (m) console.warn("account:", code, m);
+    if (/different from the old/i.test(m)) return "Pick a password you have not used here before.";
+    if (/password should be at least/i.test(m)) return "Passwords need to be at least 6 characters.";
+    if (status === 0 || status >= 500 || /^(PGRST0|PGRST2|42P01|42883|08|53|57|XX)/.test(code) ||
+        /fetch|load failed|network|timeout|timed out|abort|upstream|schema|does not exist|unavailable|gateway/i.test(m)) {
+      return down || "The account service does not answer right now. Your work is safe in this browser. Try again in a few minutes.";
     }
-    return m;
+    return "That did not work. Try again.";
+  }
+
+  // The four numbers are only saved while that person uses the site. A streak
+  // nobody has saved for more than two days is over.
+  function liveShare(row) {
+    var share = {}, at = Date.parse(row.updated_at);
+    Object.keys(row.share || {}).forEach(function (k) { share[k] = row.share[k]; });
+    if (at && Date.now() - at > 2 * Slime.store.DAY) { share.grit = 0; share.streak = 0; }
+    return share;
+  }
+
+  // Resolves to true when there was a request from this person to accept.
+  function accept(id) {
+    return sb.from("friendships").update({ status: "accepted" })
+      .eq("requester", id).eq("addressee", user.id).select("requester").then(function (res) {
+        if (res.error) throw new Error(friendly(res.error));
+        return Boolean(res.data && res.data.length);
+      });
+  }
+
+  // Two people who both asked have two rows. One person is one row: the accepted
+  // one, or else the request that can be answered here.
+  function onePerPerson(rows) {
+    var best = {};
+    function rank(r) { return r.status === "accepted" ? 2 : r.addressee === user.id ? 1 : 0; }
+    rows.forEach(function (r) {
+      var id = r.requester === user.id ? r.addressee : r.requester;
+      if (!best[id] || rank(r) > rank(best[id])) best[id] = r;
+    });
+    return Object.keys(best).map(function (id) { return best[id]; });
   }
 
   Slime.pixels = {
@@ -186,9 +437,23 @@
 
   Slime.account = {
     user: function () { return user; },
+    friendly: friendly,
+    // Resolves to true when everything in this browser is on the account, also
+    // what another tab has not sent.
     flush: function () {
       clearTimeout(timer);
-      return push();
+      if (ready) Slime.store.catchUp();
+      return push().then(function (ok) { return Boolean(ok && user) && !ahead(user.id, accountAt); });
+    },
+    savedAt: function () { return accountAt; },
+    unsaved: function () { return unsaved || Slime.store.hasEarly(); },
+    failed: function () { return failed; },
+    // auth.js: a session is stored, but the sign-in library or the server is out of reach.
+    unreachable: function () {
+      if (user || Slime.store.ledger() !== "account" || failed) return;
+      failed = true;
+      tell();
+      if (!Slime.store.hasWork()) redraw();
     },
     loadProfile: function () {
       return need().then(function () {
@@ -215,9 +480,9 @@
       if (!/^[0-9a-f]{1024}$/.test(sprite)) sprite = "";
       var row = {
         user_id: user.id,
-        display_name: String(fields.display_name || "").trim().slice(0, 80),
-        note: String(fields.note || "").trim().slice(0, 120),
-        exam_session: String(fields.exam_session || "").trim().slice(0, 40),
+        display_name: whole(String(fields.display_name || "").trim().slice(0, 80)),
+        note: whole(String(fields.note || "").trim().slice(0, 120)),
+        exam_session: whole(String(fields.exam_session || "").trim().slice(0, 40)),
         subjects: (fields.subjects || []).filter(function (s) {
           return s === "math" || s === "physics" || s === "chemistry";
         }),
@@ -226,7 +491,7 @@
       };
       return need().then(function () {
         return sb.from("profiles").upsert(row, { onConflict: "user_id" }).then(function (res) {
-          if (res.error && /sprite/i.test(res.error.message || "")) {
+          if (res.error && /sprite|regular expression/i.test(res.error.message || "")) {
             var copy = {
               user_id: row.user_id, display_name: row.display_name, note: row.note,
               exam_session: row.exam_session, subjects: row.subjects, updated_at: row.updated_at
@@ -236,10 +501,10 @@
           return res;
         });
       }).then(function (res) {
-        if (res.error) throw new Error(friendly(res.error));
+        if (res.error) throw new Error(friendly(res.error, NOT_CLIPPED));
         return sb.auth.updateUser({ data: { slime_name: row.display_name, slime_sprite: sprite } });
       }).then(function (res) {
-        if (res.error) throw new Error(friendly(res.error));
+        if (res.error) throw new Error(friendly(res.error, NOT_CLIPPED));
         return row;
       });
     },
@@ -259,13 +524,21 @@
       });
     },
     pourGuest: function () {
-      var guest = Slime.store.readLedger(Slime.store.guestKey());
-      Slime.store.replace(guest, Date.now());
-      return push().then(function () { refresh(); });
+      return need().then(function () {
+        return ready || pull();
+      }).then(function () {
+        if (!ready) throw new Error("Your account's progress has not loaded yet, so nothing was changed. Try again in a moment.");
+        Slime.store.replace(Slime.store.readLedger(Slime.store.guestKey()));
+        clearTimeout(timer);
+        return push();
+      }).then(function (saved) {
+        refresh();
+        if (!saved) throw new Error("Poured here, but not saved to your account yet." + (unsaved ? " Trying again." : ""));
+      });
     },
     searchPeople: function (q) {
       return need().then(function () {
-        return sb.rpc("search_profiles", { q: String(q || "").slice(0, 80) });
+        return sb.rpc("search_profiles", { q: whole(String(q || "").slice(0, 80)) });
       }).then(function (res) {
         if (res.error) throw new Error(friendly(res.error));
         return res.data || [];
@@ -276,7 +549,7 @@
         return sb.from("friendships").select("requester,addressee,status,created_at");
       }).then(function (res) {
         if (res.error) throw new Error(friendly(res.error));
-        var rows = res.data || [];
+        var rows = onePerPerson(res.data || []);
         var ids = {};
         rows.forEach(function (r) {
           ids[r.requester === user.id ? r.addressee : r.requester] = true;
@@ -302,20 +575,22 @@
       return need().then(function () {
         if (!/^[0-9a-f-]{36}$/i.test(id)) throw new Error("That account id is not valid.");
         if (id === user.id) throw new Error("That is your own account.");
-        return sb.from("friendships").insert({ requester: user.id, addressee: id, status: "pending" });
-      }).then(function (res) {
-        if (res.error) {
-          if (/duplicate|unique/i.test(res.error.message || "")) throw new Error("That request is already there.");
-          throw new Error(friendly(res.error));
-        }
+        // They may have asked first. Accepting that keeps it one connection.
+        return accept(id);
+      }).then(function (accepted) {
+        if (accepted) return true;
+        return sb.from("friendships").insert({ requester: user.id, addressee: id, status: "pending" }).then(function (res) {
+          if (res.error) {
+            if (/duplicate|unique/i.test(res.error.message || "")) throw new Error("That request is already there.");
+            throw new Error(friendly(res.error));
+          }
+          return false;
+        });
       });
     },
     acceptFriend: function (id) {
-      return need().then(function () {
-        return sb.from("friendships").update({ status: "accepted" })
-          .eq("requester", id).eq("addressee", user.id);
-      }).then(function (res) {
-        if (res.error) throw new Error(friendly(res.error));
+      return need().then(function () { return accept(id); }).then(function (accepted) {
+        if (!accepted) throw new Error("This request was taken back.");
       });
     },
     endFriend: function (id) {
@@ -332,15 +607,15 @@
       return need().then(function () {
         if (!/^[0-9a-f-]{36}$/i.test(id)) throw new Error("That account id is not valid.");
         return Promise.all([
-          sb.from("profiles").select("user_id,display_name,note,exam_session,subjects,sprite").eq("user_id", id).maybeSingle(),
-          sb.from("progress_public").select("share").eq("user_id", id).maybeSingle(),
+          sb.from("profiles").select("user_id,display_name,note,subjects,sprite").eq("user_id", id).maybeSingle(),
+          sb.from("progress_public").select("share,updated_at").eq("user_id", id).maybeSingle(),
           sb.from("friendships").select("status,requester,addressee").or(
             "and(requester.eq." + id + ",addressee.eq." + user.id + "),and(requester.eq." + user.id + ",addressee.eq." + id + ")"
           )
         ]);
       }).then(function (res) {
         res.forEach(function (r) { if (r.error) throw new Error(friendly(r.error)); });
-        var link = (res[2].data || [])[0] || null;
+        var link = onePerPerson(res[2].data || [])[0] || null;
         if (res[0].data || !link) return { link: link, profile: res[0].data, share: res[1].data };
         return cards([id]).then(function (extra) {
           return { link: link, profile: extra[id] || null, share: res[1].data };
@@ -349,7 +624,8 @@
         var link = got.link;
         return {
           profile: got.profile,
-          share: got.share ? got.share.share : null,
+          share: got.share ? liveShare(got.share) : null,
+          sharedAt: got.share ? Date.parse(got.share.updated_at) || 0 : 0,
           status: link ? link.status : null,
           incoming: link ? link.addressee === user.id : false
         };
@@ -362,14 +638,15 @@
         return sb.rpc("delete_own_account");
       }).then(function (res) {
         if (res.error) throw new Error(friendly(res.error));
-        ready = false;
+        pause();
         user = null;
         Slime.store.useLedger(Slime.store.guestKey(), { discard: true });
+        try { localStorage.setItem("slimeib:left", id + "|saved|Infinity"); } catch (e) { /* private mode */ }
         if (key) {
           try { localStorage.removeItem(key); } catch (e) { /* private mode */ }
         }
         return sb.auth.signOut();
-      });
+      }).then(refresh);
     }
   };
 }());

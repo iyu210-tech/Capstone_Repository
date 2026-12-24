@@ -21,16 +21,19 @@
     {
       "heading": "Displacement, velocity and acceleration",
       "body": [
-        "Released from rest at amplitude x₀, the motion is x = x₀ cos ωt. Differentiating gives v = −ωx₀ sin ωt and a = −ω²x₀ cos ωt.",
+        "HL only: released from rest at amplitude x₀, the motion is x = x₀ cos ωt. Differentiating gives v = −ωx₀ sin ωt and a = −ω²x₀ cos ωt.",
         "<ul><li>Speed is greatest at equilibrium: v<sub>max</sub> = ωx₀.</li><li>Acceleration is greatest at the extremes: a<sub>max</sub> = ω²x₀.</li><li>Velocity is a quarter-cycle (π/2) out of phase with displacement; acceleration is exactly antiphase (π).</li></ul>",
-        "At any displacement, v = ±ω√(x₀² − x²). The period does <b>not</b> depend on the amplitude: a bigger swing just moves faster."
+        "The period does <b>not</b> depend on the amplitude: a bigger swing just moves faster.",
+        "HL only: at any displacement, v = ±ω√(x₀² − x²)."
       ]
     },
     {
       "heading": "Energy",
       "body": [
-        "With no friction the total energy stays constant at E = ½mω²x₀².",
-        "<p class='eq'>E<sub>k</sub> = ½mω²(x₀² − x²)        E<sub>p</sub> = ½mω²x²</p>",
+        "With no friction the total energy stays constant.",
+        "HL only: the total energy is E = ½mω²x₀², made of",
+        "<p class='eq'>E<sub>k</sub> = ½mω²(x₀² − x²)</p>",
+        "<p class='eq'>E<sub>p</sub> = ½mω²x²</p>",
         "Energy sloshes between the two forms twice per cycle: all kinetic at equilibrium, all potential at the extremes."
       ]
     }
@@ -39,7 +42,7 @@
     "id": "shm",
     "intro": "A mass on a spring, with its displacement, velocity and acceleration plotted against time. Change the mass, spring constant and amplitude.",
     "notice": [
-      "Doubling the amplitude does not change the period, only the size of every curve.",
+      "Doubling the amplitude does not change the period. The curves look the same because they show fractions of the maximum, but the maximum speed and acceleration double.",
       "Quadrupling the mass doubles the period, because T ∝ √m.",
       "The acceleration curve is the displacement curve flipped upside down: a = −ω²x."
     ]
@@ -66,10 +69,10 @@
           "why": "At the extremes."
         }
       ],
-      "answer": "ω = 20 rad s⁻¹, T = 0.314 s, v_max = 0.80 m s⁻¹, a_max = 16 m s⁻²"
+      "answer": "ω = 20 rad s⁻¹, T = 0.314 s, v<sub>max</sub> = 0.80 m s⁻¹, a<sub>max</sub> = 16 m s⁻²"
     },
     {
-      "title": "Speed part-way through",
+      "title": "HL only: speed part-way through",
       "problem": "For the same oscillator, find the speed when the displacement is 0.020 m.",
       "steps": [
         {
@@ -78,7 +81,7 @@
         },
         {
           "do": "= 20 × 0.0346 = 0.69 m s⁻¹",
-          "why": "Less than v_max, as expected away from equilibrium."
+          "why": "Less than v<sub>max</sub>, as expected away from equilibrium."
         }
       ],
       "answer": "0.69 m s⁻¹"
