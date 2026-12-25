@@ -347,6 +347,12 @@
       // The pages about the account show it at once; the others wait for its progress.
       if (Slime.needsUser && Slime.needsUser()) refresh();
       pull();
+      Slime.account.loadProfile().then(function (row) {
+        if (!row.display_name && !row.sprite) return;
+        document.dispatchEvent(new CustomEvent("slime:profile", {
+          detail: { display_name: row.display_name || "", sprite: row.sprite || "" }
+        }));
+      }, function () { /* the header keeps the login name */ });
     } else {
       var at = was ? leftAt(was.id) : 0;
       S.useLedger(S.guestKey(), { discard: at === Infinity || S.syncedAt() <= at || (at && !S.waits()) });
@@ -507,9 +513,24 @@
         });
       }).then(function (res) {
         if (res.error) throw new Error(friendly(res.error, NOT_CLIPPED));
-        return sb.auth.updateUser({ data: { slime_name: row.display_name, slime_sprite: sprite } });
+        if (user) {
+          user.user_metadata = Object.assign({}, user.user_metadata || {}, {
+            slime_name: row.display_name,
+            slime_sprite: sprite
+          });
+        }
+        document.dispatchEvent(new CustomEvent("slime:profile", {
+          detail: { display_name: row.display_name, sprite: sprite }
+        }));
+        // The card is already stored. The header name is a copy on the login,
+        // so a failure there must not undo the save.
+        return sb.auth.updateUser({ data: { slime_name: row.display_name, slime_sprite: sprite } })
+          .then(function (upd) {
+            if (upd && upd.error) return sb.auth.updateUser({ data: { slime_name: row.display_name } });
+            return upd;
+          }, function () { return { error: null }; });
       }).then(function (res) {
-        if (res.error) throw new Error(friendly(res.error, NOT_CLIPPED));
+        if (res && res.error) console.warn("account:", res.error.message);
         return row;
       });
     },

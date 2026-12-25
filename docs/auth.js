@@ -75,6 +75,7 @@ const passLabel = document.getElementById("auth-password-label");
 const ageLine = document.getElementById("auth-age");
 
 let supabase = null;
+let currentUser = null;
 let loading = null;
 let loads = 0;
 let recovering = returning;
@@ -285,6 +286,7 @@ function leftOnPurpose(id) {
 }
 
 function applySignedOut() {
+  currentUser = null;
   const ended = present && !leftOnPurpose(present);
   present = "";
   if (slot) delete slot.dataset.signed;
@@ -294,12 +296,23 @@ function applySignedOut() {
 }
 
 function applySignedIn(user) {
+  currentUser = user;
   present = user.id;
   note("");
   if (slot) slot.dataset.signed = "in";
   renderSignedIn(user);
   publishAuth(user);
 }
+
+// The lanyard save writes the profile first, then paints the header from it.
+document.addEventListener("slime:profile", function (e) {
+  if (!currentUser || !e.detail) return;
+  currentUser.user_metadata = Object.assign({}, currentUser.user_metadata, {
+    slime_name: e.detail.display_name || "",
+    slime_sprite: e.detail.sprite || (currentUser.user_metadata || {}).slime_sprite || ""
+  });
+  renderSignedIn(currentUser);
+});
 
 function renderSignedOut() {
   mirrorToNav("Sign in");

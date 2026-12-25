@@ -75,14 +75,14 @@
       draft("prompt", { ids: Object.keys(picked).filter(function (id) { return picked[id]; }), n: count, diff: diffId });
     }
 
-    view.appendChild(h("header.page-head",
+    view.appendChild(h("header.page-head.prompt-head",
       h("h1", { tabindex: "-1" }, "Prompting"),
       h("p.lede", "Pick topics, then copy the prompt.")));
 
     var search = h("input.bank-search", {
       type: "search", placeholder: "Filter topics…", "aria-label": "Filter topics"
     });
-    var topics = h("div.topic-picks.prompt-topics");
+    var topics = h("div.topic-picks.prompt-topics.by-subject");
     var countRead = h("span.stepper-val", { "aria-live": "polite" }, String(count));
     var diffBar = h("div.prompt-diffs", { role: "group", "aria-label": "Difficulty" });
     var out = h("textarea.prompt-out", { readonly: true, rows: "16", "aria-label": "Prompt to copy" });

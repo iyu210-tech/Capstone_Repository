@@ -552,7 +552,7 @@
       }
       paintChips();
 
-      var topics = h("div.topic-picks");
+      var topics = h("div.topic-picks.by-subject");
       var emptyNote = h("p.bank-empty", { hidden: true }, "No topics match.");
 
       function paintTopics() {
