@@ -126,6 +126,7 @@
     else if (name === "friend" && p[1]) current = V.friend(view, p[1]);
     else if (name === "prompt") current = V.prompt(view);
     else if (name === "profile") current = V.profile(view);
+    else if (name === "flashcards") current = V.flashcards(view);
     else if (name === "privacy" && V.privacy) current = V.privacy(view);   // see privacy.js
     else current = V.missing(view, location.hash);
 
@@ -136,11 +137,11 @@
     });
     var moreBtn = document.querySelector(".nav-more-btn");
     if (moreBtn) {
-      if (navKey === "prompt" || navKey === "progress" || navKey === "friends") moreBtn.setAttribute("aria-current", "page");
+      if (navKey === "prompt" || navKey === "progress" || navKey === "friends" || navKey === "flashcards") moreBtn.setAttribute("aria-current", "page");
       else moreBtn.removeAttribute("aria-current");
     }
     // The two buttons of the phone bar stand for the pages behind them.
-    markButton("mnav-more-btn", navKey === "questions" || navKey === "prompt" || navKey === "friends");
+    markButton("mnav-more-btn", navKey === "questions" || navKey === "prompt" || navKey === "friends" || navKey === "flashcards");
     markButton("mnav-account", navKey === "profile");
     var brand = document.querySelector(".brand");
     if (brand) {
@@ -198,6 +199,24 @@
   var themeBtn = document.getElementById("theme-btn");
   if (themeBtn) themeBtn.addEventListener("click", Slime.ui.cycleTheme);
   Slime.ui.applyTheme();
+
+  // The streak sits by the account, small, on every page.
+  function paintStreak() {
+    var st = Slime.store.streak();
+    var words = st.current + " day streak";
+    var head = document.getElementById("head-streak");
+    if (head) {
+      head.textContent = words;
+      head.title = st.best > st.current ? "Best: " + st.best : words;
+    }
+    var phone = document.getElementById("mnav-streak");
+    if (phone) {
+      phone.textContent = st.current + "d";
+      phone.setAttribute("aria-label", words);
+    }
+  }
+  paintStreak();
+  window.addEventListener("slime:progress", paintStreak);
 
   /* Back and Forward return to the place on the page; a clicked link starts at
      the top. Each entry of the history carries a number, its place is kept here. */

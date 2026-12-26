@@ -56,15 +56,20 @@
       h("a", { href: "#/progress" }, "export your progress"), ".");
   };
 
-  function streakPanel() {
-    var st = S.streak();
-    var sub = st.current
-      ? (st.best > st.current ? "Best: " + st.best + " · " : "") + U.plural(st.days, "day") + " practiced all time"
-      : (st.best ? "Best: " + st.best + ". Practice today to start again." : "Practice today to start a streak.");
-    return h("section.panel.streak-panel",
-      h("div.streak-main",
-        h("p.streak-count", h("b", String(st.current)), h("span", " day streak")),
-        h("p.streak-sub", sub)));
+  function nextLessonPanel() {
+    var rec = S.recommend(1)[0];
+    if (!rec) {
+      return h("section.panel.next-lesson",
+        h("h2", "Next lesson"),
+        h("p", "Every lesson is marked complete."));
+    }
+    return h("section.panel.next-lesson",
+      h("h2", "Next lesson"),
+      h("p.next-lesson-title",
+        h("a", { href: "#/topic/" + rec.node.id },
+          U.glyph(rec.node.subject, 11), " ", rec.node.title)),
+      h("p.next-lesson-why", rec.why),
+      h("a.btn.primary", { href: "#/topic/" + rec.node.id }, "Open lesson"));
   }
 
   /* ----------------------------------------------------------- home */
@@ -80,7 +85,7 @@
     // The first part of the page. An answer changes it; the running set below
     // is left alone.
     function topPart() {
-      var parts = S.held() && !S.hasWork() ? [waitingPanel()] : [slimeProgressPanel(), streakPanel()];
+      var parts = S.held() && !S.hasWork() ? [waitingPanel()] : [slimeProgressPanel(), nextLessonPanel()];
       var keep = Slime.keepNote();
       return keep ? parts.concat(keep) : parts;
     }
@@ -401,7 +406,7 @@
     view.appendChild(h("header.page-head",
       h("p.catalog", "Worn on your name"),
       h("h1", { tabindex: "-1" }, "Lanyard"),
-      h("p.lede", "The card behind your name in the header. Paint a 32×32 slime, write a short goal, and the chart shows Math, Physics, Chemistry, and how long you have kept practicing.")));
+      h("p.lede", "The card behind your name in the header. Paint a slime, write a short goal, and the chart shows Math, Physics, Chemistry, and how long you have kept practicing.")));
 
     if (!user) {
       view.appendChild(h("section.lanyard-empty",
@@ -416,6 +421,7 @@
     var picked = {};
     var grid = px.defaultGrid();
     var color = 3;
+    var past = [], future = [];
     var nameInput = h("input.lanyard-input", {
       type: "text", maxlength: "80", autocomplete: "nickname",
       "aria-label": "Name on the lanyard",
@@ -441,25 +447,86 @@
 
     var badgeCanvas = h("canvas.badge-sprite", { width: "32", height: "32", "aria-hidden": "true" });
     var editor = h("canvas.pixel-stage", { width: "32", height: "32", "aria-label": "32 by 32 slime. Click and drag to paint." });
+    function side() { return px.sideOf ? px.sideOf(grid) : 32; }
+    function sameGrid(a, b) {
+      if (!a || !b || a.length !== b.length) return false;
+      for (var i = 0; i < a.length; i++) if (a[i] !== b[i]) return false;
+      return true;
+    }
     function renderSprite() {
+      var n = side();
+      editor.setAttribute("aria-label", n + " by " + n + " slime. Click and drag to paint.");
       px.paint(badgeCanvas, grid);
       px.paint(editor, grid);
     }
     renderSprite();
 
-    var painting = false, last = null;
+    var undoBtn = h("button.btn", { type: "button" }, "Undo");
+    var redoBtn = h("button.btn", { type: "button" }, "Redo");
+    function syncHistory() {
+      undoBtn.disabled = !loaded || !past.length;
+      redoBtn.disabled = !loaded || !future.length;
+    }
+    function remember() {
+      past.push(grid.slice());
+      if (past.length > 80) past.shift();
+      future = [];
+      syncHistory();
+    }
+    function undo() {
+      if (!loaded || !past.length) return;
+      future.push(grid.slice());
+      grid = past.pop();
+      renderSprite();
+      syncQuality();
+      syncHistory();
+    }
+    function redo() {
+      if (!loaded || !future.length) return;
+      past.push(grid.slice());
+      grid = future.pop();
+      renderSprite();
+      syncQuality();
+      syncHistory();
+    }
+    undoBtn.addEventListener("click", undo);
+    redoBtn.addEventListener("click", redo);
+
+    var quality = h("div.quality", { role: "group", "aria-label": "Picture quality" });
+    function syncQuality() {
+      var n = side();
+      quality.querySelectorAll("button").forEach(function (b) {
+        b.setAttribute("aria-pressed", Number(b.dataset.side) === n ? "true" : "false");
+      });
+    }
+    [32, 64, 128].forEach(function (n) {
+      var b = h("button.btn", { type: "button", "aria-pressed": n === 32 ? "true" : "false" }, n + "×" + n);
+      b.dataset.side = String(n);
+      b.addEventListener("click", function () {
+        if (!loaded || side() === n) return;
+        if (n < side() && !confirm("A smaller picture loses detail. Continue?")) return;
+        remember();
+        grid = px.scaleGrid(grid, n);
+        renderSprite();
+        syncQuality();
+      });
+      quality.appendChild(b);
+    });
+
+    var painting = false, last = null, strokeStart = null;
     // A fast stroke only reports a few points, so the squares between the last
     // one and this one are filled too.
     function paintAt(ev) {
+      var n = side();
       var r = editor.getBoundingClientRect();
-      var x = Math.floor((ev.clientX - r.left) / r.width * 32);
-      var y = Math.floor((ev.clientY - r.top) / r.height * 32);
+      var x = Math.floor((ev.clientX - r.left) / r.width * n);
+      var y = Math.floor((ev.clientY - r.top) / r.height * n);
       var from = last || { x: x, y: y };
       var steps = Math.max(Math.abs(x - from.x), Math.abs(y - from.y), 1);
       for (var i = 0; i <= steps; i++) {
         var px1 = Math.round(from.x + (x - from.x) * i / steps);
         var py1 = Math.round(from.y + (y - from.y) * i / steps);
-        if (px1 >= 0 && py1 >= 0 && px1 < 32 && py1 < 32) grid[py1 * 32 + px1] = color;
+        if (px1 >= 0 && py1 >= 0 && px1 < n && py1 < n) grid[py1 * n + px1] = color;
       }
       last = { x: x, y: y };
       renderSprite();
@@ -468,15 +535,36 @@
       if (!loaded) return;
       painting = true;
       last = null;
+      strokeStart = grid.slice();
       editor.setPointerCapture(ev.pointerId);
       paintAt(ev);
     });
     editor.addEventListener("pointermove", function (ev) {
       if (painting) paintAt(ev);
     });
-    function stopPaint() { painting = false; last = null; }
+    function stopPaint() {
+      if (painting && strokeStart && !sameGrid(strokeStart, grid)) {
+        past.push(strokeStart);
+        if (past.length > 80) past.shift();
+        future = [];
+      }
+      painting = false;
+      last = null;
+      strokeStart = null;
+      syncHistory();
+    }
     editor.addEventListener("pointerup", stopPaint);
     editor.addEventListener("pointercancel", stopPaint);
+
+    function onHistoryKey(ev) {
+      if (!loaded || !(ev.metaKey || ev.ctrlKey) || String(ev.key).toLowerCase() !== "z") return;
+      var tag = ev.target && ev.target.tagName;
+      if (tag === "INPUT" || tag === "TEXTAREA") return;
+      ev.preventDefault();
+      if (ev.shiftKey) redo();
+      else undo();
+    }
+    document.addEventListener("keydown", onHistoryKey);
 
     var palette = h("div.palette", { role: "group", "aria-label": "Colors" });
     function addSwatch(index, label, extra) {
@@ -531,7 +619,11 @@
       goalsInput.value = profile.note || "";
       sessionInput.value = profile.exam_session || "";
       grid = px.gridFrom(profile.sprite || "");
+      past = [];
+      future = [];
       renderSprite();
+      syncQuality();
+      syncHistory();
       syncBadge();
       syncSession();
       picked = {};
@@ -566,15 +658,21 @@
       h("div.studio",
         h("p.catalog", user.email || "No email on this login"),
         h("p.studio-lead", "Each square is one pixel. Drag across the grid."),
+        h("p.field-label", "Quality"),
+        quality,
         editor,
         palette,
         h("div.studio-tools",
+          undoBtn,
+          redoBtn,
           h("button.btn", { type: "button", onclick: function () {
-            grid = px.emptyGrid();
+            remember();
+            grid = px.emptyGrid(side());
             renderSprite();
           } }, "Clear pixels"),
           h("button.btn", { type: "button", onclick: function () {
-            grid = px.defaultGrid();
+            remember();
+            grid = px.defaultGrid(side());
             renderSprite();
           } }, "Start from the blob")),
         h("label.field", h("span", "Name"), nameInput),
@@ -603,6 +701,7 @@
     function setReady(on) {
       loaded = on;
       form.querySelectorAll("input, button").forEach(function (el) { el.disabled = !on; });
+      syncHistory();
     }
 
     view.appendChild(form);
@@ -680,7 +779,17 @@
       paint(profile);
       setReady(true);
       msg.textContent = "";
-    }, function (err) { msg.textContent = "Your lanyard didn't load. " + err.message + " Reload the page to try again."; });
+    }, function (err) {       msg.textContent = "Your lanyard didn't load. " + err.message + " Reload the page to try again.";
+    });
+    return { destroy: function () { document.removeEventListener("keydown", onHistoryKey); } };
+  };
+
+  /* ------------------------------------------------------ flashcards */
+  views.flashcards = function (view) {
+    document.title = "Flashcards · SlimeIB";
+    view.appendChild(h("header.page-head",
+      h("h1", { tabindex: "-1" }, "Flashcards"),
+      h("p", "This section is under development.")));
     return {};
   };
 

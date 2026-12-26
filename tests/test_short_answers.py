@@ -322,6 +322,10 @@ def same_solutions(stored, typed):
     typed = re.sub(r"−(?=0(?!\d|\.\d))", "", typed)
     if typed == stored:
         return True
+    # √3 + √2 is the same value as √2 + √3, and "k ≠ 0 and k ≠ 1" does not
+    # depend on which exclusion is written first.
+    if unordered_same(stored, typed):
+        return True
     names = set(re.findall(r"([A-Za-z]′?)\s*=", stored))
     if not (re.search(r"\{[^{}]*\}\.?$", stored) or len(names) == 1) or ";" in stored:
         return False
@@ -332,6 +336,55 @@ def same_solutions(stored, typed):
                 sorted(re.sub(r"\s", "", x) for x in re.split(r",|\bor\b|\band\b", inside.group(1) if inside else s)))
 
     return parts(stored) == parts(typed)
+
+
+def unordered_same(stored, typed):
+    """True when the two texts differ only by the order of a sum or of 'and'."""
+    def parts(s, sep):
+        bits, buf, depth = [], [], 0
+        i = 0
+        while i < len(s):
+            ch = s[i]
+            if ch in "([{":
+                depth += 1
+            elif ch in ")]}":
+                depth -= 1
+            if depth == 0 and s.startswith(sep, i):
+                bits.append("".join(buf).strip())
+                buf = []
+                i += len(sep)
+                continue
+            buf.append(ch)
+            i += 1
+        bits.append("".join(buf).strip())
+        return bits
+
+    def inside(s):
+        out, i = [], 0
+        while i < len(s):
+            if s[i] in "([{":
+                depth, j = 1, i + 1
+                while j < len(s) and depth:
+                    depth += (s[j] in "([{") - (s[j] in ")]}")
+                    j += 1
+                out.append(s[i] + norm(s[i + 1:j - 1]) + s[j - 1])
+                i = j
+            else:
+                out.append(s[i])
+                i += 1
+        return "".join(out)
+
+    def norm(s):
+        s = inside(re.sub(r"\s+", "", s))
+        chunks = []
+        for piece in parts(s, "and"):
+            terms = parts(piece, "+")
+            if len(terms) > 1 and not any("=" in t or "<" in t or ">" in t for t in terms):
+                piece = "+".join(sorted(terms))
+            chunks.append(piece)
+        return "and".join(sorted(chunks))
+
+    return norm(stored) == norm(typed)
 
 
 def test_every_long_stored_answer_maths_is_exact():

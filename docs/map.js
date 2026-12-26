@@ -435,6 +435,32 @@
       }
       above.sort(byHome);
       below.sort(byHome);
+      function narrow() { return stageW() < 640; }
+      function placeArc(arr, which) {
+        var n = arr.length;
+        if (!n) return;
+        // Even angles across the half away from the other side, so each link
+        // leaves the open topic at the same turn as the next.
+        var pad = Math.PI / 14;
+        var start = which === "above" ? -Math.PI + pad : pad;
+        var end = which === "above" ? -pad : Math.PI - pad;
+        var step = n === 1 ? 0 : (end - start) / (n - 1);
+        var reach = 0;
+        arr.forEach(function (oid) { reach = Math.max(reach, labelReach(oid)); });
+        var radius = 128 + reach * 0.35;
+        if (n > 1) radius = Math.max(radius, 158 / (2 * Math.sin(step / 2)));
+        // Keep the fan inside a phone screen at the smallest zoom that still
+        // leaves names at 10 px. A wider arc would push the side topics away.
+        var room = stageW() / 0.77 / 2 - 78;
+        radius = Math.min(radius, Math.max(150, room));
+        arr.forEach(function (oid, i) {
+          var ang = n === 1 ? (which === "above" ? -Math.PI / 2 : Math.PI / 2) : start + i * step;
+          var ax = Math.cos(ang), ay = Math.sin(ang);
+          placeNode(oid, hx + ax * radius, hy + ay * radius);
+          // Names sit away from the open topic, so a side label does not run off a phone.
+          orientLabel(nodeEls[oid], which === "above" ? "above" : "below");
+        });
+      }
       function placeBand(arr, which) {
         if (!arr.length) return;
         // As many columns as fit beside each other at the smallest zoom, two on a phone.
@@ -457,8 +483,13 @@
           });
         });
       }
-      placeBand(above, "above");
-      placeBand(below, "below");
+      if (narrow()) {
+        placeArc(above, "above");
+        placeArc(below, "below");
+      } else {
+        placeBand(above, "above");
+        placeBand(below, "below");
+      }
       placeNode(id, hx, hy);
       // Keep the selected name off the arrows. Beside it when both sides are full.
       orientLabel(nodeEls[id], above.length && below.length ? "right" : below.length ? "above" : "below");
@@ -492,7 +523,10 @@
       if (!b) return;
       var w = svgEl.clientWidth || 800, hgt = svgEl.clientHeight || 600, margin = 28;
       view.k = Math.min((w - margin * 2) / (b.x1 - b.x0), (hgt - margin * 2) / (b.y1 - b.y0));
-      view.k = Math.max(MIND_K, Math.min(1.35, view.k));
+      // A phone fan may need a little less than the usual mind-map zoom. Names
+      // are 13 units, so this floor still keeps them at 10 px.
+      var floor = stageW() < 640 ? 0.77 : MIND_K;
+      view.k = Math.max(floor, Math.min(1.35, view.k));
       // Start from the open topic; apply() centres the drawing if all of it fits.
       view.x = w / 2 - view.k * pos[selected].x;
       view.y = hgt / 2 - view.k * pos[selected].y;

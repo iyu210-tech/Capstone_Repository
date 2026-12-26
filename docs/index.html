@@ -67,6 +67,7 @@
           <a data-nav="prompt" href="#/prompt">Prompting</a>
           <a data-nav="progress" href="#/progress">Progress</a>
           <a data-nav="friends" href="#/friends">Friends</a>
+          <a data-nav="flashcards" href="#/flashcards">Flashcards</a>
         </div>
       </div>
     </nav>
@@ -84,6 +85,7 @@
         <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
         <svg class="ico-auto" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
       </button>
+      <p id="head-streak" class="head-streak"></p>
       <!-- Filled by auth.js: a "Sign in" button, or the account name plus "Sign out". -->
       <div id="account" class="account"></div>
     </div>
@@ -145,10 +147,12 @@
     <a data-nav="questions" href="#/questions">Questions</a>
     <a data-nav="prompt" href="#/prompt">Prompting</a>
     <a data-nav="friends" href="#/friends">Friends</a>
+    <a data-nav="flashcards" href="#/flashcards">Flashcards</a>
   </div>
   <button type="button" class="mnav-item" id="mnav-account">
     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.75"/><path d="M4.5 20c.9-4 3.9-6 7.5-6s6.6 2 7.5 6"/></svg>
     <span id="mnav-account-label">Sign in</span>
+    <span id="mnav-streak" class="mnav-streak"></span>
   </button>
 </nav>
 

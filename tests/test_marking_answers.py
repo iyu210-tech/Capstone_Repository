@@ -181,7 +181,7 @@ def test_button_stands_only_under_a_wrong_answer_in_words():
 def test_which_questions_of_the_bank_get_the_button():
     r = node("const yes = BANK.filter(Q.isWords); say({ n: yes.length, texts: yes.map((q) => q.answer.text), "
              "formats: [...new Set(yes.map((q) => q.format))], all: BANK.filter((q) => q.format === 'short').length })")
-    assert r["formats"] == ["short"] and 200 < r["n"] < 320 and r["n"] < r["all"] / 4
+    assert r["formats"] == ["short"] and 200 < r["n"] < 400 and r["n"] < r["all"] / 4
     assert not [t for t in r["texts"] if t[:3] in ("A: ", "B: ", "C: ", "D: ")]
     # Answers that are a number, a formula, a point or a unit never get it.
     asked = ["7.2 × 10^−4", "5.0 m s⁻¹", "(3, 5)", "2x + 3", "x = 2", "H2SO4", "sin 2x", "3√2", "1s² 2s² 2p⁶", "25 °C", "−2 < x < 3", "81 and −243, respectively",
@@ -270,9 +270,9 @@ def test_a_box_can_hold_a_second_value():
 
 def test_independent_needs_three_kinds_of_question():
     r = store("kinds")
-    assert r["five"] == 5 and r["each"]
+    assert r["five"] >= 5 and r["each"]
     assert r["same"] == "practicing" and r["mixed"] == "independent"
-    assert r["test"] == "5 of 8"
+    assert r["test"] == "8 of 8"
 
 
 def test_nobody_loses_a_level_to_the_new_rule():

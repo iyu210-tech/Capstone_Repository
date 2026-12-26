@@ -150,13 +150,14 @@
       "id": "m-1-4",
       "subject": "math",
       "cluster": "num",
-      "title": "Growth of money and depreciation",
+      "title": "Compound growth",
       "syllabus": "1.4",
       "level": "SL",
       "difficulty": 2,
       "spec": "current",
       "summary": "Growth of money and depreciation Use compounding periods, percentage losses and inflation to calculate nominal and real values.",
       "tags": [
+        "compound",
         "growth",
         "money",
         "depreciation"
@@ -166,15 +167,16 @@
       "id": "m-1-5",
       "subject": "math",
       "cluster": "num",
-      "title": "Integer powers and logarithm notation",
+      "title": "Powers and logs",
       "syllabus": "1.5",
       "level": "SL",
       "difficulty": 1,
       "spec": "current",
       "summary": "Integer powers and logarithm notation Simplify integer powers and interpret base-10 and natural logarithms.",
       "tags": [
-        "integer",
         "powers",
+        "logs",
+        "integer",
         "logarithm",
         "notation"
       ]
@@ -183,15 +185,16 @@
       "id": "m-1-6",
       "subject": "math",
       "cluster": "num",
-      "title": "Direct algebraic reasoning",
+      "title": "Algebraic proof",
       "syllabus": "1.6",
       "level": "SL",
       "difficulty": 2,
       "spec": "current",
       "summary": "Direct algebraic reasoning Use exact numerical and algebraic deduction; distinguish equality from iden- tity and check transformations.",
       "tags": [
-        "direct",
         "algebraic",
+        "proof",
+        "direct",
         "reasoning"
       ]
     },
@@ -199,32 +202,34 @@
       "id": "m-1-7",
       "subject": "math",
       "cluster": "num",
-      "title": "Rational powers and logarithmic equations",
+      "title": "Log equations",
       "syllabus": "1.7",
       "level": "SL",
       "difficulty": 2,
       "spec": "current",
       "summary": "Rational powers and logarithmic equations Use roots, logarithm laws and change of base; solve exponential equations with valid domains.",
       "tags": [
+        "log",
+        "equations",
         "rational",
         "powers",
-        "logarithmic",
-        "equations"
+        "logarithmic"
       ]
     },
     {
       "id": "m-1-8",
       "subject": "math",
       "cluster": "num",
-      "title": "Infinite geometric sums",
+      "title": "Geometric series",
       "syllabus": "1.8",
       "level": "SL",
       "difficulty": 2,
       "spec": "current",
       "summary": "Infinite geometric sums Recognize convergence, evaluate an infinite sum and combine related geomet- ric series.",
       "tags": [
-        "infinite",
         "geometric",
+        "series",
+        "infinite",
         "sums"
       ]
     },
@@ -232,7 +237,7 @@
       "id": "m-1-9",
       "subject": "math",
       "cluster": "num",
-      "title": "Binomial coeﬀicients",
+      "title": "Binomial coefficients",
       "syllabus": "1.9",
       "level": "SL",
       "difficulty": 2,
@@ -240,14 +245,14 @@
       "summary": "Binomial coeﬀicients Use Pascal coeﬀicients and combinations to extract terms from positive-integer powers.",
       "tags": [
         "binomial",
-        "icients"
+        "coefficients"
       ]
     },
     {
       "id": "m-1-10",
       "subject": "math",
       "cluster": "num",
-      "title": "Counting and generalized expansions",
+      "title": "Counting methods",
       "syllabus": "1.10",
       "level": "AHL",
       "difficulty": 4,
@@ -278,23 +283,23 @@
       "id": "m-1-12",
       "subject": "math",
       "cluster": "num",
-      "title": "Cartesian complex numbers",
+      "title": "Complex numbers",
       "syllabus": "1.12",
       "level": "AHL",
       "difficulty": 2,
       "spec": "current",
       "summary": "Cartesian complex numbers Calculate with i, conjugates and Cartesian components; interpret modulus and argument on an Argand plane.",
       "tags": [
-        "cartesian",
         "complex",
-        "numbers"
+        "numbers",
+        "cartesian"
       ]
     },
     {
       "id": "m-1-13",
       "subject": "math",
       "cluster": "num",
-      "title": "Polar and exponential complex forms",
+      "title": "Polar form",
       "syllabus": "1.13",
       "level": "AHL",
       "difficulty": 3,
@@ -302,6 +307,7 @@
       "summary": "Polar and exponential complex forms Convert representations; connect multiplication and division to changes in scale and angle.",
       "tags": [
         "polar",
+        "form",
         "exponential",
         "complex",
         "forms"
@@ -311,7 +317,7 @@
       "id": "m-1-14",
       "subject": "math",
       "cluster": "num",
-      "title": "Complex powers and polynomial roots",
+      "title": "Complex roots",
       "syllabus": "1.14",
       "level": "AHL",
       "difficulty": 4,
@@ -319,16 +325,16 @@
       "summary": "Complex powers and polynomial roots Use conjugate pairs and de Moivre powers; extend to rational exponents and find every complex root.",
       "tags": [
         "complex",
+        "roots",
         "powers",
-        "polynomial",
-        "roots"
+        "polynomial"
       ]
     },
     {
       "id": "m-1-15",
       "subject": "math",
       "cluster": "num",
-      "title": "Induction, contradiction and counterexamples",
+      "title": "Induction proofs",
       "syllabus": "1.15",
       "level": "AHL",
       "difficulty": 4,
@@ -336,6 +342,7 @@
       "summary": "Induction, contradiction and counterexamples Use induction with a base case and inductive step, contradiction reasoning and counterexamples to universal claims.",
       "tags": [
         "induction",
+        "proofs",
         "contradiction",
         "counterexamples"
       ]
@@ -374,14 +381,14 @@
       "id": "m-2-2",
       "subject": "math",
       "cluster": "fun",
-      "title": "F unction language",
+      "title": "Functions",
       "syllabus": "2.2",
       "level": "SL",
       "difficulty": 2,
       "spec": "current",
       "summary": "F unction language Identify inputs, outputs, domain and range; interpret a function as a model and its inverse as a reversed mapping.",
       "tags": [
-        "unction",
+        "functions",
         "language"
       ]
     },
@@ -389,23 +396,23 @@
       "id": "m-2-3",
       "subject": "math",
       "cluster": "fun",
-      "title": "Reading and representing graphs",
+      "title": "Reading graphs",
       "syllabus": "2.3",
       "level": "SL",
       "difficulty": 2,
       "spec": "current",
       "summary": "Reading and representing graphs Connect equations, tables and graph shapes; interpret graphs of sums and differences; select appropriate graph windows.",
       "tags": [
+        "graphs",
         "reading",
-        "representing",
-        "graphs"
+        "representing"
       ]
     },
     {
       "id": "m-2-4",
       "subject": "math",
       "cluster": "fun",
-      "title": "Graph features and intersections",
+      "title": "Graph features",
       "syllabus": "2.4",
       "level": "SL",
       "difficulty": 2,
@@ -421,13 +428,14 @@
       "id": "m-2-5",
       "subject": "math",
       "cluster": "fun",
-      "title": "Composition and inversion",
+      "title": "Inverses",
       "syllabus": "2.5",
       "level": "SL",
       "difficulty": 2,
       "spec": "current",
       "summary": "Composition and inversion Apply functions in order; construct inverses of one-to-one functions; use the identity mapping.",
       "tags": [
+        "inverses",
         "composition",
         "inversion"
       ]
@@ -436,7 +444,7 @@
       "id": "m-2-6",
       "subject": "math",
       "cluster": "fun",
-      "title": "Quadratic representations",
+      "title": "Quadratic graphs",
       "syllabus": "2.6",
       "level": "SL",
       "difficulty": 2,
@@ -444,6 +452,7 @@
       "summary": "Quadratic representations Move among expanded, factorized and vertex forms; interpret each represen- tation geometrically.",
       "tags": [
         "quadratic",
+        "graphs",
         "representations"
       ]
     },
@@ -451,7 +460,7 @@
       "id": "m-2-7",
       "subject": "math",
       "cluster": "fun",
-      "title": "Quadratic equations and inequalities",
+      "title": "Quadratic equations",
       "syllabus": "2.7",
       "level": "SL",
       "difficulty": 2,
@@ -467,78 +476,82 @@
       "id": "m-2-8",
       "subject": "math",
       "cluster": "fun",
-      "title": "Reciprocal and linear rational graphs",
+      "title": "Rational graphs",
       "syllabus": "2.8",
       "level": "SL",
       "difficulty": 2,
       "spec": "current",
       "summary": "Reciprocal and linear rational graphs Recognize reciprocal structure, excluded inputs, asymptotes and the range of a linear-over-linear function.",
       "tags": [
-        "reciprocal",
-        "linear",
         "rational",
-        "graphs"
+        "graphs",
+        "reciprocal",
+        "linear"
       ]
     },
     {
       "id": "m-2-9",
       "subject": "math",
       "cluster": "fun",
-      "title": "Exponential and logarithmic models",
+      "title": "Exp and log models",
       "syllabus": "2.9",
       "level": "SL",
       "difficulty": 2,
       "spec": "current",
       "summary": "Exponential and logarithmic models Interpret exponential growth and decay, logarithmic graphs, inverse relation- ships and asymptotes.",
       "tags": [
+        "exp",
+        "log",
+        "models",
         "exponential",
-        "logarithmic",
-        "models"
+        "logarithmic"
       ]
     },
     {
       "id": "m-2-10",
       "subject": "math",
       "cluster": "fun",
-      "title": "Analytic and numerical equations",
+      "title": "Solving equations",
       "syllabus": "2.10",
       "level": "SL",
       "difficulty": 2,
       "spec": "current",
       "summary": "Analytic and numerical equations Solve equations by algebra or graphing technology; interpret numerical solu- tions in a model.",
       "tags": [
+        "solving",
+        "equations",
         "analytic",
-        "numerical",
-        "equations"
+        "numerical"
       ]
     },
     {
       "id": "m-2-11",
       "subject": "math",
       "cluster": "fun",
-      "title": "Basic graph transformations",
+      "title": "Transformations",
       "syllabus": "2.11",
       "level": "SL",
       "difficulty": 2,
       "spec": "current",
       "summary": "Basic graph transformations Combine translations, reflections and horizontal or vertical stretches, respect- ing their order.",
       "tags": [
+        "transformations",
         "basic",
-        "graph",
-        "transformations"
+        "graph"
       ]
     },
     {
       "id": "m-2-12",
       "subject": "math",
       "cluster": "fun",
-      "title": "Polynomial structure",
+      "title": "Polynomials",
       "syllabus": "2.12",
       "level": "AHL",
       "difficulty": 3,
       "spec": "current",
       "summary": "Polynomial structure Relate roots, factors and graphs; apply remainder and factor tests; obtain root sums and products.",
       "tags": [
+        "polynomials",
         "polynomial",
         "structure"
       ]
@@ -547,29 +560,31 @@
       "id": "m-2-13",
       "subject": "math",
       "cluster": "fun",
-      "title": "Further rational functions",
+      "title": "Rational functions",
       "syllabus": "2.13",
       "level": "AHL",
       "difficulty": 3,
       "spec": "current",
       "summary": "Further rational functions Analyze linear-over-quadratic and quadratic-over-linear expressions, including oblique asymptotes and cancellation.",
       "tags": [
-        "further",
         "rational",
-        "functions"
+        "functions",
+        "further"
       ]
     },
     {
       "id": "m-2-14",
       "subject": "math",
       "cluster": "fun",
-      "title": "Symmetry and restricted inverses",
+      "title": "Inverse functions",
       "syllabus": "2.14",
       "level": "AHL",
       "difficulty": 3,
       "spec": "current",
       "summary": "Symmetry and restricted inverses Use odd, even and periodic behavior; restrict a domain for inversion; recognize self-inverse mappings.",
       "tags": [
+        "inverse",
+        "functions",
         "symmetry",
         "restricted",
         "inverses"
@@ -594,45 +609,46 @@
       "id": "m-2-16",
       "subject": "math",
       "cluster": "fun",
-      "title": "Further transformations and modulus",
+      "title": "Modulus graphs",
       "syllabus": "2.16",
       "level": "AHL",
       "difficulty": 3,
       "spec": "current",
       "summary": "Further transformations and modulus Interpret absolute values of inputs or outputs, reciprocal and squared outputs, and aﬀine input changes; solve modulus conditions.",
       "tags": [
+        "modulus",
+        "graphs",
         "further",
-        "transformations",
-        "modulus"
+        "transformations"
       ]
     },
     {
       "id": "m-3-1",
       "subject": "math",
       "cluster": "geo",
-      "title": "Coordinates and solids",
+      "title": "Solids",
       "syllabus": "3.1",
       "level": "SL",
       "difficulty": 2,
       "spec": "current",
       "summary": "Coordinates and solids Find spatial distances and midpoints; work with volumes, exposed surface areas, and right triangles inside solids, including line-plane angles.",
       "tags": [
-        "coordinates",
-        "solids"
+        "solids",
+        "coordinates"
       ]
     },
     {
       "id": "m-3-2",
       "subject": "math",
       "cluster": "geo",
-      "title": "T riangle calculations",
+      "title": "Triangles",
       "syllabus": "3.2",
       "level": "SL",
       "difficulty": 2,
       "spec": "current",
       "summary": "T riangle calculations Choose a right-triangle ratio, sine rule, cosine rule, or sine-area formula to recover a missing measurement.",
       "tags": [
-        "riangle",
+        "triangles",
         "calculations"
       ]
     },
@@ -640,13 +656,14 @@
       "id": "m-3-3",
       "subject": "math",
       "cluster": "geo",
-      "title": "Navigation and sight lines",
+      "title": "Bearings",
       "syllabus": "3.3",
       "level": "SL",
       "difficulty": 3,
       "spec": "current",
       "summary": "Navigation and sight lines Translate bearings, elevation, and depression into labelled geometric relation- ships and calculate lengths or directions.",
       "tags": [
+        "bearings",
         "navigation",
         "sight",
         "lines"
@@ -671,7 +688,7 @@
       "id": "m-3-5",
       "subject": "math",
       "cluster": "geo",
-      "title": "Unit circle and ambiguous triangles",
+      "title": "Unit circle",
       "syllabus": "3.5",
       "level": "SL",
       "difficulty": 3,
@@ -688,31 +705,33 @@
       "id": "m-3-6",
       "subject": "math",
       "cluster": "geo",
-      "title": "Basic trigonometric identities",
+      "title": "Trig identities",
       "syllabus": "3.6",
       "level": "SL",
       "difficulty": 2,
       "spec": "current",
       "summary": "Basic trigonometric identities Connect sine, cosine, and tangent using the unit-circle identity and the sine and cosine double-angle formulas.",
       "tags": [
+        "trig",
+        "identities",
         "basic",
-        "trigonometric",
-        "identities"
+        "trigonometric"
       ]
     },
     {
       "id": "m-3-7",
       "subject": "math",
       "cluster": "geo",
-      "title": "Trigonometric graphs and models",
+      "title": "Trig graphs",
       "syllabus": "3.7",
       "level": "SL",
       "difficulty": 3,
       "spec": "current",
       "summary": "Trigonometric graphs and models Read and build sine, cosine, and tangent models using period, amplitude where applicable, shifts, and context.",
       "tags": [
-        "trigonometric",
+        "trig",
         "graphs",
+        "trigonometric",
         "models"
       ]
     },
@@ -720,30 +739,32 @@
       "id": "m-3-8",
       "subject": "math",
       "cluster": "geo",
-      "title": "Trigonometric equations",
+      "title": "Trig equations",
       "syllabus": "3.8",
       "level": "SL",
       "difficulty": 3,
       "spec": "current",
       "summary": "Trigonometric equations Find every root in a stated interval, including equations requiring factorization or a quadratic substitution.",
       "tags": [
-        "trigonometric",
-        "equations"
+        "trig",
+        "equations",
+        "trigonometric"
       ]
     },
     {
       "id": "m-3-9",
       "subject": "math",
       "cluster": "geo",
-      "title": "Reciprocal and inverse trigonometry",
+      "title": "Inverse trig",
       "syllabus": "3.9",
       "level": "AHL",
       "difficulty": 3,
       "spec": "current",
       "summary": "Reciprocal and inverse trigonometry Use secant, cosecant, and cotangent identities; interpret inverse-trigonometric graphs, domains, ranges, and principal values.",
       "tags": [
-        "reciprocal",
         "inverse",
+        "trig",
+        "reciprocal",
         "trigonometry"
       ]
     },
@@ -766,29 +787,30 @@
       "id": "m-3-11",
       "subject": "math",
       "cluster": "geo",
-      "title": "Trigonometric symmetry",
+      "title": "Trig symmetry",
       "syllabus": "3.11",
       "level": "AHL",
       "difficulty": 2,
       "spec": "current",
       "summary": "Trigonometric symmetry Use reflection, parity, and periodicity to relate circular functions evaluated at different angles.",
       "tags": [
-        "trigonometric",
-        "symmetry"
+        "trig",
+        "symmetry",
+        "trigonometric"
       ]
     },
     {
       "id": "m-3-12",
       "subject": "math",
       "cluster": "geo",
-      "title": "V ector representation and reasoning",
+      "title": "Vectors",
       "syllabus": "3.12",
       "level": "AHL",
       "difficulty": 3,
       "spec": "current",
       "summary": "V ector representation and reasoning Use components, magnitudes, unit vectors, scalar multiples, positions, and displacements; complete geometric arguments with vectors.",
       "tags": [
-        "ector",
+        "vectors",
         "representation",
         "reasoning"
       ]
@@ -827,30 +849,31 @@
       "id": "m-3-15",
       "subject": "math",
       "cluster": "geo",
-      "title": "Relationships between lines",
+      "title": "Lines in space",
       "syllabus": "3.15",
       "level": "AHL",
       "difficulty": 3,
       "spec": "current",
       "summary": "Relationships between lines Distinguish identical, parallel, intersecting, and skew lines, checking every co- ordinate when solving for intersections.",
       "tags": [
+        "lines",
+        "space",
         "relationships",
-        "between",
-        "lines"
+        "between"
       ]
     },
     {
       "id": "m-3-16",
       "subject": "math",
       "cluster": "geo",
-      "title": "V ector products and area",
+      "title": "Vector products",
       "syllabus": "3.16",
       "level": "AHL",
       "difficulty": 2,
       "spec": "current",
       "summary": "V ector products and area Compute oriented cross products; use their properties to find normals and triangle or parallelogram areas.",
       "tags": [
-        "ector",
+        "vector",
         "products",
         "area"
       ]
@@ -874,13 +897,15 @@
       "id": "m-3-18",
       "subject": "math",
       "cluster": "geo",
-      "title": "Intersections and spatial angles",
+      "title": "Lines and planes",
       "syllabus": "3.18",
       "level": "AHL",
       "difficulty": 4,
       "spec": "current",
       "summary": "Intersections and spatial angles Solve line-plane and plane-system intersections; distinguish geometric out- comes and calculate line-plane or plane-plane angles.",
       "tags": [
+        "lines",
+        "planes",
         "intersections",
         "spatial",
         "angles"
@@ -890,53 +915,55 @@
       "id": "m-4-1",
       "subject": "math",
       "cluster": "sta",
-      "title": "Data quality and sampling",
+      "title": "Sampling",
       "syllabus": "4.1",
       "level": "SL",
       "difficulty": 1,
       "spec": "current",
       "summary": "Data quality and sampling Distinguish populations and samples, discrete and continuous variables; eval- uate bias, missing data, recording errors, outliers and random, convenience, systematic, quota or stratified sampling.",
       "tags": [
+        "sampling",
         "data",
-        "quality",
-        "sampling"
+        "quality"
       ]
     },
     {
       "id": "m-4-2",
       "subject": "math",
       "cluster": "sta",
-      "title": "Statistical displays",
+      "title": "Data displays",
       "syllabus": "4.2",
       "level": "SL",
       "difficulty": 1,
       "spec": "current",
       "summary": "Statistical displays Read frequency tables, equal-width histograms, cumulative frequencies and box plots; obtain percentiles and compare distributions using symmetry, me- dians, quartiles, range and IQR.",
       "tags": [
-        "statistical",
-        "displays"
+        "data",
+        "displays",
+        "statistical"
       ]
     },
     {
       "id": "m-4-3",
       "subject": "math",
       "cluster": "sta",
-      "title": "Location and spread",
+      "title": "Averages and spread",
       "syllabus": "4.3",
       "level": "SL",
       "difficulty": 2,
       "spec": "current",
       "summary": "Location and spread Calculate mean, median, mode, modal class, variance and standard devi- ation; estimate grouped means; specify quartile conventions and interpret transformed data.",
       "tags": [
-        "location",
-        "spread"
+        "averages",
+        "spread",
+        "location"
       ]
     },
     {
       "id": "m-4-4",
       "subject": "math",
       "cluster": "sta",
-      "title": "Correlation and predicting y",
+      "title": "Correlation",
       "syllabus": "4.4",
       "level": "SL",
       "difficulty": 2,
@@ -951,7 +978,7 @@
       "id": "m-4-5",
       "subject": "math",
       "cluster": "sta",
-      "title": "Probability foundations",
+      "title": "Probability",
       "syllabus": "4.5",
       "level": "SL",
       "difficulty": 1,
@@ -981,16 +1008,16 @@
       "id": "m-4-7",
       "subject": "math",
       "cluster": "sta",
-      "title": "Discrete distributions and expectation",
+      "title": "Expectation",
       "syllabus": "4.7",
       "level": "SL",
       "difficulty": 2,
       "spec": "current",
       "summary": "Discrete distributions and expectation Normalize a probability distribution; calculate expected values and interpret fair prices for games.",
       "tags": [
+        "expectation",
         "discrete",
-        "distributions",
-        "expectation"
+        "distributions"
       ]
     },
     {
@@ -1012,7 +1039,7 @@
       "id": "m-4-9",
       "subject": "math",
       "cluster": "sta",
-      "title": "Normal models with known parameters",
+      "title": "Normal distribution",
       "syllabus": "4.9",
       "level": "SL",
       "difficulty": 2,
@@ -1020,8 +1047,8 @@
       "summary": "Normal models with known parameters Use symmetry, probability areas and inverse-normal calculations for a given mean and standard deviation.",
       "tags": [
         "normal",
+        "distribution",
         "models",
-        "with",
         "known",
         "parameters"
       ]
@@ -1030,22 +1057,21 @@
       "id": "m-4-10",
       "subject": "math",
       "cluster": "sta",
-      "title": "Predicting x from y",
+      "title": "Predicting x",
       "syllabus": "4.10",
       "level": "SL",
       "difficulty": 1,
       "spec": "current",
       "summary": "Predicting x from y Use the regression of x on y for the appropriate direction of prediction; distin- guish it from rearranging a y-on-x regression.",
       "tags": [
-        "predicting",
-        "from"
+        "predicting"
       ]
     },
     {
       "id": "m-4-11",
       "subject": "math",
       "cluster": "sta",
-      "title": "Conditional probability and independence",
+      "title": "Conditional probability",
       "syllabus": "4.11",
       "level": "SL",
       "difficulty": 3,
@@ -1061,13 +1087,14 @@
       "id": "m-4-12",
       "subject": "math",
       "cluster": "sta",
-      "title": "Standardization and unknown parameters",
+      "title": "z-scores",
       "syllabus": "4.12",
       "level": "SL",
       "difficulty": 3,
       "spec": "current",
       "summary": "Standardization and unknown parameters Convert between observations and z-scores; recover a normal mean or standard deviation from percentile information.",
       "tags": [
+        "scores",
         "standardization",
         "unknown",
         "parameters"
@@ -1077,13 +1104,14 @@
       "id": "m-4-13",
       "subject": "math",
       "cluster": "sta",
-      "title": "Bayesian updating",
+      "title": "Bayes' theorem",
       "syllabus": "4.13",
       "level": "AHL",
       "difficulty": 3,
       "spec": "current",
       "summary": "Bayesian updating Reverse a conditional probability using a partition into at most three cases and the total-probability denominator.",
       "tags": [
+        "bayes",
         "bayesian",
         "updating"
       ]
@@ -1092,29 +1120,30 @@
       "id": "m-4-14",
       "subject": "math",
       "cluster": "sta",
-      "title": "Moments and continuous distributions",
+      "title": "Continuous distributions",
       "syllabus": "4.14",
       "level": "AHL",
       "difficulty": 3,
       "spec": "current",
       "summary": "Moments and continuous distributions Use discrete and continuous moments, density normalization, piecewise den- sities, medians and modes; calculate variance and the effect of aﬀine transfor- mations.",
       "tags": [
-        "moments",
         "continuous",
-        "distributions"
+        "distributions",
+        "moments"
       ]
     },
     {
       "id": "m-5-1",
       "subject": "math",
       "cluster": "cal",
-      "title": "Limits and the meaning of a derivative",
+      "title": "Limits and derivatives",
       "syllabus": "5.1",
       "level": "SL",
       "difficulty": 2,
       "spec": "current",
       "summary": "Limits and the meaning of a derivative Estimate limits numerically or graphically; interpret a derivative as a tangent gradient or an instantaneous rate.",
       "tags": [
+        "derivatives",
         "limits",
         "meaning",
         "derivative"
@@ -1124,7 +1153,7 @@
       "id": "m-5-2",
       "subject": "math",
       "cluster": "cal",
-      "title": "Increasing and decreasing behaviour",
+      "title": "Increasing and decreasing",
       "syllabus": "5.2",
       "level": "SL",
       "difficulty": 2,
@@ -1140,13 +1169,15 @@
       "id": "m-5-3",
       "subject": "math",
       "cluster": "cal",
-      "title": "Differentiating integer powers",
+      "title": "Power rule",
       "syllabus": "5.3",
       "level": "SL",
       "difficulty": 1,
       "spec": "current",
       "summary": "Differentiating integer powers Apply the power rule to integer powers, including negative powers, and to sums of such terms.",
       "tags": [
+        "power",
+        "rule",
         "differentiating",
         "integer",
         "powers"
@@ -1156,14 +1187,14 @@
       "id": "m-5-4",
       "subject": "math",
       "cluster": "cal",
-      "title": "T angents and normals",
+      "title": "Tangents and normals",
       "syllabus": "5.4",
       "level": "SL",
       "difficulty": 2,
       "spec": "current",
       "summary": "T angents and normals Find tangent and normal gradients, equations and intercepts at specified points.",
       "tags": [
-        "angents",
+        "tangents",
         "normals"
       ]
     },
@@ -1171,13 +1202,14 @@
       "id": "m-5-5",
       "subject": "math",
       "cluster": "cal",
-      "title": "Antiderivatives and numerical integrals",
+      "title": "Integration",
       "syllabus": "5.5",
       "level": "SL",
       "difficulty": 2,
       "spec": "current",
       "summary": "Antiderivatives and numerical integrals Recover a function from its derivative and a condition; evaluate definite inte- grals and positive areas with technology.",
       "tags": [
+        "integration",
         "antiderivatives",
         "numerical",
         "integrals"
@@ -1187,22 +1219,23 @@
       "id": "m-5-6",
       "subject": "math",
       "cluster": "cal",
-      "title": "Differentiation rules",
+      "title": "Derivative rules",
       "syllabus": "5.6",
       "level": "SL",
       "difficulty": 3,
       "spec": "current",
       "summary": "Differentiation rules Differentiate rational powers, sine, cosine, exponential and logarithmic func- tions; apply chain, product and quotient rules.",
       "tags": [
-        "differentiation",
-        "rules"
+        "derivative",
+        "rules",
+        "differentiation"
       ]
     },
     {
       "id": "m-5-7",
       "subject": "math",
       "cluster": "cal",
-      "title": "Second derivatives and graphs",
+      "title": "Second derivatives",
       "syllabus": "5.7",
       "level": "SL",
       "difficulty": 3,
@@ -1218,16 +1251,16 @@
       "id": "m-5-8",
       "subject": "math",
       "cluster": "cal",
-      "title": "Extrema, inflexions and optimization",
+      "title": "Optimization",
       "syllabus": "5.8",
       "level": "SL",
       "difficulty": 3,
       "spec": "current",
       "summary": "Extrema, inflexions and optimization Classify stationary points, check changes of concavity and optimize quantities in context.",
       "tags": [
+        "optimization",
         "extrema",
-        "inflexions",
-        "optimization"
+        "inflexions"
       ]
     },
     {
@@ -1249,7 +1282,7 @@
       "id": "m-5-10",
       "subject": "math",
       "cluster": "cal",
-      "title": "Standard integrals and reverse chain rule",
+      "title": "Standard integrals",
       "syllabus": "5.10",
       "level": "SL",
       "difficulty": 3,
@@ -1267,24 +1300,26 @@
       "id": "m-5-11",
       "subject": "math",
       "cluster": "cal",
-      "title": "Definite integrals and enclosed areas",
+      "title": "Areas under curves",
       "syllabus": "5.11",
       "level": "SL",
       "difficulty": 3,
       "spec": "current",
       "summary": "Definite integrals and enclosed areas Evaluate integrals exactly or numerically; split signed regions and calculate areas between curves.",
       "tags": [
+        "areas",
+        "under",
+        "curves",
         "definite",
         "integrals",
-        "enclosed",
-        "areas"
+        "enclosed"
       ]
     },
     {
       "id": "m-5-12",
       "subject": "math",
       "cluster": "cal",
-      "title": "First principles and higher derivatives",
+      "title": "First principles and derivatives",
       "syllabus": "5.12",
       "level": "AHL",
       "difficulty": 3,
@@ -1316,30 +1351,32 @@
       "id": "m-5-14",
       "subject": "math",
       "cluster": "cal",
-      "title": "Implicit differentiation and related rates",
+      "title": "Related rates",
       "syllabus": "5.14",
       "level": "AHL",
       "difficulty": 4,
       "spec": "current",
       "summary": "Implicit differentiation and related rates Differentiate implicit relations, connect changing quantities and optimize on restricted domains, including endpoint optima.",
       "tags": [
-        "implicit",
-        "differentiation",
         "related",
-        "rates"
+        "rates",
+        "implicit",
+        "differentiation"
       ]
     },
     {
       "id": "m-5-15",
       "subject": "math",
       "cluster": "cal",
-      "title": "Further derivative and integral families",
+      "title": "Further calculus",
       "syllabus": "5.15",
       "level": "AHL",
       "difficulty": 3,
       "spec": "current",
       "summary": "Further derivative and integral families Use tangent, secant, cosecant, cotangent, general-base exponentials and loga- rithms, and inverse trigonometric functions; integrate using partial fractions.",
       "tags": [
+        "more",
+        "calculus",
         "further",
         "derivative",
         "integral",
@@ -1350,15 +1387,16 @@
       "id": "m-5-16",
       "subject": "math",
       "cluster": "cal",
-      "title": "Substitution and integration by parts",
+      "title": "Integration methods",
       "syllabus": "5.16",
       "level": "AHL",
       "difficulty": 4,
       "spec": "current",
       "summary": "Substitution and integration by parts Transform integrals with supplied non-obvious substitutions; apply integration by parts once or repeatedly.",
       "tags": [
-        "substitution",
         "integration",
+        "methods",
+        "substitution",
         "parts"
       ]
     },
@@ -1366,41 +1404,40 @@
       "id": "m-5-17",
       "subject": "math",
       "cluster": "cal",
-      "title": "Areas with respect to y and solid volumes",
+      "title": "Volumes",
       "syllabus": "5.17",
       "level": "AHL",
       "difficulty": 3,
       "spec": "current",
       "summary": "Areas with respect to y and solid volumes Integrate horizontal widths; calculate volumes formed by revolving regions about either coordinate axis.",
       "tags": [
+        "volumes",
         "areas",
-        "with",
         "respect",
-        "solid",
-        "volumes"
+        "solid"
       ]
     },
     {
       "id": "m-5-18",
       "subject": "math",
       "cluster": "cal",
-      "title": "First-order differential equations",
+      "title": "Differential equations",
       "syllabus": "5.18",
       "level": "AHL",
       "difficulty": 4,
       "spec": "current",
       "summary": "First-order differential equations Use Euler steps, separate variables, substitute y=vx in homogeneous equations, or apply an integrating factor; impose initial conditions.",
       "tags": [
-        "first-order",
         "differential",
-        "equations"
+        "equations",
+        "first-order"
       ]
     },
     {
       "id": "m-5-19",
       "subject": "math",
       "cluster": "cal",
-      "title": "Maclaurin expansions",
+      "title": "Maclaurin series",
       "syllabus": "5.19",
       "level": "AHL",
       "difficulty": 4,
@@ -1408,6 +1445,7 @@
       "summary": "Maclaurin expansions Expand exponential, trigonometric, inverse-trigonometric, logarithmic and bi- nomial expressions; obtain further series by substitution, products, calculus or differential equations.",
       "tags": [
         "maclaurin",
+        "series",
         "expansions"
       ]
     },
@@ -1476,29 +1514,31 @@
       "id": "p-a-5",
       "subject": "physics",
       "cluster": "A",
-      "title": "Galilean and special relativity",
+      "title": "Relativity",
       "syllabus": "A.5",
       "level": "AHL",
       "difficulty": 4,
       "spec": "current",
       "summary": "Galilean and special relativity Inertial frames; Galilean and Lorentz transformations; light-speed invariance; velocity addition; intervals, proper measurements and simultaneity; spacetime diagrams and muon evidence.",
       "tags": [
+        "relativity",
         "galilean",
-        "special",
-        "relativity"
+        "special"
       ]
     },
     {
       "id": "p-b-1",
       "subject": "physics",
       "cluster": "B",
-      "title": "Thermal energy transfers",
+      "title": "Heat transfer",
       "syllabus": "B.1",
       "level": "SL",
       "difficulty": 2,
       "spec": "current",
       "summary": "Thermal energy transfers Particle descriptions of matter; density and temperature; internal energy; heating and phase changes; conduction, convection and radiation; stellar brightness and thermal spectra.",
       "tags": [
+        "heat",
+        "transfer",
         "thermal",
         "energy",
         "transfers"
@@ -1612,7 +1652,7 @@
       "id": "p-c-4",
       "subject": "physics",
       "cluster": "C",
-      "title": "Standing waves and resonance",
+      "title": "Standing waves",
       "syllabus": "C.4",
       "level": "SL",
       "difficulty": 3,
@@ -1674,7 +1714,7 @@
       "id": "p-d-3",
       "subject": "physics",
       "cluster": "D",
-      "title": "Motion in electromagnetic fields",
+      "title": "Motion in fields",
       "syllabus": "D.3",
       "level": "SL",
       "difficulty": 3,
@@ -1682,8 +1722,8 @@
       "summary": "Apply magnetic forces to charges and current-carrying wires, determine charge-to-mass ratios, analyse velocity selectors and curved trajectories, and calculate interactions between parallel currents.",
       "tags": [
         "motion",
-        "electromagnetic",
-        "fields"
+        "fields",
+        "electromagnetic"
       ]
     },
     {
@@ -1704,15 +1744,15 @@
       "id": "p-e-1",
       "subject": "physics",
       "cluster": "E",
-      "title": "Structure of the atom",
+      "title": "Atomic structure",
       "syllabus": "E.1",
       "level": "SL",
       "difficulty": 3,
       "spec": "current",
       "summary": "Structure of the atom Use scattering and spectra to test atomic models; count nucleons; calculate transitions, nuclear sizes, closest approach and quantized hydrogen orbits.",
       "tags": [
-        "structure",
-        "atom"
+        "atom",
+        "structure"
       ]
     },
     {
@@ -1778,13 +1818,14 @@
       "id": "c-s1-1",
       "subject": "chemistry",
       "cluster": "S1",
-      "title": "Introduction to the particulate nature of matter",
+      "title": "Particle model",
       "syllabus": "S1.1",
       "level": "SL",
       "difficulty": 1,
       "spec": "current",
       "summary": "Connect temperature with particle motion, use state symbols, and analyse practical evidence from heating, cooling, sol- ubility and more than one chromatography method.",
       "tags": [
+        "particles",
         "introduction",
         "particulate",
         "nature",
@@ -1795,7 +1836,7 @@
       "id": "c-s1-2",
       "subject": "chemistry",
       "cluster": "S1",
-      "title": "The nuclear atom",
+      "title": "Nuclear atom",
       "syllabus": "S1.2",
       "level": "SL",
       "difficulty": 2,
@@ -1825,17 +1866,17 @@
       "id": "c-s1-4",
       "subject": "chemistry",
       "cluster": "S1",
-      "title": "Counting particles by mass: The mole",
+      "title": "The mole",
       "syllabus": "S1.4",
       "level": "SL",
       "difficulty": 2,
       "spec": "current",
       "summary": "Deter- mine empirical and molecular formulas from analytical data, plan solution preparation and dilution, and connect gaseous volume ra- tios with balanced reactions under matched conditions.",
       "tags": [
+        "mole",
         "counting",
         "particles",
-        "mass",
-        "mole"
+        "mass"
       ]
     },
     {
@@ -1857,7 +1898,7 @@
       "id": "c-s2-1",
       "subject": "chemistry",
       "cluster": "S2",
-      "title": "The ionic model",
+      "title": "Ionic model",
       "syllabus": "S2.1",
       "level": "SL",
       "difficulty": 2,
@@ -1872,7 +1913,7 @@
       "id": "c-s2-2",
       "subject": "chemistry",
       "cluster": "S2",
-      "title": "The covalent model",
+      "title": "Covalent model",
       "syllabus": "S2.2",
       "level": "SL",
       "difficulty": 3,
@@ -1887,7 +1928,7 @@
       "id": "c-s2-3",
       "subject": "chemistry",
       "cluster": "S2",
-      "title": "The metallic model",
+      "title": "Metallic model",
       "syllabus": "S2.3",
       "level": "SL",
       "difficulty": 2,
@@ -1902,23 +1943,22 @@
       "id": "c-s2-4",
       "subject": "chemistry",
       "cluster": "S2",
-      "title": "From models to materials",
+      "title": "Materials",
       "syllabus": "S2.4",
       "level": "SL",
       "difficulty": 3,
       "spec": "current",
       "summary": "Infer addition monomers and repeat units, then analyse polyester and polyamide formation, hydrolysis, terminal groups and the loss of small molecules.",
       "tags": [
-        "from",
-        "models",
-        "materials"
+        "materials",
+        "models"
       ]
     },
     {
       "id": "c-s3-1",
       "subject": "chemistry",
       "cluster": "S3",
-      "title": "The periodic table: Classification of elements",
+      "title": "Periodic table",
       "syllabus": "S3.1",
       "level": "SL",
       "difficulty": 3,
@@ -1935,7 +1975,7 @@
       "id": "c-s3-2",
       "subject": "chemistry",
       "cluster": "S3",
-      "title": "Functional groups: Classification of organic compounds",
+      "title": "Functional groups",
       "syllabus": "S3.2",
       "level": "SL",
       "difficulty": 4,
@@ -1953,15 +1993,15 @@
       "id": "c-r1-1",
       "subject": "chemistry",
       "cluster": "R1",
-      "title": "Measuring enthalpy changes",
+      "title": "Enthalpy",
       "syllabus": "R1.1",
       "level": "SL",
       "difficulty": 2,
       "spec": "current",
       "summary": "Use temperature measurements to determine enthalpy changes, ac- counting for reacting amounts, calorimeter heat capacity, heat loss and the limitations of experimental assumptions.",
       "tags": [
-        "measuring",
         "enthalpy",
+        "measuring",
         "changes"
       ]
     },
@@ -1969,7 +2009,7 @@
       "id": "c-r1-2",
       "subject": "chemistry",
       "cluster": "R1",
-      "title": "Energy cycles in reactions",
+      "title": "Energy cycles",
       "syllabus": "R1.2",
       "level": "SL",
       "difficulty": 3,
@@ -2016,47 +2056,52 @@
       "id": "c-r2-1",
       "subject": "chemistry",
       "cluster": "R2",
-      "title": "How much? The amount of chemical change",
+      "title": "Amount of change",
       "syllabus": "R2.1",
       "level": "SL",
       "difficulty": 3,
       "spec": "current",
       "summary": "Identify limiting and excess reagents, distinguish actual from theoretical yields, and compare atom e- conomy with yield. Solve inverse composition, purity, sequential processing and residual-mixture problems using conserved atoms.",
       "tags": [
-        "much",
         "amount",
-        "chemical",
-        "change"
+        "change",
+        "how",
+        "much",
+        "chemical"
       ]
     },
     {
       "id": "c-r2-2",
       "subject": "chemistry",
       "cluster": "R2",
-      "title": "How fast? The rate of chemical change",
+      "title": "Rate of change",
       "syllabus": "R2.2",
       "level": "SL",
       "difficulty": 3,
       "spec": "current",
       "summary": "Interpret multistep mechanisms and energy profiles; infer rate laws, reaction orders and rate-constant units from evidence, and extract activation energy and frequency factors from Arrhe- nius data.",
       "tags": [
-        "fast",
         "rate",
-        "chemical",
-        "change"
+        "change",
+        "how",
+        "fast",
+        "chemical"
       ]
     },
     {
       "id": "c-r2-3",
       "subject": "chemistry",
       "cluster": "R2",
-      "title": "How far? The extent of chemical change",
+      "title": "Equilibrium",
       "syllabus": "R2.3",
       "level": "SL",
       "difficulty": 3,
       "spec": "current",
       "summary": "Use concentration expressions, reaction quotients and Gibbs energy to predict direction and determine composition. Solve inverse equi- librium problems, apply justified small-conversion approximations and track conserved reacting amounts.",
       "tags": [
+        "equilibrium",
+        "how",
+        "far",
         "extent",
         "chemical",
         "change"
@@ -2066,13 +2111,15 @@
       "id": "c-r3-1",
       "subject": "chemistry",
       "cluster": "R3",
-      "title": "Proton transfer reactions",
+      "title": "Acids and bases",
       "syllabus": "R3.1",
       "level": "SL",
       "difficulty": 4,
       "spec": "current",
       "summary": "Ex- tend to weak-acid and weak-base equilibria, salt hydrolysis, in- dicators, titration curves and buffers, including the assumptions behind quantitative pH calculations.",
       "tags": [
+        "acids",
+        "bases",
         "proton",
         "transfer",
         "reactions"
@@ -2082,13 +2129,14 @@
       "id": "c-r3-2",
       "subject": "chemistry",
       "cluster": "R3",
-      "title": "Electron transfer reactions",
+      "title": "Redox",
       "syllabus": "R3.2",
       "level": "SL",
       "difficulty": 4,
       "spec": "current",
       "summary": "At HL, compare electrode potentials, connect cell potential to Gibbs energy, and predict aqueous electrolysis and electroplating behaviour.",
       "tags": [
+        "redox",
         "electron",
         "transfer",
         "reactions"
@@ -2098,7 +2146,7 @@
       "id": "c-r3-3",
       "subject": "chemistry",
       "cluster": "R3",
-      "title": "Electron sharing reactions",
+      "title": "Electron sharing",
       "syllabus": "R3.3",
       "level": "SL",
       "difficulty": 2,
@@ -2114,13 +2162,15 @@
       "id": "c-r3-4",
       "subject": "chemistry",
       "cluster": "R3",
-      "title": "Electron-pair sharing reactions",
+      "title": "Lewis acids",
       "syllabus": "R3.4",
       "level": "SL",
       "difficulty": 4,
       "spec": "current",
       "summary": "At HL, use Lewis acid-base and coordination models, compare SN1 and SN2 mechanisms and stereochemistry, and explain carbocation-controlled addition and electrophilic substitution of benzene.",
       "tags": [
+        "lewis",
+        "acids",
         "electron-pair",
         "sharing",
         "reactions"

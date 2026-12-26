@@ -161,6 +161,29 @@ check("names of an open topic are at least 10 px on a phone", () => {
   }
   return wrong(bad);
 });
+check("on a phone the links of an open topic leave at even angles", () => {
+  const bad = [];
+  let sides = 0;
+  for (const n of D.nodes) {
+    const m = open(n.subject, PHONE, { view: "map" });
+    m.click(n.id);
+    const hub = m.at(m.node(n.id));
+    const above = [], below = [];
+    m.near().forEach((el) => {
+      const [x, y] = m.at(el);
+      (y < hub[1] ? above : below).push(Math.atan2(y - hub[1], x - hub[0]));
+    });
+    for (const angs of [above, below]) {
+      if (angs.length < 2) continue;
+      sides++;
+      angs.sort((a, b) => a - b);
+      const gaps = angs.slice(1).map((a, i) => a - angs[i]);
+      const mean = gaps.reduce((s, g) => s + g, 0) / gaps.length;
+      if (gaps.some((g) => Math.abs(g - mean) > 0.03)) bad.push(n.id + " " + gaps.map((g) => g.toFixed(3)).join(","));
+    }
+  }
+  return sides ? wrong(bad) : "no topic had two links on one side";
+});
 check("leaving with a topic open does not move the map", () => {
   const bad = [];
   for (const sid of ["physics", "all"]) { const fresh = open(sid, DESK).places(); open(sid, DESK).click("p-a-3"); if (open(sid, DESK).places() !== fresh) bad.push(sid); }

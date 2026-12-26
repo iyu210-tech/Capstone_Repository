@@ -76,6 +76,7 @@ const ageLine = document.getElementById("auth-age");
 
 let supabase = null;
 let currentUser = null;
+let headerSprite = "";
 let loading = null;
 let loads = 0;
 let recovering = returning;
@@ -287,6 +288,7 @@ function leftOnPurpose(id) {
 
 function applySignedOut() {
   currentUser = null;
+  headerSprite = "";
   const ended = present && !leftOnPurpose(present);
   present = "";
   if (slot) delete slot.dataset.signed;
@@ -297,6 +299,7 @@ function applySignedOut() {
 
 function applySignedIn(user) {
   currentUser = user;
+  if (!headerSprite) headerSprite = (user.user_metadata || {}).slime_sprite || "";
   present = user.id;
   note("");
   if (slot) slot.dataset.signed = "in";
@@ -308,9 +311,9 @@ function applySignedIn(user) {
 document.addEventListener("slime:profile", function (e) {
   if (!currentUser || !e.detail) return;
   currentUser.user_metadata = Object.assign({}, currentUser.user_metadata, {
-    slime_name: e.detail.display_name || "",
-    slime_sprite: e.detail.sprite || (currentUser.user_metadata || {}).slime_sprite || ""
+    slime_name: e.detail.display_name || ""
   });
+  if ("sprite" in e.detail) headerSprite = e.detail.sprite || "";
   renderSignedIn(currentUser);
 });
 
@@ -330,7 +333,7 @@ function renderSignedIn(user) {
   slot.innerHTML = "";
 
   const who = document.createElement("a");
-  who.className = "ghost-btn account-who";
+  who.className = "account-who";
   who.href = "#/profile";
   who.title = "Open your lanyard";
   // On narrow windows only the picture shows, and that is hidden from screen readers.
@@ -341,7 +344,7 @@ function renderSignedIn(user) {
   sprite.height = 32;
   sprite.setAttribute("aria-hidden", "true");
   if (window.Slime && Slime.pixels) {
-    Slime.pixels.paint(sprite, Slime.pixels.gridFrom((user.user_metadata || {}).slime_sprite || ""));
+    Slime.pixels.paint(sprite, Slime.pixels.gridFrom(headerSprite || (user.user_metadata || {}).slime_sprite || ""));
   }
   const name = document.createElement("span");
   name.textContent = label(user);

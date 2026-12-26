@@ -1087,6 +1087,8 @@ details.python[open] summary { margin-bottom: .6rem; }
 /* A long formula goes on in the next line instead of widening the page. */
 .quiz-solution, .quiz-hints, .quiz-prompt { overflow-wrap: anywhere; }
 .quiz-prompt p { margin: 0 0 .5rem; }
+.quiz-prompt table { border-collapse: collapse; margin: .55rem 0; }
+.quiz-prompt th, .quiz-prompt td { border: 1px solid var(--border); padding: .2rem .5rem; text-align: left; }
 .choices { border: 0; padding: 0; margin: 0 0 .5rem; display: grid; gap: .4rem; }
 .choice {
   display: flex; gap: .6rem; align-items: flex-start; cursor: pointer;
@@ -1298,17 +1300,6 @@ details.python[open] summary { margin-bottom: .6rem; }
 .rec-list .glyph { color: var(--subj); vertical-align: -1px; margin-right: .15rem; }
 .rec-list strong { font-weight: 700; color: var(--subj); }
 .rec-list .why { color: var(--ink); font-weight: 400; }
-.week { list-style: none; padding: 0; margin: 0 0 .5rem; display: grid; grid-template-columns: repeat(7, 1fr); gap: .35rem; max-width: 28rem; }
-.week li { display: flex; flex-direction: column; align-items: center; gap: .2rem; }
-.wk-dot {
-  width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center;
-  border: 2px solid var(--ring-off); font-size: .8rem; font-weight: 700; color: var(--on-accent);
-}
-.week li.on .wk-dot { background: var(--accent); border-color: var(--accent); }
-.week li.today .wk-dot { border-color: var(--ink); }
-.week li.future .wk-dot { border-style: dashed; }
-.wk-day { font-size: .75rem; color: var(--ink-soft); }
-.week li.today .wk-day { color: var(--ink); font-weight: 700; }
 .session-head { display: flex; justify-content: space-between; font-size: .88rem; font-weight: 600; margin-bottom: .4rem; scroll-margin-top: calc(var(--head-h) + 12px); }
 .progress-bar { height: 6px; border-radius: 3px; background: var(--ring-off); overflow: hidden; margin-bottom: 1rem; }
 .progress-bar span { display: block; height: 100%; background: var(--accent); transition: width .3s ease; }
@@ -1387,11 +1378,18 @@ details.python[open] summary { margin-bottom: .6rem; }
 .home-daily-wrap { margin-top: .5rem; }
 .home-daily-wrap > .section-title { margin-top: 1.25rem; }
 
-.streak-panel { display: flex; align-items: center; gap: 1rem; }
-.streak-count { margin: 0; display: flex; align-items: baseline; gap: .45rem; }
-.streak-count b { font: 700 2.4rem/1 var(--serif); color: var(--ink); }
-.streak-count span { font-family: var(--subhead); font-weight: 650; font-size: 1.05rem; }
-.streak-sub { margin: .35rem 0 0; font-size: .88rem; color: var(--ink-soft); }
+.head-streak {
+  margin: 0;
+  font-size: .78rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+.next-lesson-title { margin: .2rem 0 .15rem; font-size: 1.05rem; }
+.next-lesson-title a { color: var(--ink); text-decoration: none; font-weight: 650; }
+.next-lesson-title a:hover { text-decoration: underline; }
+.next-lesson-why { margin: 0 0 .8rem; color: var(--ink-soft); font-size: .9rem; }
+.mnav-streak { display: none; }
 
 .slime-progress-head {
   display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
@@ -1478,7 +1476,11 @@ a.account-who {
   align-items: center;
   gap: .45rem;
   max-width: 14rem;
+  padding: .2rem 0;
+  border: 0;
+  background: transparent;
   color: var(--ink);
+  text-decoration: none;
   cursor: pointer;
 }
 a.account-who span {
@@ -1490,21 +1492,15 @@ a.account-who span {
 @media (max-width: 1140px) {
   a.account-who span { display: none; }
 }
-a.account-who:hover { color: var(--ink); border-color: var(--accent); }
+a.account-who:hover { color: var(--accent); }
 .account-sprite {
   width: 28px;
   height: 28px;
   flex: none;
   image-rendering: pixelated;
   image-rendering: crisp-edges;
-  background:
-    linear-gradient(45deg, var(--surface-2) 25%, transparent 25%),
-    linear-gradient(-45deg, var(--surface-2) 25%, transparent 25%),
-    linear-gradient(45deg, transparent 75%, var(--surface-2) 75%),
-    linear-gradient(-45deg, transparent 75%, var(--surface-2) 75%);
-  background-size: 8px 8px;
-  background-position: 0 0, 0 4px, 4px -4px, -4px 0;
-  border: 1px solid var(--border);
+  background: transparent;
+  border: 0;
 }
 
 .auth-dialog {
@@ -1610,6 +1606,8 @@ a.account-who:hover { color: var(--ink); border-color: var(--accent); }
     -webkit-tap-highlight-color: transparent;
   }
   .mnav-item span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .head-streak { display: none; }
+  .mnav-streak { display: block; font-size: .68rem; font-weight: 650; color: var(--ink-soft); }
   .mnav-item[aria-current="page"] { color: var(--ink); font-weight: 600; }
   .mnav-item:focus-visible { outline-offset: -3px; }
   /* The phone copy of the header's "Other" menu opens upwards, over the page. */
@@ -1716,6 +1714,8 @@ a.account-who:hover { color: var(--ink); border-color: var(--accent); }
   min-height: 1rem;
 }
 .studio-lead { margin: 0 0 .4rem; font-size: .9rem; }
+.quality { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 .7rem; }
+.quality .btn[aria-pressed="true"] { border-color: var(--accent); color: var(--ink); background: var(--accent-soft); }
 .pixel-stage {
   width: min(100%, 384px);
   height: auto;

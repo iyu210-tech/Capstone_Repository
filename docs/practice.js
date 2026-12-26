@@ -80,27 +80,6 @@
     return { items: order.map(function (q) { return { q: q, kind: kinds[q.id] }; }), minutes: minutes };
   }
 
-  function weekStrip() {
-    var days = S.get().daily, today = new Date(), out = h("ol.week", { "aria-label": "Practice this week" });
-    var monday = new Date(today); monday.setHours(0, 0, 0, 0);
-    monday.setDate(monday.getDate() - ((monday.getDay() + 6) % 7));
-    var count = 0;
-    ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].forEach(function (name, i) {
-      var d = new Date(monday); d.setDate(monday.getDate() + i);
-      var rec = days[S.dayKey(d.getTime())];
-      if (rec) count++;
-      var future = d > today;
-      out.appendChild(h("li" + (rec ? ".on" : "") + (future ? ".future" : "") +
-        (S.dayKey(d.getTime()) === S.dayKey(today.getTime()) ? ".today" : ""),
-        { title: rec ? rec.n + " questions" : "" },
-        h("span.wk-dot", { "aria-hidden": "true" }, rec ? "✓" : ""),
-        h("span.wk-day", name), h("span.sr-only", rec ? ": practiced, " + rec.n + " questions" : ": no practice")));
-    });
-    return h("div.week-wrap", out, h("p.muted.small",
-      count ? "Practiced " + U.plural(count, "day") + " this week."
-        : "You haven't practiced this week!"));
-  }
-
   /* ---------------------------------------------------------- daily */
   function mountDaily(host, opts) {
     opts = opts || {};
@@ -159,7 +138,7 @@
       }
       offer.paint();
       card.insertBefore(offer.el, card.firstChild);
-      host.append(card, h("section.panel", h(hx, "This week"), weekStrip()));
+      host.append(card);
     }
 
     function run(items, from) {

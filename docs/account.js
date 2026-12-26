@@ -12,46 +12,92 @@
   "use strict";
 
   var Slime = window.Slime = window.Slime || {};
-  // 32×32 slime. One hex digit per pixel, index into PALETTE. 0 is empty.
+  // A slime is 32, 64 or 128 pixels on a side. One hex digit per pixel, index
+  // into PALETTE. 0 is empty. The length of the saved string is the size.
   var PALETTE = ["", "#000000", "#ffffff", "#2c7a25", "#6cc551", "#e2b000", "#c82828", "#285ac8", "#d7f5c8", "#143d12"];
 
-  function emptyGrid() {
-    var g = new Array(1024);
-    for (var i = 0; i < 1024; i++) g[i] = 0;
+  function sideOf(grid) {
+    var n = grid && grid.length;
+    if (n === 4096) return 64;
+    if (n === 16384) return 128;
+    return 32;
+  }
+
+  function sideFromCode(code) {
+    if (!code) return 0;
+    if (code.length === 1024) return 32;
+    if (code.length === 4096) return 64;
+    if (code.length === 16384) return 128;
+    return 0;
+  }
+
+  function emptyGrid(side) {
+    side = side === 64 || side === 128 ? side : 32;
+    var n = side * side, g = new Array(n);
+    for (var i = 0; i < n; i++) g[i] = 0;
     return g;
   }
 
   // Sampled from docs/logo.png: light green body, black outline, white shine.
   var LOGO_BLOB = "0000000000011111111110000000000000000000011111144111111000000000000000011114444444444111000000000000001114444444444444411100000000000114444444444444444411100000000011442222444444444444441100000001114222224444444444444411000000011422222244444444444444411000001144222224444444444444444411000014442224444444444444444444110001144444444444444444444444444100011444444444444444444444444441000144444444444444444111444444411001444444441114444411114444444410114444444411144444111144444444111144444444111444444111444444441111444444444444444444444444444411114444444444444444444444444444111144444444444114411444444444441111444444444441111144444444444411114444444444444444444444444444111144444444444444444444444444441111444444444444444444444444444411014444444444444444444444444444100144444444444444444444444444411001144444444444444444444444444110001144444444444444444444444411000001444444444444444444444444100000001144444444444444444444110000000000111111111111111111110000000000000000000000000000000000000000000000000000000000000000000000";
 
-  function defaultGrid() {
-    var g = emptyGrid();
+  function scaleGrid(grid, side) {
+    side = side === 64 || side === 128 ? side : 32;
+    var from = sideOf(grid);
+    if (!grid || grid.length !== from * from) grid = defaultGrid();
+    if (from === side) return grid.slice();
+    var out = emptyGrid(side);
+    for (var y = 0; y < side; y++) {
+      for (var x = 0; x < side; x++) {
+        var sx = Math.min(from - 1, Math.floor(x * from / side));
+        var sy = Math.min(from - 1, Math.floor(y * from / side));
+        out[y * side + x] = grid[sy * from + sx] || 0;
+      }
+    }
+    return out;
+  }
+
+  function defaultGrid(side) {
+    var g = emptyGrid(32);
     for (var i = 0; i < 1024; i++) g[i] = parseInt(LOGO_BLOB.charAt(i), 16) || 0;
-    return g;
+    return side === 64 || side === 128 ? scaleGrid(g, side) : g;
   }
 
   function gridFrom(code) {
-    if (!code || code.length !== 1024 || !/^[0-9a-f]{1024}$/.test(code)) return defaultGrid();
-    var g = emptyGrid();
-    for (var i = 0; i < 1024; i++) g[i] = parseInt(code.charAt(i), 16);
+    var side = sideFromCode(code);
+    if (!side || !/^[0-9a-f]+$/.test(code)) return defaultGrid();
+    var g = emptyGrid(side);
+    for (var i = 0; i < code.length; i++) g[i] = parseInt(code.charAt(i), 16);
     return g;
   }
 
   function encodeGrid(grid) {
+    var side = sideOf(grid);
+    if (!grid || grid.length !== side * side) return "";
     var s = "";
-    for (var i = 0; i < 1024; i++) s += (grid[i] & 15).toString(16);
+    for (var i = 0; i < grid.length; i++) s += (grid[i] & 15).toString(16);
     return s;
   }
 
   function paintGrid(canvas, grid) {
+    if (!grid || !grid.length) grid = defaultGrid();
+    var side = sideOf(grid);
+    if (canvas.width !== side || canvas.height !== side) {
+      canvas.width = side;
+      canvas.height = side;
+    }
     var ctx = canvas.getContext("2d");
-    ctx.clearRect(0, 0, 32, 32);
-    for (var i = 0; i < 1024; i++) {
+    ctx.clearRect(0, 0, side, side);
+    for (var i = 0; i < grid.length; i++) {
       var col = PALETTE[grid[i]];
       if (!col) continue;
       ctx.fillStyle = col;
-      ctx.fillRect(i % 32, (i / 32) | 0, 1, 1);
+      ctx.fillRect(i % side, (i / side) | 0, 1, 1);
     }
+  }
+
+  function validSprite(code) {
+    return code === "" || (/^[0-9a-f]+$/.test(code) && sideFromCode(code) > 0);
   }
 
   var sb = null;
@@ -443,7 +489,9 @@
     defaultGrid: defaultGrid,
     gridFrom: gridFrom,
     encode: encodeGrid,
-    paint: paintGrid
+    paint: paintGrid,
+    sideOf: sideOf,
+    scaleGrid: scaleGrid
   };
 
   Slime.account = {
@@ -488,7 +536,7 @@
     },
     saveProfile: function (fields) {
       var sprite = String(fields.sprite || "");
-      if (!/^[0-9a-f]{1024}$/.test(sprite)) sprite = "";
+      if (!validSprite(sprite)) sprite = "";
       var row = {
         user_id: user.id,
         display_name: whole(String(fields.display_name || "").trim().slice(0, 80)),
@@ -502,7 +550,9 @@
       };
       return need().then(function () {
         return sb.from("profiles").upsert(row, { onConflict: "user_id" }).then(function (res) {
-          if (res.error && /sprite|regular expression/i.test(res.error.message || "")) {
+          // An older database has no sprite column. A refused picture is not
+          // that case: saving the card without it would throw the drawing away.
+          if (res.error && /column .*sprite|sprite.*does not exist|Could not find the 'sprite'/i.test(res.error.message || "")) {
             var copy = {
               user_id: row.user_id, display_name: row.display_name, note: row.note,
               exam_session: row.exam_session, subjects: row.subjects, updated_at: row.updated_at
@@ -513,10 +563,14 @@
         });
       }).then(function (res) {
         if (res.error) throw new Error(friendly(res.error, NOT_CLIPPED));
+        // A 64 or 128 picture is too long for the login metadata. The header
+        // reads it from the profile. A 32 picture is still copied there, so an
+        // older page can show it.
+        var metaSprite = sprite.length === 1024 ? sprite : "";
         if (user) {
           user.user_metadata = Object.assign({}, user.user_metadata || {}, {
             slime_name: row.display_name,
-            slime_sprite: sprite
+            slime_sprite: metaSprite
           });
         }
         document.dispatchEvent(new CustomEvent("slime:profile", {
@@ -524,7 +578,7 @@
         }));
         // The card is already stored. The header name is a copy on the login,
         // so a failure there must not undo the save.
-        return sb.auth.updateUser({ data: { slime_name: row.display_name, slime_sprite: sprite } })
+        return sb.auth.updateUser({ data: { slime_name: row.display_name, slime_sprite: metaSprite } })
           .then(function (upd) {
             if (upd && upd.error) return sb.auth.updateUser({ data: { slime_name: row.display_name } });
             return upd;

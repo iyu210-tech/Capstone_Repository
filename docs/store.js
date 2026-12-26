@@ -1102,7 +1102,7 @@
   // "2.5 kg" is a measurement, never a topic.
   var UNIT = /^\s*(?:%|°|(?:kg|g|mg|km|m|cm|mm|nm|dm|s|ms|min|h|k?j|mj|k?n|k?w|m?v|ma|k?pa|mol|ml|l|k|c|k?hz|m?ev|k?bq|ohms?|years?|minutes?|seconds?|hours?|days?|marks?)(?![a-z]))/;
   // Words of tests, and words of titles that any task may use: they point to no topic.
-  var GENERIC = /^(higher|first|principl|structur|point|test|quiz|exam|unit|topic|paper|mark|quest|chapter|sect|syllabu|formative|assessment|math|physic|chemistry)$/;
+  var GENERIC = /^(higher|first|principl|structur|point|test|quiz|exam|unit|topic|paper|mark|quest|chapter|sect|syllabu|formative|assessment|math|physic|chemistry|week|next|very|about|worried)$/;
   // "A.1 to A.3" and "5.1-5.4" mean every code between the two ends.
   var RANGE = /(^|[^a-z0-9.])([rs]\d\.|[a-e]\.|\d\.)(\d{1,2})\s*(?:-|\u2013|\u2014|to|through)\s*\2(\d{1,2})(?!\.?\d)/gi;
   var topicIndex = null;

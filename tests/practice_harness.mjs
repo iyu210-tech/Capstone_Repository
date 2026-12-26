@@ -426,9 +426,9 @@ const scenarios = {
     out.none = text(s.open("progress")).includes("No reviews scheduled yet.");
     [2, 2, 0].forEach((days) => { s.S.recordAttempt({ q, correct: true }); s.pass(days * DAY); });
     out.later = text(s.open("progress"));
-    const home = s.open("home"); out.streak = [text(home.querySelector(".streak-count"))];
+    s.open("home"); out.streak = [s.S.streak().current];
     s.pass(DAY); s.S.recordAttempt({ q, correct: true });
-    out.streak.push(text(home.querySelector(".streak-count")));
+    out.streak.push(s.S.streak().current);
     out.listeners = [s.w.handlers["slime:progress"].length]; s.open("progress"); out.listeners.push(s.w.handlers["slime:progress"].length);
     return out;
   },
@@ -441,6 +441,8 @@ const scenarios = {
     out.before = text(home); out.bars = !!home.querySelector(".streak-panel");
     s.S.recordAttempt({ q: s.D.questions[0].id, correct: true });
     out.after = text(home); out.streaks = home.querySelectorAll(".streak-panel").length;
+    out.next = !!home.querySelector(".next-lesson");
+    out.week = text(home).includes("This week");
     out.order = home.childNodes.map((n) => n.className);
     s.S.get().cards.gone = { due: 0, interval: 1 };
     out.upcoming = s.S.upcoming(7); out.due = s.S.due().length;
@@ -523,7 +525,7 @@ const scenarios = {
     const s = site({ hash: "#/profile", user: { id: "me", identities: [{ provider: "email" }] } });
     let ready, saved;
     const cells = () => Array(1024).fill(0);
-    s.w.Slime.pixels = { PALETTE: ["", "#1", "#2", "#3"], defaultGrid: cells, emptyGrid: cells, gridFrom: cells, encode: (g) => g.join(""), paint() {} };
+    s.w.Slime.pixels = { PALETTE: ["", "#1", "#2", "#3"], defaultGrid: cells, emptyGrid: cells, gridFrom: cells, encode: (g) => g.join(""), paint() {}, sideOf: () => 32, scaleGrid: (g) => g.slice() };
     Object.assign(s.w.Slime.account, {
       loadProfile: () => new Promise((ok) => { ready = ok; }),
       saveProfile: (f) => { saved = f; return Promise.reject(new Error("No connection.")); },
@@ -535,7 +537,8 @@ const scenarios = {
     const out = { locked: form.querySelectorAll("input, button").every((e) => e.disabled) };
     stage.fire("pointerdown", at(5)); stage.fire("pointerup");
     ready({ display_name: "Mia", note: "7", exam_session: "May 2027", subjects: ["math"] }); await tick();
-    out.open = form.querySelectorAll("input, button").every((e) => !e.disabled);
+    out.open = form.querySelectorAll("input, button").every((e) => e.textContent === "Undo" || e.textContent === "Redo" || !e.disabled);
+    out.historyShut = ["Undo", "Redo"].every((name) => [...form.querySelectorAll("button")].some((b) => b.textContent === name && b.disabled));
     out.session = [text(v.querySelector(".badge-session"))];
     stage.fire("pointerdown", at(5)); stage.fire("pointermove", at(150)); stage.fire("pointermove", at(315)); stage.fire("pointerup");
     form.fire("submit"); await tick();

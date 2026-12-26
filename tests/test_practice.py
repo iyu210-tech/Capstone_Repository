@@ -218,7 +218,7 @@ def test_search_filters_come_back_from_the_address():
 def test_progress_names_a_far_review_and_home_moves_the_streak():
     r = run("progress")
     assert r["none"] and "Next review in 8 days." in r["later"]
-    assert r["streak"] == ["1 day streak", "2 day streak"]
+    assert r["streak"] == [1, 2]
     assert r["listeners"] == [1, 0]
 
 
@@ -249,7 +249,7 @@ def test_friends_page():
 
 def test_lanyard_waits_for_the_saved_one_and_answers_under_each_button():
     r = run("lanyard")
-    assert r["locked"] and r["open"]
+    assert r["locked"] and r["open"] and r["historyShut"]
     assert r["painted"] == 32
     assert r["session"] == ["May 2027", ""]
     assert r["formSays"] == "No connection." and r["dissolveSays"].startswith("Type SLIME")
@@ -261,8 +261,9 @@ def test_the_last_sprite_rule_works_in_postgres():
     # Postgres allows at most 255 repeats; the last file to set the rule decides.
     files = sorted((ROOT / "supabase" / "migrations").glob("*.sql"))
     setters = [f for f in files if "profiles_sprite_check" in f.read_text(encoding="utf-8")]
-    rules = re.findall(r"check \(sprite = .*", setters[-1].read_text(encoding="utf-8"))
-    assert rules and "{1024}" not in rules[-1]
+    text = setters[-1].read_text(encoding="utf-8")
+    rules = re.findall(r"check \(sprite = .*|char_length\(sprite\) in \(1024, 4096, 16384\)", text)
+    assert rules and "{1024}" not in text and "16384" in text
 
 
 def test_the_friend_search_reads_letters_without_an_accent_as_plain_ones():
@@ -278,7 +279,7 @@ def test_the_friend_search_reads_letters_without_an_accent_as_plain_ones():
 def test_home_waits_for_the_account_and_then_shows_the_bars():
     r = run("waiting")
     assert "Loading your progress" in r["before"] and not r["bars"]
-    assert "Loading your progress" not in r["after"] and r["streaks"] == 1
+    assert "Loading your progress" not in r["after"] and r["streaks"] == 0 and r["next"] and not r["week"]
     assert "Saved only in this browser" in r["after"]
     assert "home-daily-wrap" in r["order"][-1], r["order"]
     # A question that left the bank is not promised: Practice cannot offer it.
