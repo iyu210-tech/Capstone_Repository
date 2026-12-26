@@ -114,6 +114,11 @@ def test_a_lanyard_that_was_not_saved_says_so():
     assert play("sync", "lanyard_without_a_line") == "Your lanyard is not saved yet. Stay on this page and try again."
 
 
+def test_google_name_fills_an_empty_lanyard():
+    # Saved name, the same name read back, a name already chosen, and a cleared card.
+    assert play("sync", "google_name_fills_an_empty_lanyard") == ["Mia Chen", "Mia Chen", "SirBlob", "", None]
+
+
 def test_two_devices_that_both_answered_keep_every_answer():
     # 30 answers, 8 more on the phone and one on the laptop that stayed open:
     # on the account, on the laptop, on the phone when it is looked at again, the day's count

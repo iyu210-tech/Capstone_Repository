@@ -108,6 +108,39 @@
 
   function userKey(id) { return Slime.store.accountKey(id); }
 
+  // True until this account has stored a lanyard name. An empty stored name
+  // means they cleared the card, so that name is left alone.
+  function neverNamed() {
+    var meta = (user && user.user_metadata) || {};
+    return !Object.prototype.hasOwnProperty.call(meta, "slime_name");
+  }
+
+  // The name Google put on the login, until this account has stored a lanyard
+  // name of its own.
+  function loginName() {
+    if (!neverNamed()) return "";
+    var meta = (user && user.user_metadata) || {};
+    return String(meta.full_name || meta.name || "").trim().slice(0, 80);
+  }
+
+  // Email sign-up has no name. The first session with none goes to the lanyard,
+  // once, and only when Google did not give a name to save.
+  function askForName() {
+    if (!user || !neverNamed() || loginName()) return;
+    var key = "slimeib:lanyard:" + user.id;
+    try {
+      if (localStorage.getItem(key)) return;
+      localStorage.setItem(key, "1");
+    } catch (e) { return; }
+    if (typeof location === "undefined") return;
+    var id = user.id;
+    setTimeout(function () {
+      if (!user || user.id !== id) return;
+      if ((location.hash || "") === "#/profile") return;
+      location.hash = "#/profile";
+    }, 250);
+  }
+
   function warn(res) {
     var err = res && res.error;
     if (err) console.warn("account:", err.message);
@@ -394,6 +427,7 @@
       if (Slime.needsUser && Slime.needsUser()) refresh();
       pull();
       Slime.account.loadProfile().then(function (row) {
+        if (!String(row.display_name || "").trim()) askForName();
         if (!row.display_name && !row.sprite) return;
         document.dispatchEvent(new CustomEvent("slime:profile", {
           detail: { display_name: row.display_name || "", sprite: row.sprite || "" }
@@ -531,7 +565,21 @@
         if (!row.sprite && user.user_metadata && user.user_metadata.slime_sprite) {
           row.sprite = user.user_metadata.slime_sprite;
         }
-        return row;
+        // Friends only see a saved lanyard name. Google already gave one, and
+        // the header shows it, but the card is empty until the student saves.
+        // Write that name once, and leave a name they chose, or cleared, alone.
+        var given = loginName();
+        if (String(row.display_name || "").trim() || !given) return row;
+        return Slime.account.saveProfile({
+          display_name: given,
+          note: row.note,
+          exam_session: row.exam_session,
+          subjects: row.subjects,
+          sprite: row.sprite
+        }).then(function () {
+          row.display_name = given;
+          return row;
+        }, function () { return row; });
       });
     },
     saveProfile: function (fields) {

@@ -30,7 +30,7 @@ async function pass(ms) {
 }
 const copy = (x) => JSON.parse(JSON.stringify(x));
 const tabs = new Map();
-const server = () => ({ row: null, writes: 0, friends: [], share: null, shared: [] });
+const server = () => ({ row: null, writes: 0, friends: [], share: null, shared: [], profile: null });
 
 // disk: the localStorage of one browser. net: { delay, failReads, failWrites, off, lost }.
 // lost: that many writes reach the server while their answer does not come back.
@@ -74,6 +74,8 @@ function device(srv, disk = {}, opt = {}) {
       if (name === "progress_public" && q.write) { srv.shared.push(q.body.share.streak); return { data: null, error: null }; }
       if (name === "progress_public" && !q.write) return { data: srv.share && copy(srv.share), error: null };
       if (name === "profiles" && q.write && net.failWrites-- > 0) return { data: null, error: { message: "TypeError: Failed to fetch" } };
+      if (name === "profiles" && q.write) { srv.profile = copy(q.body); return { data: null, error: null }; }
+      if (name === "profiles" && q.single) return { data: srv.profile && copy(srv.profile), error: null };
       return { data: name === "profiles" && !q.single ? [] : null, error: null };
     });
     ["insert", "update", "upsert"].forEach((k) => { q[k] = (b) => { q.write = k; q.body = copy(b); return q; }; });
@@ -86,7 +88,7 @@ function device(srv, disk = {}, opt = {}) {
     q.then = (a, b) => run().then(a, b);
     return q;
   };
-  const sb = { from: table, rpc: (name, args) => answer(() => (srv.rpc ? srv.rpc(name, args) : { data: [], error: null })), auth: {} };
+  const sb = { from: table, rpc: (name, args) => answer(() => (srv.rpc ? srv.rpc(name, args) : { data: [], error: null })), auth: { updateUser: () => answer(() => ({ data: { user: {} }, error: null })) } };
   const localStorage = {
     getItem: (k) => (k in disk ? disk[k] : null),
     setItem: (k, v) => {
@@ -404,6 +406,25 @@ const SCENARIOS = {
     laptop.answer(1);
     await pass(3000);
     return [visits, srv.shared.length - before - visits];
+  },
+  // A Google sign-in with no lanyard name saves the name Google gave, so friends
+  // can see it. A name already on the card, or one that was cleared, stays.
+  async google_name_fills_an_empty_lanyard() {
+    const srv = server(), d = device(srv);
+    const now = async (p) => { await pass(1000); return p; };
+    d.auth({ id: "u1", user_metadata: { full_name: "Mia Chen" } });
+    await pass(2000);
+    const filled = (await now(d.A.loadProfile())).display_name;
+    const kept = server();
+    kept.profile = { user_id: "u1", display_name: "SirBlob", note: "", exam_session: "", subjects: [], sprite: "" };
+    const named = device(kept);
+    named.auth({ id: "u1", user_metadata: { full_name: "Mia Chen", slime_name: "SirBlob" } });
+    await pass(2000);
+    const cleared = server();
+    const gone = device(cleared);
+    gone.auth({ id: "u1", user_metadata: { full_name: "Mia Chen", slime_name: "" } });
+    await pass(2000);
+    return [filled, srv.profile && srv.profile.display_name, (await now(named.A.loadProfile())).display_name, (await now(gone.A.loadProfile())).display_name, cleared.profile];
   },
   async lanyard_without_a_line() {
     const d = device(server());

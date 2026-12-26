@@ -241,9 +241,11 @@ def test_friends_page():
     assert heads[-1] == "Blocked" and said == "A slime is blocked."
     assert asked == "Block A slime? You will not see each other any more, and A slime cannot ask again."
     assert r["blockCalls"] == ["decline eve", "block cy", "unblock cy"] and "Blocked" not in r["after"]
-    assert "count the topics that are done" in r["page"]
+    assert "count the topics that are done" not in r["page"]
+    assert "Perseverance is your" not in r["page"]
+    assert "Filled shape: you." in r["page"]
     # A friend without a lanyard still has a page, both numbers and a way to remove them.
-    assert "Math: you 0%, A slime 62%" in r["page"] and "Chemistry: you 0%, A slime 100%" in r["page"]
+    assert "Math: You 0%, A slime 62%" in r["page"] and "Chemistry: You 0%, A slime 100%" in r["page"]
     assert "A slime, Math 62%" in r["chart"] and r["pageCall"] == "end zed"
 
 

@@ -378,7 +378,7 @@
     function label(i) {
       var mine = Math.round(axes[i].score * 100) + "%";
       if (!friendScores) return axes[i].label + " " + mine;
-      return [axes[i].label + ": you " + mine + ", ", h("span.rl-name", overlay.name || "friend"),
+      return [axes[i].label + ": You " + mine + ", ", h("span.rl-name", overlay.name || "friend"),
         " " + Math.round(friendScores[i] * 100) + "%"];
     }
     return h("figure.radar-fig",
@@ -388,12 +388,12 @@
         svg,
         h("span.rl.rl-physics", label(1)),
         h("span.rl.rl-chem", label(2))),
-      h("figcaption",
-        (overlay && overlay.name ? "Filled shape: you. Dashed outline: " + overlay.name + ". " : "") +
-        "The percentages count the topics that are done, as on Home. " +
-        (streak.current
-          ? "Perseverance is your " + streak.current + "-day streak. The point fills at 14 days."
-          : "Perseverance is your streak. Practice today and the left point starts to grow.")));
+      h("figcaption", overlay
+        ? (overlay.name ? "Filled shape: you. Dashed outline: " + overlay.name + "." : "")
+        : "The percentages count the topics that are done, as on Home. " +
+          (streak.current
+            ? "Perseverance is your " + streak.current + "-day streak. The point fills at 14 days."
+            : "Perseverance is your streak. Practice today and the left point starts to grow.")));
   }
 
   Slime.charts = { radar: radarChart };
